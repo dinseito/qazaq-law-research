@@ -18,6 +18,7 @@ from _lib import (best_url, cite_source, load_cards, load_concepts, load_crosswa
 
 STATUS_RU = {"unchanged": "норма не менялась", "amended": "НОРМА ИЗМЕНЕНА",
              "moved": "НОРМА ПЕРЕНЕСЕНА", "repealed": "НОРМА УТРАТИЛА СИЛУ",
+             "article-amended": "статья менялась после источника, затронут ли этот пункт, НЕ СВЕРЕНО",
              "unknown": "соответствие НЕ СВЕРЕНО"}
 
 
@@ -71,6 +72,8 @@ def print_card(c, sources, xw):
         print(f"Цитата: «{q['text']}»" + (f" (с. {q['page']})" if q.get("page") else ""))
     for n in c.get("norms_at_source") or []:
         print("Норма в источнике: " + norm_line(n, xw))
+    if not c.get("norms_at_source"):
+        print("Норма в источнике: не указана; к какой редакции написана позиция, не проверялось")
     for cp in c.get("court_position") or []:
         print(f"Разъяснение ВС: {cp['act']}" + (f" п. {cp['point']}" if cp.get("point") else ""))
     rel = c.get("relations") or {}

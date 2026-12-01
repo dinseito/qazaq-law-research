@@ -11,13 +11,14 @@ POSITION_TYPES = {"interpretation", "critique", "de-lege-ferenda", "definition",
                   "practice-review", "legislative-history"}
 EVIDENCE = {"primary", "author-compilation", "secondary-quote", "secondary-paraphrase"}
 STATUSES = {"draft", "verified", "disputed-paraphrase"}
-XW_STATUSES = {"unchanged", "amended", "moved", "repealed", "unknown"}
+XW_STATUSES = {"unchanged", "amended", "article-amended", "moved", "repealed", "unknown"}
 MAX_QUOTE_WORDS = 15
 EM_DASH = chr(0x2014)
 
 
 def main():
     errors, warnings = [], []
+    no_norms, article_amended = 0, set()
     sources, concepts, xw, cards = load_sources(), load_concepts(), load_crosswalk(), load_cards()
     acts = load_npa()
     ids = {}
@@ -83,6 +84,10 @@ def main():
                 errors.append(f"{cid}: нет строки crosswalk для {key}")
             elif xw[key]["status"] == "unknown":
                 warnings.append(f"{cid}: соответствие {key[0]} ст. {key[1]} не сверено (unknown)")
+            elif xw[key]["status"] == "article-amended":
+                article_amended.add(key)
+        if not c.get("norms_at_source"):
+            no_norms += 1
         for cp in c.get("court_position") or []:
             if cp["act"] in acts and cp.get("point") and str(cp["point"]) not in acts[cp["act"]]["units"]:
                 warnings.append(f"{cid}: {cp['act']} п. {cp['point']} нет в снимке НПА")
@@ -102,7 +107,9 @@ def main():
         print("ПРЕДУПРЕЖДЕНИЕ:", w)
     for e in errors:
         print("ОШИБКА:", e)
-    print(f"\nКарточек: {len(cards)}, источников: {len(sources)}, понятий: {len(concepts)}, "
+    print(f"\nДолг сверки: карточек без norms_at_source: {no_norms}; "
+          f"норм со статусом article-amended (статья менялась, пункт не сверен): {len(article_amended)}.")
+    print(f"Карточек: {len(cards)}, источников: {len(sources)}, понятий: {len(concepts)}, "
           f"актов в снимках: {len(acts)}. Ошибок: {len(errors)}, предупреждений: {len(warnings)}.")
     sys.exit(1 if errors else 0)
 
