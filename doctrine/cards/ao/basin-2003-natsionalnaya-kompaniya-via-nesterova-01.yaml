@@ -1,0 +1,34 @@
+id: basin-2003-natsionalnaya-kompaniya-via-nesterova-01
+source_id: basin-2003-natsionalnaya-kompaniya
+evidence: secondary-quote
+reported_in:
+  source_id: nesterova-2009-gosudarstvennye-aktivy
+  section: Правовой режим государственных активов, национальные компании
+  anchor: своеобразного субъекта и публичного, и частного права
+locator:
+  page: null
+  section: Правовой режим государственных активов, национальные компании (цитата из Басина по сноске 3)
+  anchor: породила необходимость создания «своеобразного субъекта и публичного, и частного права
+norms_at_source: []
+concepts:
+- ao-s-goskapitalom
+position_type: definition
+thesis: 'Национальная компания: субъект и публичного, и частного права'
+position: Басин, как его приводит Нестерова, характеризует национальную компанию как своеобразного субъекта
+  и публичного, и частного права, новый по существу вид юридического лица и необычную организационно-правовую
+  форму коммерческого юридического лица.
+quote:
+  text: своеобразного субъекта и публичного, и частного права; нового по существу вида юридического лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Цитата дана Нестеровой со ссылкой на Басин Ю.Г. Национальная компания, с. 99-210; страница цитаты
+  у Нестеровой не указана. Работа Басина не читалась.

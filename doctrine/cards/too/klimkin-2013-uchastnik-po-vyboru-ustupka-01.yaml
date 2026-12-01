@@ -1,0 +1,40 @@
+id: klimkin-2013-uchastnik-po-vyboru-ustupka-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 29 Закона о ТОО
+  anchor: Думается, что такой механизм, во-первых, нарушает
+norms_at_source:
+- act: zakon-too
+  article: '29'
+  point: '2'
+  edition: ред. 2013
+- act: zakon-too
+  article: '31'
+  point: '1'
+  edition: ред. 2013
+concepts:
+- dolya-v-too
+- preimushchestvennoe-pravo-pokupki
+position_type: critique
+thesis: Уступка доли участнику по выбору нарушает права других участников
+position: 'Климкин считает, что п. 2 ст. 29, позволяющий уступить долю одному или нескольким участникам
+  по выбору без согласия остальных, нарушает права и интересы других участников. Он противоречит идее
+  равной защиты, заложенной в праве преимущественной покупки: по п. 1 ст. 31 оно реализуется пропорционально
+  долям, что сохраняет соотношение долей остающихся участников.'
+quote:
+  text: противоречит идее равной защиты прав и интересов других участников
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

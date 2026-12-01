@@ -1,0 +1,33 @@
+id: nurakhmetova-2016-imushchestvo-ao-funktsiya-doli-01
+source_id: nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 3
+  section: Основной текст, о функциях уставного капитала
+  anchor: this function is one of the main
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-ao
+- aktsii
+- prava-aktsionerov
+position_type: interpretation
+thesis: 'Функция определения доли акционера: одна из основных у уставного капитала'
+position: 'Авторы, разделяя перечень функций уставного капитала (стартовая, гарантийная, определение доли
+  участия), считают функцию определения доли одной из основных: правовое положение акционера в обществе
+  зависит от количества принадлежащих ему акций.'
+quote:
+  text: legal status in the society of the shareholder depends on the amount of shares owned
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья на английском языке, перевод неточный. Печатный номер страницы журнала 126. Перечень функций
+  заимствован у российских авторов (Кашанина, Сударькова), не казахстанских.

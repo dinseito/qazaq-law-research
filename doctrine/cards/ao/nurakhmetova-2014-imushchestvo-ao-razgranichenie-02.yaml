@@ -1,0 +1,32 @@
+id: nurakhmetova-2014-imushchestvo-ao-razgranichenie-02
+source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 3
+  section: Основной текст, после определения уставного капитала
+  anchor: null
+norms_at_source: []
+concepts:
+- imushchestvo-ao
+- ustavnyy-kapital-ao
+position_type: critique
+thesis: Закон не разграничивает имущество АО и уставный капитал АО
+position: Авторы отмечают, что в большинстве актов стран СНГ об АО, включая казахстанское законодательство,
+  нет четкого разграничения между имуществом АО и его уставным капиталом. Имущество АО они описывают как
+  капитал плюс иное имущество и имущественные права и обязанности на балансе общества.
+quote:
+  text: отсутствует четкое разграничение между категориями «имущество АО» и «уставный капитал АО»
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 105. Нормы Закона об АО автор в этом месте не называет. Цитата
+  не подтвердилась при автоматической сверке и удалена.

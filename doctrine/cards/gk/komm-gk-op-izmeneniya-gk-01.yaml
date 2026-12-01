@@ -1,0 +1,34 @@
+id: komm-gk-op-izmeneniya-gk-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предисловие
+  anchor: приняли в последнее время бессистемный и хаотический характер
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+- kodifikatsiya-gk-rk
+position_type: critique
+thesis: Поправки в ГК стали бессистемными и нарушают его концепцию
+position: Авторы признают, что часть поправок оправдана развитием рыночных отношений, но критикуют практику
+  изменения ГК под действующие специальные законы. Такие изменения, сделанные в отрыве от общей концепции
+  Кодекса, вступают в противоречие с другими его частями и вносят путаницу в регулирование имущественных
+  отношений.
+quote:
+  text: приняли в последнее время бессистемный и хаотический характер
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция относится к состоянию ГК на 1998 г.

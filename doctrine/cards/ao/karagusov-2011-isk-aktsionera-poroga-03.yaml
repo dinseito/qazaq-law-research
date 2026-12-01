@@ -1,0 +1,40 @@
+id: karagusov-2011-isk-aktsionera-poroga-03
+source_id: karagusov-2011-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Пояснения к проекту закона (предложения автора по ответственности и системе органов)
+  anchor: установить минимальный порог владения голосующими акциями
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: null
+  edition: ред. 2011
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- prava-aktsionerov
+- zashchita-minoritariev
+position_type: de-lege-ferenda
+thesis: 'Иск к должностным лицам: порог владения, запрет иска от своего имени'
+position: Если допускать иск акционера от имени АО к должностным лицам, Карагусов предлагает установить
+  минимальный порог владения голосующими акциями и запретить отдельному акционеру требовать ответственности
+  от своего имени и в своих интересах. Он также настаивает, что убытки возмещаются обществу, а не акционеру,
+  и считает это защитой общества от необоснованных требований. Позже он положительно оценивает законопроект,
+  давший акционеру с 5% голосующих акций право на такой иск в интересах общества.
+quote:
+  text: запретить отдельному акционеру от своего имени и своих интересах требовать привлечения к ответственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Современная ст. 63 Закона об АО (проверено по корпусу) допускает иск акционеров с 5% и от своего
+  имени, в том числе в интересах общества. Автор оценивал законопроект 2011 г., поэтому позиция относится
+  к тогдашней редакции.

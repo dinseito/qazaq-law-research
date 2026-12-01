@@ -1,0 +1,31 @@
+id: moskalenko-2018-sovet-direktorov-probely-04
+source_id: moskalenko-2018-sovet-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Заключение по проблемным вопросам
+  anchor: оказываются «де-юре» в положении несоответствия законодательству
+norms_at_source: []
+concepts:
+- sovet-direktorov
+- korporativnye-spory
+position_type: critique
+thesis: Пробелы Закона об АО ставят общества в положение формального несоответствия закону
+position: По мнению автора, пробелы Закона об АО в части совета директоров приводят к тому, что субъекты
+  бизнеса оказываются формально в положении несоответствия закону. Ответы на возникающие вопросы стороны
+  зачастую получают лишь в суде при рассмотрении корпоративных споров.
+quote:
+  text: оказываются «де-юре» в положении несоответствия законодательству
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

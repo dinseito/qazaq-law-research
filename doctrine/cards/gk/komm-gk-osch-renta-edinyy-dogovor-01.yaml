@@ -1,0 +1,35 @@
+id: komm-gk-osch-renta-edinyy-dogovor-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 28, § 1. Общие положения о ренте
+  anchor: единый самостоятельный договор
+norms_at_source:
+- act: gk-osch
+  article: '519'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- dogovor-renty
+- smeshannyy-dogovor
+position_type: interpretation
+thesis: Договор ренты единый, а не совокупность ренты и купли-продажи или дарения
+position: Отсылка п. 2 ст. 519 к нормам о купле-продаже и дарении не означает заключения нескольких договоров.
+  Рента остается единым самостоятельным договором, к передаче имущества применяются нормы глав 25 и 27
+  с учетом главы 28 и существа ренты.
+quote:
+  text: договор ренты - это единый самостоятельный договор
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

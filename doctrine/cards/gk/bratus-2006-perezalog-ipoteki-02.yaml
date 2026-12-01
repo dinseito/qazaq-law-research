@@ -1,0 +1,40 @@
+id: bratus-2006-perezalog-ipoteki-02
+source_id: bratus-2006-zalog-prav
+evidence: primary
+reported_in: null
+locator:
+  page: 314
+  section: 3. Залог обязательственных прав (перезалог морского судна)
+  anchor: Полагаем, предметом перезалога в данном случае
+norms_at_source:
+- act: gk-op
+  article: '311'
+  edition: ред. 2006
+- act: gk-op
+  article: '117'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- zalog-imushchestvennykh-prav
+- ipoteka
+position_type: interpretation
+thesis: При перезалоге по ипотечному свидетельству закладываются права, а не вещь
+position: 'На примере морской ипотеки, перезаложенной передачей ипотечного свидетельства, Братусь делает
+  вывод: предметом последующего залога являются имущественные права, а не вещь (судно). Основание: буквальное
+  толкование Указа об ипотеке, где говорится о передаче, переводе и уступке права, что указывает на обязательственные,
+  а не вещные отношения. Значит, имеет место залог долгового права.'
+quote:
+  text: Полагаем, предметом перезалога в данном случае являются имущественные права, а не вещь.
+  page: 314
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма Указа Президента РК об ипотеке недвижимого имущества вне списка кодов актов. Статья написана
+  до 2003 г.

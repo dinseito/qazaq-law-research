@@ -1,0 +1,33 @@
+id: baikenzhina-2024-adr-04
+source_id: baikenzhina-2024-adr-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 8
+  section: Conclusions
+  anchor: legislating the binding nature of arbitration clauses
+norms_at_source: []
+concepts:
+- korporativnye-spory
+position_type: de-lege-ferenda
+thesis: Рассмотреть закрепление обязательности арбитражных оговорок и пул арбитров по корпоративным спорам
+position: По итогам сравнения с США авторы предлагают рассмотреть возможность закрепить в законодательстве
+  РК обязательный характер арбитражных оговорок, разработать процедуру немедленного исполнения арбитражных
+  решений по аналогии с исполнительным производством и создать пул профессиональных арбитров по корпоративным
+  спорам.
+quote:
+  text: legislating the binding nature of arbitration clauses in the Republic of Kazakhstan
+  page: PDF 8
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Печатная страница 120. Предложения сформулированы осторожно (первое: «consider the possibility»).
+  Тема арбитража выходит за пределы корпоративного права, карточка оставлена из-за прямой привязки к корпоративным
+  спорам.'

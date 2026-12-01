@@ -1,0 +1,36 @@
+id: basin-2003-pravopreemstvo-zashchita-kreditorov-via-karagusov-01
+source_id: basin-2003-izbrannye-trudy
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2009-upravlenie-pri-reorganizatsii
+  section: Основная часть (о правопреемстве при реорганизации, сноска 3)
+  anchor: правопреемство – важнейшее условие реальности и защищенности прав
+locator:
+  page: 126
+  section: Основная часть (о правопреемстве при реорганизации, сноска 3)
+  anchor: правопреемство – важнейшее условие реальности и защищенности прав
+norms_at_source: []
+concepts:
+- reorganizatsiya-ao
+position_type: interpretation
+thesis: Правопреемство защищает прежде всего интересы кредиторов
+position: По цитате Карагусова, Басин считает правопреемство важнейшим условием реальности и защищенности
+  прав участников гражданских правоотношений. В рыночной экономике оно направлено прежде всего на защиту
+  прав и интересов кредиторов, которые через правопреемство сохраняют права и возможность их защиты при
+  изменении или прекращении деятельности партнеров.
+quote:
+  text: правопреемство – важнейшее условие реальности и защищенности прав и законных интересов участников
+    гражданских правоотношений
+  page: 126
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница 126 указана по сноске Карагусова на сборник Басина (Избранные труды, 2003); сам сборник
+  не проверялся. Цитата в тексте Карагусова дана в кавычках как слова Басина.

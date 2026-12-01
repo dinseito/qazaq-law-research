@@ -1,0 +1,35 @@
+id: kireeva-2006-negatornyy-usloviya-02
+source_id: kireeva-2006-negatornyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: 298
+  section: Негаторный иск
+  anchor: собственник или иной титульный владелец, обращающийся в суд
+norms_at_source:
+- act: gk-op
+  article: '264'
+  edition: ред. 2006
+concepts:
+- negatornyy-isk
+position_type: interpretation
+thesis: 'Негаторный иск требует трех условий: владение, противоправность, длящееся нарушение'
+position: 'Авторы называют три общих условия негаторного иска, применяемые в совокупности: истец сохраняет
+  имущество во владении; действия нарушителя противоправны; требование состоит в устранении длящегося
+  нарушения права пользования или распоряжения, сохраняющегося к моменту иска. Они иллюстрируют условия
+  практикой (снос самовольной пристройки удовлетворен, а требование о сносе правомерно установленной перегородки
+  отклонено).'
+quote:
+  text: собственник или иной титульный владелец, обращающийся в суд, сохраняет имущество в своем владении
+  page: 298
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Практические примеры авторов относятся к судебным делам до 2003 г.

@@ -1,0 +1,37 @@
+id: karagusov-2019-proizvodnyy-isk-volya-sobraniya-05
+source_id: karagusov-2019-proizvodnyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: основной текст, обсуждение п. 1 ст. 63
+  anchor: полностью умаляется воля акционеров, реализованная в решении общего собрания
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '1'
+  edition: ред. 2019
+concepts:
+- obshchee-sobranie-aktsionerov
+- krupnye-sdelki
+- sdelki-s-zainteresovannostyu
+position_type: critique
+thesis: П. 1 ст. 63 умаляет волю общего собрания по крупным сделкам
+position: Карагусов считает нелогичным, что п. 1 ст. 63 Закона об АО полностью умаляет волю акционеров,
+  выраженную в решении общего собрания о крупной сделке или сделке с заинтересованностью. Это, по его
+  оценке, отличает закон от лучших зарубежных образцов и создает внутреннее противоречие, поскольку решение
+  общего собрания в рамках его компетенции обязательно для органов общества.
+quote:
+  text: совершенно нелогично в п. 1 этой ст. 63 полностью умаляется воля акционеров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

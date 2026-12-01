@@ -1,0 +1,49 @@
+id: suleimenov-2001-risk-podryadchika-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 32. Подряд, п. 3. Хозяйственная самостоятельность подрядчика
+  anchor: Риск подрядчика - это его профессиональный и предпринимательский риск
+norms_at_source:
+- act: gk-osch
+  article: '616'
+  point: '1'
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '621'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '631'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-op
+  article: '190'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-podryada
+position_type: interpretation
+thesis: Риск подрядчика есть его профессиональный и предпринимательский риск
+position: 'Правило о выполнении работы за риск подрядчика авторы выводят из его независимости и положения
+  профессионала. Риск сводится к принятию, если иное не установлено, неблагоприятных последствий случайных
+  обстоятельств: удорожания при твердой смете, случайной гибели предмета, задержки, недоброкачественности.
+  От него авторы отделяют риск случайной гибели материала, который по общему правилу несет предоставившая
+  его сторона.'
+quote:
+  text: Риск подрядчика - это его профессиональный и предпринимательский риск.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

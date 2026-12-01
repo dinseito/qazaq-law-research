@@ -1,0 +1,38 @@
+id: shermukhametov-2008-otvetstvennost-krupnaya-sdelka-01
+source_id: shermukhametov-2008-otvetstvennost-krupnaya-sdelka
+evidence: secondary-paraphrase
+reported_in:
+  source_id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+  page: null
+  section: Ответственность перед акционерами и перед обществом
+  anchor: вызвало обоснованную критику в научной литературе
+locator:
+  page: 20
+  section: null
+  anchor: только активное голосование против незаконного решения
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '3'
+  edition: ред. Закона от 19.02.2007 № 230-III
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+position_type: critique
+thesis: Освобождение от ответственности только при активном голосовании против
+position: Диденко и Нестерова со ссылкой на Шермухаметова (с. 20) указывают, что в редакции 2007 г. воздержавшиеся
+  или отсутствовавшие без причины должностные лица не отвечали за убытки от решения органа. Критика состоит
+  в том, что основанием освобождения должно быть только активное голосование против незаконного решения.
+  Недостаток устранен Законом от 10.02.2011 № 406-IV.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция передана в пересказе, прямая цитата Шермухаметова в статье отсутствует. Ссылка: Шермухаметов
+  Б., Вестник корпоративного управления № 7, 2008, с. 18-25.'

@@ -1,0 +1,45 @@
+id: komm-gk-osch-delikt-ponyatie-ubytkov-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 47 ГК (обязательства вследствие причинения вреда), §1
+  anchor: Ст. 934 нового ГК такой отсылки не дает
+norms_at_source:
+- act: gk-osch
+  article: '934'
+  point: null
+  edition: ред. 2001
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2001
+- act: gk-op
+  article: '350'
+  point: '3'
+  edition: ред. 2001
+concepts:
+- deliktnoe-obyazatelstvo
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Размер вреда определяется по понятию убытков из п. 4 ст. 9 ГК
+position: Хотя ст. 934 не отсылает к определению убытков, как делал прежний ГК, при определении размера
+  возмещения необходимо исходить из понятия убытков в п. 4 ст. 9 (реальный ущерб и упущенная выгода).
+  С некоторыми изъятиями применяется и п. 3 ст. 350.
+quote:
+  text: необходимо исходить из того понятия убытков, которое дано в п. 4 ст. 9 ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

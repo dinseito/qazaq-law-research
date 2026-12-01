@@ -1,0 +1,33 @@
+id: suleimenov-basin-2002-renta-realnyy-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 107
+  section: Глава 36, § 1. Общие положения (договор ренты)
+  anchor: от этой конструкции следует отказаться
+norms_at_source: []
+concepts:
+- dogovor-renty
+- realnyy-i-konsensualnyy-dogovor
+position_type: de-lege-ferenda
+thesis: Конструкцию реального договора следует исключить из закона
+position: 'Авторы учебника отмечают, что по действующему законодательству договор ренты реальный, но считают
+  конструкцию реального договора искусственной и практически малозначимой: консенсуальный договор защищает
+  интересы сторон не хуже. Поэтому от нее следует отказаться, изменив законодательство.'
+quote:
+  text: от этой конструкции следует отказаться, соответственно изменив законодательство
+  page: PDF 107
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Текстовый слой с. 107 в начале страницы сильно
+  искажен; ссылка на статью ГК о форме договора ренты (ст. 518) находится на с. 106, потому в norms_at_source
+  не включена. Страница указана по PDF-файлу; печатная нумерация учебника может отличаться.

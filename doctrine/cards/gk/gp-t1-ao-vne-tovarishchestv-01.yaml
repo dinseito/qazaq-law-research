@@ -1,0 +1,37 @@
+id: gp-t1-ao-vne-tovarishchestv-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 7, § 5. Хозяйственное товарищество
+  anchor: выведение акционерного общества из-под понятия
+norms_at_source:
+- act: gk-op
+  article: '58'
+  point: '1'
+  edition: ред. на момент издания учебника (год не указан)
+concepts:
+- vidy-khozyaystvennykh-tovarishchestv
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Вывод АО из числа хозяйственных товариществ в 1998 г. нелогичен
+position: Авторы отмечают, что Закон от 10 июля 1998 г. вывел акционерные общества из числа товариществ,
+  но по правовой природе товарищества и АО имеют больше общего, чем различного, а большая часть общих
+  норм о товариществах подходит и АО. Поэтому, по их оценке, такое решение законодателя является нелогичным
+  и недальновидным заимствованием зарубежного подхода.
+quote:
+  text: является нелогичным, неразумным и недальновидным копированием не лучшей части зарубежного законодательства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция относится к редакции ГК после 10.07.1998; номер главы (7) выведен из соседней главы 8 текста,
+  в самом фрагменте он не указан.

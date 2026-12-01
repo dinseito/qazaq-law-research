@@ -1,0 +1,40 @@
+id: komm-gk-op-tsessiya-arbitrazhnaya-ogovorka-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 341 ГК (Общая часть)
+  anchor: вообще не может быть предметом цессии
+norms_at_source:
+- act: gk-op
+  article: '341'
+  point: null
+  edition: ред. 1998
+concepts:
+- pravo-trebovaniya
+- ustupka-trebovaniya
+position_type: critique
+thesis: Арбитражная оговорка переходит к цессионарию вместе с правом
+position: 'Комментарий не соглашается с позицией ВТАК при ТПП СССР, считавшей арбитражное соглашение не
+  подлежащим цессии. Ст. 341 не делает исключений для процессуальных прав: чтобы сузить объем передаваемых
+  прав, стороны должны оговорить это в договоре цессии, а арбитражная оговорка есть условие осуществления
+  права. Во избежание споров авторы все же советуют прямо оговаривать переход права из пророгационного
+  соглашения.'
+quote:
+  text: Арбитражная оговорка относится как раз к условиям осуществления передаваемых прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оспариваемая позиция принадлежит советской арбитражной комиссии, не казахстанскому автору, поэтому
+  вторичной карточки нет. Авторы также ссылаются на российский комментарий и международную практику.

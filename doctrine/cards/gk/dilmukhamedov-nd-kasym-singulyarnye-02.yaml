@@ -1,0 +1,35 @@
+id: dilmukhamedov-nd-kasym-singulyarnye-02
+source_id: dilmukhamedov-nd-vyp57-nepoimenovannye
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Историко-правовые аспекты развития концепции непоименованных договоров в гражданском праве
+    Казахстана, Латвии и Германии (С. Дильмухамедов), раздел «Непоименованные договоры в Казахстане и
+    Латвии в дореволюционный период»
+  anchor: стал действовать принцип сингулярных договоров
+norms_at_source: []
+concepts:
+- nepoimenovannyy-dogovor
+- svoboda-dogovora
+position_type: legislative-history
+thesis: С Уложением Касым-хана появились поименованные договоры, непоименованные остались под защитой
+  судов биев
+position: 'По мнению автора, с принятием писаного Уложения Касым-хана в казахском обычном праве стал действовать
+  принцип сингулярных договоров: рядом с непоименованными, регулируемыми общими принципами обычного права,
+  появились поименованные (купля-продажа, мена, заем, дарение). Договоры найма, подряда и хранения Дильмухамедов
+  относит к непоименованным, но отмечает, что суды биев обеспечивали им правовую защиту.'
+quote:
+  text: стал действовать принцип сингулярных договоров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

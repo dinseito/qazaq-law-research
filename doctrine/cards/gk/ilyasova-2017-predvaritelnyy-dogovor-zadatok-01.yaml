@@ -1,0 +1,34 @@
+id: ilyasova-2017-predvaritelnyy-dogovor-zadatok-01
+source_id: ilyasova-2017-obekty-registratsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Объекты государственной регистрации в правовом кадастре (К. Ильясова)
+  anchor: соглашение о задатке и предварительный договор
+norms_at_source: []
+concepts:
+- gosudarstvennaya-registratsiya-nedvizhimosti
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: Предварительный договор и соглашение о задатке не являются юридическими притязаниями
+position: Ильясова утверждает, что предварительный договор и соглашение о задатке по правовой природе
+  не являются юридическими притязаниями, хотя п. 1 ст. 53 Закона о регистрации прав относит их к таким
+  объектам. Их исполнение не связано с приобретением контрагентом прав на недвижимость, поэтому, по ее
+  мнению, они могут быть зарегистрированы по желанию стороны как сделка, не влекущая возникновения или
+  прекращения прав.
+quote:
+  text: полагаю, что соглашение о задатке и предварительный договор
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о регистрации прав на недвижимость в список актов не входит. Цитата дает только начало вывода
+  автора, полная формулировка в тексте дальше.

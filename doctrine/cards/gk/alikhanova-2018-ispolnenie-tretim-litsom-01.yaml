@@ -1,0 +1,39 @@
+id: alikhanova-2018-ispolnenie-tretim-litsom-01
+source_id: alikhanova-2018-ispolnenie-deliktnogo-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Алиханова Г. Исполнение деликтного обязательства
+  anchor: причинитель вреда вправе с согласия потерпевшего сделать выбор
+norms_at_source:
+- act: gk-op
+  article: '276'
+  edition: ред. 2018
+- act: gk-osch
+  article: '917'
+  point: '2'
+  edition: ред. 2018
+concepts:
+- deliktnoe-obyazatelstvo
+position_type: de-lege-ferenda
+thesis: Возложение возмещения вреда на третье лицо допустить и по согласию потерпевшего
+position: 'По действующему праву исполнение деликтного обязательства может быть возложено на третье лицо
+  только в случаях, прямо указанных в законодательных актах (п. 2 ст. 917 ГК РК). Автор полагает, что
+  подход ст. 276 можно было бы распространить шире, по примеру ст. 528 ГК Украины: причинитель с согласия
+  потерпевшего вправе сам исполнить или передать исполнение третьему лицу.'
+quote:
+  text: причинитель вреда вправе с согласия потерпевшего сделать выбор
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение сформулировано осторожно («полагаем… можно было бы»). Год выпуска 55 в тексте не указан;
+  2018 выведен по фразе статьи о 35-летии книги 1983 г. Страниц нет (HTML).

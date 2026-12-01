@@ -1,0 +1,45 @@
+id: suleimenov-2001-perevozka-charter-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 34. Перевозка, п. 3 (договор перевозки)
+  anchor: Договор фрахтования (чартера) является консенсуальной
+norms_at_source:
+- act: gk-osch
+  article: '691'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '689'
+  point: '2'
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '591'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-perevozki
+- realnyy-i-konsensualnyy-dogovor
+position_type: interpretation
+thesis: Чартер является консенсуальной разновидностью договора перевозки
+position: 'Авторы относят договор фрахтования (чартера) к консенсуальным разновидностям перевозки, так
+  как его заключение не означает приема груза. Они считают, что перевозочные отношения возникают между
+  фрахтователем и пассажиром (грузоотправителем), и указывают на пробел: ГК регулирует аренду транспортного
+  средства на время, но не фрахтование на рейсы.'
+quote:
+  text: является консенсуальной разновидностью договора перевозки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

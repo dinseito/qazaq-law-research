@@ -1,0 +1,33 @@
+id: ubigaliev-2018-podsudnost-opredelenie-korp-otnosheniy-01
+source_id: ubigaliev-2018-podsudnost-korporativnykh-sporov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: заключительная часть статьи (о ст. 27 ГПК)
+  anchor: необходимо законодательно ввести ясное определение корпоративных правоотношений
+norms_at_source: []
+concepts:
+- korporativnye-spory
+- korporativnye-otnosheniya
+position_type: de-lege-ferenda
+thesis: Нужно законодательное определение корпоративных правоотношений как прав и обязанностей участников
+position: Убигалиев считает, что субъектный критерий корпоративного спора в ст. 27 ГПК затруднителен в
+  применении из-за неопределенности состава субъектов и допускает вольное толкование судами. Он предлагает
+  наряду с уточнением субъектного состава законодательно определить корпоративные правоотношения, указав,
+  что их содержанием являются права и обязанности исключительно участников корпорации.
+quote:
+  text: необходимо законодательно ввести ясное определение корпоративных правоотношений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья судьи (СМЭС Атырауской области) о подсудности; ст. 27 ГПК в перечень кодов актов не входит.
+  Опубликована 2018 г. (в тексте даты 23.02.2018 и 14.03.2018).

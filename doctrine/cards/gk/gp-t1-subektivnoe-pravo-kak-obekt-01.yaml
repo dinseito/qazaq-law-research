@@ -1,0 +1,38 @@
+id: gp-t1-subektivnoe-pravo-kak-obekt-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 9, § 1. Общая характеристика объектов гражданских прав
+  anchor: Субъективное имущественное право может выступать и часто выступает
+norms_at_source:
+- act: gk-op
+  article: '115'
+  point: '1'
+  edition: ред. на момент издания учебника (год не указан)
+concepts:
+- obekty-grazhdanskikh-prav
+- imushchestvennye-prava
+position_type: critique
+thesis: Субъективное имущественное право может быть объектом прав, вопреки обычному подходу
+position: 'Авторы возражают против обычного в литературе взгляда, по которому субъективные права являются
+  лишь элементом содержания или формы правоотношения, но не его объектом: такой подход не учитывает динамики
+  правоотношений и относительности понятий субъекта и объекта. Имущественное право может быть объектом
+  прав, когда становится предметом сделки, и пример они видят в праве постоянного землепользования, право
+  на которое продаётся и образует «право на право».'
+quote:
+  text: Субъективное имущественное право может выступать и часто выступает в качестве объектов прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пример приведён по Указу о земле, который в norms_at_source не включён. Критикуемый подход обозначен
+  сноской 1 без библиографии в тексте.

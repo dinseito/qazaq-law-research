@@ -1,0 +1,45 @@
+id: klimkin-2012-too-ao-sblizhenie-01
+source_id: klimkin-2012-korporatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Современное состояние вопроса
+  anchor: оказалось лишенным смысла
+norms_at_source:
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2012
+- act: gk-op
+  article: '58'
+  point: '9'
+  edition: ред. 2012
+- act: gk-op
+  article: '77'
+  point: '2'
+  edition: ред. 2012
+concepts:
+- too-i-ao-sootnoshenie
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: critique
+thesis: После поправок 2003 и 2005 гг. ТОО утратило признак объединения лиц
+position: Климкин полагает, что поправки 2003 и 2005 гг. (отмена предела числа участников, отказ от перерегистрации
+  при смене состава участников при ведении реестра регистратором) лишили смысла понимание ТОО как объединения
+  лиц. Он делает вывод, что правовое положение ТОО максимально приблизилось к положению АО и значимых
+  отграничивающих признаков между ними нет.
+quote:
+  text: понимание ТОО как объединения лиц, по нашему мнению, оказалось лишенным смысла
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция 2012 г.; автор ссылается на п. 2 ст. 77 ГК в редакции до поправок 2003 г. (норма им названа
+  как исключенная); редакции норм сверить.

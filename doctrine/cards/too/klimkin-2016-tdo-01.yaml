@@ -1,0 +1,42 @@
+id: klimkin-2016-tdo-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 3 Закона о ТОО, п. 2–5 комментария
+  anchor: по сути, следует рассматривать как разновидность
+norms_at_source:
+- act: zakon-too
+  article: '3'
+  point: '1'
+  edition: ред. 2016
+- act: zakon-too
+  article: '3'
+  point: '2'
+  edition: ред. 2016
+concepts:
+- tovarishchestvo-s-dopolnitelnoy-otvetstvennostyu
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: interpretation
+thesis: ТДО по сути разновидность ТОО, дополнительная ответственность кратна целому числу вкладов
+position: 'Климкин полагает, что товарищество с дополнительной ответственностью по сути разновидность
+  ТОО, поскольку риск участников заранее ограничен кратностью к вкладам. Определение ст. 3 он считает
+  некорректным: товарищество отвечает всем имуществом, а не вкладами, поэтому речь следует вести о дополнительной
+  ответственности участников. Слово «кратный» требует целого числа, так что предел ответственности не
+  может быть меньше одного вклада.'
+quote:
+  text: ТДО, по сути, следует рассматривать как разновидность товариществ с ограниченной ответственностью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор отмечает, что Закон 1998 г. в отличие от Закона о хозяйственных товариществах не содержит
+  минимума (кратность не менее двум вкладам).

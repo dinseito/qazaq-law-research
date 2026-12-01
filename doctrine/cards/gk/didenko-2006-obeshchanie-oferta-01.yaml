@@ -1,0 +1,31 @@
+id: didenko-2006-obeshchanie-oferta-01
+source_id: didenko-2006-obeshchanie
+evidence: primary
+reported_in: null
+locator:
+  page: 75
+  section: Обещание и оферта
+  anchor: считать составной частью оферты такие обещания
+norms_at_source: []
+concepts:
+- obeshchanie-v-grazhdanskom-prave
+position_type: interpretation
+thesis: Обещания оферента шире содержания оферты
+position: Диденко считает, что обещание шире оферты, так как может быть односторонней сделкой, а оферта
+  относится лишь к договорам. Обещания, сопровождающие оферту, но без прямо выраженного желания сделать
+  их условием договора и нести за них ответственность, не следует считать частью оферты.
+quote:
+  text: Не следует, думается, считать составной частью оферты такие обещания
+  page: 75
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Широкий тезис об обещании и оферте сформулирован на с. 74; оговорка о прямо выраженном желании
+  на с. 75.

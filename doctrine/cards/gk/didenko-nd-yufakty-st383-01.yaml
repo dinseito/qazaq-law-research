@@ -1,0 +1,38 @@
+id: didenko-nd-yufakty-st383-01
+source_id: didenko-nd-vyzovy-yuridicheskie-fakty-izbr5
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: Мы полагаем, что рассматриваемой норме должен придаваться более узкий смысл
+norms_at_source:
+- act: gk-op
+  article: '383'
+  point: null
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+concepts:
+- stabilizatsiya-zakonodatelstva
+- ponyatie-dogovora
+position_type: interpretation
+thesis: Ст. 383 ГК о приоритете договора касается лишь согласованных сторонами условий
+position: Диденко полагает, что правило ст. 383 ГК о приоритете договора над изменившимся законодательством
+  должно толковаться узко. Договор, по его мнению, есть совокупность условий, формируемых исключительно
+  по воле сторон, а включенные в него императивные предписания носят лишь информационный характер. Поэтому
+  при изменении законодательства сохраняют действие только условия, которые стороны могли согласовать.
+quote:
+  text: Поэтому именно только к последним условиям должно относиться правило ст. 383 ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Раздел «Юридические факты, служащие основанием ответственности государства за нарушение стабилизационных
+  законодательных установок»; часть абзацев раздела в этом выпуске пропущена. Статья перепечатана; см.
+  также карточки из издания 2015 г. (didenko-nd-vyzovy-vremeni-yuridicheskie-fakty).

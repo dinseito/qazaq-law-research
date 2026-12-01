@@ -1,0 +1,36 @@
+id: suleimenov-2021-contra-proferentem-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 147
+  section: 32.7. Выводы и предложения, п. 4
+  anchor: Можно воспринять отдельные наработки зарубежного законодательства
+norms_at_source:
+- act: gk-op
+  article: '392'
+  edition: ред. 2021
+concepts:
+- tolkovanie-dogovora
+position_type: de-lege-ferenda
+thesis: Зарубежные правила толкования допустимы лишь с ограничениями и после апробации
+position: 'Автор допускает восприятие отдельных зарубежных правил толкования договора: толкования против
+  автора условия (contra proferentem), толкования в пользу кредитора и восполнительного толкования. Однако
+  делать это можно только с существенными ограничениями и после предварительного опробования судебной
+  практикой.'
+quote:
+  text: только с существенными ограничениями и предварительным опробованием судебной практикой
+  page: 147
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В тексте автор пишет «contra preferentem» (опечатка в источнике). В разделе 32.6 принцип contra
+  proferentem описан по российским источникам без собственной оценки, а восполнительное толкование автор
+  отвергает (см. suleimenov-2021-vospolnitelnoe-tolkovanie-01).

@@ -1,0 +1,36 @@
+id: kireeva-2006-negatornyy-dlyashcheesya-03
+source_id: kireeva-2006-negatornyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: 302
+  section: Негаторный иск
+  anchor: осуществимо лишь до тех пор, пока длится
+norms_at_source:
+- act: gk-op
+  article: '187'
+  point: '4'
+  edition: ред. 2006
+concepts:
+- negatornyy-isk
+position_type: interpretation
+thesis: Негаторный иск возможен лишь пока длится нарушение; давность не применяется
+position: 'Авторы считают, что предъявление негаторного иска возможно лишь пока длится правонарушение:
+  с его прекращением отпадают помехи и основания иска, а ранее причиненный ущерб подлежит взысканию отдельно
+  (ссылка на Иоффе). Они добавляют, что иск может быть направлен как на совершение действия (снос забора),
+  так и на запрет действий, и что исковая давность на него не распространяется (п. 4 ст. 187 ГК).'
+quote:
+  text: осуществимо лишь до тех пор, пока длится состояние правонарушения
+  page: 302
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана до 2003 г.; нумерация ст. 187 ГК дана по тексту сборника, по действующей редакции
+  не проверялась.

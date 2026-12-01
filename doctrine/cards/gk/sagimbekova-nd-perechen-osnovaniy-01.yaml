@@ -1,0 +1,38 @@
+id: sagimbekova-nd-perechen-osnovaniy-01
+source_id: sagimbekova-nd-prekrashchenie-prava-zhilishche
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Споры о прекращении права собственности на жилище
+  anchor: не является исчерпывающим. ГК могут быть предусмотрены
+norms_at_source:
+- act: gk-op
+  article: '249'
+  point: '2'
+  edition: ред. 2015
+concepts:
+- prekrashchenie-prava-sobstvennosti
+- neprikosnovennost-sobstvennosti
+position_type: interpretation
+thesis: Перечень принудительного прекращения права собственности не является исчерпывающим
+position: 'Автор считает, что перечень оснований принудительного прекращения права собственности, названный
+  в п. 2 ст. 249 ГК, не закрыт: иные случаи принудительного изъятия имущества могут быть предусмотрены
+  законом. Она связывает это с конституционным правилом, по которому лишение имущества допускается только
+  по решению суда.'
+quote:
+  text: перечисленный в п. 2 ст. 249 ГК, не является исчерпывающим
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор пишет «ГК могут быть предусмотрены и иные случаи» (так в тексте); норма п. 2 ст. 249 ГК говорит
+  об изъятии только в случаях, предусмотренных ГК. Конституция названа автором со ссылкой на п. 3 ст.
+  26.

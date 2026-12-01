@@ -1,0 +1,47 @@
+id: didenko-2006-predvaritelnyy-p56-02
+source_id: didenko-2006-predvaritelnyy-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: 398
+  section: Предварительный договор (п. 5-6 ст. 390 ГК)
+  anchor: эти пункты в данной статье являются лишними
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '5'
+  edition: ред. 2006
+- act: gk-op
+  article: '390'
+  point: '6'
+  edition: ред. 2006
+- act: gk-op
+  article: '374'
+  edition: ред. 2006
+- act: gk-op
+  article: '399'
+  point: '4'
+  edition: ред. 2006
+concepts:
+- predvaritelnyy-dogovor
+position_type: de-lege-ferenda
+thesis: П. 5 и 6 ст. 390 ГК лишние, их следует исключить
+position: Диденко считает, что пп. 5 и 6 ст. 390 ГК, как специальные нормы, нарушают общую логику норм
+  о последствиях нарушения и прекращения обязательства (в п. 6 нет возврата исполненного, что расходится
+  со ст. 374), а п. 5 повторяет общее правило об убытках и ст. 399 ГК. Он предлагает оставить из них лишь
+  фразу, что незаключение основного договора в срок прекращает предусмотренные обязательства; тогда действуют
+  общие нормы.
+quote:
+  text: представляется, что эти пункты в данной статье являются лишними
+  page: 398
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана до 2003 г.; нормы пересверять по действующей редакции.

@@ -1,0 +1,39 @@
+id: didenko-nd-stabilnost-nalogovogo-rezhima-01
+source_id: didenko-nd-vyzovy-vremeni-yuridicheskie-fakty
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: самая принципиальная, на мой взгляд, ошибка рассматриваемой концепции
+norms_at_source:
+- act: gk-op
+  article: '1'
+  point: '4'
+  edition: ред. 2015
+concepts:
+- stabilizatsiya-zakonodatelstva
+- nedropolzovanie-grazhdanskoe
+position_type: critique
+thesis: Стабильность налогового режима контрактов недропользования не обеспечивается гражданским правом
+position: 'Диденко возражает Порохову, предлагавшему менять налоговые режимы контрактов на недропользование
+  гражданско-правовым порядком изменения и расторжения контракта. Он ссылается на п. 4 ст. 1 ГК, выводящий
+  налоговые отношения из-под гражданского законодательства: гарантия стабильности может быть закреплена
+  только налоговым законом как односторонним актом государства и прекращается изменением этого закона.
+  Предложение Порохова он считает допустимым лишь как предложение de lege ferenda.'
+quote:
+  text: может рассматриваться лишь в плане de lega ferenda
+  page: null
+relations:
+  disputes:
+  - porokhov-2013-nalogovaya-stabilnost-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В источнике написано «de lega ferenda» (опечатка), цитата дана как в тексте. Нормы Налогового кодекса
+  автор прямо не называет.

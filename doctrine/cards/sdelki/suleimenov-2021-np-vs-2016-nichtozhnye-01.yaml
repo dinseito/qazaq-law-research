@@ -1,0 +1,34 @@
+id: suleimenov-2021-np-vs-2016-nichtozhnye-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 44
+  section: 27.2. Верховенство права как реальность (гл. 27)
+  anchor: ввел понятие ничтожных сделок
+norms_at_source: []
+concepts:
+- nichtozhnaya-sdelka
+- tolkovanie-vs
+position_type: critique
+thesis: НП ВС 2016 года ввело ничтожные сделки вопреки Гражданскому кодексу
+position: Сулейменов утверждает, что Верховный Суд принимает нормативные постановления, прямо противоречащие
+  ГК, и приводит НП от 7 июля 2016 г., которым, по его оценке, введено понятие ничтожных сделок, тогда
+  как в ГК оно появилось позднее. Это пример выхода за рамки толкования закона.
+quote:
+  text: ввел понятие ничтожных сделок
+  page: 44
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Тот же сюжет автор развивал в статье 2016 г., см. существующие карточки suleimenov-2016-nichtozhnaya-01
+  и suleimenov-2016-tolkovanie-vs-01; связь не указана, так как в этом месте автор на них не ссылается.
+  Понятие ничтожной сделки введено в ГК позднее НП (в тексте указано без даты).

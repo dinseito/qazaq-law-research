@@ -1,0 +1,32 @@
+id: suleimenov-2021-vnutriorg-otnosheniya-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 131
+  section: 45.7. Внутриуправленческие отношения
+  anchor: внутренние отношения в юридическом лице можно разделить
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Внутренние отношения в юридическом лице делятся на три вида
+position: Сулейменов делит внутренние отношения в юридическом лице на корпоративные (гражданское право),
+  трудовые (трудовое право) и отношения некорпоративного управления. Последние, по его мнению, не регулируются
+  правом, а относятся к особому виду социальных норм, создаваемых самой организацией. Назвать такие отношения
+  «предпринимательскими» он считает не решением, а уходом от вопроса.
+quote:
+  text: внутренние отношения в юридическом лице можно разделить на три вида
+  page: 131
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Для некорпоративного управления автор сам не подобрал названия, предлагая «внутриуправленческие»
+  или «внутриорганизационные» (с. 123, 128). Позиция опирается на общую теорию права.

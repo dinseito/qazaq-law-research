@@ -1,0 +1,36 @@
+id: suleimenov-2021-tsifrovye-aktivy-02
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 110
+  section: 44.4. Выводы
+  anchor: цифровое право – это не самостоятельное
+norms_at_source:
+- act: gk-op
+  article: '115'
+  edition: ред. 2021
+concepts:
+- tsifrovye-aktivy
+position_type: de-lege-ferenda
+thesis: Цифровое право есть способ закрепления имущественных прав
+position: По Сулейменову, цифровое право не является самостоятельным имущественным правом наряду с обязательственными
+  и иными правами, а служит способом закрепления имущественных прав. Если вносить изменения в ГК, достаточно
+  указать в ст. 115, что имущественные права могут выступать в электронно-цифровой форме (с. 103). Лучше
+  было вообще не трогать ГК, пока не выяснены теоретические позиции.
+quote:
+  text: цифровое право – это не самостоятельное имущественное право
+  page: 110
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение о ст. 115 ГК сформулировано на с. 103; вывод об «ошибочности» цифровых активов на с.
+  110 высказан о форме, принятой Законом РК № 347-VI от 25.06.2020. Автор также оценивает решение ГК РФ
+  (иностранное право, в карточку не включено).

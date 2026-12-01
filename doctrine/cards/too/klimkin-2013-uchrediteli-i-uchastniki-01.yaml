@@ -1,0 +1,37 @@
+id: klimkin-2013-uchrediteli-i-uchastniki-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 8 Закона о ТОО
+  anchor: Корректность п. 1 комментируемой статьи вызывает
+norms_at_source:
+- act: zakon-too
+  article: '8'
+  point: '1'
+  edition: ред. 2013
+concepts:
+- sozdanie-too
+- dolya-v-too
+position_type: critique
+thesis: Понятия «учредитель» и «участник» ТОО не совпадают и должны различаться
+position: 'Климкин возражает против формулировки п. 1 ст. 8: учредители – лица, создавшие ТОО, участники
+  – лица, имеющие право на долю в уставном капитале, и эти понятия не обязаны совпадать. Продавший долю
+  учредитель остается учредителем, но перестает быть участником; приобретатель доли после создания товарищества
+  участник, но не учредитель.'
+quote:
+  text: Следует четко различать термины «учредители» и «участники» товарищества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор отмечает, что смешение понятий допускал и сам законодатель (ст. 12 Закона до поправок 2005
+  г.).

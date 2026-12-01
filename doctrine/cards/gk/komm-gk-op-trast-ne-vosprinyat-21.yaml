@@ -1,0 +1,39 @@
+id: komm-gk-op-trast-ne-vosprinyat-21
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 188 ГК (Общая часть)
+  anchor: Принцип бессрочности права собственности предполагает осуществление его
+norms_at_source:
+- act: gk-op
+  article: '188'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- pravo-sobstvennosti-soderzhanie
+- doveritelnoe-upravlenie
+- trast
+position_type: interpretation
+thesis: Бессрочность права собственности объясняет отсутствие института траста в РК
+position: Комментарий связывает принцип бессрочности (нельзя быть собственником на время) с осуществлением
+  права в своих интересах и по своему усмотрению. Поэтому, по его объяснению, законодательство РК не восприняло
+  траст с передачей имущества в доверительную собственность в интересах выгодоприобретателя, а допускает
+  доверительное управление без перехода права собственности.
+quote:
+  text: казахстанским законодательством не воспринят институт траста
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

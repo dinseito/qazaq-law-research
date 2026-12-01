@@ -1,0 +1,45 @@
+id: skryabin-2016-dolya-04
+source_id: skryabin-2016-dolya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые особенности правового режима доли в уставном капитале ТОО
+  anchor: 3) особенности определения стоимости долей
+norms_at_source:
+- act: gk-op
+  article: '59'
+  point: '2'
+  edition: ред. 2016
+- act: gk-op
+  article: '61'
+  point: '1'
+  edition: ред. 2016
+- act: zakon-too
+  article: '28'
+  point: '1'
+  edition: ред. 2016
+concepts:
+- dolya-v-too
+- pravo-na-dolyu-v-imushchestve
+position_type: interpretation
+thesis: Стоимость доли пропорциональна стоимости имущества ТОО
+position: Скрябин полагает, что стоимость доли функционирующего ТОО пропорциональна стоимости его имущества
+  и учитывает его долги, поэтому имущественную составляющую доли нельзя рассматривать в отрыве от части
+  имущества самого ТОО. Размер доли при этом может быть непропорционален вкладу и зависит прежде всего
+  от соглашения участников. Стоимость доли не определяется суммой прав участника.
+quote:
+  text: пропорциональна стоимости его имущества (активов) и должна учитывать размер его пассивов (долгов)
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы ГК названы автором как п. 2 ст. 59, подп. 4) п. 1 ст. 61; в карточке указан п. 1 ст. 61 без
+  подпункта.

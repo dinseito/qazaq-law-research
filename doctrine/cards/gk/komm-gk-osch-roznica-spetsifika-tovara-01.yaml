@@ -1,0 +1,34 @@
+id: komm-gk-osch-roznica-spetsifika-tovara-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 2. Розничная купля-продажа
+  anchor: специфика товара при розничной купле-продаже имеет факультативное значение
+norms_at_source:
+- act: gk-osch
+  article: '445'
+  point: null
+  edition: ред. 2001
+concepts:
+- dogovor-kupli-prodazhi
+- publichnyy-dogovor
+position_type: interpretation
+thesis: Розничную куплю-продажу определяют продавец-предприниматель и публичность, а не товар
+position: Комментарий считает, что назначение товара и фигура покупателя факультативны. Определяющим признаком
+  розничной купли-продажи является продажа в розницу, то есть на условиях публичного договора, продавцом-предпринимателем.
+quote:
+  text: специфика товара при розничной купле-продаже имеет факультативное значение
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,39 @@
+id: nesterova-nd-nichtozhnye-osporimye-01
+source_id: nesterova-nd-normativnoe-zakreplenie
+evidence: secondary-quote
+reported_in:
+  source_id: danabaev-2016-nedeystvitelnost
+  section: 'статья целиком, без заголовков: вводная часть'
+  anchor: мне импонирует точка зрения профессора Е.В.Нестеровой
+locator:
+  page: null
+  section: null
+  anchor: установление презумпции оспоримости сделок
+norms_at_source:
+- act: gk-op
+  article: '158'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: de-lege-ferenda
+thesis: Закрепить деление на ничтожные и оспоримые сделки и презумпцию оспоримости
+position: Нестерова, как ее цитирует Данабаев, предлагает закрепить в законе деление недействительных
+  сделок на ничтожные и оспоримые, ввести небольшой исчерпывающий перечень ничтожных сделок, презумпцию
+  оспоримости и правило о том, что ничтожность не мешает требовать судебного признания недействительности.
+quote:
+  text: установление презумпции оспоримости сделок
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата по Данабаеву (сноски 2, 5); оригинал не проверялся. Год публикации в сноске не указан. Прямой
+  ссылки на page нет.

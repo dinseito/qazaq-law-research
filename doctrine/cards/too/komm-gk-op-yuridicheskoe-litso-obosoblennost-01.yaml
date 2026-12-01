@@ -1,0 +1,38 @@
+id: komm-gk-op-yuridicheskoe-litso-obosoblennost-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 33 ГК (Общая часть)
+  anchor: Основополагающий признак юридического лица
+norms_at_source:
+- act: gk-op
+  article: '33'
+  edition: ред. 1998
+concepts:
+- ponyatie-yuridicheskogo-litsa
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: definition
+thesis: Основа юридического лица – имущественная обособленность и самостоятельная ответственность
+position: Авторы видят основополагающий признак юридического лица в имущественной обособленности и вытекающей
+  отсюда самостоятельной ответственности по своим обязательствам. Институт позволяет отделить субъект
+  имущественных отношений от учредителей, которые как правило не отвечают по его долгам и ограничивают
+  предпринимательский риск допустимой суммой. Образование, не обладающее признаками обособленности, самостоятельной
+  ответственности и выступления от своего имени, юридическим лицом не признается.
+quote:
+  text: Основополагающий признак юридического лица - его имущественная обособленность
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

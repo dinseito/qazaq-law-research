@@ -1,0 +1,34 @@
+id: didenko-nd-veshchnoe-pravo-priznaki-02
+source_id: didenko-nd-ponyatie-veshchnogo-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: К вопросу о понятии вещного права (А. Диденко)
+  anchor: Отграничение прав с вещными элементами от обязательственных прав производится
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Вещные права отграничиваются от обязательственных тремя признаками, достаточными лишь для деления
+position: 'По Диденко, права с вещным элементом отличаются от обязательственных по трем признакам: долгосрочность
+  отношений; направленность воли собственника или законодателя на особые ограничения для собственника
+  и преимущества для наделяемого лица; правомочия, максимально близкие к статусу собственника. Эти признаки
+  необходимы для отграничения, но недостаточны для раскрытия природы таких прав. Он замечает, что сторонники
+  отнесения залога к вещным правам обычно обходят вниманием долгосрочность, хотя залог, как правило, краткосрочен.'
+quote:
+  text: Отграничение прав с вещными элементами от обязательственных прав производится по трем признакам
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Год в тексте не указан. Автор рассуждает о категории вещного права в целом; нормы ГК РК прямо не
+  называет.

@@ -1,0 +1,45 @@
+id: danabaev-2016-np-vs-terminy-01
+source_id: danabaev-2016-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: о пункте 1 НП ВС № 6'
+  anchor: разъяснение судебной практики правильного применения норм Гражданского кодекса
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- tolkovanie-vs
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: critique
+thesis: До введения категорий в ГК НП ВС не должно ими оперировать
+position: Данабаев полагает, что пока ГК не содержит категорий ничтожной и оспоримой сделки, разъяснения
+  ВС должны строиться на понятиях, имеющихся в ГК. Поэтому наделение судов правом самостоятельно относить
+  сделки к «ничтожным» или «оспоримым» без исчерпывающего перечня оснований он считает необоснованным
+  и преждевременным.
+quote:
+  text: должно производиться с использованием того понятийного аппарата, который в нем наличествует
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - suleimenov-2016-tolkovanie-vs-01
+  - karagusov-nd-np-vs-01
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+- act: np-vs-2016-6
+  point: '7'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Согласие с Сулейменовым и Карагусовым выражено прямо («И здесь я согласен...»), но Сулейменов цитируется
+  по статье «Может ли нормативное постановление Верховного Суда быть выше закона?» (сноска 6), а не по
+  suleimenov-2016-predely; тезис по существу совпадает с карточкой suleimenov-2016-tolkovanie-vs-01. Позиция
+  высказана к НП ВС от 07.07.2016 в первоначальной редакции.

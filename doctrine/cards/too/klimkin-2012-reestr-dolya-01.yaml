@@ -1,0 +1,33 @@
+id: klimkin-2012-reestr-dolya-01
+source_id: klimkin-2012-korporatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Современное состояние вопроса
+  anchor: не определен правовой статус (режим) самой доли участника
+norms_at_source: []
+concepts:
+- dolya-v-too
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Не урегулирован статус доли ТОО при ведении реестра регистратором
+position: Климкин отмечает, что на законодательном уровне не урегулирована процедура переоформления прав
+  участников ТОО, заключившего договор с реестродержателем, и не определен правовой статус самой доли.
+  Он ставит вопрос, почему при совпадении механизмов акции относятся к ценным бумагам, а такие доли нет,
+  но прямого вывода об отнесении долей к ценным бумагам не делает.
+quote:
+  text: не определен правовой статус (режим) самой доли участника в уставном капитале товарищества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор формулирует вопрос, а не ответ; пересказ не должен читаться как предложение признать доли
+  ценными бумагами.

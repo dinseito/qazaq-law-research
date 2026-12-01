@@ -1,0 +1,35 @@
+id: komm-gk-osch-predpriyatie-priznaki-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 6. Продажа предприятия
+  anchor: одну непотребляемую, сложную (совокупную) вещь
+norms_at_source:
+- act: gk-op
+  article: '119'
+  point: '1'
+  edition: ред. 2001
+concepts:
+- prodazha-predpriyatiya
+- obekty-grazhdanskikh-prav
+position_type: definition
+thesis: Предприятие как объект есть единый недвижимый имущественный комплекс
+position: 'Комментарий выделяет четыре признака предприятия как предмета продажи: имущество для предпринимательской
+  деятельности, обособленное, единый комплекс как сложная вещь, недвижимость. Слово «предприятие» в ГК
+  используется в двух значениях: как субъект и как объект права, и параграф регулирует только второе.'
+quote:
+  text: одну непотребляемую, сложную (совокупную) вещь
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

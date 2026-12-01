@@ -1,0 +1,32 @@
+id: skryabin-2016-dolya-02
+source_id: skryabin-2016-dolya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые особенности правового режима доли
+  anchor: 2) обязательственный характер доли
+norms_at_source: []
+concepts:
+- dolya-v-too
+- perekhod-doli
+- otchuzhdenie-doli-tretim-litsam
+position_type: interpretation
+thesis: К обороту доли применяются правила о перемене лиц
+position: По мнению Скрябина, из обязательственного характера доли следует, что к обороту долей как общие
+  правила применяются нормы ГК о перемене лиц в обязательстве (гл. 19 ГК), в том числе при договорном
+  отчуждении доли.
+quote:
+  text: норм кодекса о перемене лиц в обязательстве
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

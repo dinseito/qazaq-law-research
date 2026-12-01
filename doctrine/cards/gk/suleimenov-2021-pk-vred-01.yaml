@@ -1,0 +1,32 @@
+id: suleimenov-2021-pk-vred-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 146
+  section: 46.2. Нужен ли нам сейчас Предпринимательский кодекс?
+  anchor: принятие его потребует перестройки всей сложившейся
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: critique
+thesis: Торговый или хозяйственный кодекс принесет только вред
+position: 'Сулейменов полагает, что принятие как торгового, так и хозяйственного кодекса ничего, кроме
+  вреда, не принесет: оно потребует перестройки сложившейся системы регулирования, усложнит законодательство,
+  приведет к дублированию норм и развалу системы частного права. Ссылки на торговые кодексы западных стран
+  он считает некорректными, поскольку те кодексы частного права, а предлагаемый кодекс опирается на публичные
+  начала (с. 145).'
+quote:
+  text: принятие его потребует перестройки всей сложившейся системы регулирования экономических отношений
+  page: 146
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Высказано до принятия ПК РК 2015 г.

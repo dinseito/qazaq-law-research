@@ -1,0 +1,30 @@
+id: suleimenov-2015-dogovor-sovm-deyat-01
+source_id: suleimenov-2015-gk-proshloe-nastoyashchee-budushchee
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Прошлое
+  anchor: договора о совместной деятельности возникают не обязательственные
+norms_at_source: []
+concepts:
+- dogovor-sovmestnoy-deyatelnosti
+position_type: interpretation
+thesis: Из договора о совместной деятельности возникают вещные относительные правоотношения
+position: Сулейменов исходит из концепции, что договор о совместной деятельности порождает не обязательственные,
+  а вещные относительные правоотношения. Поэтому, по его словам, он поместил главу об этом договоре в
+  Общую часть ГК, и ее нормы вступили в силу в 1995 г.
+quote:
+  text: из договора о совместной деятельности возникают не обязательственные, а вещные относительные правоотношения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Номера статей автор не называет.

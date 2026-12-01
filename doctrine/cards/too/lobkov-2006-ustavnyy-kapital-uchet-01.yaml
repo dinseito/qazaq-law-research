@@ -1,0 +1,31 @@
+id: lobkov-2006-ustavnyy-kapital-uchet-01
+source_id: lobkov-2006-ustavnyy-kapital-doli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел о формировании уставного капитала: функция капитала после оплаты'
+  anchor: Уставный капитал после полной его оплаты может
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+position_type: interpretation
+thesis: Оплаченный уставный капитал может выполнять лишь учетную функцию
+position: Лобков отмечает, что после полной оплаты уставный капитал может больше не существовать в натуре
+  и выполнять исключительно учетную функцию. Рядом он указывает, что соотношение уставного и собственного
+  капитала при регистрации и перерегистрации не проверяется.
+quote:
+  text: может больше не существовать в натуре и выполнять исключительно учетную функцию
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2006 г. Утверждение сформулировано автором кратко и без оговорок; оценки права
+  РК он к нему не добавляет.

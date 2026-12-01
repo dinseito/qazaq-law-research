@@ -1,0 +1,31 @@
+id: alimov-2025-affil-05
+source_id: alimov-2025-affilirovannye-litsa
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 6
+  section: Обсуждение и результаты
+  anchor: null
+norms_at_source: []
+concepts:
+- affilirovannye-litsa
+position_type: practice-review
+thesis: Суды применяют специальные законы об аффилированности без единого акта
+position: Авторы выводят из дела 1999 г. о Trans World Group (решение Верховного Суда РК от 27.01.1999
+  по делу № 8-09-37/7, как они его приводят), что при отсутствии единого кодифицированного акта об аффилированности
+  суды успешно применяют нормы специальных законов к конкретным спорам.
+quote:
+  text: суды Республики Казахстан успешно применяют нормы специальных законов для разрешения конкретных
+    споров
+  page: PDF 6
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 444. Описание дела взято авторами из сноски 9, мы его не проверяли.

@@ -1,0 +1,40 @@
+id: komm-gk-osch-moralnyy-vred-ponyatie-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 47 ГК (обязательства вследствие причинения вреда), §4 (моральный вред)
+  anchor: Главное, что несомненно нуждается в совершенствовании
+norms_at_source:
+- act: gk-osch
+  article: '951'
+  point: null
+  edition: ред. 2001
+- act: gk-osch
+  article: '952'
+  point: null
+  edition: ред. 2001
+concepts:
+- moralnyy-vred
+position_type: de-lege-ferenda
+thesis: 'Понятие морального вреда нужно совершенствовать: это нарушение личных прав, а не чувства'
+position: Комментарий считает главным недостатком само понятие морального вреда. Вред объективен, а страдания
+  субъективны, и вред есть нарушение прав, поэтому моральным вредом следует считать нарушение личных прав
+  как объективный факт, например само распространение порочащих сведений.
+quote:
+  text: Главное, что несомненно нуждается в совершенствовании - это само понятие морального вреда.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,32 @@
+id: suleimenov-basin-2002-lizing-sushchestvennye-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 155
+  section: Глава 38, § 3. Содержание и заключение договора лизинга
+  anchor: считаем необоснованным и, более того
+norms_at_source: []
+concepts:
+- dogovor-lizinga
+position_type: critique
+thesis: Расширенный Законом о лизинге перечень существенных условий необоснован
+position: 'Авторы учебника критикуют перечень существенных условий договора лизинга в Законе о лизинге
+  (ст. 15) как необоснованно расширенный и противоречащий законодательству о лизинге: часть условий дублирует
+  друг друга или является обычными. По их мнению, достаточно перечня, предусмотренного в ГК.'
+quote:
+  text: считаем необоснованным и, более того, противоречащим законодательству о лизинге
+  page: PDF 155
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Статья ГК о существенных условиях лизинга в тексте
+  искажена OCR, потому в norms_at_source не указана. Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

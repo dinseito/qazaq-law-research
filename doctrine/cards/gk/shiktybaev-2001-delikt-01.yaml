@@ -1,0 +1,33 @@
+id: shiktybaev-2001-delikt-01
+source_id: shiktybaev-2001-deliktnye-obyazatelstva
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 338
+locator:
+  page: 338
+  section: Глава 40. Внедоговорные обязательства, п. 40.2
+  anchor: Т.Т. Шиктыбаев, например, выделяет
+norms_at_source: []
+concepts:
+- deliktnoe-obyazatelstvo
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Деликтная ответственность кроме компенсационной выполняет карательную и предупредительную функции
+position: 'По изложению Сулейменова, Шиктыбаев выделяет наряду с компенсационной еще две функции деликтной
+  ответственности: карательную (репрессивную) и предупредительную. Сулейменов видит в этом проявление
+  криминализации деликтной ответственности.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пересказ по Сулейменову, оригинал не проверялся. В сноске указаны с. 145-146 учебного пособия Шиктыбаева.
+  Сулейменов с этой позицией спорит (см. suleimenov-2021-delikt-01), но связь в relations не проставлена,
+  так как карточка Шиктыбаева вторичная.

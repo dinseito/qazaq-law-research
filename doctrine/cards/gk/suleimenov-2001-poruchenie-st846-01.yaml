@@ -1,0 +1,38 @@
+id: suleimenov-2001-poruchenie-st846-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 41. Поручение
+  anchor: С учетом этих соображений следует толковать норму
+norms_at_source:
+- act: gk-osch
+  article: '846'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-porucheniya
+- predstavitelstvo
+position_type: interpretation
+thesis: Сделка поверенного может создавать, изменять и прекращать права доверителя
+position: 'Авторы предлагают толковать норму ст.846 ГК о возникновении прав и обязанностей непосредственно
+  у доверителя расширительно: сделка поверенного может не только создавать, но изменять и прекращать права
+  и обязанности доверителя, а юридические действия поверенного включают и иные юридически значимые действия,
+  например подачу жалобы или процессуальные действия адвоката. Поверенный участником сделки с третьим
+  лицом не становится.'
+quote:
+  text: С учетом этих соображений следует толковать норму, включенную в ст.846 ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

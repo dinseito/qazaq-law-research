@@ -1,0 +1,36 @@
+id: komm-gk-op-nakhodka-raskhody-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 245 ГК (Общая часть)
+  anchor: статья не отвечает на вопрос, имеет
+norms_at_source:
+- act: gk-op
+  article: '245'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- nakhodka-i-klad
+- dobrosovestnost
+position_type: critique
+thesis: ГК не решает вопрос о расходах нашедшего, не заявившего о находке
+position: 'Комментарий указывает на пробел о праве нашедшего, который не заявил о находке, на возмещение
+  расходов по хранению. Он предлагает считать такого нашедшего недобросовестным владельцем и применять
+  п. 1 ст. 263 ГК: возмещение необходимых затрат только если суд признал требование основательным.'
+quote:
+  text: статья не отвечает на вопрос, имеет ли право нашедший вещь, но не заявивший
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

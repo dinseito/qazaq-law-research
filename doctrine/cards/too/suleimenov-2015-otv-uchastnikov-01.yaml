@@ -1,0 +1,32 @@
+id: suleimenov-2015-otv-uchastnikov-01
+source_id: suleimenov-2015-gk-proshloe-nastoyashchee-budushchee
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Настоящее
+  anchor: ответственность органов и учредителей юридического лица
+norms_at_source: []
+concepts:
+- ogranichennaya-otvetstvennost-uchastnikov
+- otvetstvennost-uchastnikov-too
+position_type: critique
+thesis: Ответственность учредителей за юрлицо перечеркивает теорию юридического лица
+position: Сулейменов критикует законопроект, предлагавший установить ответственность органов и учредителей
+  юридического лица (в том числе ТОО и АО) за действия юридического лица. По его мнению, такая норма отрицает
+  ограниченную ответственность учредителей и недопустимость имущественной ответственности органов юридического
+  лица. Он сообщает, что это предложение удалось аннулировать.
+quote:
+  text: одной короткой фразой перечеркивалось тысячелетняя история развития теории юридического лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Речь о законопроекте, а не о действующей норме; название законопроекта и год в статье не указаны.

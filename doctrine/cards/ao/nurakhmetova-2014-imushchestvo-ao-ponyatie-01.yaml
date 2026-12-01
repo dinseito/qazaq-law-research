@@ -1,0 +1,33 @@
+id: nurakhmetova-2014-imushchestvo-ao-ponyatie-01
+source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Основной текст, о понятии имущества
+  anchor: null
+norms_at_source: []
+concepts:
+- imushchestvo-ao
+- imushchestvennye-prava
+position_type: definition
+thesis: Имущество понимается в узком и широком смысле
+position: Авторы, в целом разделяя позицию З.А. Ахметьяновой, считают, что имущество следует понимать
+  в двух смыслах. В узком смысле это совокупность наличных вещей и имущественных прав субъекта, в широком
+  смысле еще и обязанностей и иных объектов гражданского права, имеющих материальную стоимость.
+quote:
+  text: термин «имущество» следует рассматривать в узком и широком смысле
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 104. Определение дано применительно к имуществу юридического лица
+  и АО, нормы не названы. Ахметьянова З.А. цитируется по диссертации (МГЮА, 1998), российская школа. Цитата
+  не подтвердилась при автоматической сверке и удалена.

@@ -1,0 +1,45 @@
+id: klimkin-2013-tovarishchestvo-ne-otvechaet-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Комментарий к ст. 2 Закона о ТОО, п. 8: товарищество не отвечает по обязательствам участников'
+  anchor: товарищество не отвечает по обязательствам своих участников
+norms_at_source:
+- act: gk-op
+  article: '83'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '2'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '37'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- dolya-v-too
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: critique
+thesis: Утверждение, что ТОО не отвечает по долгам участников, неточно
+position: 'Климкин возражает против положения ст. 2 Закона о ТОО о том, что товарищество не отвечает по
+  обязательствам участников: по ст. 83 ГК кредиторы участника-должника могут требовать выделения его доли,
+  ее погашение уменьшает уставный капитал и чистые активы товарищества. Он указывает, что п. 2 ст. 37
+  Закона допускает выкуп такой доли самим товариществом.'
+quote:
+  text: Статья определяет, что товарищество не отвечает по обязательствам своих участников
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в комментарии 2013 г. (на странице стоит дата 27.04.2012, в заголовке (2013));
+  ссылки на законы в тексте – по состоянию на 2013 г.

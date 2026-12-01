@@ -1,0 +1,34 @@
+id: skryabin-2016-restitutsiya-01
+source_id: skryabin-2016-vindikatsiya-restitutsiya
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 342
+locator:
+  page: 342
+  section: Глава 40. Внедоговорные обязательства, п. 40.4
+  anchor: Реституция, как самостоятельный способ защиты граждански
+norms_at_source: []
+concepts:
+- posledstviya-nedeystvitelnosti
+position_type: interpretation
+thesis: Реституция применима только при истребовании у сторон сделки
+position: По цитируемому Сулейменовым выводу Скрябина, реституция как самостоятельный способ защиты применяется
+  лишь при истребовании имущества у сторон, совершивших сделку. Если вещь передана по другой сделке, ее
+  возврат возможен только по правилам о виндикации или кондикции.
+quote:
+  text: может быть применена только при истребовании имущества у сторон, совершивших сделку
+  page: 342
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Сулейменов соглашается с этим выводом, но отмечает, что Скрябин считает реституцию частным случаем
+  виндикации и кондикции. Страница в locator указывает на текст Сулейменова; страница оригинала у Скрябина:
+  с. 266 по сноске.'

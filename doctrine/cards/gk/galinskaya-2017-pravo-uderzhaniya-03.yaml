@@ -1,0 +1,30 @@
+id: galinskaya-2017-pravo-uderzhaniya-03
+source_id: galinskaya-2017-obespechenie-chehiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Ю. Галинская. Способы обеспечения исполнения обязательства в Гражданском кодексе Чешской Республики
+  anchor: расширение правового регулирования удержания в ГК РК
+norms_at_source: []
+concepts:
+- sposoby-obespecheniya-obyazatelstv
+position_type: de-lege-ferenda
+thesis: Расширить регулирование удержания в ГК РК, включая добросовестность кредитора
+position: Автор отмечает, что удержание регламентировано в ГК Чехии подробнее, чем в ГК РК, и считает
+  целесообразным расширить его регулирование в ГК РК. Ей импонирует включение в ГК РК обязанности кредитора
+  добросовестно относиться к удерживаемому имуществу.
+quote:
+  text: Имеет смысл расширение правового регулирования удержания в ГК РК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Конкретные статьи ГК РК об удержании автор не называет.

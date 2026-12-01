@@ -1,0 +1,38 @@
+id: sagimbekova-nd-poryadok-iskov-01
+source_id: sagimbekova-nd-prekrashchenie-prava-zhilishche
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Споры о прекращении права собственности на жилище
+  anchor: иск о прекращении права собственности собственника жилища может быть предъявлен лишь после
+norms_at_source:
+- act: gk-op
+  article: '250'
+  point: null
+  edition: ред. 2015
+concepts:
+- prekrashchenie-prava-sobstvennosti
+- nedeystvitelnost-sdelki
+position_type: critique
+thesis: Иск о прекращении права собственности возможен после признания права за другим
+position: 'Автор настаивает на последовательности: сначала в особом производстве признается жилище бесхозяйным
+  и за коммунальной собственностью (или за иным лицом, в том числе в силу приобретательной давности),
+  и только после вступления решения в силу предъявляется иск о прекращении права бросившего жилье собственника.
+  Объединение этих требований в одном деле, а также признание сделок недействительными в том же деле она
+  считает ошибочной практикой.'
+quote:
+  text: иск о прекращении права собственности собственника жилища может быть предъявлен лишь после
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Процессуальная сторона (особое и исковое производство по ГПК) изложена автором, но в карточку включена
+  только материально-правовая последовательность.

@@ -1,0 +1,31 @@
+id: didenko-nd-otsenochnye-organichnyy-01
+source_id: didenko-nd-otsenochnye-izbr5
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Оценочные понятия в гражданском законодательстве (А. Диденко)
+  anchor: органичный составной элемент права
+norms_at_source: []
+concepts:
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Оценочные понятия органично входят в право и не нарушают его определенность
+position: 'Диденко считает оценочные понятия органичной частью права, не нарушающей правовую определенность.
+  Усмотрение применяющего их лица, по его мнению, ограничено объективными пределами: в нем должно присутствовать
+  общее, сложившееся в понимании действующего права, а не личный вкус судьи или сторон договора.'
+quote:
+  text: Оценочные понятия - органичный составной элемент права, и они не нарушают определенности права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья переиздана в сборнике; более ранняя редакция (2006) уже обработана в карточках didenko-2006-otsenochnye-*;
+  здесь взято положение, которого в тех карточках нет. Год редакции в тексте не указан.

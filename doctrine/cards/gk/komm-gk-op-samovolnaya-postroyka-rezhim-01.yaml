@@ -1,0 +1,36 @@
+id: komm-gk-op-samovolnaya-postroyka-rezhim-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 244 ГК (Общая часть)
+  anchor: самовольная постройка не признается недвижимым имуществом
+norms_at_source:
+- act: gk-op
+  article: '244'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- samovolnaya-postroyka
+- obekty-grazhdanskikh-prav
+position_type: interpretation
+thesis: Самовольная постройка не является недвижимым имуществом
+position: 'Комментарий выводит из п. 2 ст. 244, что осуществивший самовольную постройку не приобретает
+  на нее право собственности: ею нельзя распоряжаться, она не подлежит регистрации и не признается недвижимостью,
+  к ней применяются правила о праве собственности на материалы.'
+quote:
+  text: самовольная постройка не признается недвижимым имуществом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

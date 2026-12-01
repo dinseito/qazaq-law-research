@@ -1,0 +1,40 @@
+id: gp-t1-nedeystvitelnost-nichtozhnye-osporimye-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 11, § 3. Недействительные сделки
+  anchor: Дело поэтому не в том, требуется
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+- krug-lits-osparivanie
+- nedeystvitelnost-sdelki
+position_type: interpretation
+thesis: ГК РК не делит сделки на ничтожные и оспоримые, критерий круг истцов
+position: 'Авторы объясняют, что ГК РК, в отличие от Модельного ГК и ГК РФ, не делит недействительные
+  сделки на ничтожные и оспоримые, так как деление важно лишь для определения лиц, вправе требовать признания
+  недействительности. Критерий необходимости судебного решения они считают ненадежным. Решающее значение
+  имеет то, нарушены частные или публичные интересы: в первом случае иск вправе предъявить заинтересованное
+  частное лицо, во втором и публичный орган.'
+quote:
+  text: а в том, чьи интересы (частные или публичные) были нарушены при заключении сделки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана к ГК 1994 г. в редакции текста источника, до последующих изменений ст. 157-159
+  ГК.

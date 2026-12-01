@@ -1,0 +1,32 @@
+id: karagusov-2022-korp-otnosheniya-01
+source_id: karagusov-2022-modernizatsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Заключительные пункты, п. 30
+  anchor: у одного и того же права не может быть более одного основания возникновения
+norms_at_source: []
+concepts:
+- korporativnyy-dogovor
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпоративное управление строится на решениях, а не на договоре
+position: 'Карагусов считает корпоративное право отдельной подотраслью частного права: статус участника
+  в сфере корпоративного управления возникает чаще всего из решений собраний и корпоративных решений,
+  а не из договора. Одно и то же право не может иметь двух оснований возникновения, поэтому практику договоров
+  с членами совета директоров и трудовых договоров с директорами он называет недопустимой.'
+quote:
+  text: у одного и того же права не может быть более одного основания возникновения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

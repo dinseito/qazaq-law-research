@@ -1,0 +1,41 @@
+id: khudyakov-2008-vakuum-strakhovanie-otvetstvennosti-02
+source_id: khudyakov-2008-strakhovoe-pravo
+evidence: secondary-paraphrase
+reported_in:
+  source_id: kryukov-nd-dogovornaya-deliktnaya
+  section: О разграничении договорной и деликтной ответственности
+  anchor: Следует согласиться с мнением А.И. Худякова
+locator:
+  page: null
+  section: О разграничении договорной и деликтной ответственности
+  anchor: лишились своего правового регулирования
+norms_at_source:
+- act: gk-osch
+  article: '811'
+  point: null
+  edition: ред. 2015
+- act: gk-osch
+  article: '812'
+  point: null
+  edition: ред. 2015
+concepts:
+- dogovor-strakhovaniya
+position_type: critique
+thesis: Отмена статей 811 и 812 ГК ухудшила регулирование страхования ответственности
+position: 'По пересказу Крюкова, Худяков считает, что отмена ст. 811 ГК («Страхование гражданско-правовой
+  ответственности за причинение вреда») и ст. 812 ГК («Страхование гражданско-правовой ответственности
+  по договору») ухудшила качество правового регулирования и создала правовой вакуум: два важнейших вида
+  страхования ответственности по существу лишились правового регулирования.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Пересказ Крюкова со сноской: Худяков А.И. Страховое право Республики Казахстан: Учебник. Алматы:
+  Норма-К, 2008. С. 225. Оригинал не проверялся.'

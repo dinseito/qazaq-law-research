@@ -1,0 +1,32 @@
+id: suleimenov-2012-predprinimatelskiy-kodeks-01
+source_id: suleimenov-2012-kak-sozdavalsya-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Нужен ли нам сейчас Предпринимательский кодекс?
+  anchor: Кодекс, на наш взгляд, может регулировать только однородные отношения
+norms_at_source: []
+concepts:
+- dualizm-chastnogo-prava
+position_type: critique
+thesis: Хозяйственный (Предпринимательский) кодекс наряду с ГК не нужен
+position: 'Автор возражает против разработки Хозяйственного (Предпринимательского) кодекса наряду с ГК:
+  идея хозяйственного права обоснована плановой системой и, по его мнению, противоречит принципам рыночной
+  экономики. Кодекс, по его словам, может регулировать только однородные отношения, а Общая часть такого
+  кодекса дублировала бы положения ГК.'
+quote:
+  text: Кодекс, на наш взгляд, может регулировать только однородные отношения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Текст 2012 г., до принятия Предпринимательского кодекса РК 2015 г. Мнение Иоффе О.С. о Хозяйственном
+  кодексе Украины автор цитирует, но это иностранный автор и иное право.

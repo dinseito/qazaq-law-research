@@ -1,0 +1,38 @@
+id: sholimova-2012-korp-spory-otkaz-ot-prava-02
+source_id: sholimova-2012-korporativnye-spory-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О судебной практике корпоративных споров, преимущественное право покупки акций
+  anchor: следует различать неиспользование права в течение отведенного для его действия срока
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '2'
+  edition: ред. 2012
+concepts:
+- prava-aktsionerov
+- aktsii
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Различать бездействие, отказ от реализации права и отказ от права
+position: Автор полагает, что в отношении преимущественного права покупки акций следует различать неиспользование
+  права в срок (бездействие), отказ от реализации права и отказ непосредственно от права как прямые действия.
+  Если письменный отказ не прекращает право, размещение акций возможно только после истечения тридцатидневного
+  срока, что, по ее оценке, лишает общества гибкости. Вопрос о том, является ли отказ сделкой, она называет
+  спорным.
+quote:
+  text: следует различать неиспользование права в течение отведенного для его действия срока
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Выводы сформулированы осторожно ("представляется"), как постановка проблемы.

@@ -1,0 +1,36 @@
+id: suleimenov-2021-semeynoe-pravo-01
+source_id: suleimenov-2021-t6
+evidence: primary
+reported_in: null
+locator:
+  page: 89
+  section: 58.1. Понятие международного семейного права
+  anchor: семейные права практически являются одним из институтов
+norms_at_source:
+- act: gk-osch
+  article: '1124'
+  edition: ред. 2021
+concepts:
+- mezhdunarodnoe-semeynoe-pravo
+- mchp-ponyatie
+position_type: interpretation
+thesis: Семейное право фактически есть институт гражданского права
+position: Автор отмечает, что семейное право в Казахстане считается самостоятельной отраслью, но практически
+  оно является одним из институтов гражданского права. Подтверждением он считает то, что норма об опеке
+  и попечительстве в МЧП оказалась в ГК (ст. 1124), а не в Кодексе о браке и семье. Международное семейное
+  право он определяет как институт МЧП и институт национального семейного права.
+quote:
+  text: семейные права практически являются одним из институтов гражданского права
+  page: 89
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Тот же вывод повторен на с. 105 (после разбора ст. 1124 ГК). Кодекс о браке (супружестве) и семье
+  в norms_at_source не включается.

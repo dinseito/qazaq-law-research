@@ -1,0 +1,36 @@
+id: alikhanova-2018-deliktnye-gl17-primenimost-01
+source_id: alikhanova-2018-ispolnenie-deliktnogo-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Алиханова Г. Исполнение деликтного обязательства
+  anchor: неприменима к деликтным обязательствам, поскольку здесь нет
+norms_at_source:
+- act: gk-op
+  article: '284'
+  edition: ред. 2018
+concepts:
+- deliktnoe-obyazatelstvo
+- vnedogovornye-obyazatelstva
+position_type: interpretation
+thesis: Нормы об исполнении обязательств применимы к деликтным не все
+position: Автор полагает, что нормы главы 17 ГК РК об исполнении обязательств как часть общей части обязательственного
+  права в принципе применимы и к внедоговорным обязательствам. Но ст. 284 (исполнение взаимных обязанностей)
+  к деликтным неприменима, поскольку у потерпевшего есть только права, а у причинителя только обязанность.
+  Нормы главы 18 об обеспечении исполнения она также считает неприменимыми.
+quote:
+  text: неприменима к деликтным обязательствам, поскольку здесь нет взаимных обязанностей
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы глав 17 и 18 ГК РК названы автором в целом; в norms_at_source указана только ст. 284. Год
+  выпуска 55 в тексте не указан; 2018 выведен по фразе статьи о 35-летии книги 1983 г. Страниц нет (HTML).

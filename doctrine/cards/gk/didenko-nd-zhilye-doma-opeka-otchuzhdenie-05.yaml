@@ -1,0 +1,33 @@
+id: didenko-nd-zhilye-doma-opeka-otchuzhdenie-05
+source_id: didenko-nd-zhilye-doma-sdelki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Индивидуальные жилые дома как предмет сделок (А. Диденко)
+  anchor: что создает объективную возможность для коррупции
+norms_at_source: []
+concepts:
+- otchuzhdenie-imushchestva-podopechnogo
+position_type: de-lege-ferenda
+thesis: Отчуждение жилья подопечного допускать только в исключительных случаях
+position: 'Диденко сравнивает казахстанское право с российским: в России действует общий запрет отчуждать
+  недвижимость подопечного с исключениями, в Казахстане запрета нет, и отчуждение возможно с согласия
+  органов опеки и попечительства. Он считает, что это создает возможность коррупции, и предлагает ограничить
+  круг таких сделок хотя бы оценочным понятием: согласие дается в исключительных случаях, когда этого
+  требуют интересы подопечного.'
+quote:
+  text: что создает объективную возможность для коррупции
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья Диденко А., вып. 41/42/44 сборника, часть абзацев в тексте пропущена по условию задания.
+  Год в тексте не указан. Нормы автор не называет, закон об опеке не входит в перечень кодов.

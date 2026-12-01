@@ -1,0 +1,36 @@
+id: sekerbekov-nd-zhilische-predely-sobstvennika-01
+source_id: sekerbekov-nd-zhilische-sudebnaya-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права собственности на жилище в судебной практике
+  anchor: думается, нельзя абсолютизировать защиту частных прав
+norms_at_source:
+- act: gk-op
+  article: '188'
+  edition: ред. 2015
+concepts:
+- pravo-sobstvennosti-soderzhanie
+- neprikosnovennost-sobstvennosti
+position_type: interpretation
+thesis: Защиту прав собственника жилья нельзя абсолютизировать
+position: 'Секербеков полагает, что защиту частных прав в жилищной сфере нельзя абсолютизировать без государственной
+  политики пресечения злоупотребления собственником своими правами. Он опирается на ст. 188 ГК: осуществление
+  правомочий собственника не должно нарушать права и охраняемые законом интересы других лиц и государства.
+  Выработку системы таких ограничений, например для брошенных собственниками квартир, он считает важной
+  тенденцией развития жилищного законодательства.'
+quote:
+  text: нельзя абсолютизировать защиту частных прав в жилищной сфере
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

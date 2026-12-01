@@ -1,0 +1,33 @@
+id: didenko-nd-yufakty-immunitet-gosudarstva-04
+source_id: didenko-nd-vyzovy-yuridicheskie-fakty-izbr5
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: Предусмотреть возможность отказа от государственного иммунитета
+norms_at_source: []
+concepts:
+- immunitet-gosudarstva
+- gosudarstvo-kak-subekt-mchp
+position_type: de-lege-ferenda
+thesis: Отказ от иммунитета государства допускать только при крупном общегосударственном интересе
+position: Диденко предлагает предусмотреть возможность отказа от государственного иммунитета при заключении
+  сделок с участием государства только для случаев, когда сделка преследует крупный общегосударственный
+  интерес.
+quote:
+  text: Предусмотреть возможность отказа от государственного иммунитета при заключении сделок с участием
+    государства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Пункт 2 раздела «Предложения по совершенствованию законодательства»; остальные пункты раздела в
+  этом выпуске пропущены или касаются АО.

@@ -1,0 +1,45 @@
+id: ilyasova-2017-prava-supruga-preimushchestvennyy-interes-01
+source_id: ilyasova-2017-obekty-registratsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Объекты государственной регистрации в правовом кадастре (К. Ильясова)
+  anchor: права такого супруга должны признаваться преимущественным интересом
+norms_at_source:
+- act: gk-op
+  article: '223'
+  point: '1'
+  edition: ред. 2017
+- act: gk-op
+  article: '223'
+  point: '2'
+  edition: ред. 2017
+concepts:
+- sovmestnaya-sobstvennost-suprugov
+- gosudarstvennaya-registratsiya-nedvizhimosti
+- dobrosovestnost
+position_type: de-lege-ferenda
+thesis: Права второго супруга надо считать преимущественным интересом с приоритетом перед добросовестным
+  приобретателем
+position: Ильясова считает, что к преимущественным интересам, не требующим регистрации, надо отнести права
+  супруга на недвижимость общей совместной собственности, зарегистрированную только на другого супруга.
+  При отчуждении без его согласия эти права должны иметь приоритет перед правами приобретателя, в том
+  числе добросовестного. На этом основании она не соглашается с надзорной коллегией Верховного Суда РК,
+  применившей предположение согласия супруга по п. 2 ст. 34 Кодекса о браке и семье.
+quote:
+  text: должны признаваться преимущественным интересом и иметь перед правами приобретателя приоритет
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор критикует постановление надзорной коллегии ВС от 4.02.2014 № 3гп-66-14 и ссылается на ст.
+  34 Кодекса о браке (супружестве) и семье, а также на ст. 8 Закона о регистрации прав; эти акты в norms_at_source
+  не включены. Предложение сформулировано как предлагаемое толкование Закона, не как изменение закона.

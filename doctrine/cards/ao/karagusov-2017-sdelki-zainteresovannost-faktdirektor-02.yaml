@@ -1,0 +1,56 @@
+id: karagusov-2017-sdelki-zainteresovannost-faktdirektor-02
+source_id: karagusov-2017-sdelki-zainteresovannost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 6
+  anchor: концепции «фактического директора» акционерного общества представляется не имеющим оснований
+norms_at_source:
+- act: gk-op
+  article: '33'
+  edition: ред. 2017
+- act: gk-op
+  article: '35'
+  edition: ред. 2017
+- act: gk-op
+  article: '37'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '53'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '59'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '62'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '63'
+  edition: ред. 2017
+concepts:
+- krupnyy-aktsioner
+- otvetstvennost-dolzhnostnykh-lits
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: Концепция «фактического директора» к контролирующему акционеру по праву РК неприменима
+position: 'Карагусов полагает, что по казахстанскому праву контролирующего акционера нельзя считать «фактическим
+  директором»: юридическое лицо действует только через органы, общее собрание в структуру АО не входит,
+  а управляют обществом под свою ответственность члены совета директоров и исполнительного органа. Ответственность
+  контролирующего акционера возможна лишь в ограниченных случаях по ст. 44 и 94 ГК.'
+quote:
+  text: применение в отношении контролирующего акционера концепции «фактического директора» акционерного
+    общества представляется не имеющим оснований
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор отмечает, что деловая и судебная практика свидетельствуют об ином (влиянии акционеров на
+  директоров).

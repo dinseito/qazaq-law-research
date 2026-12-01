@@ -1,0 +1,31 @@
+id: lobkov-2006-ponyatie-doli-01
+source_id: lobkov-2006-ustavnyy-kapital-doli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел о долях участников: понятие доли в уставном капитале'
+  anchor: совокупность его прав и обязанностей
+norms_at_source: []
+concepts:
+- dolya-v-too
+position_type: definition
+thesis: Доля участника есть совокупность прав и обязанностей и доля в имуществе
+position: Лобков определяет долю участника в уставном капитале как совокупность его прав и обязанностей
+  в отношениях с товариществом и его доли в имуществе ТОО. Назначение доли он видит в формировании материальной
+  базы, гарантии кредиторам, праве на доход и управление, использовании как платежного средства и праве
+  на часть имущества при ликвидации.
+quote:
+  text: совокупность его прав и обязанностей в отношениях с товариществом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2006 г.; нормы автор для этой позиции не называет.

@@ -1,0 +1,32 @@
+id: suleimenov-basin-2002-mena-gosudarstvo-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 96
+  section: Глава 34. Договор мены (стороны договора)
+  anchor: поскольку государство и административно-территориальные единицы
+norms_at_source: []
+concepts:
+- dogovor-meny
+- gosudarstvo-kak-subekt-mchp
+position_type: interpretation
+thesis: Государство вправе быть стороной договора мены
+position: 'Авторы учебника разрешают спор об участии государства в мене: поскольку государство и административно-территориальные
+  единицы выступают в гражданских отношениях на равных началах, они могут быть стороной любого договора,
+  включая мену, если иное не предусмотрено законодательными актами.'
+quote:
+  text: следовательно могут выступать и стороной в любом договоре, включая и договор мены
+  page: PDF 96
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

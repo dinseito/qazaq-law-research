@@ -1,0 +1,33 @@
+id: shchennikova-2017-st24-zakon-o-notariate-01
+source_id: shchennikova-2017-otvetstvennost-notariusa
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Об институте гражданско-правовой ответственности нотариуса в системе нотариата латинского типа
+    (Л. Щенникова)
+  anchor: нуждается в развитии и уточнении
+norms_at_source: []
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+position_type: critique
+thesis: Ст. 24 Закона о нотариате РК не упоминает имущественную ответственность
+position: Щенникова отмечает, что в ст. 24 Закона РК «О нотариате» об ответственности нотариуса не упомянута
+  имущественная (гражданско-правовая) ответственность. Диспозицию нормы она считает очень краткой, требующей
+  развития и уточнения. Российское регулирование имущественной ответственности нотариусов она называет
+  прошедшим долгий путь развития.
+quote:
+  text: нуждается в развитии и уточнении
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор российский, статья в основном о российском праве; здесь взято единственное прямое суждение
+  о праве РК. Закон РК «О нотариате» в список актов не входит.

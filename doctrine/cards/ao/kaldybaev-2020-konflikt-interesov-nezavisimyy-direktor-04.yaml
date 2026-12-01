@@ -1,0 +1,37 @@
+id: kaldybaev-2020-konflikt-interesov-nezavisimyy-direktor-04
+source_id: kaldybaev-2020-konflikt-interesov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3.3. Обязанность получать одобрение на действия с конфликтом интересов
+  anchor: Более правильным, однако, является другой подход определения независимости директоров
+norms_at_source:
+- act: zakon-ao
+  article: '1'
+  point: '20'
+  edition: ред. 2020
+concepts:
+- sovet-direktorov
+- korporativnoe-upravlenie
+position_type: de-lege-ferenda
+thesis: Независимого директора следует определять через признаки, а не исключения
+position: Автор критикует определение независимого директора в подп. 20 ст. 1 Закона об АО, которое строится
+  на перечне лиц, не признаваемых независимыми. Он предлагает определять независимость через присущие
+  ей признаки, по образцу Кодекса корпоративного управления «Самрук-Казына», так как это гибче и позволяет
+  оценить обстоятельства конкретного дела. Большинство независимых директоров он считает нужным требовать
+  в публичных и квазигосударственных компаниях, но не в непубличных.
+quote:
+  text: Более правильным, однако, является другой подход определения независимости директоров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Предложение сформулировано также в рекомендациях п. 5 и 6 раздела 6.

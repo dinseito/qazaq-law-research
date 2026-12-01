@@ -1,0 +1,51 @@
+id: komm-gk-op-predprinimatelskaya-bezvinovnost-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 359 ГК (Общая часть)
+  anchor: Такая безвиновная ответственность опирается на риск
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '4'
+  edition: ред. 1998
+- act: gk-op
+  article: '359'
+  point: '5'
+  edition: ред. 1998
+- act: gk-op
+  article: '359'
+  point: '6'
+  edition: ред. 1998
+- act: gk-op
+  article: '10'
+  point: null
+  edition: ред. 1998
+concepts:
+- bezvinovnaya-otvetstvennost
+- predprinimatelskoe-pravo
+position_type: interpretation
+thesis: Предприниматель отвечает без вины, кроме случаев непреодолимой силы
+position: 'Комментарий объясняет безвиновную ответственность по предпринимательским обязательствам риском,
+  свойственным предпринимательству: предприниматель сознательно принимает риск исполнения и не вправе
+  перекладывать убытки на контрагента ссылкой на невиновность. Предел этого основания проходит по непреодолимой
+  силе (объективный риск). Для обязательства между предпринимателем и гражданином-непредпринимателем применяется
+  разный режим: подрядчик отвечает без вины, заказчик только при вине.'
+quote:
+  text: Предприниматель, вступая в обязательство, сознательно берет на себя риск исполнения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

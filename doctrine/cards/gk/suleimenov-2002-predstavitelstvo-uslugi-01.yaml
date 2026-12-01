@@ -1,0 +1,36 @@
+id: suleimenov-2002-predstavitelstvo-uslugi-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 481
+  section: Глава 50. Поручение (общие положения о представительстве)
+  anchor: той разграничительной чертой, отличающей сделки, устанавливающие
+norms_at_source:
+- act: gk-osch
+  article: '846'
+  point: '1'
+  edition: ред. 2001
+concepts:
+- dogovor-porucheniya
+position_type: interpretation
+thesis: Юридические действия отличают представительство от услуг
+position: Авторы учебника полагают, что представительством является только деятельность по совершению
+  юридически значимых действий от имени представляемого. Именно этот признак отличает сделки о представительстве
+  от услуг с фактическим результатом, поэтому посредничество комиссионера, доверительного управляющего
+  или содействие в заключении сделок представительством не является.
+quote:
+  text: той разграничительной чертой, отличающей сделки, устанавливающие представительство, от сделок
+    по оказанию услуг
+  page: PDF 481
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторство главы не указано. Страница указана по PDF-файлу; печатная нумерация учебника отличается.

@@ -1,0 +1,39 @@
+id: klimkin-2013-vykup-pri-reorganizatsii-tsena-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 66 Закона о ТОО
+  anchor: Считаем, что механизм установления цены, предусмотренный ст. 32
+norms_at_source:
+- act: zakon-too
+  article: '66'
+  point: '2'
+  edition: ред. 2013
+- act: zakon-too
+  article: '32'
+  point: null
+  edition: ред. 2013
+concepts:
+- reorganizatsiya-too
+position_type: critique
+thesis: Механизм цены по ст. 32 неприменим к выкупу долей при реорганизации
+position: 'Климкин считает, что отсылка п. 2 ст. 66 к ст. 32 о цене неприменима: ст. 32 рассчитана на
+  выкуп самим товариществом, а ст. 66 возлагает выкуп на нескольких участников, голосовавших за реорганизацию.
+  Нужно согласовать цену с каждым, а при споре предъявлять иски к каждому. Закон, защищая права несогласного
+  участника, одновременно создает серьезные препятствия для их реализации.'
+quote:
+  text: создает серьезные препятствия для реализации этого права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

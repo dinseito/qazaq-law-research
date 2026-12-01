@@ -1,0 +1,31 @@
+id: kolupaev-2003-too-vmesto-oo-01
+source_id: kolupaev-2003-pravovoe-polozhenie-too
+evidence: secondary-paraphrase
+reported_in:
+  source_id: klimkin-2007-spravka-khoz-tovarishchestva
+  page: 2
+locator:
+  page: 2
+  section: Справка, п. 6
+  anchor: Колупаев И.А. Правовое положение товарищества
+norms_at_source: []
+concepts:
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: de-lege-ferenda
+thesis: Предложено заменить «ТОО» на «ООО», отделив общества от товариществ
+position: По изложению Климкина, Колупаев высказывает мнение о целесообразности заменить термин «товарищество
+  с ограниченной ответственностью» на «общество с ограниченной ответственностью», чтобы отделить «общества»
+  (с ограниченной и дополнительной ответственностью, акционерные) от «товариществ» (полных и коммандитных).
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Карточка по пересказу Климкина, оригинал (автореферат, Алматы, 2003) не проверялся. Климкин спорит
+  с этой позицией.

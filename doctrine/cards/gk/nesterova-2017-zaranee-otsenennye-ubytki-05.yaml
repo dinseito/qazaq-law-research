@@ -1,0 +1,49 @@
+id: nesterova-2017-zaranee-otsenennye-ubytki-05
+source_id: nesterova-2017-dogovornaya-otvetstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Е. Нестерова. Совершенствование норм о договорной ответственности на основе положений английского
+    права и Модельных правил европейского частного права
+  anchor: дополнение ГК РК правилом о взыскании заранее
+norms_at_source:
+- act: gk-op
+  article: '197'
+  point: null
+  edition: ред. 2017
+- act: gk-op
+  article: '350'
+  point: '2'
+  edition: ред. 2017
+- act: gk-op
+  article: '351'
+  point: '1'
+  edition: ред. 2017
+concepts:
+- neustoyka
+- svoboda-dogovora
+- vozmeshchenie-ubytkov
+position_type: de-lege-ferenda
+thesis: Допустить в ГК заранее оцененные убытки с правом суда их снизить
+position: Автор считает вряд ли оправданным категорический подход законодателя, не допускающий включение
+  в договоры с участием предпринимателей заведомо оцененных убытков. Она предлагает дополнить ГК РК правилом
+  о взыскании заранее оцененных убытков по условиям договора и правом суда скорректировать явно несправедливую
+  и несоразмерную сумму. Право суда на снижение, по ее мнению, de lege ferenda должно быть универсальным
+  и распространяться на задаток и гарантийный взнос.
+quote:
+  text: В целях реализации принципа свободы договора в коммерческих сделках представляется верным дополнение
+    ГК РК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ст. 197 ГК РК названа автором как единственная норма о праве суда снижать неустойку. Автор упоминает
+  законопроект о запрете исключительной неустойки в договоре (ст. 351 п. 1).

@@ -1,0 +1,38 @@
+id: suleimenov-2002-doverennost-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 485
+  section: Глава 50. Поручение
+  anchor: имеет, по нашему мнению, двоякое значение
+norms_at_source:
+- act: gk-op
+  article: '165'
+  edition: ред. 2001
+- act: gk-osch
+  article: '846'
+  point: '1'
+  edition: ред. 2001
+concepts:
+- dogovor-porucheniya
+- doverennost
+position_type: interpretation
+thesis: 'Доверенность понимается двояко: полномочия и односторонняя сделка'
+position: Авторы учебника отмечают, что при буквальном толковании ст. 165 ГК доверенность тождественна
+  письменно закрепленным полномочиям, но она же является односторонней сделкой. Если полномочия закреплены
+  в договоре поручения, отдельную доверенность выдавать не нужно, а если нет, доверенность обязательна.
+quote:
+  text: имеет, по нашему мнению, двоякое значение
+  page: PDF 485
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторство не указано. Страница указана по PDF-файлу; печатная нумерация учебника отличается.

@@ -1,0 +1,38 @@
+id: shiktybaev-2016-ne-povtorit-oshibki-01
+source_id: shiktybaev-2016-semantika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Постановка проблемы
+  anchor: не допустить тех поучительных ошибок
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nedeystvitelnost-sdelki
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: de-lege-ferenda
+thesis: Законодателю не следует повторять ошибки российского деления недействительных сделок
+position: 'Шиктыбаев предостерегает казахстанского законодателя от ухудшения ситуации при введении в ГК
+  деления на ничтожные и оспоримые сделки по российскому образцу. Он считает, что само деление не главное
+  и обе категории вправе существовать, но проблему нельзя решить в рамках устоявшейся догмы: нужен взгляд
+  извне через семантику терминов.'
+quote:
+  text: не допустить тех поучительных ошибок, которые в этом вопросе имеет законотворчество соседней России
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция осторожная: автор не выступает ни за, ни против деления как такового. Явного спора с Сулейменовым
+  в тексте нет: слова Сулейменова и Тумабекова приведены как мнения сторон, свою позицию автор выводит
+  отдельно. Авторская ремарка: цитаты докладчиков конференции приведены им по памяти.'

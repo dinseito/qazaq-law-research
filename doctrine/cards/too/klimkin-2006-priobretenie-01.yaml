@@ -1,0 +1,35 @@
+id: klimkin-2006-priobretenie-01
+source_id: klimkin-2006-doli-uchastnikov
+evidence: primary
+reported_in: null
+locator:
+  page: 215
+  section: Доли участников в уставном капитале ТОО (преимущественное право)
+  anchor: заменить в этом словосочетании слово «покупки»
+norms_at_source:
+- act: zakon-too
+  article: '31'
+  edition: ред. 2006
+concepts:
+- preimushchestvennoe-pravo-pokupki
+position_type: de-lege-ferenda
+thesis: Преимущественное право должно распространяться на все возмездные отчуждения доли
+position: Климкин считает, что право преимущественной покупки доли должно действовать при всех возмездных
+  отчуждениях доли (включая мену и продажу с торгов), кроме случаев, когда встречное предоставление связано
+  с личностью контрагента, и ранее предлагал заменить слово «покупки» на «приобретения». При безвозмездном
+  отчуждении права нет.
+quote:
+  text: Поэтому в свое время мы предлагали заменить в этом словосочетании слово «покупки» на «приобретения»
+  page: 215
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция написана к редакции Закона о ТОО на 2006 г.. Ссылка автора на его работу 1996 г. (сноска
+  на с. 215).

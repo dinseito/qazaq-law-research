@@ -1,0 +1,42 @@
+id: klimkin-2016-ustav-publichnost-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Закон РК от 24 декабря 2012 г.: Новеллы в законодательстве о товариществах с ограниченной
+    ответственностью'
+  anchor: мы негативно относимся к поправкам
+norms_at_source:
+- act: zakon-too
+  article: '17'
+  edition: ред. 2013
+- act: zakon-too
+  article: '19'
+  edition: ред. 2013
+- act: gk-op
+  article: '58'
+  edition: ред. 2013
+concepts:
+- ustav-too-publichnost
+position_type: critique
+thesis: Закон 2012 г. лишил устав ТОО публичности и грозит нестабильностью оборота
+position: 'Климкин оценивает отрицательно Закон № 60-V 2012 г.: устав больше не представляется при регистрации,
+  изменения в нем не сообщаются, регистрирующий орган его не хранит и не проверяет. По его прогнозу, это
+  породит споры о действительном статусе ТОО, потому что контрагент не сможет проверить неочевидные ограничения
+  полномочий директора, а участники смогут менять устав «задним числом».'
+quote:
+  text: мы негативно относимся к поправкам, внесенным в законодательство комментируемым Законом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2013, № 8. Автор также указывает на небрежность законодателя (п. 5 ст.
+  15 и п. 6 ст. 67 Закона остались без изменений).'

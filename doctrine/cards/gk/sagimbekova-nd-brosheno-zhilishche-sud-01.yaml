@@ -1,0 +1,42 @@
+id: sagimbekova-nd-brosheno-zhilishche-sud-01
+source_id: sagimbekova-nd-prekrashchenie-prava-zhilishche
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Споры о прекращении права собственности на жилище
+  anchor: пока не будет такого судебного решения
+norms_at_source:
+- act: gk-op
+  article: '242'
+  point: '3'
+  edition: ред. 2015
+- act: gk-op
+  article: '250'
+  point: null
+  edition: ред. 2015
+concepts:
+- prekrashchenie-prava-sobstvennosti
+- neprikosnovennost-sobstvennosti
+position_type: interpretation
+thesis: Отказ от права на жилище прекращает право только по решению суда
+position: По мнению автора, брошенное жилище не перестает принадлежать собственнику, пока вступившим в
+  силу решением суда право не признано за другим лицом (коммунальная собственность или иное лицо). До
+  этого момента собственник вправе вновь принять жилище в свое владение, пользование и распоряжение (п.
+  3 ст. 242 ГК), и продажа жилья им является реализацией этого права. Автор подчеркивает, что местные
+  исполнительные органы обязаны оперативно выявлять жилье и обращаться в суд.
+quote:
+  text: пока не будет такого судебного решения, собственник, бросивший жилище, может его вновь принять
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Опирается на нормативное постановление ВС РК от 20.04.2006 № 3 о жилище, оставленном собственником
+  (в кодах актов отсутствует).

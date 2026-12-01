@@ -1,0 +1,35 @@
+id: rashidova-2006-prekrashchenie-doverennosti-03
+source_id: rashidova-2006-predstavitelstvo
+evidence: primary
+reported_in: null
+locator:
+  page: 257
+  section: Прекращение доверенности
+  anchor: эта норма не совсем соответствует доверительному
+norms_at_source:
+- act: gk-op
+  article: '170'
+  point: '1'
+  edition: ред. 2006
+concepts:
+- doverennost
+position_type: critique
+thesis: Сохранение доверенности при реорганизации представителя не соответствует доверительности
+position: Рашидова описывает правило ГК РК, по которому доверенность прекращается при реорганизации или
+  ликвидации юридического лица, выдавшего ее, а при юридическом лице-представителе только при его ликвидации.
+  По ее мнению, это правило не совсем соответствует доверительному характеру отношений представительства.
+  Она сопоставляет с ГК РФ, где доверенность прекращается при прекращении как представителя, так и представляемого.
+quote:
+  text: На наш взгляд, эта норма не совсем соответствует доверительному характеру отношений представительства.
+  page: 257
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В тексте ссылка «п.п. 5, ст. 170 ГК»; критика высказана мягко («не совсем соответствует»).

@@ -1,0 +1,44 @@
+id: skryabin-2006-triada-pravomochiy-03
+source_id: skryabin-2006-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: 267
+  section: 4. Юридическая конструкция права собственности
+  anchor: наличие только общего указания в законе
+norms_at_source:
+- act: gk-op
+  article: '188'
+  point: '2'
+  edition: ред. 2006
+- act: gk-op
+  article: '188'
+  point: '3'
+  edition: ред. 2006
+- act: gk-op
+  article: '188'
+  point: '4'
+  edition: ред. 2006
+concepts:
+- pravo-sobstvennosti-soderzhanie
+position_type: de-lege-ferenda
+thesis: В законе достаточно общего указания на усмотрение собственника
+position: Скрябин оценивает двойственность ст. 188 ГК, где содержание права собственности определено и
+  триадой правомочий (п. 2), и свободой любых действий в пределах охраняемых прав других лиц (пп. 3, 4).
+  Он считает необходимым лишь общее указание в законе, что собственник реализует право по своему усмотрению
+  через владение, пользование, распоряжение и иным образом. Он согласен со Скловским (российский автор),
+  что перечень правомочий порождает бессмысленную борьбу за подведение явлений под триаду.
+quote:
+  text: наличие только общего указания в законе на то, что собственник может реализовать свое право
+  page: 267
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана до 2003 г.

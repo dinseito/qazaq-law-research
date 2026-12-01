@@ -1,0 +1,38 @@
+id: serikpaev-2025-krupnyy-paket-podkhod-rk-04
+source_id: serikpaev-2025-isklyucheniya-krupnyy-paket
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Зачем было устанавливать такое ограничение?
+  anchor: является вполне рабочим вариантом, отвечающим международным принципам
+norms_at_source:
+- act: zakon-ao
+  article: '25'
+  point: '9'
+  edition: ред. 2025
+concepts:
+- zashchita-minoritariev
+- vykup-aktsiy
+- krupnyy-aktsioner
+position_type: interpretation
+thesis: Казахстанский подход почти полного запрета отвечает международным принципам
+position: Автор оценивает казахстанский подход, при котором все покупатели 30 и более процентов обязаны
+  выкупать акции других акционеров, а освобождены лишь текущие акционеры и соответствующие их аффилированные
+  лица, как вполне рабочий и отвечающий международным принципам защиты миноритариев. Он отмечает, что
+  практика других стран по кругу освобождаемых лиц неоднородна.
+quote:
+  text: является вполне рабочим вариантом, отвечающим международным принципам и правилам защиты миноритарных
+    акционеров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Оценка высказана оговоркой «на мой взгляд».

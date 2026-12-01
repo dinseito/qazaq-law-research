@@ -1,0 +1,38 @@
+id: didenko-nesterova-2007-stabilnost-01
+source_id: didenko-nesterova-2007-pravovaya-priroda
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t5
+  page: 193–194
+locator:
+  page: null
+  section: 'Статья в целом (Вып. 29, с. 186–217); в пересказе: Сулейменов, т. 5, гл. 48, п. 48.5'
+  anchor: считают, что приоритет договора перед законодательством
+norms_at_source:
+- act: gk-op
+  article: '383'
+  point: '2'
+  edition: ред. 2007
+concepts:
+- stabilizatsiya-zakonodatelstva
+position_type: interpretation
+thesis: Приоритет договора по ст. 383 ГК действует только для согласуемых условий
+position: По изложению Сулейменова, Диденко и Нестерова считают, что приоритет договора перед законодательством
+  по п. 2 ст. 383 ГК распространяется только на условия, которые стороны могли согласовать. Императивные
+  нормы, действовавшие при заключении договора, условиями договора не являются и при их изменении применяются
+  в новой редакции. Этот анализ они применяют ко всем актам с оговорками о стабильности (о недропользовании,
+  о налогах, об инвестициях) и предлагают отменить НП ВС от 23.06.2006 № 5 как противоречащее принципам
+  налогообложения.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: false
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Прямой цитаты нет: позиция известна в пересказе Сулейменова (с. 193–194), оценка его, не Диденко
+  и Нестеровой. Перед использованием сверить с первоисточником. Сулейменов с этой позицией не согласен.'

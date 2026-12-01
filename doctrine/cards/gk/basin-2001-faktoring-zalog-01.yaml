@@ -1,0 +1,34 @@
+id: basin-2001-faktoring-zalog-01
+source_id: basin-kirilovskaya-2001-bank-zalog
+evidence: secondary-quote
+reported_in:
+  source_id: bratus-2006-zalog-prav
+  page: 316
+locator:
+  page: null
+  section: 4. Признаки залога имущественных прав (по сноске 2 на с. 316 сборника; С. 322-338 источника)
+  anchor: предметом залога является, по существу, доброе имя заемщика
+norms_at_source: []
+concepts:
+- zalog-imushchestvennykh-prav
+position_type: interpretation
+thesis: При факторинге предметом залога является доброе имя заемщика
+position: 'По цитате Братуся, Басин и Кириловская утверждают, что при таком способе обеспечения, как факторинг,
+  предметом залога по существу является доброе имя заемщика и его добросовестность. Братусь предлагает
+  оценивать это утверждение критически: залог (акцессорный, с преимуществом) и факторинг (самостоятельная
+  сделка без преимущества) отличаются.'
+quote:
+  text: предметом залога является, по существу, доброе имя заемщика и его добросовестность
+  page: 316
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страницы источника (С. 322-338) даны по сноске Братуся, по тексту Басина и Кириловской не сверялись;
+  цитата проверена по сборнику (с. 316).

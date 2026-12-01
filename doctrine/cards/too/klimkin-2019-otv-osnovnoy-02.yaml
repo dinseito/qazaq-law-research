@@ -1,0 +1,36 @@
+id: klimkin-2019-otv-osnovnoy-02
+source_id: klimkin-2019-vestnik-izpi
+evidence: primary
+reported_in: null
+locator:
+  page: 115
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '94'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- otvetstvennost-osnovnoy-organizatsii
+position_type: interpretation
+thesis: Контроль без права на обязательные указания не влечет ответственности
+position: 'По мнению Климкина, контрольное участие и фактические указания руководителя основной организации
+  не влекут ее субсидиарной ответственности по сделкам дочерней: для этого нужно юридически обеспеченное
+  право давать обязательные указания, а контроль дает лишь возможность определять решения через общее
+  собрание.'
+quote:
+  text: у основной организации нет юридически обеспеченного права давать дочерней обязательные для нее
+    указания
+  page: 115
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

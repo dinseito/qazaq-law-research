@@ -1,0 +1,35 @@
+id: karagusov-2024-kaldybaev-chislo-uchastnikov-01
+source_id: kaldybaev-nd-isklyuchenie-uchastnika-too
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2024-korporativnoe-pravo-konferentsiya
+  section: В. Заметки, п. 5
+  anchor: А.К. Калдыбаев, не соглашаясь со мной
+locator:
+  page: null
+  section: В. Заметки в связи с выступлением, п. 5 (изложение у Карагусова)
+  anchor: не масштаб предпринимательства относится к разграничивающим признакам
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+position_type: interpretation
+thesis: АО и ТОО различает число акционеров и участников, а не масштаб бизнеса
+position: Калдыбаев, по изложению Карагусова, не соглашается с тем, что масштаб предпринимательства различает
+  АО и ТОО, и считает разграничивающим признаком количество акционеров и участников соответственно. Карагусов
+  оценивает это как искажение своей позиции.
+quote:
+  text: не масштаб предпринимательства относится к разграничивающим признакам АО и ТОО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Библиография из сноски 21: Калдыбаев А. Исключение участника из ТОО (принудительный выкуп) доли
+  участника ТОО, online.zakon.kz, doc_id=34029855; год в сноске не указан.'

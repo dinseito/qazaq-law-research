@@ -1,0 +1,37 @@
+id: klimkin-2016-minimalnyy-kapital-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: И за державу обидно, и за ТОО, или чему не учит история'
+  anchor: за дарованное тебе законом ограничение
+norms_at_source:
+- act: zakon-too
+  article: '23'
+  point: '2'
+  edition: ред. 2010
+concepts:
+- ustavnyy-kapital-too
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: critique
+thesis: Минимальный капитал в 100 тенге выхолащивает идею платы за ограниченную ответственность
+position: Климкин критикует снижение минимального уставного капитала ТОО малого предпринимательства до
+  100 тенге. По его логике закона, кто идет на рискованный бизнес, платит за ограничение ответственности
+  взносом в уставный фонд. Утверждение, что уставный фонд не гарантия кредиторам, он называет некорректным,
+  так как гарантийную функцию надо оценивать вместе с другими механизмами защиты кредиторов.
+quote:
+  text: за дарованное тебе законом ограничение возможной ответственности заплати взносом в уставный фонд
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2010, № 3; включает сокращенный текст его материала 1997 г. Размер минимума
+  приведен по Закону 2010 г.'

@@ -1,0 +1,35 @@
+id: nurakhmetova-2014-dzholdasbekov-ustavnyy-kapital-06
+source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+evidence: secondary-quote
+reported_in:
+  source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+  page: PDF 3
+locator:
+  page: PDF 3
+  section: Основной текст, об уставном капитале
+  anchor: в уставном капитале заложены первоначальные обязательства учредителей
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-ao
+- aktsii
+position_type: interpretation
+thesis: 'Джолдасбеков: уставный капитал отражает первоначальные обязательства учредителей'
+position: 'Со ссылкой на А. Джолдасбекова авторы цитируют мысль: до привлечения чужих денег учредители
+  должны доказать наличие собственных и сформировать первоначальный капитал; в дальнейшем значение имеют
+  объявленные, выпущенные акции и оплаченный капитал. Авторы статьи прямо соглашаются с этим мнением.'
+quote:
+  text: в уставном капитале заложены первоначальные обязательства учредителей
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Ссылка [14]: Джолдасбеков А. Закон об акционерных обществах: проблемы и пути решения. Обзор круглого
+  стола // Рынок ценных бумаг РК, 2003, № 7, с. 5-9. Печатная страница журнала 105. Цитата вводится словами
+  «мы согласны с Джолдасбековым А.».'

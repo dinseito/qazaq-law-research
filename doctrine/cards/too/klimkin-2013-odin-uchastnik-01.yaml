@@ -1,0 +1,45 @@
+id: klimkin-2013-odin-uchastnik-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 10 Закона о ТОО
+  anchor: не способна сколько-нибудь действенно защитить интересы кредиторов
+norms_at_source:
+- act: zakon-too
+  article: '10'
+  point: null
+  edition: ред. 2013
+- act: gk-op
+  article: '77'
+  point: '2'
+  edition: ред. 2013
+- act: gk-op
+  article: '44'
+  point: '3'
+  edition: ред. 2013
+concepts:
+- too-edinstvennyy-uchastnik
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: de-lege-ferenda
+thesis: Запрет на участие «компании одного лица» в ТОО нужно исключить из ГК
+position: 'Климкин отвергает объяснение запрета на участие в ТОО другой «компании одного лица» целью не
+  допустить исключения ответственности по п. 3 ст. 44 ГК: запрет легко обойти номинальным вторым учредителем
+  с ничтожной долей. На практике он нарушается и правомерными действиями (продажа доли одним из двух участников
+  ТОО-1; преобразование АО в ТОО), при этом санкций закон не содержит. Норма не защищает кредиторов и,
+  по его выводу, подлежит исключению из ГК.'
+quote:
+  text: она требует исключения из ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Запрет закреплен в ч. 2 п. 2 ст. 77 ГК и продублирован п. 1 ст. 10 Закона.

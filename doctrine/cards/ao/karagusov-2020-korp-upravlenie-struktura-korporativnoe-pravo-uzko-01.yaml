@@ -1,0 +1,33 @@
+id: karagusov-2020-korp-upravlenie-struktura-korporativnoe-pravo-uzko-01
+source_id: karagusov-2020-korp-upravlenie-struktura
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 2. Предмет корпоративного законодательства
+  anchor: законодательство о коммерческих корпорациях частного права
+norms_at_source: []
+concepts:
+- korporatsiya
+- korporativnoe-upravlenie
+position_type: definition
+thesis: Корпоративное право есть право коммерческих корпораций с корпоративной структурой
+position: Автор определяет корпоративное право как законодательство о коммерческих корпорациях частного
+  права, обладающих корпоративной структурой и построенных на принципе отделения участия в корпорации
+  от управления ими (АО, ТОО и их разновидности). Право некоммерческих организаций он предлагает рассматривать
+  отдельно, считая общие признаки всех некоммерческих организаций более существенными, чем сходство коммерческих
+  и некоммерческих корпораций.
+quote:
+  text: Корпоративное право - это законодательство о коммерческих корпорациях частного права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Определение дано автором в узком, но, по его словам, важном для развития права значении.

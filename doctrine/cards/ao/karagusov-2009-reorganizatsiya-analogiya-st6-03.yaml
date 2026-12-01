@@ -1,0 +1,43 @@
+id: karagusov-2009-reorganizatsiya-analogiya-st6-03
+source_id: karagusov-2009-upravlenie-pri-reorganizatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Основная часть (аналогия закона и временно уполномоченные лица)
+  anchor: применение аналогии закона позволяет, к примеру
+norms_at_source:
+- act: zakon-ao
+  article: '6'
+  point: null
+  edition: ред. 2009
+- act: zakon-ao
+  article: '74'
+  point: null
+  edition: ред. 2009
+concepts:
+- reorganizatsiya-ao
+- sdelki-s-zainteresovannostyu
+position_type: interpretation
+thesis: По аналогии со ст. 6 Закона об АО можно назначить временных управляющих
+position: Карагусов допускает по аналогии со ст. 6 Закона об АО, что совместное общее собрание сливающихся
+  обществ назначит лиц для хозяйственной деятельности до образования органов. Но это, по его мнению, не
+  решает вопроса о корпоративных решениях, отнесенных к компетенции собрания и совета директоров. Решения
+  временных лиц, кроме текущих вопросов исполнительного органа, могут быть оспорены, а сделки признаны
+  недействительными, как допускает ст. 74 для крупных сделок и сделок с заинтересованностью.
+quote:
+  text: может быть впоследствии оспорено заинтересованными лицами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Номер ст. 74 дан по состоянию на 2009 г.; в корпусе на 2026 г. ст. 74 регулирует последствия сделок
+  с особыми условиями. Автор называет две возможные позиции (аналогия закона или презумпция умышленного
+  молчания закона).

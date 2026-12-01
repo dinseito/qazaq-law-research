@@ -1,0 +1,32 @@
+id: didenko-2016-sovetskoe-kriticheskiy-podkhod-03
+source_id: didenko-2016-sovetskoe-nasledie
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О советском гражданско-правовом наследии (А. Диденко)
+  anchor: к советской гражданско-правовой доктрине следует относиться предельно критически
+norms_at_source: []
+concepts:
+- sovetskoe-nasledie-v-grazhdanskom-prave
+position_type: interpretation
+thesis: К советской доктрине нужно относиться критически, ссылки на нее не подтверждают позицию
+position: 'Диденко считает, что к советской доктрине следует относиться предельно критически: за схожей
+  терминологией нередко скрываются разные сущности, поэтому ссылки современного автора на советских классиков
+  с совпадающими выводами не имеют научного значения. Он сравнивает это с подгонкой решения задачи под
+  готовый ответ. При этом критика должна быть взвешенной, чтобы не отбросить живые плоды советской частно-правовой
+  мысли.'
+quote:
+  text: к советской гражданско-правовой доктрине следует относиться предельно критически
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

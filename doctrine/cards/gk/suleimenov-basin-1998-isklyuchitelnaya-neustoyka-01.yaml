@@ -1,0 +1,37 @@
+id: suleimenov-basin-1998-isklyuchitelnaya-neustoyka-01
+source_id: suleimenov-basin-komm-gk-op-1998-kn2
+evidence: secondary-paraphrase
+reported_in:
+  source_id: nesterova-2017-dogovornaya-otvetstvennost
+  section: Е. Нестерова. Совершенствование норм о договорной ответственности на основе положений английского
+    права и Модельных правил европейского частного права
+  anchor: ограничительному толкованию части второй п. 1 ст. 351
+locator:
+  page: 272
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '351'
+  point: '1'
+  edition: ред. 2017
+concepts:
+- neustoyka
+position_type: interpretation
+thesis: Исключительная неустойка по п. 1 ст. 351 ГК устанавливается только законом
+position: 'Со ссылкой на комментарий под редакцией Сулейменова и Басина Нестерова излагает ограничительное
+  толкование ч. 2 п. 1 ст. 351 ГК РК: исключительная неустойка, в отличие от штрафной и альтернативной,
+  может устанавливаться только законодательством, но не договором.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Изложено по сноске 11 статьи Нестеровой Е. (Кн. 2, с. 272); собственная формулировка комментария
+  не просматривалась. Нестерова называет этот подход устоявшимся в научной литературе.

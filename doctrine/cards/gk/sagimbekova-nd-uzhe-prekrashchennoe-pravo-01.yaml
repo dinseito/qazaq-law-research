@@ -1,0 +1,40 @@
+id: sagimbekova-nd-uzhe-prekrashchennoe-pravo-01
+source_id: sagimbekova-nd-prekrashchenie-prava-zhilishche
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Споры о прекращении права собственности на жилище
+  anchor: нельзя прекращать судебным решением право собственности
+norms_at_source:
+- act: gk-op
+  article: '13'
+  point: null
+  edition: ред. 2015
+- act: gk-op
+  article: '249'
+  point: null
+  edition: ред. 2015
+concepts:
+- prekrashchenie-prava-sobstvennosti
+- nasledovanie
+position_type: critique
+thesis: Нельзя прекращать судом право собственности, уже прекращенное по закону
+position: Автор считает необоснованным иск государственного органа о прекращении права собственности,
+  если собственник уже продал жилье или умер и жилье перешло к наследникам. Право в этих случаях прекратилось
+  по сделке (ст. 249 ГК) или со смертью собственника (ст. 13 ГК), и прекращать его решением суда нельзя.
+  Встречные иски к новому собственнику или наследнику она называет противоречащими закону.
+quote:
+  text: нельзя прекращать судебным решением право собственности, уже прекращенное на основании закона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критика сложившейся практики судов и акиматов; ссылки автора на нормы ГПК в карточку не вынесены.

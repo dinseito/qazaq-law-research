@@ -1,0 +1,40 @@
+id: komm-gk-osch-komplektnost-komplekt-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 1. Общие положения о купле-продаже
+  anchor: Комплектность и комплект, имея схожие черты
+norms_at_source:
+- act: gk-osch
+  article: '431'
+  point: null
+  edition: ред. 2001
+- act: gk-osch
+  article: '432'
+  point: null
+  edition: ред. 2001
+concepts:
+- dogovor-kupli-prodazhi
+position_type: interpretation
+thesis: Комплектность и комплект товара существенно различаются
+position: Комплектность определяется сущностью товара как совокупность частей, без которых его нельзя
+  использовать, а комплект есть произвольный набор по требованию покупателя. Если комплект не определен,
+  договор считается незаключенным, а при отсутствии условия о комплектности ее определяют по обычаям и
+  стандартам.
+quote:
+  text: Комплектность и комплект, имея схожие черты, в то же время существенно отличаются друг от друга
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В тексте последствия неопределенности комплекта описаны как «не заключен», а в конце абзаца как
+  «недействителен»; терминология непоследовательна.

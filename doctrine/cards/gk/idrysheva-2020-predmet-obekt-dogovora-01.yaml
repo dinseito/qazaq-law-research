@@ -1,0 +1,48 @@
+id: idrysheva-2020-predmet-obekt-dogovora-01
+source_id: idrysheva-2020-reformirovanie-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предмет и объект правоотношения
+  anchor: должны быть приведены к «единому знаменателю»
+norms_at_source:
+- act: gk-op
+  article: '268'
+  edition: ред. 2020
+- act: gk-osch
+  article: '807'
+  edition: ред. 2020
+- act: gk-osch
+  article: '885'
+  edition: ред. 2020
+- act: gk-osch
+  article: '961'
+  edition: ред. 2020
+- act: gk-osch
+  article: '1057'
+  point: '2'
+  edition: ред. 2020
+concepts:
+- predmet-i-obekt-dogovora
+position_type: critique
+thesis: Термины «объект» и «предмет» договора в ГК РК употреблены непоследовательно
+position: Автор считает системной ошибкой Модельного ГК СНГ, перешедшей и в ГК РК, смешение предмета и
+  объекта договора. Договор для нее правоотношение, объект – то, по поводу чего возникают права и обязанности
+  (вещи, работы, услуги, результаты интеллектуальной деятельности), предмет – действия сторон в отношении
+  объекта. Она предлагает привести термины «объект» и «предмет» в нормах ГК РК к единому значению по доктрине.
+quote:
+  text: должны быть приведены к «единому знаменателю»
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор приводит и другие примеры (главы 25-29, 36, 37 Особенной части, ряд статей Общей части) и
+  предлагает включить услуги в ст. 268 ГК; отдельная карточка не делалась.

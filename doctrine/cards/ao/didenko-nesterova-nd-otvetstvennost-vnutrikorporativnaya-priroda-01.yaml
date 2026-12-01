@@ -1,0 +1,43 @@
+id: didenko-nesterova-nd-otvetstvennost-vnutrikorporativnaya-priroda-01
+source_id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Правовая природа ответственности должностных лиц: трудовое или корпоративное регулирование'
+  anchor: является внутрикорпоративным, а не трудовым отношением
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: null
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+- act: gk-op
+  article: '1'
+  point: '3'
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnye-otnosheniya
+- deliktnoe-obyazatelstvo
+position_type: de-lege-ferenda
+thesis: Ответственность должностных лиц АО внутрикорпоративна, а не трудовая
+position: Авторы показывают, что законодательство не разграничивает материальную ответственность работника
+  по трудовому праву и ответственность должностных лиц по Закону об АО, из-за чего аналогичные лица могут
+  отвечать по-разному. Они относят имущественную ответственность должностных лиц АО к внутрикорпоративным
+  отношениям. Предлагают закрепить это в Трудовом кодексе и добавить в ГК норму о субсидиарном применении
+  деликтных правил с учетом корпоративного законодательства.
+quote:
+  text: является внутрикорпоративным, а не трудовым отношением
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - basin-2001-korporativnye-otnosheniya-dolzhnostnye-litsa-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Трудовой кодекс (2015 г.) в norms_at_source не включен по правилам кодов актов.

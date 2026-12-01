@@ -1,0 +1,39 @@
+id: komm-gk-op-pauliev-isk-10
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 158 ГК (Общая часть)
+  anchor: Из точного смысла ст. 158 п. 3 вытекает
+norms_at_source:
+- act: gk-op
+  article: '158'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- nedeystvitelnost-sdelki
+- krug-lits-osparivanie
+- dobrosovestnost
+position_type: interpretation
+thesis: Отчуждатель имущества не вправе оспаривать сделку по п. 3 ст. 158
+position: Комментарий называет Паулианов иском требование о недействительности сделки, совершенной во
+  избежание обращения взыскания. По точному смыслу нормы иск вправе предъявить кредитор или государственный
+  орган, но не отчуждатель, даже если его опасения оказались беспочвенными. Сделка не должна признаваться
+  недействительной, если приобретатель не знал и не должен был знать о намерениях отчуждателя.
+quote:
+  text: отчуждатель имущества не вправе требовать признания сделки недействительной
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

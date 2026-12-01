@@ -1,0 +1,31 @@
+id: didenko-2016-sovetskoe-retseptsiya-uchenia-02
+source_id: didenko-2016-sovetskoe-nasledie
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О советском гражданско-правовом наследии (А. Диденко)
+  anchor: рецепции, во всяком случае, подлежат учения о предмете
+norms_at_source: []
+concepts:
+- sovetskoe-nasledie-v-grazhdanskom-prave
+- prichinnaya-svyaz
+position_type: interpretation
+thesis: Рецепции подлежат учения о предмете, методе, составах, причинной связи, оперативном управлении
+position: По мнению Диденко, из советской доктрины рецепции во всяком случае подлежат учения о предмете
+  и методе гражданского права, о юридических составах, о причинной связи и о праве оперативного управления.
+  Остальные разработки, например по капитальному строительству, поставке и жилищному найму, потеряли значение.
+quote:
+  text: рецепции, во всяком случае, подлежат учения о предмете и методе гражданского права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Перечень дан как личное мнение («Полагаю») в выводах выступления.

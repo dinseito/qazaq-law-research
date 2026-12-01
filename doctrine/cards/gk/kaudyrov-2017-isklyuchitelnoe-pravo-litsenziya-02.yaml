@@ -1,0 +1,47 @@
+id: kaudyrov-2017-isklyuchitelnoe-pravo-litsenziya-02
+source_id: kaudyrov-2017-intellektualnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Т. Каудыров. Правовая охрана интеллектуальной собственности в Казахстане - четверть века развития
+  anchor: существует единое исключительное право, которое можно передать полностью
+norms_at_source:
+- act: gk-osch
+  article: '964'
+  point: '2'
+  edition: ред. 2017
+- act: gk-osch
+  article: '965'
+  point: '2'
+  edition: ред. 2017
+- act: gk-osch
+  article: '966'
+  point: '2'
+  edition: ред. 2017
+concepts:
+- intellektualnaya-sobstvennost
+- litsenzionnyy-dogovor
+position_type: interpretation
+thesis: Лицензия есть передача части единого исключительного права, а не отдельное право
+position: Автор исходит из того, что ГК РК признает единственным имущественным правом правообладателя
+  исключительное право, которое можно передать полностью (уступка) или частично (по лицензионному договору,
+  включая исключительную лицензию). Противопоставление «неисключительного права» исключительному он считает
+  в корне неверным. Лица, получившие исключительное право по лицензии, по его мнению, должны считаться
+  правообладателями.
+quote:
+  text: справедливо утверждение, что существует единое исключительное право, которое можно передать полностью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Автор опирается на ст. 964-966 ГК РК и на толкование ст. 1233 ГК РФ как различающей уступку и
+  лицензию; последнее он применяет к практике РК от своего имени. Норма о правообладателе: п. 20 ст. 1
+  Закона об авторском праве (акт вне перечня кодов).'

@@ -1,0 +1,31 @@
+id: baikenzhina-2025-sravnenie-05
+source_id: baikenzhina-2025-korporativnye-spory-sravnenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 8
+  section: Results and discussions
+  anchor: its own model of corporate justice
+norms_at_source: []
+concepts:
+- korporativnye-spory
+position_type: interpretation
+thesis: В Казахстане формируется своя модель корпоративной юстиции с англосаксонскими элементами
+position: 'Авторы считают, что в Казахстане формируется собственная модель корпоративной юстиции: она
+  остается в континентальной правовой традиции, но содержит отдельные успешно внедренные элементы англосаксонской
+  традиции.'
+quote:
+  text: its own model of corporate justice is being formed
+  page: PDF 8
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Печатная страница 112. Пример внедрения в тексте: суд и право МФЦА (AIFC); авторы не называют
+  норм.'

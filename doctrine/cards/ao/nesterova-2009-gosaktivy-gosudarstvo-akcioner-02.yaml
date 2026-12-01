@@ -1,0 +1,37 @@
+id: nesterova-2009-gosaktivy-gosudarstvo-akcioner-02
+source_id: nesterova-2009-gosudarstvennye-aktivy
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовой режим государственных активов, понятие и режим
+  anchor: становится обычным участником юридического лица
+norms_at_source:
+- act: gk-op
+  article: '114'
+  point: null
+  edition: ред. 2009
+concepts:
+- gosudarstvennye-aktivy
+- ao-s-goskapitalom
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Государство-акционер подчиняется общим правилам об участии в юрлицах
+position: По мнению автора, владея пакетом акций АО или долей в ТОО, государство становится обычным участником
+  юридического лица, и на него в полной мере распространяются гражданско-правовые правила об участии в
+  частных юридических лицах (ст. 114 ГК). Режим такого имущества принципиально отличается от режима имущества
+  государственного предприятия или учреждения.
+quote:
+  text: государство становится обычным участником юридического лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

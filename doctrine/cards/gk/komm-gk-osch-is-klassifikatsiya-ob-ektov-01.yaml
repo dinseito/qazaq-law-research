@@ -1,0 +1,36 @@
+id: komm-gk-osch-is-klassifikatsiya-ob-ektov-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу V ГК (право интеллектуальной собственности), глава 49 (общие положения)
+  anchor: Впервые законодательно закрепляется ранее носившее характер научного деление
+norms_at_source:
+- act: gk-osch
+  article: '961'
+  point: null
+  edition: ред. 2001
+concepts:
+- intellektualnaya-sobstvennost
+position_type: interpretation
+thesis: Открытый перечень объектов ИС с классификацией – верное решение
+position: 'Комментарий одобряет ст. 961: она дает не просто перечень, а систему, деля объекты на результаты
+  интеллектуальной деятельности и средства индивидуализации, причем перечни не исчерпывающие. Это единственно
+  верное решение, позволяющее охватить новые достижения без специального акта.'
+quote:
+  text: это единственно верное решение превентивного характера
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

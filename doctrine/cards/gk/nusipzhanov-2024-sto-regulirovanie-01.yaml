@@ -1,0 +1,32 @@
+id: nusipzhanov-2024-sto-regulirovanie-01
+source_id: nusipzhanov-2024-tokenized-shares
+evidence: primary
+reported_in: null
+locator:
+  page: 7
+  section: Заключение (преимущества и недостатки STO и IPO в контексте Казахстана)
+  anchor: отсутствуют четкие регулятивные рамки для проведения STO
+norms_at_source: []
+concepts:
+- tsifrovye-aktivy
+position_type: critique
+thesis: В Казахстане нет четких регулятивных рамок для проведения STO
+position: Авторы указывают, что на момент написания в Казахстане отсутствуют четкие регулятивные рамки
+  для проведения STO, что создает риски для компаний и инвесторов. В то же время STO, по их оценке, могут
+  представлять интерес для стартапов и небольших компаний, которым трудно привлечь капитал традиционными
+  путями.
+quote:
+  text: в Казахстане отсутствуют четкие регулятивные рамки для проведения STO
+  page: 7
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы РК авторами не названы. Оценка отражает состояние законодательства на момент подготовки статьи
+  (зарегистрирована 22.12.2023, принята 20.03.2024); последующие изменения не учтены.

@@ -1,0 +1,36 @@
+id: tusupkhanov-2006-opcion-ustranenie-preimushchestva-04
+source_id: tusupkhanov-2006-opcion-prava-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Как на практике осуществляется «балансировка» интересов
+  anchor: необходимо четко отрегулировать основания и механизмы
+norms_at_source:
+- act: zakon-ao
+  article: '16'
+  edition: ред. 2006
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- obshchee-sobranie-aktsionerov
+- aktsii
+position_type: de-lege-ferenda
+thesis: Закон должен урегулировать исключение преимущественного права по решению акционеров
+position: 'Авторы предлагают четко урегулировать в законодательстве основания и механизмы, при которых
+  преимущественное право покупки акций можно исключить решением всех или квалифицированного большинства
+  акционеров. До этого практически рекомендуют комплекс защитных мер: штрафы, арбитраж, другую юрисдикцию.'
+quote:
+  text: в законодательстве необходимо четко отрегулировать основания и механизмы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: HTML-текст, страниц нет. Предложение высказано в 2006 г.; изменения Закона об АО после этого не
+  сверялись.

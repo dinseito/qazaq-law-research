@@ -1,0 +1,35 @@
+id: ilyasova-nd-plata-za-emissii-ne-vred-01
+source_id: ilyasova-nd-vozmeshchenie-vreda-prirodopolzovateli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Ильясова К. Возмещение вреда (ущерба), причиненного природопользователями окружающей среде
+    и имуществу: вопросы соотношения'
+  anchor: противоречит природе обязательных платежей в бюджет
+norms_at_source: []
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+- vozmeshchenie-ekologicheskogo-vreda
+position_type: critique
+thesis: Десятикратная плата за эмиссии не является ни возмещением вреда, ни обоснованной мерой
+position: 'Ильясова различает функции видов ответственности: имущественная направлена на возмещение вреда,
+  административная этой цели не имеет. Увеличение в десять раз ставок платы за эмиссии сверх нормативов
+  (п. 10 ст. 495 НК РК) она считает противоречащим природе обязательных платежей в бюджет и необоснованным,
+  а саму плату не относит к возмещению вреда. Допустимость одновременной имущественной и административной
+  ответственности она сама не оспаривает.'
+quote:
+  text: противоречит природе обязательных платежей в бюджет
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Анализ строится на НК РК 2008 г., КоАП РК и ЭК РК; эти акты не входят в перечень кодов норм. Нумерация
+  ст. 462 и 495 НК РК в тексте дана по прежним редакциям.

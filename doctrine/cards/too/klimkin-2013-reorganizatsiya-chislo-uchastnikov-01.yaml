@@ -1,0 +1,39 @@
+id: klimkin-2013-reorganizatsiya-chislo-uchastnikov-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 67 Закона о ТОО
+  anchor: Пункт 6 комментируемой статьи представляет собой пример
+norms_at_source:
+- act: zakon-too
+  article: '67'
+  point: '6'
+  edition: ред. 2013
+- act: gk-op
+  article: '77'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- reorganizatsiya-too
+position_type: critique
+thesis: П. 6 ст. 67 сохранил запрет на превышение числа участников вопреки ГК
+position: 'Климкин называет п. 6 ст. 67 примером небрежного подхода разработчиков и законодателя: Закон
+  2003 г. исключил ст. 9 и п. 2 ст. 69, а п. 6 сохранил запрет превышать максимальное число участников,
+  хотя по ч. 1 п. 2 ст. 77 ГК число участников ТОО не ограничено. Недочет не исправлен и Законом от 24.12.2012
+  № 60-V.'
+quote:
+  text: крайне небрежного подхода разработчиков и законодателя
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

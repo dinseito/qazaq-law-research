@@ -1,0 +1,37 @@
+id: klimkin-2013-polozhenie-vs-prioritet-zakona-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 24 Закона о ТОО
+  anchor: вновь ставит вопрос о соотношении юридической силы закона
+norms_at_source:
+- act: zakon-too
+  article: '24'
+  point: '1'
+  edition: ред. 2013
+concepts:
+- tolkovanie-vs
+- sudebnyy-pretsedent
+- ustavnyy-kapital-too
+position_type: interpretation
+thesis: В коллизии с НП ВС о 25% капитала приоритет у закона
+position: Климкин обращает внимание, что правило о внесении до регистрации не менее 25% уставного капитала,
+  исключенное из ст. 24 Законом от 20.01.2010 № 239-IV, сохранилось в НП ВС № 2. Это вновь ставит вопрос
+  о соотношении юридической силы закона и нормативного постановления ВС, которого закон о НПА не разрешает;
+  в данном случае, по его мнению, приоритет у закона.
+quote:
+  text: Думаем, что комментируемый случай говорит о приоритете закона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пункт НП ВС № 2 автор не называет, поэтому court_position пуст.

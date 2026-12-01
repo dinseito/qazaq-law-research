@@ -1,0 +1,35 @@
+id: nurakhmetova-2014-bezvozmezdnye-01
+source_id: nurakhmetova-2014-sovmestnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: 4
+  section: Основная часть (статус имущества, полученного по безвозмездным сделкам)
+  anchor: возни кает не совместная собст вен ность супру гов
+norms_at_source:
+- act: gk-op
+  article: '223'
+  edition: ред. 2014
+concepts:
+- sovmestnaya-sobstvennost-suprugov
+position_type: interpretation
+thesis: Имущество, полученное супругами безвозмездно, становится долевым, а не совместным
+position: Автор считает не вполне бесспорным распространенное утверждение, что имущество, поступившее
+  обоим супругам в браке по безвозмездным сделкам (дарение, бесплатная приватизация), является их совместной
+  собственностью. По ее мнению, в таких случаях возникает долевая собственность, наличие брака юридически
+  безразлично, а отношения супругов-сособственников регулируются общими нормами гражданского законодательства,
+  а не семейного.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'В текстовом слое PDF разрывы внутри слов, поэтому дословная цитата не приводится, а опорная фраза
+  скопирована как в тексте. Номера страниц: страницы PDF (печатная с. = с. PDF + 117). Нормы Кодекса РК
+  о браке и семье (ст. 33) не входят в перечень актов и в norms_at_source не включены.'

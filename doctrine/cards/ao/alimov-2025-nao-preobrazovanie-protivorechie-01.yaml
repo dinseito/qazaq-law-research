@@ -1,0 +1,37 @@
+id: alimov-2025-nao-preobrazovanie-protivorechie-01
+source_id: alimov-2025-kommercheskie-nao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Противоречие между нормами законодательства и их практическим применением
+  anchor: выявил существенные противоречия в части возможности преобразования
+norms_at_source:
+- act: zakon-ao
+  article: '86'
+  point: '1'
+  edition: ред. 2025
+concepts:
+- aktsionernoe-obshchestvo
+- reorganizatsiya-ao
+position_type: critique
+thesis: Закон об АО и Закон о НО противоречат в вопросе преобразования АО
+position: Алимов приходит к выводу, что п. 1 ст. 86 Закона об АО и п. 4 ст. 16 Закона о некоммерческих
+  организациях противоречат друг другу в части преобразования акционерных обществ, учрежденных как коммерческие
+  или некоммерческие. Из-за этого возникает неопределенность в правоприменении и затрудняется внесение
+  изменений в государственный реестр юридических лиц.
+quote:
+  text: выявил существенные противоречия в части возможности преобразования акционерных обществ
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Закон о НО (п. 4 ст. 16) не входит в перечень кодов актов, указан только в notes. Статья опубликована
+  31.01.2025.

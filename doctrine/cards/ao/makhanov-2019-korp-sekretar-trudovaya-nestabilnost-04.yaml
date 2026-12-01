@@ -1,0 +1,32 @@
+id: makhanov-2019-korp-sekretar-trudovaya-nestabilnost-04
+source_id: makhanov-2019-korporativnyy-sekretar
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Досрочное прекращение полномочий
+  anchor: корпоративный секретарь больше подвержен к социально-трудовой нестабильности
+norms_at_source: []
+concepts:
+- korporativnyy-sekretar
+- sovet-direktorov
+position_type: practice-review
+thesis: Корпоративный секретарь больше других подвержен трудовой нестабильности
+position: Автор указывает, что трудовой договор с корпоративным секретарем может быть расторгнут по решению
+  совета директоров за один день, тогда как с обычным работником нужно нарушение трудовой дисциплины.
+  Компенсационные выплаты (золотой парашют) закон не предусматривает, их можно установить решением совета
+  или договором.
+quote:
+  text: корпоративный секретарь больше подвержен к социально-трудовой нестабильности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор ссылается на пп. 23 п. 1 ст. 52 Трудового кодекса РК (вне кодов актов).

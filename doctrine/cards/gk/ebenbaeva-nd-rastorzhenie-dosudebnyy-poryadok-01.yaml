@@ -1,0 +1,42 @@
+id: ebenbaeva-nd-rastorzhenie-dosudebnyy-poryadok-01
+source_id: ebenbaeva-nd-sudebnaya-praktika-dogovornye-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Судебная практика по спорам об ответственности за нарушение договорных обязательств с участием
+    граждан
+  anchor: Следовательно, для обращения стороны в суд с требованием
+norms_at_source:
+- act: gk-op
+  article: '401'
+  point: '2'
+  edition: ред. 2015
+- act: gk-op
+  article: '402'
+  point: '2'
+  edition: ред. 2015
+concepts:
+- rastorzhenie-dogovora
+position_type: practice-review
+thesis: Иск о расторжении договора требует предварительного предложения расторгнуть его
+position: Ебенбаева, разбирая судебную практику, указывает, что по п. 2 ст. 402 ГК требование о расторжении
+  можно заявить в суд только после отказа другой стороны от предложения или неполучения ответа в срок.
+  Поэтому, по ее выводу, стороне необходимо использовать возможность досудебного расторжения, иначе суд
+  оставит заявление без рассмотрения по подп. 1) ст. 249 ГПК. Основанием расторжения по подп. 1) п. 2
+  ст. 401 ГК названо существенное нарушение договора.
+quote:
+  text: необходимо использовать возможность предварительного досудебного расторжения договора
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья начинается в предыдущей порции (u41); карточка по ее заключительной части. Вывод сделан
+  по материалам дела об аренде нежилого строения с правом выкупа.

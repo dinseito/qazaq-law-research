@@ -1,0 +1,31 @@
+id: kaudyrov-2017-rasshirennoe-predstavitelstvo-04
+source_id: kaudyrov-2017-intellektualnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Т. Каудыров. Правовая охрана интеллектуальной собственности в Казахстане - четверть века развития
+  anchor: опасная практика злоупотребления нормами статьи 39 Закона
+norms_at_source: []
+concepts:
+- intellektualnaya-sobstvennost
+position_type: practice-review
+thesis: Расширенное представительство по ст. 39 – исключение, не для известных правообладателей
+position: Автор указывает на опасную практику злоупотребления ст. 39 Закона об авторском праве и расширенным
+  представительством. По его мнению, эта норма является исключением из общего правила и не должна применяться,
+  когда правообладатель известен и сам намерен заключать сублицензионные договоры. Государственные органы,
+  суды и юристы, как он считает, это игнорируют.
+quote:
+  text: данная норма является исключением из общего правила и она не должна применяться
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Речь о ст. 39 Закона РК «Об авторском праве и смежных правах» (акт вне перечня кодов).

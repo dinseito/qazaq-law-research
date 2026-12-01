@@ -1,0 +1,35 @@
+id: suleimenov-basin-2002-ssuda-zapret-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 183
+  section: Глава 40. Безвозмездное пользование имуществом
+  anchor: Такой запрет введен скорее
+norms_at_source:
+- act: gk-osch
+  article: '605'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- dogovor-bezvozmezdnogo-polzovaniya
+position_type: interpretation
+thesis: Запрет ссуды учредителю введен ради борьбы с уклонением от налогов
+position: Авторы учебника объясняют запрет п. 2 ст. 605 ГК передавать имущество в безвозмездное пользование
+  учредителям, участникам и иным лицам коммерческой организации скорее целью борьбы с уклонением от налогов.
+quote:
+  text: Такой запрет введен скорее в целях борьбы с уклонением от налогов
+  page: PDF 183
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Объяснение дано без ссылки на источник; мотив
+  законодателя авторы формулируют с оговоркой «скорее». Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

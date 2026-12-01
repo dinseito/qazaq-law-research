@@ -1,0 +1,37 @@
+id: suleimenov-2021-proniknovenie-otvetstvennosti-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 58
+  section: 28.1. Имплементация английского права в гражданское законодательство Казахстана (гл. 28)
+  anchor: Ограничение ответственности учредителей является краеугольным камнем
+norms_at_source:
+- act: gk-op
+  article: '94'
+  edition: ред. 2021
+concepts:
+- ogranichennaya-otvetstvennost-uchastnikov
+- otvetstvennost-osnovnoy-organizatsii
+position_type: de-lege-ferenda
+thesis: Расширять проникающую ответственность можно только с большой осторожностью
+position: 'Сулейменов называет целесообразность проникающей ответственности бесспорной, в Казахстане он
+  видит ее в ответственности материнской организации (ст. 94 ГК) и в ответственности за преднамеренное
+  банкротство. Но к расширению ответственности учредителей, по его мнению, нужно подходить с большой осторожностью:
+  ограничение ответственности есть краеугольный камень теории юридического лица, а беспредельное расширение
+  ставит под угрозу само существование юридического лица.'
+quote:
+  text: Ограничение ответственности учредителей является краеугольным камнем теории юридического лица
+  page: 58
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о реабилитации и банкротстве (ст. 6) вне списка кодов актов. Автор разбирает также ст. 53.1
+  ГК РФ как пример расширения ответственности.

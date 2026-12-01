@@ -1,0 +1,54 @@
+id: klimkin-2018-sblizhenie-ao-01
+source_id: klimkin-2018-too-menshe-khuzhe
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел 1 и раздел 6: сближение ТОО и АО; что осталось от ТОО'
+  anchor: продолжается стирание границ между правовыми положениями
+norms_at_source:
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2018
+- act: gk-op
+  article: '80'
+  point: null
+  edition: ред. 2018
+- act: zakon-too
+  article: '31'
+  point: null
+  edition: ред. 2018
+- act: gk-op
+  article: '83'
+  point: null
+  edition: ред. 2018
+- act: zakon-too
+  article: '37'
+  point: null
+  edition: ред. 2018
+concepts:
+- too-i-ao-sootnoshenie
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: critique
+thesis: Развитие законодательства стирает отличия ТОО от АО
+position: 'Климкин оценивает развитие корпоративного законодательства как ухудшающее ТОО: границы между
+  ТОО и АО стираются, и от ТОО, каким оно должно быть, остается все меньше. Принципиальными отличиями
+  он называет лишь три: перерегистрацию при изменении состава участников (если нет регистратора), преимущественное
+  право покупки доли и возможность взыскания на долю по личным долгам участника.'
+quote:
+  text: стирание границ между правовыми положениями товариществ с ограниченной ответственностью и акционерными
+    обществами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2018 г., когда Закон о ТОО был изменен 28 законами. Статьи ГК названы автором
+  как ГК РК (Общая часть) по нумерации в тексте.

@@ -1,0 +1,39 @@
+id: alimbekov-tumabekov-2013-nedeystvitelnost-posledstviya-v-reshenii-01
+source_id: alimbekov-tumabekov-2013-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О некоторых вопросах недействительности сделок и об истребовании имущества из чужого незаконного
+    владения
+  anchor: одновременно решит вопрос о ее последствиях
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2013
+concepts:
+- posledstviya-nedeystvitelnosti
+- nedeystvitelnost-sdelki
+position_type: practice-review
+thesis: Суд, признавая сделку недействительной, должен сам решить вопрос о последствиях
+position: Авторы ссылаются на нормативное постановление Верховного Суда о судебном решении (п. 19) и считают
+  правильным, чтобы суд, признавая сделку недействительной, одновременно решал вопрос о ее последствиях
+  и указывал это в мотивировочной и резолютивной частях решения, даже если в иске нет требования о возврате
+  полученного. Они отмечают, что по этому вопросу сложилась противоречивая практика.
+quote:
+  text: правильным будет, если суд, признавая сделку недействительной, одновременно решит вопрос о ее
+    последствиях
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана до Закона РК от 27.02.2017 № 49-VI, изложившего ст. 157 ГК в новой редакции и
+  добавившего ст. 157-1; нумерация статей ГК приведена по тексту 2013 г. Авторы опираются на НП ВС РК
+  от 11.07.2003 № 5 «О судебном решении», п. 19 (в списке кодов актов его нет).

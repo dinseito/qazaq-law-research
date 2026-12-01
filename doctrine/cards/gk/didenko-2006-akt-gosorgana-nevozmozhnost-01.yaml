@@ -1,0 +1,39 @@
+id: didenko-2006-akt-gosorgana-nevozmozhnost-01
+source_id: didenko-2006-kurs-lektsiy-obshchaya-chast
+evidence: secondary-quote
+reported_in:
+  source_id: abzhanov-2017-otvetstvennost-banka-zaimodatelya
+  section: Д. Абжанов. Об ответственности банка - заимодателя по договору банковского займа
+  anchor: содержится предписание, создающее юридическую
+locator:
+  page: 610
+  section: null
+  anchor: создающее юридическую
+norms_at_source:
+- act: gk-op
+  article: '375'
+  point: null
+  edition: ред. 2017
+concepts:
+- prekrashchenie-obyazatelstva-aktom-gosorgana
+position_type: interpretation
+thesis: Акт госоргана прекращает обязательство, если создает юридическую невозможность исполнения
+position: По Диденко (в изложении Абжанова Д.), не любой акт государственного органа прекращает обязательство
+  по ст. 375 ГК РК, а лишь тот, который содержит предписание, создающее юридическую невозможность исполнения
+  обязательства.
+quote:
+  text: содержится предписание, создающее юридическую (выделено автором - А. Д.) невозможность исполнения
+    обязательства
+  page: 610
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата взята из статьи Абжанова Д.; страница 610 указана в его сноске 5. Первоисточник (Курс лекций,
+  2006) не просматривался.

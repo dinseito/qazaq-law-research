@@ -1,0 +1,35 @@
+id: akimbekova-2025-reorg-peredatochnyy-akt-polnota-01
+source_id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 10
+  section: Заключение
+  anchor: полнота и достоверность сведений в передаточном акте
+norms_at_source:
+- act: zakon-ao
+  article: '83'
+  point: '1'
+  edition: ред. 2025
+concepts:
+- reorganizatsiya-ao
+- korporativnye-spory
+position_type: interpretation
+thesis: Полнота передаточного акта предотвращает корпоративные споры при присоединении
+position: Авторы по итогам анализа доктрины и норм заключают, что полнота и достоверность сведений в передаточном
+  акте критически важны для предотвращения будущих корпоративных споров и бесспорности перехода обязательств
+  при присоединении АО.
+quote:
+  text: полнота и достоверность сведений в передаточном акте являются критически важными
+  page: PDF 10
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 129. Передаточный акт рассматривается через ст. 83 Закона об АО.

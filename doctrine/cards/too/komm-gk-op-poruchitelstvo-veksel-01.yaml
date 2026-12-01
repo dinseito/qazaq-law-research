@@ -1,0 +1,38 @@
+id: komm-gk-op-poruchitelstvo-veksel-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предисловие
+  anchor: Не согласны мы с изменениями, внесенными в параграф о поручительстве
+norms_at_source:
+- act: gk-op
+  article: 329-336
+  edition: ред. 1998
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+- subsidiarnaya-otvetstvennost
+position_type: critique
+thesis: Авторы не согласны с субсидиарной ответственностью поручителя и исключением векселя и чека
+position: Авторы приводят как пример неудачных поправок исключение из ГК статей 137 и 138 (чек и вексель),
+  после чего правовая природа этих бумаг стала непонятной, и перевод ответственности поручителя с солидарной
+  на субсидиарную. По их оценке, в праве стран СНГ поручительство всегда влекло солидарную ответственность
+  поручителя.
+quote:
+  text: поручительство всегда влекло за собой солидарную ответственность поручителя с должником
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы называют статьи 329-336 ГК (параграф о поручительстве и гарантии) в редакции до 1998 г.;
+  ст. 137 и 138 исключены поправками.

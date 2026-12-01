@@ -1,0 +1,45 @@
+id: komm-gk-op-registratsiya-prava-ne-sdelki-04
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 155 ГК (Общая часть)
+  anchor: Нотариальному оформлению подлежат сделки как таковые
+norms_at_source:
+- act: gk-op
+  article: '155'
+  point: null
+  edition: ред. 1998
+- act: gk-op
+  article: '307'
+  point: null
+  edition: ред. 1998
+- act: gk-op
+  article: '308'
+  point: null
+  edition: ред. 1998
+concepts:
+- forma-sdelki
+- registratsiya-sdelok-i-prav
+position_type: definition
+thesis: Нотариально оформляются сделки, а государственной регистрации подлежат права из сделок
+position: 'Комментарий считает нотариальное удостоверение и регистрацию сходными, но различными процедурами:
+  первому подлежат сделки как таковые, второй по существу подлежат права, вытекающие из сделок, хотя привычнее
+  говорить о регистрации сделок. Не всякая нотариально оформляемая сделка требует регистрации и наоборот.'
+quote:
+  text: государственной регистрации - права, вытекающие из сделок
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы ст. 307, 308 названы в комментарии для сравнения (gk-op).

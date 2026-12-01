@@ -1,0 +1,42 @@
+id: komm-gk-op-dobrosovestnost-i-vinovnost-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 8 ГК (Общая часть)
+  anchor: Недобросовестность нередко смешивают с виновностью
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '4'
+  edition: ред. 1998
+- act: gk-op
+  article: '9'
+  point: '6'
+  edition: ред. 1998
+concepts:
+- dobrosovestnost
+- vina-kak-uslovie-otvetstvennosti
+position_type: interpretation
+thesis: Недобросовестность и виновность различны, хотя и пересекаются
+position: 'Авторы разграничивают понятия: виновность связана с нарушением конкретной юридической обязанности,
+  недобросовестность может охватывать поведение, не являющееся юридическим долженствованием, и обычно
+  связана с использованием чужих ошибок. Недобросовестность понимается как сознательное пренебрежение
+  чужими интересами ради собственной выгоды.'
+quote:
+  text: Недобросовестность нередко смешивают с виновностью в нарушении обязанностей
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

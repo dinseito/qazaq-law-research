@@ -1,0 +1,45 @@
+id: suleimenov-2016-imperativnost-01
+source_id: suleimenov-2016-predely
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Ответ на первое обвинение (п. 1 статьи)
+  anchor: все-таки является императивной нормой
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '382'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '383'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nedeystvitelnost-sdelki
+- tolkovanie-vs
+position_type: interpretation
+thesis: Пункт 1 статьи 157 ГК является императивной нормой
+position: 'Сулейменов возражает Тумабекову, что п. 1 ст. 157 ГК нельзя считать диспозитивным из-за отсутствия
+  слов «только судом»: к диспозитивным относятся нормы, действующие, если соглашением сторон не установлено
+  иное (п. 1 ст. 382 ГК), все остальные императивны (п. 1 ст. 383 ГК).'
+quote:
+  text: Пункт 1 ст. 157 ГК все-таки является императивной нормой
+  page: null
+relations:
+  disputes:
+  - tumabekov-2016-np-vs-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция к ГК до 10.03.2017. Дополняет существующие карточки по этой статье, где вывод «только судом»
+  уже зафиксирован (suleimenov-2016-osporimost-01).

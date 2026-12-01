@@ -1,0 +1,42 @@
+id: klimkin-2013-ustav-privedenie-v-sootvetstvie-02
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 17 Закона о ТОО
+  anchor: нами предлагалось дополнить ст. 41 ГК
+norms_at_source:
+- act: gk-op
+  article: '41'
+  point: '8'
+  edition: ред. 2013
+- act: zakon-too
+  article: '17'
+  point: null
+  edition: ред. 2013
+concepts:
+- uchreditelnye-dokumenty-too
+position_type: de-lege-ferenda
+thesis: Нужна норма ГК об обязанности приводить уставы в соответствие с новым законом
+position: 'Климкин сообщает, что при подготовке законопроекта 2007 г. предлагал дополнить ст. 41 ГК пунктом
+  8: при изменении законодательных актов об организационно-правовых формах юридические лица обязаны в
+  течение двух месяцев (срок как предложение) изменить учредительные документы, до этого прежние документы
+  действуют, если не противоречат императивным нормам. Предложение не поддержано рабочей группой и Минюстом,
+  но он считает, что оно решило бы проблему соотношения уставов, созданных по прежнему законодательству,
+  с новыми нормами.'
+quote:
+  text: принятие соответствующих поправок - лишь вопрос времени
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'П. 8 ст. 41 ГК в действующую редакцию не входит: это предложение автора (нормативный текст приведен
+  им в комментарии).'

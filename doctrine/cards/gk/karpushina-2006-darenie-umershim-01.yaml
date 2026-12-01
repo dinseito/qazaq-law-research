@@ -1,0 +1,35 @@
+id: karpushina-2006-darenie-umershim-01
+source_id: karpushina-2006-bezvestnoe-otsutstvie
+evidence: primary
+reported_in: null
+locator:
+  page: 210
+  section: Правовые последствия объявления гражданина умершим
+  anchor: возможно применение п. 2 ст. 515 ГК
+norms_at_source:
+- act: gk-osch
+  article: '515'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- obyavlenie-umershim
+- obeshchanie-dareniya
+position_type: interpretation
+thesis: К наследникам умершего дарителя применим п. 2 ст. 515 ГК
+position: Карпушина ставит вопрос об исполнении консенсуального договора дарения, если даритель объявлен
+  умершим. Она полагает возможным применить п. 2 ст. 515 ГК о переходе обязанностей дарителя к наследникам,
+  поскольку последствия объявления умершим совпадают с последствиями фактической смерти.
+quote:
+  text: в данном случае возможно применение п. 2 ст. 515 ГК
+  page: 210
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

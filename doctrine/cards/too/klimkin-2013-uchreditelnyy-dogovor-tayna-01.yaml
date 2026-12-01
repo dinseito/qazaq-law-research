@@ -1,0 +1,41 @@
+id: klimkin-2013-uchreditelnyy-dogovor-tayna-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 14 Закона о ТОО
+  anchor: не вполне корректно защищает права учредителей
+norms_at_source:
+- act: zakon-too
+  article: '14'
+  point: '4'
+  edition: ред. 2013
+- act: zakon-too
+  article: '43'
+  point: null
+  edition: ред. 2013
+concepts:
+- uchreditelnye-dokumenty-too
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: Предъявлять учредительный договор третьим лицам вправе лишь общее собрание участников
+position: 'Климкин считает, что п. 4 ст. 14 не вполне корректно защищает коммерческую тайну участников:
+  допуская предъявление договора по решению органов ТОО, он при буквальном прочтении позволяет сделать
+  это исполнительному органу, который может состоять и не из участников. До поправок норму надо толковать
+  ограничительно, признавая такое право только за общим собранием, а в ст. 43 Закона закрепить это как
+  исключительную компетенцию.'
+quote:
+  text: данное положение требует ограничительного толкования
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,38 @@
+id: didenko-nd-spravedlivost-st8-02
+source_id: didenko-nd-spravedlivost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Категория справедливости в частном праве (А. Диденко)
+  anchor: лучше в ГК прямо закрепить, что справедливость
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '4'
+  edition: ред. на момент статьи (год не указан)
+concepts:
+- predely-osushchestvleniya-prav
+- dobrosovestnost
+position_type: de-lege-ferenda
+thesis: Статью 8 ГК РК следует дополнить обязанностью справедливости при установлении права
+position: 'Диденко предлагает дополнить ст. 8 ГК РК: обязанность действовать справедливо, добросовестно
+  и разумно должна распространяться и на установление права, когда оно происходит по усмотрению сторон,
+  а не только на его осуществление. Он указывает, что п. 3 ст. 1 ГК РФ так говорит лишь о добросовестности,
+  и считает, что правило следует расширить обязанностями разумности и справедливости. Иллюстрации в Комментарии
+  к ГК относятся, по его оценке, не к осуществлению, а к установлению будущего права.'
+quote:
+  text: Следует дополнить ст. 8 ГК РК указанием на обязанность носителя права
+  page: null
+relations:
+  disputes:
+  - komm-gk-obshch-2007-st8-spravedlivost-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение повторено в выводах статьи (п. 5). Год статьи в тексте не указан.

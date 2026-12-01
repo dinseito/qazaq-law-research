@@ -1,0 +1,45 @@
+id: karagusov-2006-kapitalizatsiya-klassy-aktsiy-01
+source_id: karagusov-2006-kapitalizatsiya-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 2. Возможность капитализации за счет использования различных классов (категорий) акций
+  anchor: Возможна ли какая-либо классификация акций по казахстанскому закону?
+norms_at_source:
+- act: zakon-ao
+  article: '12'
+  point: null
+  edition: ред. 2006
+- act: zakon-ao
+  article: '13'
+  point: null
+  edition: ред. 2006
+- act: zakon-ao
+  article: '1'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- aktsii
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Закон об АО не допускает классы акций внутри вида
+position: Карагусов считает, что Закон об АО знает лишь два вида акций, простые и привилегированные, и
+  требует равного объема прав по акциям одного вида. Отсюда он делает вывод, что различные классы акций
+  одного эмитента в рамках одного вида в Казахстане невозможны. Прежние ссылки на категории акций в ГК
+  и Законе о рынке ценных бумаг, по его мнению, утратили силу после изменений 2005 года.
+quote:
+  text: не допускает возможности для обращения различных классов акций одного эмитента
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья писалась в 2006 г. по редакции Закона об АО с изменениями от 08.07.2005. Конструкция ст.
+  13 с тех пор менялась, проверять по действующей редакции.

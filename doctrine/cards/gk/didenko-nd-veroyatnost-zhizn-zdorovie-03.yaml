@@ -1,0 +1,35 @@
+id: didenko-nd-veroyatnost-zhizn-zdorovie-03
+source_id: didenko-nd-veroyatnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Феномен вероятности в гражданском праве (А. Диденко), IV. Вероятность и причинная связь
+  anchor: законодательное закрепление правила о возмещении вреда, причиненного жизни
+norms_at_source: []
+concepts:
+- prichinnaya-svyaz
+- grazhdansko-pravovaya-otvetstvennost
+position_type: de-lege-ferenda
+thesis: Для вреда жизни и здоровью закон мог бы признать достаточной высокую вероятность
+position: Диденко считает, что закрепление в законе правила о возмещении вреда жизни и здоровью гражданина
+  при установлении высокой вероятности воздействия поведения правонарушителя соответствовало бы моральным
+  требованиям. Такая норма была бы исключением из общего принципа доказанности причинной связи и не нарушила
+  бы концептуальный подход к деликтной ответственности. Она узаконила бы линию судебной практики, которая
+  отождествляет высокую вероятность вреда жизни и здоровью с прямой причинной связью и которую автор называет
+  справедливой.
+quote:
+  text: будет находиться в соответствии с моральными требованиями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Номер статьи ГК, в которую предлагается внести норму, в этом разделе не указан. То же предложение
+  изложено в didenko-2017-prichinnaya-svyaz-01.

@@ -1,0 +1,33 @@
+id: didenko-2013-veshchnoe-tri-priznaka-01
+source_id: didenko-2013-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. II. К вопросу о понятии вещного права'
+  anchor: Отграничение прав с вещными элементами от обязательственных прав
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Права с вещным элементом отграничиваются от обязательственных тремя признаками
+position: 'Диденко называет три признака отграничения: долгосрочность отношений, направленность воли собственника
+  или законодателя на особые ограничения для собственника и особые преимущества для обладателя права,
+  предоставление правомочий в объеме, максимально приближенном к статусу собственника. Эти признаки необходимы
+  для отграничения, но недостаточны для раскрытия природы таких прав. Иные признаки (объект, право следования,
+  абсолютная защита) он считает дополняющими, а не классифицирующими.'
+quote:
+  text: Отграничение прав с вещными элементами от обязательственных прав производится по трем признакам
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

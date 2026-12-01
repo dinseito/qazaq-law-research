@@ -1,0 +1,39 @@
+id: karagusov-2024-korp-pravo-st921-gk-04
+source_id: karagusov-2024-korporativnoe-pravo-konferentsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: А. Текст выступления, п. 1, сноска [3]
+  anchor: нуждается в принципиальном пересмотре
+norms_at_source:
+- act: gk-osch
+  article: '921'
+  point: '3'
+  edition: ред. 2024
+- act: gk-op
+  article: '44'
+  edition: ред. 2024
+concepts:
+- otvetstvennost-yuridicheskogo-lica
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: critique
+thesis: П. 3 ст. 921 ГК противоречит ст. 44 ГК
+position: Карагусов полагает, что п. 3 ст. 921 ГК (Особенная часть) нуждается в принципиальном пересмотре.
+  Норма об ответственности общества за вред, причиненный его участниками, по его оценке, противоречит
+  отделению участия от управления, ограничению ответственности акционеров и ст. 44 ГК, по которой юридическое
+  лицо не отвечает по обязательствам участника.
+quote:
+  text: нуждается в принципиальном пересмотре
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция высказана в сноске к докладу.

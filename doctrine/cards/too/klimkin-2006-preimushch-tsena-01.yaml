@@ -1,0 +1,37 @@
+id: klimkin-2006-preimushch-tsena-01
+source_id: klimkin-2006-doli-uchastnikov
+evidence: primary
+reported_in: null
+locator:
+  page: 216
+  section: Доли участников в уставном капитале ТОО (преимущественное право)
+  anchor: лишь цена договора положена в основу преимущественного права
+norms_at_source:
+- act: zakon-too
+  article: '31'
+  point: '6'
+  edition: ред. 2006
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- otchuzhdenie-doli-tretim-litsam
+position_type: critique
+thesis: Привязка преимущественного права только к цене ошибочна
+position: Климкин критикует п. 6 ст. 31 Закона, который допускает признание договора продажи доли недействительным
+  лишь при продаже третьему лицу по более низкой цене, чем в извещении. Он считает такой подход ошибочным,
+  так как изменение иных условий (форма и срок оплаты) также нарушает права остальных участников, а элементарная
+  юридическая логика говорит об обратном.
+quote:
+  text: лишь цена договора положена в основу преимущественного права
+  page: 216
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция написана к редакции Закона о ТОО на 2006 г.. Сходные по теме карточки: klimkin-2016-preimushchestvennoe-pravo-01
+  и -02 (прямых ссылок автор не делает).'

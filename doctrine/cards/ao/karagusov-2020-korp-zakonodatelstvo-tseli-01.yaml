@@ -1,0 +1,35 @@
+id: karagusov-2020-korp-zakonodatelstvo-tseli-01
+source_id: karagusov-2020-ponyatiya-korp-upravleniya
+evidence: secondary-paraphrase
+reported_in:
+  source_id: begazova-2024-kaz-model-korp-upravleniya
+  page: PDF 3
+locator:
+  page: '8'
+  section: 'Основная часть (по ссылке Карагусов 2020: 8)'
+  anchor: корпоративтік заңнамада корпорацияны құру
+norms_at_source: []
+concepts:
+- korporativnoe-upravlenie
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпоративное законодательство должно предотвращать злоупотребления при создании и реорганизации
+position: Карагусов, как его излагают авторы, считает, что независимо от вида и формы создания юридического
+  лица корпоративное законодательство должно регулировать корпоративные отношения так, чтобы не допускать
+  неблагоприятных последствий при создании корпораций, их деятельности, реорганизации и ликвидации. Это
+  должно обеспечивать правовую безопасность и эффективность создания хозяйствующих субъектов при защите
+  частных и сохранении публичных интересов.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: kk
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Вторичный пересказ: страница 8 по ссылке «Карагусов, 2020: 8» (статья в Вестнике Института законодательства
+  и правовой информации РК № 1(59), 2020); находится в статье авторов на PDF 3 (печатная с. 74). Оригинал
+  не проверялся.'

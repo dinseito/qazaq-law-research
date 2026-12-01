@@ -1,0 +1,30 @@
+id: suleimenov-2021-pk-gk-02
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 179
+  section: '47.3. Предпринимательский кодекс Республики Казахстан: много шума из ничего'
+  anchor: В случае противоречия между нормами настоящего Кодекса
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: de-lege-ferenda
+thesis: При коллизии ПК и ГК должны применяться нормы ГК
+position: Сулейменов указывает, что в ПК много норм по сути гражданско-правовых (коммерческая тайна, индивидуальное
+  предпринимательство, крестьянские хозяйства, юридические лица и др.), и им место не в ПК. Во избежание
+  коллизий он предлагал дополнить п. 2 ст. 2 ПК нормой о приоритете ГК, но предложение не учтено.
+quote:
+  text: В случае противоречия между нормами настоящего Кодекса и нормами Гражданского кодекса
+  page: 179
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение автора, в ПК не вошло (по его словам, с. 179). Нормы ПК в norms_at_source не включены.

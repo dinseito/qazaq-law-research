@@ -1,0 +1,36 @@
+id: komm-gk-op-prekrashchenie-sobstvennosti-printsip-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 249 ГК (Общая часть)
+  anchor: право собственности может быть прекращено только
+norms_at_source:
+- act: gk-op
+  article: '249'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- prekrashchenie-prava-sobstvennosti
+- neprikosnovennost-sobstvennosti
+position_type: interpretation
+thesis: Право собственности прекращается принудительно только по исчерпывающему перечню
+position: 'Комментарий видит в статье основополагающий принцип: право собственности прекращается по воле
+  собственника, а принудительное изъятие допустимо только в исчерпывающем перечне случаев п. 2, что служит
+  гарантией от произвольного лишения собственности.'
+quote:
+  text: право собственности может быть прекращено только по воле самого собственника
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

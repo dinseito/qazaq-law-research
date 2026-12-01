@@ -1,0 +1,34 @@
+id: nukusheva-2018-korporativnyy-dogovor-opyt-rf-02
+source_id: nukusheva-2018-korporativnyy-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 5
+  section: Основной текст, заключительные абзацы
+  anchor: we suggest continuing the work on developing the Law
+norms_at_source: []
+concepts:
+- korporativnyy-dogovor
+- korporativnoe-upravlenie
+position_type: de-lege-ferenda
+thesis: Законопроект о корпоративном договоре дорабатывать с учетом опыта РФ
+position: 'Для улучшения инвестиционного климата авторы предлагают продолжить работу над казахстанским
+  законопроектом, внимательно изучив положительный и отрицательный опыт российского регулирования корпоративного
+  договора. Риски, которые они видят, касаются соглашений части участников: возможны властные блоки и
+  ущемление участников, готовых довериться более влиятельному.'
+quote:
+  text: we suggest continuing the work on developing the Law
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья на английском языке. Печатный номер страницы журнала 88. Критика риска блоков относится
+  к ст. 67.2 ГК РФ и перенесена авторами на предложение для РК косвенно, прямого вывода об изменении проекта
+  ст. 41-1 ГК РК они не делают.

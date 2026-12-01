@@ -1,0 +1,37 @@
+id: suleimenov-nd-odin-shag-ko-vsem-osporimym-01
+source_id: suleimenov-nd-normativnoe-zakreplenie-nichtozhnoy
+evidence: secondary-quote
+reported_in:
+  source_id: didenko-nd-vyzovy-nedeystvitelnye-sdelki
+  section: 'Вызовы времени: теория недействительных сделок и ее отражение в современной правовой действительности'
+  anchor: Отсюда только один шаг до признания всех недействительных сделок оспоримыми
+locator:
+  page: null
+  section: 'Вызовы времени: теория недействительных сделок и ее отражение в современной правовой действительности'
+  anchor: Отсюда только один шаг до признания всех недействительных сделок оспоримыми
+norms_at_source: []
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: critique
+thesis: 'Сулейменов: ничтожность в ГК РФ стала исключением, шаг до отказа от нее'
+position: 'По цитате в статье Диденко, Сулейменов видит в изменениях ГК РФ шаг к признанию всех недействительных
+  сделок оспоримыми: общим правилом стали оспоримые сделки, ничтожные остались исключением. Диденко возражает,
+  что исключение из общего правила не означает необходимости отменить сам институт, и называет вывод логически
+  несостоятельным.'
+quote:
+  text: Отсюда только один шаг до признания всех недействительных сделок оспоримыми
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Источник по сноске 7 Диденко: Сулейменов М. Нормативное закрепление категории ничтожной сделки
+  в законодательстве Казахстана: вызовы времени или повторение чужих ошибок? (zakon.kz, http://www.zakon.kz/4779047-normativnoe-zakreplenie-kategorii.html).
+  Год не указан. Цитата дана по тексту Диденко, сверить с оригиналом.'

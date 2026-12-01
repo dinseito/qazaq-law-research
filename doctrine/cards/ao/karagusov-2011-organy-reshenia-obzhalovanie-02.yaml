@@ -1,0 +1,35 @@
+id: karagusov-2011-organy-reshenia-obzhalovanie-02
+source_id: karagusov-2011-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Пояснения к проекту закона (предложения автора по ответственности и системе органов)
+  anchor: позволить органу управления – совету директоров
+norms_at_source: []
+concepts:
+- obshchee-sobranie-aktsionerov
+- sovet-direktorov
+- ispolnitelnyy-organ-ao
+position_type: de-lege-ferenda
+thesis: Совет директоров вправе отменять решения исполнительного органа, общее собрание нет
+position: 'Карагусов предлагает позволить совету директоров, а в некоторых случаях и обязать его, изменять
+  или отменять решения исполнительного органа. Общему собранию, по его мнению, такое право в отношении
+  решений совета директоров давать нельзя: их можно лишь обжаловать в суд. Основание он видит в принципе,
+  что юридическое лицо управляется только его органами под их ответственность.'
+quote:
+  text: юридическое лицо управляется его только органами под их ответственность
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статьи автором в этом абзаце не названы; о ст. 36 Закона об АО он пишет в заключительном абзаце
+  (см. karagusov-2011-otv-dolzh-lits-sistema-organov-01). Предложение de lege ferenda к редакции 2011
+  г.

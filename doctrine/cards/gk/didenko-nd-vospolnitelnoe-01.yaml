@@ -1,0 +1,43 @@
+id: didenko-nd-vospolnitelnoe-01
+source_id: didenko-2020-o-tolkovanii-sdelok
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 146
+locator:
+  page: 146
+  section: 32.6. Возможность применения правил зарубежного законодательства в казахстанском праве (цитата
+    Диденко)
+  anchor: Восполнение пробелов договора возможно в случаях
+norms_at_source:
+- act: gk-osch
+  article: '621'
+  point: '1'
+  edition: ред. 2021
+- act: gk-osch
+  article: '616'
+  edition: ред. 2021
+concepts:
+- tolkovanie-dogovora
+position_type: de-lege-ferenda
+thesis: Восполнение пробелов договора допустимо при прямом указании закона
+position: 'По изложению Сулейменова, Диденко допускает восполнительное толкование при соблюдении трех
+  правил: когда восполнение прямо предусмотрено законом, когда пробел вызван недобросовестным поведением
+  стороны и когда в договоре или переговорах есть положения, допускающие трактовку. Все условия действуют
+  при согласии сторон на восполнение.'
+quote:
+  text: Восполнение пробелов договора возможно в случаях, когда это прямо предусмотрено законом
+  page: 146
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Карточка по пересказу и цитате в книге Сулейменова, оригинал не проверялся. Сулейменов эти правила
+  критикует (с. 146). Нормы ст. 621 и ст. 616 ГК приведены Диденко в примере, редакция по его статье 2020
+  г.

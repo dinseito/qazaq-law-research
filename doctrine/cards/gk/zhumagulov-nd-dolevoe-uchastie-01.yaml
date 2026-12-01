@@ -1,0 +1,32 @@
+id: zhumagulov-nd-dolevoe-uchastie-01
+source_id: zhumagulov-nd-dolevoe-uchastie
+evidence: secondary-paraphrase
+reported_in:
+  source_id: ilyasova-kazieva-2013-dolevoe-uchastie
+  section: Правовая природа и сфера применения договора долевого участия в жилищном строительстве
+  anchor: Б.Т. Жумагулов считает, что отношения
+locator:
+  page: null
+  section: null
+  anchor: Б.Т. Жумагулов считает, что отношения
+norms_at_source: []
+concepts:
+- dogovor-dolevogo-uchastiya
+position_type: interpretation
+thesis: Долевое участие есть подряд; применяется законодательство о защите потребителей
+position: Жумагулов, как его излагают Ильясова и Казиева, считает, что отношения по договору о долевом
+  участии в строительстве жилых домов регулируются законодательством о защите прав потребителя, так как
+  договор заключается для личных нужд и по содержанию является договором подряда на строительство жилого
+  дома. К нему, по его мнению, применяются правила главы 32 ГК о подряде.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Год работы в сноске не указан (источник: ИС Параграф). Страницы первоисточника неизвестны.'

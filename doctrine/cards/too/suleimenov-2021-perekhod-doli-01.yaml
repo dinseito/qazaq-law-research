@@ -1,0 +1,36 @@
+id: suleimenov-2021-perekhod-doli-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 254
+  section: 36.5 Выводы
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2021
+concepts:
+- perekhod-doli
+position_type: interpretation
+thesis: Участником делает юридический состав из трех фактов
+position: 'Договор купли-продажи доли Сулейменов считает правообразующим фактом: у приобретателя возникает
+  право на долю, но в потенциальном, «несозревшем» состоянии. Участником приобретатель становится только
+  по завершении юридического состава из трех фактов: договор, решение собрания об изменении состава участников,
+  перерегистрация.'
+quote:
+  text: это решение без перерегистрации – просто бумажка
+  page: 254
+relations:
+  disputes: []
+  agrees_with:
+  - klimkin-2016-perekhod-doli-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

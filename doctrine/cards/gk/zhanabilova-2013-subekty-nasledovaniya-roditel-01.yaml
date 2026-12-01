@@ -1,0 +1,36 @@
+id: zhanabilova-2013-subekty-nasledovaniya-roditel-01
+source_id: zhanabilova-2013-subekty-nasledovaniya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Субъекты наследования по закону и недостойные наследники
+  anchor: может ли быть исключен из числа наследников
+norms_at_source:
+- act: gk-osch
+  article: '1045'
+  point: '1'
+  edition: ред. 2013
+concepts:
+- nedostoynyy-naslednik
+- nasledovanie
+position_type: interpretation
+thesis: Лишение родительских прав исключает наследование только после конкретного ребенка
+position: Жанабилова полагает, что родитель, лишенный родительских прав, исключается из наследников по
+  закону только после того ребенка, в отношении которого он лишен прав. Иной подход, по ее мнению, привел
+  бы к завышенной необоснованной ответственности родителя и противоречил бы функции наследования по укреплению
+  семейных связей и охране интересов семьи.
+quote:
+  text: Лишение родительских прав связано с последствиями, касающимися лишь того ребенка
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиции по ст. 1044 и 1045 ГК даны по тексту 2013 г.

@@ -1,0 +1,31 @@
+id: didenko-2006-predvaritelnyy-dogovor-01
+source_id: didenko-2006-poznanie
+evidence: primary
+reported_in: null
+locator:
+  page: 10
+  section: О познании правовой действительности (классификация)
+  anchor: не отграничен явными признаками от протокола намерений
+norms_at_source: []
+concepts:
+- predvaritelnyy-dogovor
+position_type: critique
+thesis: Предварительный договор не отграничен от протокола о намерениях
+position: Диденко приводит понятие предварительного договора как пример того, что недостаточная классификация
+  делает общие понятия терминологически непрочными. Предварительный договор не отграничен явными признаками
+  от протокола намерений, из-за чего смешиваются разнохарактерные взаимные обязательства сторон.
+quote:
+  text: не отграничен явными признаками от протокола намерений
+  page: 10
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма автором в этом месте не названа; ст. 390 ГК он упоминает в статье об обещании (с. 76). Автор
+  отсылает к своей статье о предварительном договоре в этом же сборнике (сноска 1 на с. 10).

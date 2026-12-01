@@ -1,0 +1,39 @@
+id: gp-t1-litsenziya-pravosposobnost-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 7, § 2
+  anchor: право совершать действия, требующие лицензирования, в содержание
+norms_at_source:
+- act: gk-op
+  article: '10'
+  point: '4'
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '35'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- pravosposobnost-yuridicheskogo-lica
+position_type: interpretation
+thesis: Лицензируемая деятельность входит в правоспособность только после получения лицензии
+position: Автор считает, что правоспособность юридического лица возникает при создании, но право на лицензируемую
+  деятельность в ее содержание не входит. После получения лицензии оно включается в содержание правоспособности
+  и расширяет ее границы, а при прекращении, отзыве или приостановлении лицензии границы возвращаются
+  к прежним.
+quote:
+  text: в содержание такой правоспособности не входит
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

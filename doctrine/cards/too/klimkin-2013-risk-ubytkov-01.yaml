@@ -1,0 +1,37 @@
+id: klimkin-2013-risk-ubytkov-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Комментарий к ст. 2 Закона о ТОО, п. 9: невнесенные вклады (п. 4 ст. 2)'
+  anchor: а риск убытков в пределах заявленных
+norms_at_source:
+- act: zakon-too
+  article: '2'
+  point: '4'
+  edition: ред. 2013
+concepts:
+- ogranichennaya-otvetstvennost-uchastnikov
+- ustavnyy-kapital-too
+position_type: critique
+thesis: Невнесший вклад участник несет риск убытков, а не ответственность
+position: 'Климкин считает редакцию п. 4 ст. 2 Закона о ТОО неудачной: участники, не полностью внесшие
+  вклады, в части невнесенного несут не ответственность, а риск убытков в пределах заявленных вкладов.
+  Для сравнения он напоминает, что солидарная ответственность означает право кредитора требовать исполнения
+  от любого из должников (ст. 287 ГК).'
+quote:
+  text: несут не «ответственность», а риск убытков в пределах заявленных вкладов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в комментарии 2013 г. (на странице стоит дата 27.04.2012, в заголовке (2013));
+  ссылки на законы в тексте – по состоянию на 2013 г.

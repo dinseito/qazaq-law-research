@@ -1,0 +1,32 @@
+id: suleimenov-basin-2002-podryad-trudovoy-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 192
+  section: Глава 41. Договор подряда. Общая характеристика
+  anchor: подряд можно отличить от трудового договора
+norms_at_source: []
+concepts:
+- dogovor-podryada
+position_type: definition
+thesis: Подряд отличается от трудового договора самостоятельностью исполнителя
+position: 'Авторы учебника полагают, что сегодня подряд можно отличить от трудового договора по главному
+  признаку: исполнитель работ является самостоятельным субъектом (действует как предприниматель), а не
+  выполняет прямые задания заказчика, которые тот вправе менять по своему усмотрению. Прежнее разграничение
+  по процессу и результату труда сохранило значение, но помогает не всегда.'
+quote:
+  text: подряд можно отличить от трудового договора по главному признаку
+  page: PDF 192
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

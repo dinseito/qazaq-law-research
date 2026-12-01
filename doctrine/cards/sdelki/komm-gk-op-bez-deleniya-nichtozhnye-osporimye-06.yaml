@@ -1,0 +1,39 @@
+id: komm-gk-op-bez-deleniya-nichtozhnye-osporimye-06
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 157 ГК (Общая часть)
+  anchor: в отличие от норм Модельного ГК и ГК
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- nedeystvitelnost-sdelki
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: interpretation
+thesis: ГК РК не делит недействительные сделки на ничтожные и оспоримые
+position: 'Комментарий отмечает, что в отличие от Модельного ГК и ГК РФ статья не делит недействительные
+  сделки на ничтожные и оспоримые. Объяснение: это деление нужно лишь для определения круга лиц, вправе
+  требовать признания недействительности, а об этом сказано в статьях об отдельных основаниях. Позднее
+  в ст. 159 комментарий все же признает, что в литературе такое деление принято.'
+quote:
+  text: не делит недействительные сделки на ничтожные и оспоримые
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция относится к редакции ГК 1998 г.; позднейшие редакции ГК могли изменить конструкцию.

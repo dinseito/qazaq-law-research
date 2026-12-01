@@ -1,0 +1,39 @@
+id: komm-gk-op-zakonodatelnye-akty-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 3 ГК (Общая часть)
+  anchor: делает данное понятие менее четким
+norms_at_source:
+- act: gk-op
+  article: '3'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- sistema-prava
+- kodifikatsiya-i-rol-gk
+position_type: critique
+thesis: Термин «закон» вместо «законодательный акт» делает понятие менее четким
+position: Авторы разграничивают «законодательные акты» (акты Парламента и указы Президента, имеющие силу
+  закона) и «законодательство» (шире, включает нормативные указы и постановления Правительства) и придают
+  этому практическое значение для отсылок ГК. Они критически отмечают, что Модельный ГК и ГК РФ используют
+  термин «закон», что делает понятие менее четким.
+quote:
+  text: что, по нашему мнению, делает данное понятие менее четким
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критика направлена на терминологию Модельного ГК и ГК РФ; высказана до принятия Закона о нормативных
+  правовых актах от 24.03.1998 (авторы на него ссылаются в п. 10 комментария).

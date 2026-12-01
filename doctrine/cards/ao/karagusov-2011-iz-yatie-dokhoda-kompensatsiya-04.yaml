@@ -1,0 +1,39 @@
+id: karagusov-2011-iz-yatie-dokhoda-kompensatsiya-04
+source_id: karagusov-2011-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Оценка законопроекта (изъятие дохода аффилированных лиц)
+  anchor: имущественная ответственность преследует цель компенсирования потерь
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: null
+  edition: ред. 2011
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- sdelki-s-zainteresovannostyu
+position_type: critique
+thesis: Изъятие дохода сверх убытков противоречит компенсационной природе ответственности
+position: 'Карагусов допускает изъятие дохода лиц, аффилированных с должностными лицами, нарушившими порядок
+  крупных сделок и сделок с заинтересованностью, лишь в пределах возмещения убытков обществу. Получение
+  обществом большего, по его мнению, противоречит основам ГК: имущественная ответственность компенсирует
+  потери и не обогащает. Если же предусматривать изъятие сверх убытков, то только в пользу государственного
+  бюджета.'
+quote:
+  text: имущественная ответственность преследует цель компенсирования потерь
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка относится к законопроекту, вошедшему в Закон от 10.02.2011; автор в этом абзаце не называет
+  номер статьи, ст. 63 указана им в следующем абзаце. Современную редакцию нормы об изъятии дохода я не
+  сверял.

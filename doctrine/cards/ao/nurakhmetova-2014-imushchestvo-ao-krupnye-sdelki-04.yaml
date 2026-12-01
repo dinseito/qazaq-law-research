@@ -1,0 +1,43 @@
+id: nurakhmetova-2014-imushchestvo-ao-krupnye-sdelki-04
+source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 6
+  section: Основной текст, о крупных и заинтересованных сделках
+  anchor: null
+norms_at_source:
+- act: zakon-ao
+  article: '68'
+  edition: ред. 2014
+- act: zakon-ao
+  article: '69'
+  edition: ред. 2014
+- act: zakon-ao
+  article: '71'
+  edition: ред. 2014
+concepts:
+- krupnye-sdelki
+- sdelki-s-zainteresovannostyu
+- zashchita-minoritariev
+position_type: interpretation
+thesis: Режим крупных и заинтересованных сделок защищает акционеров-миноритариев
+position: Авторы видят назначение особого режима крупных и заинтересованных сделок не только в предупреждении
+  своекорыстного поведения лиц, принимающих решения от имени АО, но и в защите миноритарных акционеров.
+  Решения таких сделок принимаются советом директоров с утверждением общим собранием, иначе сделка может
+  быть признана недействительной.
+quote:
+  text: является одним из важнейших средств защиты интересов меньшинства (миноритет) акционеров
+  page: PDF 6
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 108. Автор называет также п. 2 ст. 53, п. 1 ст. 70, ст. 73 Закона
+  об АО и п. 3 ст. 158 ГК. Нумерация по тексту работы 2014 г.

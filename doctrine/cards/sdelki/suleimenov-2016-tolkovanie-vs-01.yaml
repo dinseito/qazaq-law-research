@@ -1,0 +1,39 @@
+id: suleimenov-2016-tolkovanie-vs-01
+source_id: suleimenov-2016-predely
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: заключительная часть
+  anchor: Для меня совершенно ясно
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: до 27.02.2017
+concepts:
+- tolkovanie-vs
+- nichtozhnaya-sdelka
+position_type: critique
+thesis: НП ВС толкует закон и не может его корректировать
+position: 'По мнению Сулейменова, нормативное постановление ВС является актом толкования закона: толкуя
+  закон, ВС не вправе выходить за его пределы, устанавливать новые нормы или корректировать его. Введение
+  нормативным постановлением понятий ничтожных и оспоримых сделок, которых не было в ГК, он считает противоречащим
+  законодательству и основам правопорядка.'
+quote:
+  text: нормативное постановление Верховного Суда - это акт толкования закона
+  page: null
+relations:
+  disputes:
+  - tumabekov-2016-np-vs-01
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

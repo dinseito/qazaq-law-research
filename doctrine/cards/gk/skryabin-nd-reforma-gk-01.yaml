@@ -1,0 +1,36 @@
+id: skryabin-nd-reforma-gk-01
+source_id: skryabin-nd-kodifikatsiya-veshchnogo-prava
+evidence: secondary-quote
+reported_in:
+  source_id: idrysheva-2020-reformirovanie-gk
+  page: null
+  section: Заключение
+  anchor: существенная реформа гражданского законодательства в Казахстане просто необходима
+locator:
+  page: null
+  section: Заключение
+  anchor: существенная реформа гражданского законодательства в Казахстане просто необходима
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: de-lege-ferenda
+thesis: Существенная реформа гражданского законодательства Казахстана необходима
+position: 'По изложению Идрышевой, Скрябин считает, что проблема совершенствования ГК не получила логического
+  завершения и существенная реформа гражданского законодательства в Казахстане необходима: оно представляет
+  собой массив мало согласованных между собой актов.'
+quote:
+  text: существенная реформа гражданского законодательства в Казахстане просто необходима
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Карточка по цитате в статье Идрышевой, оригинал не проверялся. Номер сноски в тексте (36) не совпадает
+  с нумерацией списка (29 пунктов); источник отнесен по автору (п. 29 списка), год не указан, соответствие
+  цитаты названию работы не подтверждено.

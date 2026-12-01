@@ -1,0 +1,47 @@
+id: suleimenov-2021-preddogovor-04
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 277
+  section: Глава 37. Преддоговорные отношения, 37.3. Предварительный договор (pactum de contrahendo),
+    выводы
+  anchor: содержит одну-единственную обязанность
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '5'
+  edition: ред. 2021
+- act: gk-op
+  article: '390'
+  point: '6'
+  edition: ред. 2021
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2021
+concepts:
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: 'Предварительный договор: единственное обязательство, убытки ограничены рамками самого договора'
+position: Автор утверждает, что из предварительного договора возникает единственное обязательство, заключить
+  основной договор. При доказанном уклонении возмещаются убытки, вытекающие из незаключения основного
+  договора, главным образом реальный ущерб, а убытки и упущенная выгода от нарушения самого основного
+  договора не возмещаются. Смешение этих двух видов убытков он считает противоречащим причинной связи
+  по п. 4 ст. 9 ГК.
+quote:
+  text: содержит одну-единственную обязанность (заключить основной договор)
+  page: 277
+relations:
+  disputes:
+  - didenko-2018-ubytki-predvaritelnyy-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Вывод о нарушении путем уклонения и судебная практика изложены на с. 273-276.  Общий вывод повторен
+  в п. 6 раздела 37.4 (с. 277).

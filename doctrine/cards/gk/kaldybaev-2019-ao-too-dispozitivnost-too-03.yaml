@@ -1,0 +1,34 @@
+id: kaldybaev-2019-ao-too-dispozitivnost-too-03
+source_id: kaldybaev-2019-ao-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'АО и ТОО: особенности деятельности и регулирования'
+  anchor: регулирование деятельности ТОО должно основываться на диспозитивном подходе
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+- svoboda-dogovora
+- tseli-i-printsipy-zakona-too
+position_type: de-lege-ferenda
+thesis: Регулирование ТОО должно быть диспозитивным
+position: Калдыбаев предлагает сократить число императивных норм Закона о ТОО и закрепить, что участникам
+  ТОО по общему правилу все разрешено. Императивные требования оправданны лишь для защиты важных интересов
+  кредиторов и общества.
+quote:
+  text: регулирование деятельности ТОО должно основываться на диспозитивном подходе
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: В качестве примеров излишнего регулирования автор называет минимальный уставный капитал, большинство
+  в три четверти для дополнительных взносов, сроки распределения чистого дохода и срок полномочий исполнительного
+  органа.

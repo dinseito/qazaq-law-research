@@ -1,0 +1,36 @@
+id: suleimenov-2020-peredatochnyy-akt-opredelenie-via-akimbekova-01
+source_id: suleimenov-2020-gk-obshchaya-chast-komment-kn1
+evidence: secondary-quote
+reported_in:
+  source_id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+  page: PDF 5
+  section: 2. Корпоративные решения и подготовка документов
+  anchor: М.К. Сулейменов в своих научных трудах
+locator:
+  page: 362
+  section: null
+  anchor: передаточный акт – это один или несколько документов
+norms_at_source: []
+concepts:
+- reorganizatsiya-ao
+position_type: definition
+thesis: 'Передаточный акт: документы о переходе имущества и прав к правопреемнику'
+position: По изложению авторов статьи, Сулейменов отмечает отсутствие легального определения передаточного
+  акта и определяет его как один или несколько документов, оформляющих переход имущества и связанных прав
+  и обязанностей к правопреемнику при слиянии, присоединении и преобразовании, с обязательными сведениями
+  о том, кому и какие права и обязанности переходят.
+quote:
+  text: передаточный акт – это один или несколько документов, которыми оформляется переход имущества
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница 362 по сноске [10, с. 362] (Комментарий к ГК, Общая часть, кн. 1, изд. 4-е, Алматы, 2020).
+  Редактор комментария в статье не указан. Первоисточник не проверялся.

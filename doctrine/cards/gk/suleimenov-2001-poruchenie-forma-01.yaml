@@ -1,0 +1,41 @@
+id: suleimenov-2001-poruchenie-forma-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 41. Поручение
+  anchor: Указание на письменную форму договора поручения в ст.846
+norms_at_source:
+- act: gk-osch
+  article: '846'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-op
+  article: '163'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-porucheniya
+- doverennost
+position_type: interpretation
+thesis: Письменная форма поручения не исключает устного договора при наличии доверенности
+position: 'Авторы считают, что указание на письменную форму в ст.846 ГК не запрещает устного договора
+  поручения: если в доверенности определены срок и полномочия, она служит доказательством договора. Доверенность
+  регулирует отношения с третьими лицами, а внутренние отношения определяет договор, поэтому нотариальная
+  форма договора не требуется и обычно достаточна простая письменная.'
+quote:
+  text: не означает, что не допускается заключение этого договора путем устного соглашения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

@@ -1,0 +1,31 @@
+id: akhmetov-2024-zakon-o-predpriyatiyakh-oshibka-formy-01
+source_id: akhmetov-2024-pravovoe-regulirovanie-yuridicheskikh-lits
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 5
+  section: Исторический контекст. Закон о предприятиях 1991 года
+  anchor: объединение всех форм под понятием «предприятие»
+norms_at_source: []
+concepts:
+- klassifikatsiya-yuridicheskikh-lits
+- aktsionernoe-obshchestvo
+position_type: legislative-history
+thesis: Объединение всех форм под понятием «предприятие» было ошибкой
+position: 'Автор оценивает Закон о предприятиях 1991 г.: он стимулировал разные организационно-правовые
+  формы, но объединение их понятием «предприятие» было ошибкой. Исправили ее Основы гражданского законодательства
+  1991 г., разделив юрлица на коммерческие и некоммерческие.'
+quote:
+  text: объединение всех форм под понятием «предприятие» оказалось ошибкой
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 19. Автор ссылается на Басина (2000) и российский источник [1;2].

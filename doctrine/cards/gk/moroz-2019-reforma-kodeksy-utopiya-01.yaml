@@ -1,0 +1,33 @@
+id: moroz-2019-reforma-kodeksy-utopiya-01
+source_id: moroz-2019-reformirovanie-angliyskoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Реформирование гражданского законодательства Республики Казахстан с учетом имплементации положений
+    английского права (С. Мороз)
+  anchor: идея разработки Транспортного, Банковского или Финансового кодексов
+norms_at_source: []
+concepts:
+- kodifikatsiya-i-rol-gk
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: critique
+thesis: Идея Транспортного, Банковского, Финансового кодексов утопична, качество уступает количеству
+position: 'Мороз критикует кодификационную практику в Казахстане: в погоне за количеством актов забывается
+  качество. Идею разработки Транспортного, Банковского или Финансового кодексов она называет утопией,
+  ссылаясь на опыт Транспортного кодекса и отказ от Банковского кодекса.'
+quote:
+  text: идея разработки Транспортного, Банковского или Финансового кодексов - это просто утопия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция относится к 2018-2019 гг. Критика касается кодификации вне гражданского права; в карточку
+  включена как позиция о роли кодексов и месте ГК в системе законодательства.

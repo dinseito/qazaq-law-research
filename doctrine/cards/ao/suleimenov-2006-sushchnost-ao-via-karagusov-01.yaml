@@ -1,0 +1,35 @@
+id: suleimenov-2006-sushchnost-ao-via-karagusov-01
+source_id: suleimenov-2006-stanovlenie
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2011-ponyatie-korp-prava
+  section: О понятии корпоративного права
+  anchor: сущность деятельности акционерных обществ заключается в объединении
+locator:
+  page: 247
+  section: О понятии корпоративного права
+  anchor: сущность деятельности акционерных обществ заключается в объединении
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+position_type: definition
+thesis: Сущность АО в объединении разрозненных средств для крупных целей (Сулейменов)
+position: 'Карагусов цитирует Сулейменова: сущность деятельности акционерных обществ состоит в объединении
+  разрозненных средств в единое целое для решения крупных общих целей, недостижимых усилиями одного или
+  нескольких лиц. На этом он строит довод о самостоятельности формы АО.'
+quote:
+  text: сущность деятельности акционерных обществ заключается в объединении разрозненных средств в единое
+    целое
+  page: 247
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Прямая цитата со сноской [25]: Сулейменов М.К. Становление и развитие гражданского законодательства
+  Республики Казахстан. Алматы, 2006. С. 247. Сама книга не проверялась.'

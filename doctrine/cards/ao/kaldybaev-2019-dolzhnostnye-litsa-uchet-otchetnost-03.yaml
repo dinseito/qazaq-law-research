@@ -1,0 +1,36 @@
+id: kaldybaev-2019-dolzhnostnye-litsa-uchet-otchetnost-03
+source_id: kaldybaev-asainova-2019-obyazannosti-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: II. Обзор казахстанского законодательства
+  anchor: должно относится только к финансовому и генеральному директорам
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: '1'
+  edition: ред. 2019
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- sovet-direktorov
+position_type: interpretation
+thesis: Обязанность обеспечивать учет и отчетность лежит на финансовом и генеральном директорах
+position: Авторы считают, что требование подп. 3 п. 1 ст. 62 Закона об АО обеспечивать целостность систем
+  бухгалтерского учета и отчетности следует относить лишь к финансовому и генеральному директорам. За
+  членами совета директоров остается обязанность при утверждении отчетности ознакомиться с ней и задавать
+  вопросы.
+quote:
+  text: должно относится только к финансовому и генеральному директорам, а не ко всем директорам
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

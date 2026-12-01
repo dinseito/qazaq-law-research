@@ -1,0 +1,35 @@
+id: karagusov-2024-korp-pravo-desovetizatsiya-03
+source_id: karagusov-2024-korporativnoe-pravo-konferentsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: В. Заметки в связи с выступлением, п. 1
+  anchor: не проведена «десоветизация» гражданского законодательства
+norms_at_source: []
+concepts:
+- korporativnoe-upravlenie
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: critique
+thesis: Несовершенство корпоративного законодательства вызвано отсутствием «десоветизации» и обновления
+  ГК
+position: Карагусов считает, что корпоративное законодательство нуждается в реформировании, а не только
+  в модернизации. Причину многолетнего несовершенства он видит в том, что ни корпоративное законодательство,
+  ни сам ГК ни разу не обновлялись полноценно, не проведена «десоветизация», а государственный аппарат
+  не заинтересован отходить от советских принципов управления предприятиями. Концепция 2011 г. и рекомендации
+  2018-2019 гг. дисбаланс не исправили.
+quote:
+  text: не проведена «десоветизация» гражданского законодательства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Тематически близка карточке karagusov-2022-modernizatsiya-01, но здесь акцент на причинах и на
+  роли государственного аппарата.

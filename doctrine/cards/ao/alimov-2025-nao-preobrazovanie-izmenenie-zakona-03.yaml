@@ -1,0 +1,35 @@
+id: alimov-2025-nao-preobrazovanie-izmenenie-zakona-03
+source_id: alimov-2025-kommercheskie-nao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Противоречие между нормами законодательства и их практическим применением (завершение раздела)
+  anchor: внести соответствующие изменения в пункт 1 статьи
+norms_at_source:
+- act: zakon-ao
+  article: '86'
+  point: '1'
+  edition: ред. 2025
+concepts:
+- aktsionernoe-obshchestvo
+- reorganizatsiya-ao
+position_type: de-lege-ferenda
+thesis: Изменить нужно ст. 86 Закона об АО и Закон о НО
+position: Для устранения противоречий и единообразного применения права автор предлагает внести изменения
+  в п. 1 ст. 86 Закона об АО и в п. 4 ст. 16 Закона о некоммерческих организациях. В заключении он указывает,
+  что изменения должны сделать правовую среду более гибкой для преобразования коммерческих АО в некоммерческие.
+quote:
+  text: необходимо внести соответствующие изменения в пункт 1 статьи 86 Закона Республики Казахстан
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Конкретную редакцию изменений автор не приводит.

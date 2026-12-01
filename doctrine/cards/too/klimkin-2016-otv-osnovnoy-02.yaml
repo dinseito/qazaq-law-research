@@ -1,0 +1,39 @@
+id: klimkin-2016-otv-osnovnoy-02
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Ответственность участников товарищества с ограниченной ответственностью, п. 9
+    (п. 3 ст. 94 ГК)'
+  anchor: участники, имеющие незначительные доли
+norms_at_source:
+- act: gk-op
+  article: '94'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- otvetstvennost-osnovnoy-organizatsii
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: critique
+thesis: П. 3 ст. 94 ГК выгоднее для миноритариев, чем для крупных участников
+position: Климкин считает, что п. 3 ст. 94 ГК (иск участников дочерней организации к основной) дискредитирует
+  идею ограниченной ответственности. «Мелкие» участники почти ничем не рискуют, так как убытки возлагаются
+  на преобладающего участника, и их положение приближается к положению облигационеров. Норму он толкует
+  так, что участники вправе требовать возмещения убытков в пользу дочерней организации, а не в свою пользу,
+  и в итоге оценивает Закон 1998 г. как нанесший удар принципу ограниченной ответственности.
+quote:
+  text: в значительной мере дискредитирует идею ограниченной ответственности участников ТОО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Тот же довод позднее: klimkin-2019-otv-osnovnoy-01. Спор с В.В. Залесским (российский автор) в
+  карточку не вынесен.'

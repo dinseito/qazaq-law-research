@@ -1,0 +1,35 @@
+id: basin-2006-printsipy-perechen-01
+source_id: basin-2006-printsipy
+evidence: primary
+reported_in: null
+locator:
+  page: 83
+  section: Принципы гражданского законодательства
+  anchor: можно назвать такие принципы гражданского законодательства
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 2006
+concepts:
+- printsipy-grazhdanskogo-prava
+position_type: definition
+thesis: Шесть принципов гражданского законодательства характеризуют его как частное право
+position: 'Басин выделяет принципы: равенство субъектов, неприкосновенность собственности, свобода договора,
+  защита предпринимателей и потребителей, невмешательство в частные дела и защищенность гражданских прав.
+  Он считает их единой системой, которой должны соответствовать все гражданско-правовые акты, прежде всего
+  ГК, и которая характеризует гражданское право как частное.'
+quote:
+  text: Названные принципы гражданского права характеризуют его как частное право
+  page: 83
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор отмечает, что большинство принципов перечислено в ст. 2 ГК, и что ученые формулируют принципы
+  по-разному.

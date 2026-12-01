@@ -1,0 +1,38 @@
+id: suleimenov-2001-faktoring-zapret-ustupki-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 37. Финансирование под уступку денежного требования (факторинг)
+  anchor: специальная норма ГК о недействительности запрета на уступку
+norms_at_source:
+- act: gk-osch
+  article: '733'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- finansirovanie-pod-ustupku
+- svoboda-dogovora
+- tolkovanie-norm-gk
+position_type: interpretation
+thesis: Недействительность запрета уступки при факторинге не подлежит расширительному толкованию
+position: Авторы называют правило о недействительности договорного запрета уступки денежного требования
+  при факторинге изъятием из принципа свободы договора, обусловленным потребностью в финансировании предпринимателей.
+  Они считают, что оно касается только факторинга и расширительному толкованию не подлежит, а клиент не
+  освобождается от ответственности перед должником за нарушение запрета.
+quote:
+  text: какому-либо расширительному толкованию не подлежит
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

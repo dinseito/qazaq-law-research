@@ -1,0 +1,36 @@
+id: komm-gk-op-negatornyy-isk-davnost-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 264 ГК (Общая часть)
+  anchor: Поскольку негаторный иск основан на длящемся
+norms_at_source:
+- act: gk-op
+  article: '264'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- negatornyy-isk
+- iskovaya-davnost
+position_type: interpretation
+thesis: На негаторный иск исковая давность не распространяется
+position: По комментарию, негаторный иск основан на длящемся правонарушении, поэтому исковая давность
+  на него не распространяется. Для иска нужна противоправность действий, вина не требуется. Если нарушение
+  прекратилось, возможен иск о возмещении вреда.
+quote:
+  text: Поскольку негаторный иск основан на длящемся правонарушении, то исковая давность на него не распространяется
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

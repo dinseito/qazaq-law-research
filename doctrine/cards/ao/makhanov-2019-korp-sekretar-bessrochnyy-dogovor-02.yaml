@@ -1,0 +1,35 @@
+id: makhanov-2019-korp-sekretar-bessrochnyy-dogovor-02
+source_id: makhanov-2019-korporativnyy-sekretar
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Определение срока полномочий
+  anchor: Вместе с тем, совету директоров следует
+norms_at_source:
+- act: zakon-ao
+  article: '53'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- korporativnyy-sekretar
+- sovet-direktorov
+position_type: de-lege-ferenda
+thesis: С корпоративным секретарем следует заключать бессрочные трудовые договоры
+position: Автор полагает, что совету директоров следует заключать с корпоративными секретарями бессрочные
+  договоры, так как секретарь располагает конфиденциальной информацией. Бессрочность, по его мнению, содействует
+  независимости и социальной защищенности работника.
+quote:
+  text: совету директоров следует заключать бессрочные трудовые договора с корпоративными секретарями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: На практике договоры заключают на 1, 3, 5 лет; ссылка на «мировые практики» не раскрыта.

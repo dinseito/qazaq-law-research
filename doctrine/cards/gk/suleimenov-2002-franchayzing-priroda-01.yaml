@@ -1,0 +1,51 @@
+id: suleimenov-2002-franchayzing-priroda-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 530
+  section: Глава 53. Комплексная предпринимательская лицензия (франчайзинг), § 1
+  anchor: является разновидностью лицензионного договора в смысле
+norms_at_source:
+- act: gk-osch
+  article: '896'
+  point: '1'
+  edition: ред. 2001
+- act: gk-osch
+  article: '966'
+  edition: ред. 2001
+- act: gk-osch
+  article: '846'
+  point: '1'
+  edition: ред. 2001
+- act: gk-osch
+  article: '865'
+  point: '1'
+  edition: ред. 2001
+- act: gk-osch
+  article: '883'
+  point: '1'
+  edition: ред. 2001
+concepts:
+- kompleksnaya-predprinimatelskaya-litsenziya
+position_type: definition
+thesis: Франчайзинг есть самостоятельный лицензионный договор, не смешанный
+position: Авторы учебника считают договор комплексной предпринимательской лицензии самостоятельным (не
+  смешанным) и разновидностью лицензионного договора в смысле ст. 966 ГК. От совместной деятельности,
+  поручения, комиссии и доверительного управления он отличается предметом, объектом, объемом прав сторон
+  и тем, кто платит вознаграждение.
+quote:
+  text: является разновидностью лицензионного договора в смысле ст. 966 ГК
+  page: PDF 530
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение частично искажено распознаванием (перед цитатой обрыв текста). Авторство главы не указано.
+  Страница указана по PDF-файлу; печатная нумерация учебника отличается.

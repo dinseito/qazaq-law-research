@@ -1,0 +1,36 @@
+id: komm-gk-op-garantiya-poruchitelstvo-zamena-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 329 ГК (Общая часть)
+  anchor: Не вдаваясь в вопрос о целесообразности
+norms_at_source:
+- act: gk-op
+  article: '329'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- poruchitelstvo-i-garantiya
+position_type: critique
+thesis: Закон 1997 г. поменял местами конструкции поручительства и гарантии
+position: 'Комментарий, не оценивая целесообразности, фиксирует, что новая редакция изменила традиционные
+  конструкции: то, что было поручительством, стало гарантией, и наоборот. К отношениям, возникшим до закона,
+  применяются нормы без изменений.'
+quote:
+  text: Не вдаваясь в вопрос о целесообразности новой редакции, изменившей традиционные конструкции институтов
+    поручительства и гарантии
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий воздерживается от оценки целесообразности; критика ограничена указанием на смену конструкций.
+  Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998 г.

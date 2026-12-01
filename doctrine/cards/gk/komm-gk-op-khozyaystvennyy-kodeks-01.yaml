@@ -1,0 +1,32 @@
+id: komm-gk-op-khozyaystvennyy-kodeks-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предисловие
+  anchor: Идея хозяйственного кодекса пока не нашла поддержки
+norms_at_source: []
+concepts:
+- dualizm-chastnogo-prava
+position_type: critique
+thesis: Идея отдельного Хозяйственного кодекса несостоятельна
+position: Авторы отвергают предложения подготовить наряду с ГК параллельный Хозяйственный (торговый, коммерческий)
+  кодекс. По их оценке, идея исторически служила оправданию централизованной приказной экономики, а зарубежные
+  торговые кодексы имеют узкий характер и подчинены гражданскому кодексу.
+quote:
+  text: Идея хозяйственного кодекса пока не нашла поддержки ни в одной из республик СНГ
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

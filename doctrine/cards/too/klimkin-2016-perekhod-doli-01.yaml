@@ -1,0 +1,32 @@
+id: klimkin-2016-perekhod-doli-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: 236
+  section: Еще раз к вопросу об отчуждении доли в уставном капитале хозяйственного товарищества
+  anchor: лишь факт обладания долей
+norms_at_source: []
+concepts:
+- perekhod-doli
+position_type: interpretation
+thesis: Право на долю возникает с перерегистрации
+position: 'Климкин считает, что право на долю возникает у приобретателя с момента перерегистрации товарищества:
+  только обладание долей делает лицо участником и дает ему «весь пакет» прав участника; продать отдельно
+  право голоса или право на дивиденды нельзя.'
+quote:
+  text: лишь факт обладания долей в уставном капитале делает лицо участником товарищества
+  page: null
+relations:
+  disputes:
+  - didenko-nesterova-2004-perekhod-doli-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата сверена по онлайн-версии книги на prg.kz (без печатных страниц); с. 236 указана по сноске
+  в suleimenov-2021-t4, с. 251. Первая публикация позиции: Юрист, 2004, № 3.'

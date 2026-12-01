@@ -1,0 +1,33 @@
+id: didenko-nd-zhilye-doma-prinud-registratsiya-01
+source_id: didenko-nd-zhilye-doma-sdelki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Индивидуальные жилые дома как предмет сделок (А. Диденко)
+  anchor: Неясно, какими правилами нужно руководствоваться, когда приобретатель жилья
+norms_at_source: []
+concepts:
+- gosudarstvennaya-registratsiya-nedvizhimosti
+position_type: de-lege-ferenda
+thesis: Нужна судебная регистрация права собственности по требованию заинтересованных лиц
+position: 'Диденко указывает на неопределенность: если приобретатель или наследник не регистрирует право
+  собственности, чтобы избежать взыскания кредиторов, взыскать на дом нельзя, а принудительная регистрация
+  законом не предусмотрена. Он считает такое положение несправедливым и предлагает продумать изменение
+  законодательства, чтобы по требованию заинтересованных лиц регистрацию права могли произвести по решению
+  суда.'
+quote:
+  text: закон не предусматривает принудительную регистрацию права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья Диденко А., вып. 41/42/44 сборника, часть абзацев в тексте пропущена по условию задания.
+  Год в тексте не указан. Нормы автор не называет.

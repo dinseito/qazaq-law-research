@@ -1,0 +1,40 @@
+id: danabaev-2016-kategorii-gk-01
+source_id: danabaev-2016-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: вводная часть'
+  anchor: Мое мнение по данному дискуссионному вопросу
+norms_at_source:
+- act: gk-op
+  article: '158'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+- nedeystvitelnost-sdelki
+position_type: de-lege-ferenda
+thesis: Категории ничтожной и оспоримой сделки необходимо ввести в ГК
+position: 'Данабаев считает, что необходимость включить в ГК категории ничтожной и оспоримой сделки давно
+  назрела: их отсутствие порождает неправильное толкование и применение норм и участниками оборота, и
+  судами. Он ссылается на мнения Диденко и Нестеровой и прямо расходится с Сулейменовым.'
+quote:
+  text: необходимость включения в Гражданский кодекс таких категорий как «ничтожная сделка»
+  page: null
+relations:
+  disputes:
+  - suleimenov-2016-nichtozhnaya-01
+  agrees_with:
+  - nesterova-nd-nichtozhnye-osporimye-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья от 06.09.2016, до изменений ГК 2017 г. Спор с Сулейменовым прямой по сути (приводит его
+  цитату о малоперспективности ничтожных сделок и далее «Мое мнение по данному дискуссионному вопросу
+  состоит в том...»), но Сулейменов цитируется по другой его статье (сноска 3), а не по suleimenov-2016-predely.

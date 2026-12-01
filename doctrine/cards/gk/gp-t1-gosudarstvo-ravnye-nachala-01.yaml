@@ -1,0 +1,37 @@
+id: gp-t1-gosudarstvo-ravnye-nachala-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 8, § 1. Особенности гражданской правосубъектности государства и административно-территориальной
+    единицы
+  anchor: не пользуется в гражданских правоотношениях своими властными полномочиями
+norms_at_source:
+- act: gk-op
+  article: '111'
+  point: '1'
+  edition: ред. на момент издания учебника (год не указан)
+concepts:
+- gosudarstvo-kak-subekt-grazhdanskogo-prava
+position_type: interpretation
+thesis: Равенство государства в обороте означает отказ от властных полномочий
+position: 'Авторы толкуют п. 1 ст. 111 ГК так: участие Республики Казахстан на равных началах означает
+  отсутствие общих приоритетов в правовом статусе и для суда при разрешении спора с её участием. Государство
+  не использует в гражданских правоотношениях властные полномочия и ограничено в правосубъектности только
+  принятым им законодательством.'
+quote:
+  text: Республика Казахстан не пользуется в гражданских правоотношениях своими властными полномочиями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Теория правосубъектности государства названа в тексте дискуссионной, свою позицию о природе государства
+  как субъекта (разновидность юридического лица или нет) авторы не заняли.

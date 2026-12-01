@@ -1,0 +1,35 @@
+id: abzhanov-2018-didenko-prichinnaya-svyaz-01
+source_id: didenko-2017-vyzovy-vremeni-usloviya-otvetstvennosti
+evidence: secondary-quote
+reported_in:
+  source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: гражданское законодательство не знает презумпции существования причинной связи
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: гражданское законодательство не знает презумпции существования причинной связи
+norms_at_source: []
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Причинная связь не презюмируется, а должна быть достоверно установлена
+position: Абжанов со ссылкой на Диденко указывает, что презумпции причинной связи между действиями нарушителя
+  и результатом нет, ее необходимо достоверно установить. Он применяет это к спору о возмещении банком
+  платежа после ввода верного ПИН-кода.
+quote:
+  text: гражданское законодательство не знает презумпции существования причинной связи между действиями
+    нарушителя и наступившим результатом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата Диденко (с. 36 сборника 2017 г. по сноске Абжанова) приведена по тексту Абжанова, не по
+  первоисточнику.

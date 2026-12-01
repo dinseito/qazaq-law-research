@@ -1,0 +1,43 @@
+id: suleimenov-2024-obman-nasilie-01
+source_id: suleimenov-2024-poroki-voli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: об обмане, заблуждении и насилии'
+  anchor: причиной заблуждения может являться вина самого заблуждающегося
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '8'
+  edition: ред. 2024
+- act: gk-op
+  article: '159'
+  point: '9'
+  edition: ред. 2024
+concepts:
+- obman
+- zabluzhdenie
+- nasilie
+- poroki-voli
+position_type: definition
+thesis: Обман отличается от заблуждения умыслом
+position: Сулейменов разграничивает обман, то есть умышленное создание у стороны неправильного представления,
+  и заблуждение, причиной которого может быть вина самого заблуждающегося, неосторожность другой стороны
+  или случайные обстоятельства. Насилие он определяет как причинение физических или душевных страданий
+  с целью понудить к совершению сделки.
+quote:
+  text: причиной заблуждения может являться вина самого заблуждающегося
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья ссылается на комментарий к ГК под ред. Сулейменова 2007 г. (сноски 1, 2). Автор отмечает,
+  что закон не связывает оспаривание сделки с уголовным производством.

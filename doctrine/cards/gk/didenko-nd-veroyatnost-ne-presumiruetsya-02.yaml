@@ -1,0 +1,34 @@
+id: didenko-nd-veroyatnost-ne-presumiruetsya-02
+source_id: didenko-nd-veroyatnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Феномен вероятности в гражданском праве (А. Диденко), IV. Вероятность и причинная связь
+  anchor: причинная связь должна быть достоверна установлена
+norms_at_source: []
+concepts:
+- prichinnaya-svyaz
+- grazhdansko-pravovaya-otvetstvennost
+position_type: critique
+thesis: Причинная связь не презюмируется, даже высокая вероятность не основание ответственности
+position: Диденко исходит из того, что гражданское законодательство не знает презумпции причинной связи,
+  поэтому потерпевший обязан достоверно ее доказать. Даже очень высокая вероятность того, что вред причинили
+  действия ответчика, по его мнению, не может быть основанием ответственности, иначе одна из равных сторон
+  получила бы преимущество. Он считает не соответствующими закону решения судов, ссылающиеся на «высокую
+  вероятность» или «реальную возможность» вреда, хотя и видит в них стремление защитить пострадавшего.
+quote:
+  text: причинная связь должна быть достоверна установлена
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Близкая позиция есть в didenko-2017-prichinnaya-svyaz-01 (другая публикация автора). Статьи закона
+  автор в этом разделе не называет.

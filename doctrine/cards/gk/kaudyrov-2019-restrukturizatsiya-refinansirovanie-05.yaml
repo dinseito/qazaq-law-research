@@ -1,0 +1,31 @@
+id: kaudyrov-2019-restrukturizatsiya-refinansirovanie-05
+source_id: kaudyrov-2019-prozrachnost-bankovskikh-zaymov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Гражданско-правовые способы обеспечения прозрачности банковских займов (Т. Каудыров), Заключение
+  anchor: законодательно закрепить условия и порядок реструктуризации
+norms_at_source: []
+concepts:
+- bankovskiy-zaym
+- dogovor-zaima
+position_type: de-lege-ferenda
+thesis: Условия и порядок реструктуризации и рефинансирования займов надо закрепить законом
+position: Каудыров предлагает законодательно закрепить условия и порядок реструктуризации и рефинансирования
+  займов, отразив в определениях суть каждого действия. Он указывает, что на практике реструктуризация
+  сводится к капитализации долга, процентов и пени и ухудшает положение просрочившего заемщика.
+quote:
+  text: отразив в определениях суть каждого из этих действий
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В тексте источника слово «рефинансирования» набрано с опечаткой; цитата взята из соседней фразы.

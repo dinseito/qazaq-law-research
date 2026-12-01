@@ -1,0 +1,49 @@
+id: didenko-2006-predvaritelnyy-privatizatsiya-03
+source_id: didenko-2006-predvaritelnyy-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: 397
+  section: Предварительный договор (протокол о результатах торгов)
+  anchor: Я полагаю, что он полностью отвечает признакам
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '1'
+  edition: ред. 2006
+- act: gk-op
+  article: '390'
+  point: '3'
+  edition: ред. 2006
+- act: gk-op
+  article: '3'
+  point: '2'
+  edition: ред. 2006
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2006
+concepts:
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: Протокол о результатах торгов при приватизации есть предварительный договор
+position: Диденко полагает, что протокол о результатах торгов по Указу «О приватизации» полностью отвечает
+  признакам предварительного договора (пп. 1-3 ст. 390 ГК). Он критикует асимметрию Указа, который ограничивает
+  покупателя санкцией, а продавца лишь запретом уклоняться, и делает вывод, что норма Указа, позволяющая
+  покупателю отказаться от подписания договора, противоречит букве ст. 390 ГК и не должна применяться
+  (п. 2 ст. 3 ГК). В ст. 390 надо было бы указать случаи права отказа от заключения договора (с. 399-400).
+quote:
+  text: Я полагаю, что он полностью отвечает признакам предварительного договора
+  page: 397
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Указ Президента РК «О приватизации» от 23.12.1995 вне списка кодов актов. Статья написана до 2003
+  г.

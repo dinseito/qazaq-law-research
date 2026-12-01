@@ -1,0 +1,32 @@
+id: karagusov-2011-korp-pravo-prichina-vydeleniya-02
+source_id: karagusov-2011-ponyatie-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии корпоративного права
+  anchor: причина заключается в вышеуказанной цели формирования корпоративного законодательства
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- zashchita-minoritariev
+- prava-aktsionerov
+position_type: interpretation
+thesis: Корпоративное право выделяется ради защиты акционеров, отчужденных от управления
+position: По мнению автора, самостоятельность корпоративного права объясняется целью защиты прав акционеров,
+  отчужденных от управления, и интересов потенциальных инвесторов. Эта цель требует не только диспозитивного
+  гражданско-правового метода, но и императивного регулирования с административными санкциями.
+quote:
+  text: обеспечение защиты прав акционеров, отчужденных от управления корпорацией
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

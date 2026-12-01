@@ -1,0 +1,29 @@
+id: komm-gk-osch-arenda-termin-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 29, § 1. Название договора
+  anchor: носят филологический характер
+norms_at_source: []
+concepts:
+- dogovor-imushchestvennogo-nayma
+position_type: interpretation
+thesis: Наем и аренда различаются лишь филологически, не юридически
+position: Комментарий указывает, что термины «наем» и «аренда» не разграничивались законодательством,
+  а выбор названия определяется правовым обыкновением. По юридической сути это один и тот же договор.
+quote:
+  text: Различия между ними носят филологический характер
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

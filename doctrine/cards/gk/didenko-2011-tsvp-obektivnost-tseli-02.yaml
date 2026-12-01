@@ -1,0 +1,33 @@
+id: didenko-2011-tsvp-obektivnost-tseli-02
+source_id: didenko-2011-kompleksnye-obrazovaniya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Природа комплексных правовых образований (А. Диденко)
+  anchor: Общественная нужда - оценочная категория
+norms_at_source: []
+concepts:
+- sistema-prava
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Цель выделения целевой ветви права объективна и определяется общественной нуждой
+position: 'Диденко считает, что выбор цели ветви права не свободен: он определяется оценочными понятиями
+  общественной потребности, социальной справедливости и политической целесообразности. Поэтому нельзя
+  создать ни отрасль, ни целевую ветвь «банно-прачечного права»: общественной нужды в них нет, и искусственная
+  ветвь со временем сошла бы на нет. Нужду, как оценочную категорию, способны определить государство,
+  законодатель и общество.'
+quote:
+  text: Общественная нужда - оценочная категория
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

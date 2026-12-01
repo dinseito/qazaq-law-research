@@ -1,0 +1,34 @@
+id: rashidova-2006-peredoverenie-02
+source_id: rashidova-2006-predstavitelstvo
+evidence: primary
+reported_in: null
+locator:
+  page: 256
+  section: Передоверие
+  anchor: Мы полагаем, что вправе
+norms_at_source:
+- act: gk-op
+  article: '169'
+  edition: ред. 2006
+concepts:
+- predstavitelstvo
+- peredoverie
+position_type: interpretation
+thesis: При передоверии можно ограничить полномочия по сравнению с первоначальными
+position: 'Рассматривая пример, где представитель при передоверии дал новому лицу лишь право продажи квартиры,
+  хотя сам мог ее продать или обменять, Рашидова полагает, что он вправе ограничить рамки полномочий.
+  Основание: ГК лишь запрещает выходить за пределы первоначальной доверенности и не требует равного объема.
+  Она отмечает также, что ГК не регулирует, могут ли полномочия по передоверию быть меньшими или равными
+  первоначальным.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Рассуждение построено на гипотетическом примере автора (доверенность С. на квартиру в Алматы).

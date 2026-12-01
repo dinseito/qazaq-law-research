@@ -1,0 +1,35 @@
+id: klimkin-2019-ustavnyy-kapital-01
+source_id: klimkin-2019-vestnik-izpi
+evidence: primary
+reported_in: null
+locator:
+  page: 111
+  section: null
+  anchor: null
+norms_at_source:
+- act: zakon-too
+  article: '23'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- ustavnyy-kapital-too
+- dolya-v-too
+position_type: critique
+thesis: Нулевой капитал лишает смысла понятие доли
+position: Климкин считает, что нулевой минимальный уставный капитал для субъектов малого предпринимательства
+  лишает смысла понятие доли в уставном капитале, от которого зависят голоса, распределение дохода и ликвидационная
+  квота.
+quote:
+  text: как исчислить долю от нуля?!
+  page: 111
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

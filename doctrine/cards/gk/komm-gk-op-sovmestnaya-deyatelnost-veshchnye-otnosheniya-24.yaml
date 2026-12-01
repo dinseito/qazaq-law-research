@@ -1,0 +1,39 @@
+id: komm-gk-op-sovmestnaya-deyatelnost-veshchnye-otnosheniya-24
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 228 ГК (Общая часть)
+  anchor: Одной из особенностей ГК является помещение главы о
+norms_at_source:
+- act: gk-op
+  article: '228'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- dogovor-o-sovmestnoy-deyatelnosti
+- obshchaya-sobstvennost
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Из договора о совместной деятельности возникают вещные относительные отношения общей собственности
+position: Комментарий объясняет размещение главы о совместной деятельности в Общей части ГК тем, что из
+  этого договора возникают не обязательственные отношения, а вещные относительные отношения общей собственности.
+  Простое товарищество отличается от хозяйственного отсутствием юридического лица, и договор о совместной
+  деятельности следует отличать от учредительного договора.
+quote:
+  text: возникают не обязательственные правоотношения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

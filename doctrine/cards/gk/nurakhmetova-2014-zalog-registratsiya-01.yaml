@@ -1,0 +1,36 @@
+id: nurakhmetova-2014-zalog-registratsiya-01
+source_id: nurakhmetova-2014-sovmestnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: 3
+  section: Основная часть (регистрация прав и залог недвижимости супругов)
+  anchor: не яв ляется не закон ным или не право мерным
+norms_at_source:
+- act: gk-op
+  article: '220'
+  point: '3'
+  edition: ред. 2014
+concepts:
+- sovmestnaya-sobstvennost-suprugov
+position_type: practice-review
+thesis: Залог с указанием одного супруга-собственника законен, регистрация обязательна
+position: Автор считает, что указание в договоре залога только одного из собственников недвижимости при
+  наличии нотариально удостоверенного согласия другого супруга не является незаконным или неправомерным,
+  а потому регистрирующий орган обязан зарегистрировать такой договор. Она отмечает также, что при регистрации
+  прав на недвижимость, являющуюся общей совместной собственностью, в Регистр недвижимости вносятся сведения
+  об обоих супругах.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'В текстовом слое PDF разрывы внутри слов, поэтому дословная цитата не приводится, а опорная фраза
+  скопирована как в тексте. Номера страниц: страницы PDF (печатная с. = с. PDF + 117). Закон о государственной
+  регистрации прав на недвижимое имущество от 26.07.2007 № 310-III в norms_at_source не включен.'

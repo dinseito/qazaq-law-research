@@ -1,0 +1,35 @@
+id: suleimenov-2013-korporativnye-otnosheniya-korporatsii-via-karagusov-01
+source_id: suleimenov-2013-grazhdanskoe-pravo-korporativnye-otnosheniya
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2020-korp-upravlenie-struktura
+  section: 20. Корпоративные отношения и корпорации
+  anchor: обоснованность точки зрения о том, что формирование
+locator:
+  page: null
+  section: 20. Корпоративные отношения и корпорации
+  anchor: корпоративные отношения связаны с частью юридических лиц
+norms_at_source: []
+concepts:
+- korporatsiya
+- korporativnye-otnosheniya
+position_type: definition
+thesis: Корпоративные отношения связаны лишь с частью юридических лиц, с корпорациями
+position: Карагусов приводит как обоснованное утверждение Сулейменова, что корпоративные отношения связаны
+  не со всеми юридическими лицами, а только с корпорациями. Из этого он выводит, что корпоративная структура
+  и корпоративное управление возможны лишь в организациях корпоративного типа.
+quote:
+  text: «корпоративные отношения связаны с частью юридических лиц - корпорациями»
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Цитата дана Карагусовым со ссылкой на Сулейменов М.К. (Гражданское право и корпоративные отношения:
+  проблемы теории и практики, Алматы, 2013, с. 44); сама работа Сулейменова не читалась.'

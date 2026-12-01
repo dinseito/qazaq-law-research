@@ -1,0 +1,38 @@
+id: saukenova-nd-surrogat-samostoyatelnyy-dogovor-01
+source_id: saukenova-nd-surrogatnoe-materinstvo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Договор суррогатного материнства по законодательству Республики Казахстан (С. Саукенова)
+  anchor: имеются все основания для выделения
+norms_at_source:
+- act: gk-osch
+  article: '683'
+  edition: ред. 2013
+concepts:
+- dogovor-okazaniya-uslug
+- vozmezdnost-dogovora
+- realnyy-i-konsensualnyy-dogovor
+position_type: interpretation
+thesis: Договор суррогатного материнства самостоятелен, это не оказание услуг
+position: Саукенова считает договор суррогатного материнства консенсуальным и сходным по признакам с возмездным
+  оказанием услуг (ст. 683 ГК). Включать его в перечень договоров возмездного оказания услуг, как предлагает
+  Е.С. Митрякова, она не согласна, потому что договор может быть и безвозмездным, если суррогатной матерью
+  выступает близкая родственница заказчиков. Поэтому она предлагает рассматривать его как самостоятельный
+  вид договоров.
+quote:
+  text: имеются все основания для выделения его в самостоятельный вид договоров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Договор урегулирован Кодексом РК «О браке (супружестве) и семье» (гл. 9), он в norms_at_source
+  не включен. Позиция Митряковой (российский автор) карточкой не оформлена.

@@ -1,0 +1,43 @@
+id: danabaev-2016-vindikatsiya-01
+source_id: danabaev-2016-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: о пунктах 8 и 9 НП ВС № 6'
+  anchor: является исчерпывающим
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '260'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- posledstviya-nedeystvitelnosti
+- tolkovanie-vs
+position_type: critique
+thesis: Виндикация не может быть «иным последствием» недействительности сделки
+position: Данабаев исходит из того, что перечень последствий недействительности в ст. 157 ГК исчерпывающий,
+  и потому не соглашается с разъяснением НП ВС о том, что виндикация по ст. 260 ГК является иным последствием
+  недействительности сделки.
+quote:
+  text: перечень последствий недействительности сделки, указанный в статье 157 Главы 4 «Сделки» Гражданского
+    кодекса, является исчерпывающим
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+  point: '8'
+- act: np-vs-2016-6
+  point: '9'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Редакция ст. 157 ГК до 10.03.2017; после 2017 г. структура статьи изменилась, вывод об исчерпывающем
+  перечне нужно проверять заново.

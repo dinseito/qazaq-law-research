@@ -1,0 +1,36 @@
+id: komm-gk-op-pravosposobnost-yul-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 35 ГК (Общая часть)
+  anchor: они обладают общей и равной правоспособностью
+norms_at_source:
+- act: gk-op
+  article: '35'
+  edition: ред. 1998
+concepts:
+- pravosposobnost-yuridicheskogo-lica
+position_type: interpretation
+thesis: Коммерческие юрлица обладают общей правоспособностью, некоммерческие специальной
+position: 'Авторы описывают переход от прежнего подхода, при котором все юридические лица имели специальную
+  правоспособность и сделки вне целей деятельности были недействительны, к новому: коммерческие организации
+  могут совершать все незапрещенные действия и обладают общей и равной правоспособностью. Некоммерческие
+  вправе совершать лишь предусмотренное уставом, поэтому их правоспособность специальная.'
+quote:
+  text: они обладают общей и равной правоспособностью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,39 @@
+id: klimkin-2013-prinuditelnyy-vykup-yuridicheskaya-tekhnika-02
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 34 Закона о ТОО
+  anchor: грешит пороками юридической техники
+norms_at_source:
+- act: zakon-too
+  article: '34'
+  point: '2'
+  edition: ред. 2013
+- act: zakon-too
+  article: '28'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- prinuditelnyy-vykup-doli
+position_type: critique
+thesis: П. 2 ст. 34 страдает пороками юридической техники
+position: 'Климкин критикует п. 2 ст. 34: по п. 2 ст. 28 утрата права на долю по любым основаниям влечет
+  выбытие участника, а ст. 34 трактует принудительный выкуп и выбытие как не связанные юридические факты.
+  Кроме того, из нормы не следует, что вред должен быть причинен именно как участником и находиться в
+  прямой причинной связи с осуществлением его прав и обязанностей; иной вред возмещается на общих основаниях.'
+quote:
+  text: Пункт 2 комментируемой статьи грешит пороками юридической техники
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,33 @@
+id: suleimenov-2013-korporativnoe-pravo-chast-grazhdanskogo-via-karagusov-01
+source_id: suleimenov-2013-grazhdanskoe-pravo-i-korp-otnosheniya
+evidence: secondary-paraphrase
+reported_in:
+  source_id: karagusov-2016-development-company-law
+  section: 4. Inadequate institutionalisation of company/corporate law in Kazakhstan
+  anchor: according to Suleimenov, corporate law shall be considered a part of civil law
+locator:
+  page: null
+  section: по сноске 18 у Карагусова, с. 43-44 сборника
+  anchor: corporate law shall be considered a part of civil law
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- predmet-i-metod-grazhdanskogo-prava
+position_type: interpretation
+thesis: Корпоративное право часть гражданского права, отдельный институт
+position: По изложению Карагусова, Сулейменов считает корпоративное право частью гражданского права, развивающейся
+  как отдельный институт об участии в корпоративных организациях и управлении ими. Хотя чаще его относят
+  к праву юридических лиц, институт юридических лиц, по Сулейменову, регулирует внешние отношения, а корпоративные
+  отношения являются внутренними организационными.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Страницы 43-44 сборника взяты из сноски 18 у Карагусова, оригинал не проверялся. Сравни suleimenov-2021-korp-otnosheniya-01.

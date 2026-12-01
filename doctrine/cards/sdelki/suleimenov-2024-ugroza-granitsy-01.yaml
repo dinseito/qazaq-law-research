@@ -1,0 +1,45 @@
+id: suleimenov-2024-ugroza-granitsy-01
+source_id: suleimenov-2024-poroki-voli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: об угрозе привлечь к ответственности'
+  anchor: это не угроза, а реализация права
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '9'
+  edition: ред. 2024
+- act: gk-op
+  article: '2'
+  point: '2'
+  edition: ред. 2024
+- act: gk-op
+  article: '349'
+  point: '2'
+  edition: ред. 2024
+concepts:
+- ugroza
+- poroki-voli
+position_type: interpretation
+thesis: Угроза ответственностью по другим договорам не порок воли
+position: 'Сулейменов проводит границу внутри правомерных угроз: если сторона предлагает отказаться от
+  привлечения контрагента к ответственности по другим договорам взамен на согласие с условиями, то это
+  реализация права по п. 2 ст. 2 и п. 2 ст. 349 ГК, а не угроза, и основанием недействительности она не
+  служит.'
+quote:
+  text: по существу отношений это не угроза, а реализация права заявляющего предложение о заключении сделки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Для отнесения угрозы к основаниям автор предлагает смотреть не только на психическое воздействие,
+  но и на существо вытекающего из нее обязательства.

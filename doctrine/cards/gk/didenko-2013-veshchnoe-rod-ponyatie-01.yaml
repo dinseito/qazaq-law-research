@@ -1,0 +1,33 @@
+id: didenko-2013-veshchnoe-rod-ponyatie-01
+source_id: didenko-2013-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. II. К вопросу о понятии вещного права'
+  anchor: вещные права не образуют единого родового понятия
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: definition
+thesis: Вещные права не образуют единого родового понятия
+position: 'Диденко полагает, что общее научное определение вещных прав сегодня предложить невозможно:
+  права, отделяемые от обязательственных, разнородны и различаются по существенным признакам. «Вещные
+  права» он считает словесным обозначением, охватывающим чисто вещные и смешанные вещно-обязательственные
+  права, поэтому в строго научном плане правильнее говорить об отдельных вещных правах, а не о разновидностях
+  вещного права.'
+quote:
+  text: вещные права не образуют единого родового понятия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

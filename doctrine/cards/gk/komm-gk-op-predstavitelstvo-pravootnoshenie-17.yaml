@@ -1,0 +1,38 @@
+id: komm-gk-op-predstavitelstvo-pravootnoshenie-17
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 163 ГК (Общая часть)
+  anchor: Но все же необходимо признать, что представительством является
+norms_at_source:
+- act: gk-op
+  article: '163'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- predstavitelstvo
+- doverennost
+position_type: interpretation
+thesis: Представительство есть правоотношение между представляемым и представителем
+position: 'Комментарий признает, что представительство возникает между представляемым и представителем,
+  а отношения представителя с третьим лицом лишь реализуют полномочия и самостоятельного характера не
+  имеют. Для третьего лица фигура представителя значения не имеет: права и обязанности возникают непосредственно
+  у представляемого.'
+quote:
+  text: представительством является правоотношение между представляемым и представителем
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

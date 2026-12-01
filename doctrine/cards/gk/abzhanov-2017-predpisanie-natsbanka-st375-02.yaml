@@ -1,0 +1,40 @@
+id: abzhanov-2017-predpisanie-natsbanka-st375-02
+source_id: abzhanov-2017-otvetstvennost-banka-zaimodatelya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Д. Абжанов. Об ответственности банка - заимодателя по договору банковского займа
+  anchor: основанием прекращения обязательства в силу статьи 375
+norms_at_source:
+- act: gk-op
+  article: '375'
+  point: null
+  edition: ред. 2017
+concepts:
+- bankovskiy-zaym
+- prekrashchenie-obyazatelstva-aktom-gosorgana
+position_type: interpretation
+thesis: Предписание Нацбанка прекращает обязательство банка по выдаче займа (ст. 375)
+position: По мнению автора, письменное предписание Национального банка прекратить выдачу займов определенных
+  признаков является публичным актом, который по ст. 375 ГК РК прекращает обязательство банка по невыданной
+  части займа. Поэтому банк не вправе исполнять, а заемщик не вправе требовать исполнения, и ответственности
+  банка перед заемщиком по этому основанию нет. Вывод некоторых юристов, что банк не вправе отказать,
+  он считает ошибочным.
+quote:
+  text: письменное предписание является публичным актом
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - didenko-2006-akt-gosorgana-nevozmozhnost-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор прямо ссылается на Диденко А.Г. и принимает его критерий юридической невозможности (см. вторичную
+  карточку). Законность самих предписаний автор не анализирует. Названа также ст. 46 Закона «О банках»
+  (акт вне перечня кодов).

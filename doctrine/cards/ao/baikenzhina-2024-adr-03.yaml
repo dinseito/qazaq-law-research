@@ -1,0 +1,32 @@
+id: baikenzhina-2024-adr-03
+source_id: baikenzhina-2024-adr-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Results
+  anchor: The judge of the first instance must make all his
+norms_at_source: []
+concepts:
+- korporativnye-spory
+position_type: interpretation
+thesis: Судья первой инстанции должен стремиться к медиативному урегулированию корпоративного спора
+position: 'На примере рассмотренного дела авторы подчеркивают роль судьи первой инстанции: он обязан приложить
+  все профессиональные и процессуальные усилия к разрешению корпоративного спора, поскольку итог не должен
+  быть чьим-то выигрышем или проигрышем. В деле, где суд первой инстанции отказал в иске, стороны пришли
+  к медиативному соглашению только в апелляции.'
+quote:
+  text: The judge of the first instance must make all his professional and procedural efforts
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 116. Тема процессуальная (медиация в корпоративных спорах); позиция высказана
+  по неназванному делу Карагандинской области, ссылки на норму ГПК, которая это требует, нет.

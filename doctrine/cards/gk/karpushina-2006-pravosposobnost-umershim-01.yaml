@@ -1,0 +1,30 @@
+id: karpushina-2006-pravosposobnost-umershim-01
+source_id: karpushina-2006-bezvestnoe-otsutstvie
+evidence: primary
+reported_in: null
+locator:
+  page: 210
+  section: Правовые последствия объявления гражданина умершим
+  anchor: объявление гражданина умершим не по всем вопросам совпадает
+norms_at_source: []
+concepts:
+- obyavlenie-umershim
+position_type: interpretation
+thesis: Объявление умершим не прекращает правоспособности, последствия совпадают не по всем вопросам
+position: Карпушина считает, что последствия объявления умершим в основном совпадают с последствиями фактической
+  смерти, но не по всем вопросам. В частности, правоспособность гражданина, объявленного умершим, прекращается
+  лишь с его фактической смертью, поэтому сделки, совершенные им там, где об объявлении не знали, действительны.
+quote:
+  text: не прекращает его правоспособности, она прекращается лишь с момента его фактической смерти
+  page: 210
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма автором в этом месте не названа (ст. 31 и 32 ГК упоминаются на соседних страницах).

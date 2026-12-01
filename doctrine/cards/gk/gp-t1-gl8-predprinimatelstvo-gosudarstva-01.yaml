@@ -1,0 +1,42 @@
+id: gp-t1-gl8-predprinimatelstvo-gosudarstva-01
+source_id: duisenova-ilyasova-suleimenov-gp-t1-gl8
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 8, § 2. Формы участия государства в гражданском обороте
+  anchor: предпринимательскую деятельность государства нельзя ограничить
+norms_at_source:
+- act: gk-op
+  article: '10'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+- act: gk-op
+  article: '114'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- predprinimatelskoe-pravo
+- gosudarstvo-kak-subekt-mchp
+position_type: de-lege-ferenda
+thesis: Предпринимательское участие государства не исчерпывается государственными предприятиями и долями
+  в капитале
+position: Авторы полагают, что предпринимательскую деятельность государства нельзя ограничить созданием
+  государственных предприятий и участием в уставных капиталах (ст. 30 Закона о конкуренции), так как концессия
+  и недропользование по признакам ближе к предпринимательским отношениям. Со ссылкой на ст. 114 ГК они
+  считают целесообразным признать формы участия государства в предпринимательстве более широкими.
+quote:
+  text: целесообразно признать, что формы участия государства в предпринимательских отношения должны быть
+    шире
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о конкуренции и Закон о концессиях упомянуты в тексте, в norms_at_source не включены.

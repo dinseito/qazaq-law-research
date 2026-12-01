@@ -1,0 +1,37 @@
+id: idrysheva-2020-publkomp-vosstanovlenie-01
+source_id: idrysheva-2020-publichnye-kompanii
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 5
+  section: Выводы
+  anchor: восстановления института публичной компании
+norms_at_source:
+- act: zakon-ao
+  article: 4-1
+  edition: ред. до 02.07.2018 (статья исключена)
+concepts:
+- publichnaya-kompaniya
+- aktsionernoe-obshchestvo
+position_type: de-lege-ferenda
+thesis: Институт публичной компании в Законе об АО надо восстановить
+position: 'Авторы полагают, что исключение института публичных компаний из Закона об АО в 2018 г. было
+  неверным шагом: вместо усиления требований к АО государство пошло обратным путем. Цели вхождения страны
+  в топ-50 или топ-30 могут быть достигнуты, в числе прочего, восстановлением института публичной компании
+  и применением принципов ОЭСР на практике.'
+quote:
+  text: восстановления института публичной компании и реализации на практике принципов ОЭСР
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 73 + (N-1), т.е. PDF 5 = с. 77. Ст. 4-1 Закона об
+  АО введена 19.02.2007 и исключена Законом РК от 02.07.2018 (по снимку закона). Позиция высказана о праве
+  до 2018 г. и о норме, ныне утратившей силу.'

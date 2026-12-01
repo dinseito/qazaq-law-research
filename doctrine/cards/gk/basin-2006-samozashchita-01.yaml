@@ -1,0 +1,35 @@
+id: basin-2006-samozashchita-01
+source_id: basin-2006-operativnye-sanktsii
+evidence: primary
+reported_in: null
+locator:
+  page: 98
+  section: Оперативные санкции (соотношение с самозащитой)
+  anchor: все организационные меры, защищающие против уже совершенного нарушения
+norms_at_source:
+- act: gk-op
+  article: '9'
+  edition: ред. 2006
+concepts:
+- samozashchita
+- operativnye-sanktsii
+position_type: interpretation
+thesis: В самозащиту входят все организационные меры против совершенного нарушения
+position: Авторы относят оперативные санкции к самозащите и возражают против узкого понимания самозащиты
+  (Сарбаш, Свердлык и Страунинг), которое выводит их за ее пределы. Они полагают, что в самозащиту должны
+  быть допущены все организационные меры против уже совершенного нарушения, и отмечают, что ГК РК (ст.
+  9) содержит понятие самозащиты.
+quote:
+  text: Мы же, напротив, полагаем, что сюда должны быть допущены все организационные меры
+  page: 98
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Спорят с российскими авторами; их позиции отдельными карточками не оформлялись.

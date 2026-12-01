@@ -1,0 +1,35 @@
+id: alikhanova-2018-ikhsanov-sposoby-vozmeshcheniya-01
+source_id: ikhsanov-2004-gp-t3-vred
+evidence: secondary-paraphrase
+reported_in:
+  source_id: alikhanova-2018-ispolnenie-deliktnogo-obyazatelstva
+  section: Алиханова Г. Исполнение деликтного обязательства
+  anchor: по мнению У.И. Ихсанова, из содержания ст. 934
+locator:
+  page: null
+  section: Алиханова Г. Исполнение деликтного обязательства
+  anchor: по мнению У.И. Ихсанова, из содержания ст. 934
+norms_at_source:
+- act: gk-osch
+  article: '934'
+  edition: ред. 2018
+concepts:
+- deliktnoe-obyazatelstvo
+position_type: interpretation
+thesis: Возмещение вреда возможно в натуре и в денежной компенсации
+position: По изложению Алихановой, Ихсанов выводит из ст. 934 ГК РК, что вред возмещается либо в натуре
+  (вещь того же рода и качества или ремонт), либо компенсационно, то есть выплатой денег. Выбор способа
+  решается по обстоятельствам дела.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Алиханова пишет «У.И. Ихсанов», в сноске указан Ихсанов У.К., Ихсанов Е.У.; инициалы проверить.
+  Страница цитируемой работы в сноске: 72. Норма названа в пересказе Алихановой, не по первоисточнику.'

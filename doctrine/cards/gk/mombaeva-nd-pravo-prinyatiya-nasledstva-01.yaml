@@ -1,0 +1,32 @@
+id: mombaeva-nd-pravo-prinyatiya-nasledstva-01
+source_id: mombaeva-nd-nasledstvennoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Применение отдельных норм наследственного права
+  anchor: является субъективным гражданским правом
+norms_at_source: []
+concepts:
+- nasledovanie
+position_type: definition
+thesis: Право на принятие наследства есть субъективное гражданское право с альтернативным содержанием
+position: 'Автор определяет наследственное правоотношение, возникающее в момент открытия наследства: его
+  содержание составляют право наследника принять наследство или отказаться и обязанность всех воздерживаться
+  от препятствования. Право на принятие наследства она называет субъективным гражданским правом, сводящимся
+  к закрепленной за наследником возможности выбрать между принятием и отказом.'
+quote:
+  text: является субъективным гражданским правом, содержание которого сводится к закрепленной
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Определение дано в судебном обзоре без ссылок на источник и статьи; в тексте часть букв набрана
+  латиницей, цитата скопирована как есть.

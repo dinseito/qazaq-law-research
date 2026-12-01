@@ -1,0 +1,31 @@
+id: tulenova-nd-dolevoe-uchastie-01
+source_id: tulenova-nd-dolevoe-uchastie
+evidence: secondary-paraphrase
+reported_in:
+  source_id: ilyasova-kazieva-2013-dolevoe-uchastie
+  section: Правовая природа и сфера применения договора долевого участия в жилищном строительстве
+  anchor: Г.К. Туленова, не останавливаясь на анализе
+locator:
+  page: null
+  section: null
+  anchor: Г.К. Туленова, не останавливаясь на анализе
+norms_at_source: []
+concepts:
+- dogovor-dolevogo-uchastiya
+position_type: interpretation
+thesis: Договор долевого участия есть самостоятельная договорная конструкция
+position: Туленова, как ее излагают Ильясова и Казиева, не разбирая сходство со смежными договорами, считает
+  договор долевого участия в жилищном строительстве самостоятельной договорной конструкцией со своими
+  предметом, содержанием, ответственностью и нормативной базой.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Год работы в сноске не указан (источник: ИС Параграф). Страницы первоисточника неизвестны.'

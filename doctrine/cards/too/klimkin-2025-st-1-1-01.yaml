@@ -1,0 +1,35 @@
+id: klimkin-2025-st-1-1-01
+source_id: klimkin-2025-38-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел 1: новая ст. 1-1 Закона о ТОО (цели, задачи и принципы)'
+  anchor: довольно странно выглядит идея разъяснения цели
+norms_at_source:
+- act: zakon-too
+  article: 1-1
+  point: null
+  edition: ред. 2025 (с учетом Закона от 05.07.2024 № 115-VIII)
+concepts:
+- tseli-i-printsipy-zakona-too
+position_type: critique
+thesis: Статья 1-1 Закона о ТОО по форме и содержанию сомнительна
+position: 'Климкин критически оценивает введение ст. 1-1: п. 1, 2 представляют собой преамбулу, и разъяснять
+  цели закона спустя почти 27 лет после принятия странно; название статьи не соответствует содержанию,
+  а перечень принципов в п. 3 небесспорен. Он критически оценивает как идею самой статьи, так и ее содержание.'
+quote:
+  text: довольно странно выглядит идея разъяснения цели, основания принятия Закона о ТОО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана о редакции после Закона от 05.07.2024 № 115-VIII (по тексту, 38-й закон, изменивший
+  Закон о ТОО). Закон о правовых актах упомянут автором, в norms_at_source не включен.

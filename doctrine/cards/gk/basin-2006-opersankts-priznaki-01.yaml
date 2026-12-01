@@ -1,0 +1,34 @@
+id: basin-2006-opersankts-priznaki-01
+source_id: basin-2006-operativnye-sanktsii
+evidence: primary
+reported_in: null
+locator:
+  page: 93
+  section: Оперативные санкции как средство защиты гражданских прав
+  anchor: следует прибегнуть к анализу совокупности признаков
+norms_at_source:
+- act: gk-op
+  article: '9'
+  edition: ред. 2006
+concepts:
+- operativnye-sanktsii
+position_type: definition
+thesis: Оперативные санкции выделяются по совокупности трех признаков
+position: 'Авторы считают, что единого диагностического признака оперативных санкций нет, и предлагают
+  совокупность признаков: организационный характер воздействия без прямой направленности на имущество
+  нарушителя, самостоятельное применение контрагентом, применение за сам факт нарушения. Родовым понятием
+  остаются меры защиты права по ст. 9 ГК.'
+quote:
+  text: следует прибегнуть к анализу совокупности признаков, характеризующих оперативные санкции
+  page: 93
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы Басин и Диденко; в тексте суждения выражены от первого лица множественного числа.

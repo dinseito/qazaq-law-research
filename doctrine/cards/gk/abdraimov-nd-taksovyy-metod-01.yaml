@@ -1,0 +1,36 @@
+id: abdraimov-nd-taksovyy-metod-01
+source_id: abdraimov-zharylkasyn-ekologicheskiy-vred
+evidence: secondary-paraphrase
+reported_in:
+  source_id: ilyasova-nd-vozmeshchenie-vreda-prirodopolzovateli
+  page: null
+  section: 'Ильясова К. Возмещение вреда (ущерба), причиненного природопользователями окружающей среде
+    и имуществу: вопросы соотношения'
+  anchor: Некоторые казахстанские авторы также разделяют позицию
+locator:
+  page: null
+  section: 'Ильясова К. Возмещение вреда (ущерба), причиненного природопользователями окружающей среде
+    и имуществу: вопросы соотношения'
+  anchor: Некоторые казахстанские авторы также разделяют позицию
+norms_at_source: []
+concepts:
+- vozmeshchenie-ekologicheskogo-vreda
+position_type: interpretation
+thesis: Таксовый метод возмещения экологического вреда вынужден и исторически временен
+position: По пересказу Ильясовой, Абдраимов и Жарылкасын рассматривают таксовый метод как вынужденное
+  и исторически временное отступление от обычной формы возмещения вреда. Причиной они называют отставание
+  естественных и экономических наук от потребностей судебной практики и невозможность установить отдаленные
+  экологические последствия.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пересказ дан Ильясовой со ссылкой на электронный текст в ИС Параграф без года и страниц; ее собственное
+  отношение к этой позиции в тексте описано как созвучное, без оценки.

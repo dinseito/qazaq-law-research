@@ -1,0 +1,41 @@
+id: didenko-2006-obshchaya-teoriya-dogovora-02
+source_id: didenko-2006-kategoriya-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: 379
+  section: Категория договора, ее место и значение в постсоветском праве
+  anchor: нельзя создать общей теории договора
+norms_at_source:
+- act: gk-op
+  article: '1'
+  point: '3'
+  edition: ред. 2006
+- act: gk-op
+  article: '1'
+  point: '4'
+  edition: ред. 2006
+concepts:
+- ponyatie-dogovora
+position_type: interpretation
+thesis: Общую теорию договора в рамках правовой науки создать нельзя
+position: Диденко считает, что договор не поднимается до категории общей теории права и замыкается на
+  понятийном аппарате отдельных отраслей, поэтому разработка общей теории договора неперспективна. Он
+  ссылается на разные способы согласования воль, обеспечения и ответственности в разных отраслях, а субсидиарное
+  применение норм ГК о договоре (пп. 3, 4 ст. 1 ГК) сущности разноотраслевых договоров не меняет. Более
+  перспективным он называет исследование каждого договора в рамках его отрасли.
+quote:
+  text: нельзя создать общей теории договора в рамках правовой науки
+  page: 379
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор полемизирует с российским автором (В.В. Иванов), чья позиция не оформлена. Статья написана
+  до 2003 г.

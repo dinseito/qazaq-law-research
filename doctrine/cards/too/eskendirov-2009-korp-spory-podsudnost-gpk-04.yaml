@@ -1,0 +1,36 @@
+id: eskendirov-2009-korp-spory-podsudnost-gpk-04
+source_id: eskendirov-2009-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Корпоративные споры, понятие и подсудность
+  anchor: возможно, устранить, только дополнив абзац 2 пункта 2 статьи 24 ГПК
+norms_at_source:
+- act: zakon-too
+  article: '34'
+  point: null
+  edition: ред. 2009
+concepts:
+- korporativnye-spory
+- prinuditelnyy-vykup-doli
+position_type: critique
+thesis: Перечень корпоративных споров в ГПК неполон
+position: Автор считает, что ч. 2 ст. 24 ГПК содержит исчерпывающий перечень корпоративных споров и не
+  охватывает споры по ст. 34 Закона о ТОО (принудительный выкуп доли, выбытие участника), что создает
+  вопросы подсудности. Он предлагает дополнить перечень подпунктом 5 либо формулой об иных спорах из законодательства
+  об АО и хозяйственных товариществах. До этого такие споры, по его оценке, разрешаются районными судами.
+quote:
+  text: возможно, устранить, только дополнив абзац 2 пункта 2 статьи 24 ГПК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Процессуальная норма (ГПК) в норму-код не вынесена. Редакция ГПК с 2009 г. менялась.

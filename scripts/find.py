@@ -1,0 +1,143 @@
+#!/usr/bin/env python3
+"""Поиск карточек позиций по понятию, норме, автору или тексту.
+
+Примеры:
+  python3 scripts/find.py --list-concepts
+  python3 scripts/find.py --concept dolya-v-too
+  python3 scripts/find.py --concept dolya-v-too --related
+  python3 scripts/find.py --norm gk-op:157
+  python3 scripts/find.py --author Климкин
+  python3 scripts/find.py --text перерегистрац
+  python3 scripts/find.py --coverage
+"""
+import argparse
+import sys
+
+from _lib import (best_url, cite_source, load_cards, load_concepts, load_crosswalk,
+                  load_sources)
+
+STATUS_RU = {"unchanged": "норма не менялась", "amended": "НОРМА ИЗМЕНЕНА",
+             "moved": "НОРМА ПЕРЕНЕСЕНА", "repealed": "НОРМА УТРАТИЛА СИЛУ",
+             "unknown": "соответствие НЕ СВЕРЕНО"}
+
+
+def norm_line(n, xw):
+    point = n.get("point") or ""
+    key = (n["act"], str(n["article"]), str(point), n.get("edition", ""))
+    row = xw.get(key)
+    label = f"{n['act']} ст. {n['article']}" + (f" п. {point}" if point else "") + f" ({n.get('edition', '?')})"
+    if not row:
+        return f"{label} -> строки в crosswalk нет: соответствие НЕ СВЕРЕНО"
+    cur = f"{row['current_act']} ст. {row['current_article']}" + (f" п. {row['current_point']}" if row['current_point'] else "")
+    note = f"; {row['change_note']}" if row["change_note"] else ""
+    checked = f" [проверено {row['checked_at']}]" if row["checked_at"] else ""
+    return f"{label} -> сейчас: {cur}: {STATUS_RU.get(row['status'], row['status'])}{note}{checked}"
+
+
+def print_card(c, sources, xw):
+    s = sources.get(c["source_id"], {})
+    loc = c.get("locator") or {}
+    where = []
+    if loc.get("page"):
+        where.append(f"с. {loc['page']}")
+    if loc.get("section"):
+        where.append(f"разд. {loc['section']}")
+    if loc.get("anchor"):
+        where.append(f"опорная фраза: «{loc['anchor']}»")
+    url = best_url(s)
+    print(f"=== {c['id']}  [{c['status']}; {c['evidence']}; {c['position_type']}]")
+    if c.get("thesis"):
+        print(f"Тезис: {c['thesis']}")
+    print(f"Источник: {cite_source(s)}")
+    print(f"Место: {', '.join(where) or 'не указано'}")
+    if url and url.get("access") in ("open", "free-view", "captcha"):
+        print(f"Ссылка: {url['url']} (доступ: {url.get('access')}, размещено: {url.get('host')})")
+    else:
+        rs = sources.get((c.get("reported_in") or {}).get("source_id"), {})
+        ru = best_url(rs) if rs else None
+        if ru:
+            print(f"Ссылка: открытого текста нет; в сноске дать «цит. по:» {cite_source(rs)} {ru['url']}")
+        else:
+            print("Ссылка: открытого текста нет, источника цитирования нет")
+    if c.get("reported_in"):
+        r = c["reported_in"]
+        rs = sources.get(r.get("source_id"), {})
+        names = {"page": "с.", "section": "разд.", "anchor": "опорная фраза:"}
+        extra = ", ".join(f"{names.get(k, k)} {v}" for k, v in r.items() if k != "source_id")
+        print(f"Известно по: {cite_source(rs)} ({extra})")
+    print(f"Позиция: {c['position']}")
+    if c.get("quote"):
+        q = c["quote"]
+        print(f"Цитата: «{q['text']}»" + (f" (с. {q['page']})" if q.get("page") else ""))
+    for n in c.get("norms_at_source") or []:
+        print("Норма в источнике: " + norm_line(n, xw))
+    for cp in c.get("court_position") or []:
+        print(f"Разъяснение ВС: {cp['act']}" + (f" п. {cp['point']}" if cp.get("point") else ""))
+    rel = c.get("relations") or {}
+    if rel.get("disputes"):
+        print("Спорит с: " + ", ".join(rel["disputes"]))
+    if rel.get("agrees_with"):
+        print("Согласен с: " + ", ".join(rel["agrees_with"]))
+    if c.get("notes"):
+        print(f"Примечание: {c['notes']}")
+    print()
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--concept")
+    ap.add_argument("--related", action="store_true", help="добавить связанные понятия")
+    ap.add_argument("--norm", help="act:article, например gk-op:157")
+    ap.add_argument("--author")
+    ap.add_argument("--text")
+    ap.add_argument("--list-concepts", action="store_true")
+    ap.add_argument("--coverage", action="store_true")
+    a = ap.parse_args()
+
+    cards, sources, concepts, xw = load_cards(), load_sources(), load_concepts(), load_crosswalk()
+
+    if a.list_concepts or a.coverage:
+        for cid, c in concepts.items():
+            n = sum(cid in (k.get("concepts") or []) for k in cards)
+            print(f"{cid:45} {n:3} карт.  {c['label_ru']}")
+        return
+
+    selected = cards
+    if a.concept:
+        if a.concept not in concepts:
+            sys.exit(f"Понятия {a.concept} нет в словаре. Список: --list-concepts")
+        wanted = {a.concept}
+        if a.related:
+            wanted |= set(concepts[a.concept].get("related") or [])
+        selected = [c for c in selected if wanted & set(c.get("concepts") or [])]
+        con = concepts[a.concept]
+        print(f"# Понятие: {con['label_ru']} ({a.concept})")
+        for n in con.get("norms") or []:
+            print(f"Норма: {n['act']} ст. {n['article']}" + (f" п. {n['point']}" if n.get("point") else ""))
+        for cp in con.get("court") or []:
+            print(f"Разъяснение ВС: {cp['act']}" + (f" п. {cp['point']}" if cp.get("point") else ""))
+        for h in con.get("history") or []:
+            print(f"История: {h['date']}: {h['event']}")
+        print()
+    if a.norm:
+        act, art = a.norm.split(":")
+        selected = [c for c in selected if any(n["act"] == act and str(n["article"]) == art
+                                                for n in c.get("norms_at_source") or [])]
+    if a.author:
+        selected = [c for c in selected
+                    if any(a.author.lower() in au.lower() for au in sources.get(c["source_id"], {}).get("authors", []))]
+    if a.text:
+        t = a.text.lower()
+        selected = [c for c in selected if t in (c.get("position") or "").lower()
+                    or t in ((c.get("quote") or {}).get("text") or "").lower()]
+
+    srcs = {c["source_id"] for c in selected}
+    print(f"# Найдено карточек: {len(selected)}; источников: {len(srcs)}; "
+          f"проверенных юристом: {sum(c['status'] == 'verified' for c in selected)}; "
+          f"всего в корпусе: {len(cards)} карточек, {len(sources)} источников\n")
+    for c in selected:
+        print_card(c, sources, xw)
+
+
+if __name__ == "__main__":
+    main()

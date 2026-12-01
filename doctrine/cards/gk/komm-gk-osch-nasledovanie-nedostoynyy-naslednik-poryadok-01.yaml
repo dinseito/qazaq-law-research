@@ -1,0 +1,37 @@
+id: komm-gk-osch-nasledovanie-nedostoynyy-naslednik-poryadok-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу VI ГК (наследственное право), 1.2. Состав наследников
+  anchor: Специального состава преступления, охватывающего указанные действия
+norms_at_source:
+- act: gk-osch
+  article: '1046'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- nasledovanie
+- nedostoynyy-naslednik
+position_type: interpretation
+thesis: Недостойность наследника устанавливается в уголовном или гражданском порядке по признакам деяния
+position: 'По п. 2 ст. 1046 ГК недостоен наследник, умышленно препятствовавший последней воле наследодателя,
+  но особого состава преступления в УК нет. Комментарий разграничивает: действия с признаками преступления
+  устанавливаются в уголовном судопроизводстве, остальные, например обман, в гражданском.'
+quote:
+  text: они должны быть установлены в порядке уголовного судопроизводства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

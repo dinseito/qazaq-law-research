@@ -1,0 +1,44 @@
+id: klimkin-2013-kreditnye-tovarishchestva-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 1 Закона о ТОО
+  anchor: Считаем, что с учетом требований ст. 6 ГК
+norms_at_source:
+- act: zakon-too
+  article: '1'
+  point: null
+  edition: ред. 2013
+- act: gk-op
+  article: '3'
+  point: '3'
+  edition: ред. 2013
+- act: gk-op
+  article: '6'
+  point: null
+  edition: ред. 2013
+concepts:
+- tolkovanie-norm-gk
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: interpretation
+thesis: Приоритет банковского законодательства не распространяется на кредитные товарищества
+position: Климкин ставит вопрос, действует ли п. 3 ст. 3 ГК в отношении кредитных товариществ, осуществляющих
+  отдельные банковские операции. С учетом ст. 6 ГК о буквальном толковании он считает, что приоритет банковского
+  законодательства над гражданским действует лишь для организаций, прямо названных банками.
+quote:
+  text: приоритет банковского законодательства над гражданским действует лишь в отношении организаций,
+    прямо названных «банками»
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о кредитных товариществах в norms_at_source не включен (акт вне списка кодов).

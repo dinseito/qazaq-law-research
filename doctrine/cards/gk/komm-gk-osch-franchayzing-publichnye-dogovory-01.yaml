@@ -1,0 +1,43 @@
+id: komm-gk-osch-franchayzing-publichnye-dogovory-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 45 ГК (комплексная предпринимательская лицензия, франчайзинг)
+  anchor: Во-вторых, являются недействительными ограничительные условия договора
+norms_at_source:
+- act: gk-osch
+  article: '900'
+  point: '2'
+  edition: ред. 2001
+- act: gk-op
+  article: '387'
+  point: null
+  edition: ред. 2001
+concepts:
+- kompleksnaya-predprinimatelskaya-litsenziya
+- publichnyy-dogovor
+position_type: interpretation
+thesis: Лицензиат-юрлицо заключает публичные договоры
+position: Комментарий связывает запрет ограничивать круг покупателей по категориям или территории с тем,
+  что лицензиат-юридическое лицо при использовании прав лицензиара заключает публичные договоры. Смысл
+  запрета в том, чтобы не допустить территориального раздела рынка путем прикрепления покупателей к определенным
+  пользователям.
+quote:
+  text: лицензиат-юридическое лицо, при использовании в своей деятельности исключительных прав лицензиара,
+    заключает публичные договоры
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

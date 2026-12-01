@@ -1,0 +1,38 @@
+id: suleimenov-2002-komissiya-vneshnie-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 491
+  section: Глава 51. Комиссия, Общие положения о комиссии
+  anchor: Но эти отношения к обязательству по
+norms_at_source:
+- act: gk-osch
+  article: '865'
+  point: '1'
+  edition: ред. 2001
+- act: gk-osch
+  article: '867'
+  edition: ред. 2001
+concepts:
+- dogovor-komissii
+position_type: interpretation
+thesis: Отношения комиссионера с третьим лицом к комиссии не относятся
+position: Авторы учебника считают, что отношения комиссионера с третьим лицом являются внешними и не входят
+  в обязательство по комиссии. В отличие от поручения они самостоятельны и отделены от отношений с комитентом,
+  а комиссионер сам приобретает права и обязанности по сделке.
+quote:
+  text: Но эти отношения к обязательству по комиссии не относятся, поэтому они и являются внешними.
+  page: PDF 491
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Авторство не указано. Вторая позиция по главе не бралась: остальной текст описывает закон. Страница
+  указана по PDF-файлу; печатная нумерация учебника отличается.'

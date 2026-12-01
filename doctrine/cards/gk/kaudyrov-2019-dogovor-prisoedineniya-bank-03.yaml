@@ -1,0 +1,33 @@
+id: kaudyrov-2019-dogovor-prisoedineniya-bank-03
+source_id: kaudyrov-2019-prozrachnost-bankovskikh-zaymov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Гражданско-правовые способы обеспечения прозрачности банковских займов (Т. Каудыров), Заключение
+  anchor: регламентировать использование конструкции договора присоединения
+norms_at_source: []
+concepts:
+- dogovor-prisoedineniya
+- bankovskiy-zaym
+position_type: de-lege-ferenda
+thesis: Использование договора присоединения в банковском займе нужно регламентировать
+position: Каудыров полагает, что необходимо регламентировать использование конструкции договора присоединения,
+  максимально сблизив конструкции разных банков. Основанием служит наблюдение, что заемщики подписывают
+  типовые условия, не вникая в них, а банк получает прощающее «согласие» заемщика на условия, утвержденные
+  органами банка.
+quote:
+  text: регламентировать использование конструкции договора присоединения, максимально приблизив конструкции
+    разных банков
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

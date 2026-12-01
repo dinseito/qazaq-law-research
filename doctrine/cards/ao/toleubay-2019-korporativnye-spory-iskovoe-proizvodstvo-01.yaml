@@ -1,0 +1,36 @@
+id: toleubay-2019-korporativnye-spory-iskovoe-proizvodstvo-01
+source_id: toleubay-2019-sudebnaya-praktika-kommercheskie-yul
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Результаты, п. 6
+  anchor: является ошибочным и подлежит скорейшему исключению/изменению
+norms_at_source: []
+concepts:
+- korporativnye-spory
+- obshchee-sobranie-aktsionerov
+position_type: critique
+thesis: П. 7 НП ВС № 8 об особом исковом производстве ошибочен
+position: Авторы считают, что споры акционеров об оспаривании решений органов АО нужно рассматривать только
+  в порядке искового производства, поскольку корпоративные отношения не связаны с государственным управлением.
+  Норму п. 7 НП ВС № 8 об особом исковом производстве они считают ошибочной, противоречащей ГПК и подлежащей
+  скорейшему исключению или изменению.
+quote:
+  text: является ошибочным и подлежит скорейшему исключению/изменению
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2009-8
+  point: '7'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 71. Авторы цитируют п. 7 НП ВС № 8 в редакции со словами «особого
+  искового производства»; в корпусе npa/np-vs-2009-8.md п. 7 говорит просто об исковом производстве, то
+  есть норма с тех пор изменена. См. также PDF 4 (с. 73) об этом же выводе.

@@ -1,0 +1,40 @@
+id: gp-t1-dinamicheskaya-pravosposobnost-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 6, § 1
+  anchor: по отношению к физическим лицам она противоречит
+norms_at_source:
+- act: gk-op
+  article: '13'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '35'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- pravosubektnost-fizicheskikh-lits
+- pravosposobnost-yuridicheskogo-lica
+position_type: critique
+thesis: Теория динамической правоспособности не подходит для физических лиц
+position: Автор допускает, что теория динамической правоспособности (Агарков, российский автор) с поправками,
+  возможно, подходит для юридических лиц, но для физических лиц считает ее противоречащей нормам ГК и
+  конституционному принципу равенства. Лицензии, образование, аттестация и иные обстоятельства не меняют
+  правоспособность физического лица, а лишь образуют условия ее реализации.
+quote:
+  text: Но по отношению к физическим лицам она противоречит не только нормам ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,30 @@
+id: gp-t1-predstavitelstvo-poslannik-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 13, § 1. Общие положения о представительстве
+  anchor: в понятие представительства не входит деятельность посланника
+norms_at_source: []
+concepts:
+- predstavitelstvo
+position_type: definition
+thesis: 'Посыльный не представитель: нет самостоятельной воли'
+position: Авторы исходят из того, что совершение юридических действий в представительстве предполагает
+  самостоятельную волю представителя, а не простой повтор воли представляемого. Поэтому посланник или
+  посыльный, являющийся лишь средством передачи воли пославшего, представителем не считается.
+quote:
+  text: в понятие представительства не входит деятельность посланника, посыльного
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

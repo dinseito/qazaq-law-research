@@ -1,0 +1,42 @@
+id: komm-gk-op-otkaz-ot-dogovora-terminologiya-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 404 ГК (Общая часть)
+  anchor: Два последних термина употребляются как равнозначные.
+norms_at_source:
+- act: gk-op
+  article: '404'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '401'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- rastorzhenie-dogovora
+position_type: legislative-history
+thesis: Закон 1998 г. разграничил судебное расторжение и односторонний отказ от договора
+position: Комментарий поясняет, что редакция ст. 404 от 2 марта 1998 г. введена, чтобы четко разделить
+  расторжение (в Особенной части ГК означающее судебное расторжение) и односторонний отказ. Термины «односторонний
+  отказ от исполнения договора» и «отказ от договора» равнозначны. Подпункт о нарушении условий исключен
+  из перечня, так как его трудно было отличить от существенного нарушения по ст. 401, что создавало противоречие;
+  перечень в п. 2 не закрыт.
+quote:
+  text: Два последних термина употребляются как равнозначные.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция о терминологии относится к редакции ГК по Закону РК от 2 марта 1998 г.

@@ -1,0 +1,40 @@
+id: alimbekov-tumabekov-2013-nedeystvitelnost-darenie-01
+source_id: alimbekov-tumabekov-2013-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О некоторых вопросах недействительности сделок и об истребовании имущества из чужого незаконного
+    владения
+  anchor: если фактическая передача имущества не произведена
+norms_at_source:
+- act: gk-osch
+  article: '506'
+  edition: ред. 2013
+- act: gk-op
+  article: '393'
+  edition: ред. 2013
+concepts:
+- dogovor-dareniya
+- realnyy-i-konsensualnyy-dogovor
+position_type: practice-review
+thesis: Договор дарения без передачи вещи или обязательства передать ее не заключен
+position: Авторы указывают, что ст. 506 ГК допускает дарение и как реальный договор («передает»), и как
+  консенсуальный («обязуется передать»). Если в договоре сказано, что даритель передает вещь, а фактической
+  передачи нет, договор не заключен и право собственности не перешло. Формулировки нотариусов «подарил»,
+  «дарит» не позволяют определить, передается ли вещь или лишь обязуются ее передать, поэтому стороны
+  не согласуют существенные условия по ст. 393 ГК, и договор нельзя считать заключенным.
+quote:
+  text: договор дарения не заключен, и к приобретателю не перешло право собственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нумерация ст. 506 и 393 ГК по тексту 2013 г.

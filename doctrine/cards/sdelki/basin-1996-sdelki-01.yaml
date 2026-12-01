@@ -1,0 +1,36 @@
+id: basin-1996-sdelki-01
+source_id: basin-1996-sdelki
+evidence: secondary-quote
+reported_in:
+  source_id: shiktybaev-2016-semantika
+  section: Семантика и правовая природа сделки и недействительной сделки
+  anchor: Глубоко прав Ю.Г. Басин
+locator:
+  page: 24–25
+  section: null
+  anchor: Если участники ничтожной сделки
+norms_at_source: []
+concepts:
+- nichtozhnaya-sdelka
+- nedeystvitelnost-sdelki
+- krug-lits-osparivanie
+position_type: interpretation
+thesis: Для спора об оценке недействительности нужен суд; важно, чьи интересы нарушены
+position: Басин, как его излагает Шиктыбаев, считает, что если участник ничтожной сделки не согласен с
+  оценкой ее недействительности, без судебного решения не обойтись. Вопрос, по Басину, не в том, нужно
+  ли судебное признание, а в том, чьи интересы нарушены и кто вправе обратиться в суд.
+quote:
+  text: Дело поэтому не в том, требуется или не требуется судебное признание недействительности сделки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата по Шиктыбаеву; страницы 24–25 указаны по его сноске (Басин Ю.Г. Сделки. Алматы, 1996). Книга
+  написана к ГК 1994 г.; оригинал не проверялся.

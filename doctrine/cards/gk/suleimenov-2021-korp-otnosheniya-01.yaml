@@ -1,0 +1,34 @@
+id: suleimenov-2021-korp-otnosheniya-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 125
+  section: 45.6. Корпоративные отношения
+  anchor: Корпоративные отношения – это гражданско-правовые
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпоративные отношения носят гражданско-правовой характер
+position: 'Сулейменов определяет корпоративные отношения как часть внутренних отношений юридического лица
+  в корпоративных организациях, связанную с участием в них или управлением ими, и относит их к гражданско-правовым,
+  так как они основаны на равенстве. Они могут быть имущественными, неимущественными и организационными,
+  но не являются обязательствами: это относительные отношения. Он спорит с Карагусовым о расширении круга
+  корпоративных отношений (с. 127).'
+quote:
+  text: Корпоративные отношения – это гражданско-правовые отношения.
+  page: 125
+relations:
+  disputes:
+  - karagusov-2011-korp-otnosheniya-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Параллель с договором о совместной деятельности (с. 126) относится к его прежней концепции. Классификация
+  корпоративных отношений по литературе приведена на с. 125.

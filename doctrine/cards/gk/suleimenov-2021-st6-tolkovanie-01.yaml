@@ -1,0 +1,35 @@
+id: suleimenov-2021-st6-tolkovanie-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 120
+  section: 31.3. Толкование норм гражданского законодательства Республики Казахстан
+  anchor: ст. 6 ГК РК касается толкования норм
+norms_at_source:
+- act: gk-op
+  article: '6'
+  edition: ред. 2021
+concepts:
+- tolkovanie-norm-gk
+position_type: interpretation
+thesis: Статья 6 ГК РК неприменима к толкованию норм публичного права
+position: Сулейменов считает, что ст. 6 ГК РК регулирует толкование только норм гражданского законодательства.
+  К нормам публичного права, например административного, она не применяется. Он критикует практику судов,
+  которые ссылаются на ст. 6 при толковании административных актов, в том числе Закона о лицензировании.
+quote:
+  text: ст. 6 ГК РК в данном случае неприменима
+  page: 120
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция повторена в выводах главы (с. 120, п. 4 раздела 31.4). Закон о лицензировании упомянут
+  автором, в norms_at_source не включен. Автор оценивает постановление надзорной коллегии ВС от 14.05.2008
+  № 4гп-115-08: по существу правильное, но ссылка на ст. 6 некорректна.'

@@ -1,0 +1,33 @@
+id: didenko-nd-veroyatnost-otsenochnoe-ponyatie-03
+source_id: didenko-nd-fenomen-veroyatnosti
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Феномен вероятности в гражданском праве (А. Диденко)
+  anchor: Оценочное понятие без субъективного усмотрения есть лишенная реальности абстракция
+norms_at_source: []
+concepts:
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Усмотрение применителя оценочных понятий ограничено объективными границами
+position: 'Диденко рассматривает вероятность как оценочное понятие, которое правоприменитель оценивает
+  не числом, а ретроспективно словами «высокая», «малая» и т.п. Он считает, что субъективное усмотрение
+  судьи или сторон договора ограничено объективными, достаточно устанавливаемыми границами: пониманием
+  действующего права и его духа. Оценочные понятия, по его мнению, концентрируют опыт правоприменения
+  и повышают правовую культуру.'
+quote:
+  text: у субъективного усмотрения того же судьи или сторон договора имеются объективные, достаточно установимые
+    границы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Год в тексте не указан. Конец статьи (раздел о причинной связи) в этой порции обрывается.

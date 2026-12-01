@@ -1,0 +1,34 @@
+id: moroz-nd-sng-zakon-ob-investitsiyakh-garantii-03
+source_id: moroz-nd-investitsionnoe-zakonodatelstvo-sng
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Инвестиционное законодательство стран СНГ
+  anchor: В частности, в Законе РК об инвестициях перечень гарантий
+norms_at_source: []
+concepts:
+- investitsii
+- stabilizatsiya-zakonodatelstva
+position_type: critique
+thesis: Закон об инвестициях вдвое сократил гарантии, включая стабильность условий
+position: 'Мороз отмечает как негативный момент единого Закона РК об инвестициях то, что перечень гарантий
+  иностранным инвесторам по сравнению с прежним сократился вдвое. Гарантии от изменения законодательства
+  при этом, по ее словам, серьезно трансформировались: стабильность условий договоров не распространяется
+  на изменения в целях национальной и экологической безопасности, здравоохранения и нравственности.'
+quote:
+  text: перечень гарантий по сравнению с ранее установленным в отношении иностранных инвесторов уменьшился
+    вдвое
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Оценка сформулирована как констатация «негативных моментов» без прямого предложения изменить закон.
+  Норма называется как пп. 2 п. 3 ст. 4 Закона РК об инвестициях (акт не входит в перечень актов карточки).

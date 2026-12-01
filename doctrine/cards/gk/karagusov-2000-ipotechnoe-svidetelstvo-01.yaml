@@ -1,0 +1,32 @@
+id: karagusov-2000-ipotechnoe-svidetelstvo-01
+source_id: karagusov-2000-dolgovye-bumagi
+evidence: secondary-paraphrase
+reported_in:
+  source_id: sarsenov-2006-ipotechnye-svidetelstva
+  page: 220
+locator:
+  page: 30
+  section: Ипотечное свидетельство (сноска 1 на с. 220 сборника)
+  anchor: согласны с Ф. С. Карагусовым, который отмечает
+norms_at_source: []
+concepts:
+- ipotechnoe-svidetelstvo
+position_type: interpretation
+thesis: Запись в реестре сводит на нет идею обращения ипотечных документов
+position: По пересказу Сарсенова, Карагусов отмечает, что запись в реестре об имущественном праве сведет
+  к нулю идею обращения таких документов, поскольку при каждой передаче прав придется обращаться к реестру.
+  Сарсенов с этим согласен и использует довод против свободного обращения ипотечного свидетельства как
+  ордерной бумаги.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница 30 дана по сноске Сарсенова (Карагусов Ф.С. Негосударственные долговые ценные бумаги в
+  РК. Алматы, 2000. С. 30), по тексту Карагусова не сверялась. Опорная фраза взята со с. 220 сборника.

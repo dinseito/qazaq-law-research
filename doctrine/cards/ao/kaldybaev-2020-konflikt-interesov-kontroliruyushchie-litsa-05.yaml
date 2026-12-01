@@ -1,0 +1,35 @@
+id: kaldybaev-2020-konflikt-interesov-kontroliruyushchie-litsa-05
+source_id: kaldybaev-2020-konflikt-interesov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 2. Субъекты регулирования конфликта интересов
+  anchor: необходимо включение регулирования о контролирующих лицах
+norms_at_source: []
+concepts:
+- krupnyy-aktsioner
+- zashchita-minoritariev
+- otvetstvennost-dolzhnostnykh-lits
+position_type: de-lege-ferenda
+thesis: Закон должен охватить контролирующих компанию лиц, не являющихся директорами
+position: Калдыбаев отмечает, что казахстанское законодательство не включает в круг адресатов регулирования
+  конфликта интересов лиц, фактически контролирующих компанию (теневых или фактических директоров), что
+  снижает эффективность регулирования. Он считает необходимым включить регулирование контролирующих лиц,
+  в том числе для их субсидиарной ответственности при доведении компании до банкротства. Вопрос об особых
+  обязанностях мажоритарных участников он называет требующим рассмотрения.
+quote:
+  text: необходимо включение регулирования о контролирующих лицах
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Нормы РК автор не называет. Модели теневого и фактического директора взяты из права Великобритании
+  и Германии.

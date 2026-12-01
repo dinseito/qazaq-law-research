@@ -1,0 +1,34 @@
+id: toleubay-2019-raspredelenie-dokhoda-dispozitivnost-05
+source_id: toleubay-2019-sudebnaya-praktika-kommercheskie-yul
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 7
+  section: Обсуждение, о распределении чистого дохода
+  anchor: полагаем, пришло время, когда данная норма
+norms_at_source: []
+concepts:
+- raspredelenie-chistogo-dokhoda
+- svoboda-dogovora
+- zashchita-minoritariev
+position_type: de-lege-ferenda
+thesis: Норма о пропорциональном распределении дохода должна стать диспозитивной
+position: 'Авторы полагают, что норму о распределении чистого дохода пропорционально долям в ТОО пора
+  сделать диспозитивной по образцу российского права, при условии единогласия участников и закрепления
+  в уставе. При действующем законе они, однако, придерживаются консервативного мнения: изменить норму
+  соглашением нельзя, так как это может ущемить миноритарных участников.'
+quote:
+  text: пришло время, когда данная норма должна принять диспозитивный характер
+  page: PDF 7
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 76. Статья нормы не называет (речь о правиле распределения чистого
+  дохода в ТОО, см. код распределения дохода в словаре). Тема относится к ТОО, а не к АО.

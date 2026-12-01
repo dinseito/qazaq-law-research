@@ -1,0 +1,36 @@
+id: karagusov-2020-korp-upravlenie-struktura-korporativnaya-struktura-ponyatie-05
+source_id: karagusov-2020-korp-upravlenie-struktura
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 16-17. Корпоративная и организационная структура
+  anchor: использование инструмента аналогии закона в отношении других компаний
+norms_at_source:
+- act: gk-op
+  article: '37'
+  point: null
+  edition: ред. 2020
+concepts:
+- korporativnoe-upravlenie
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: Корпоративная структура юрлица есть система его органов, определение НБРК шире
+position: Автор считает, что с точки зрения гражданского права корпоративная (организационная) структура
+  есть совокупность органов юридического лица, упорядоченная распределением компетенции. Определение Нацбанка
+  включает и структурные подразделения, поэтому его применение целесообразно лишь для регулирования банков,
+  а аналогия закона для других компаний неуместна.
+quote:
+  text: использование инструмента аналогии закона в отношении других компаний будет неуместным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор опирается на ст. 37 ГК и на Правила НБРК № 188 от 12.11.2019 (в norms_at_source не включены).

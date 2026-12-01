@@ -1,0 +1,48 @@
+id: karagusov-2014-organy-ao-dobrosovestnost-aktsionerov-03
+source_id: karagusov-2014-organy-ao-dobrosovestnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 8. Добросовестность и разумность акционеров
+  anchor: наличие ответственности у акционеров за обеспечение
+norms_at_source:
+- act: zakon-ao
+  article: '14'
+  point: null
+  edition: ред. 2014
+- act: zakon-ao
+  article: '32'
+  point: null
+  edition: ред. 2014
+concepts:
+- prava-aktsionerov
+- dobrosovestnost
+- korporativnoe-upravlenie
+position_type: interpretation
+thesis: Акционер вправе не участвовать в собрании, но несет риски бездействия
+position: Карагусов, соглашаясь с позицией Верховного Суда, что акционер вправе, но не обязан участвовать
+  в общем собрании, подчеркивает, что акционеры должны отдавать себе отчет в имущественных и репутационных
+  рисках бездействия. По его оценке, они должны вести себя добросовестно и разумно, поскольку от этого
+  зависят решения собрания, а при несоблюдении такой линии рискуют потерять акции. В пример он приводит
+  принудительный выкуп акций банка и ст. 32 Закона об АО.
+quote:
+  text: следует подчеркнуть наличие ответственности у акционеров за обеспечение эффективной и правомерной
+    деятельности общества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2009-8
+  point: '4'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор ссылается на п. 4 НП ВС об АО (в источнике без указания года постановления, соответствует
+  np-vs-2009-8). Принудительный выкуп акций банка основан на банковском законодательстве, в norms_at_source
+  не включено. Слово «ответственность» употреблено автором не как правовая обязанность в узком смысле,
+  а как необходимость осознавать последствия.

@@ -1,0 +1,39 @@
+id: gp-t1-pravosubektnost-subektivnoe-pravo-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 6, § 1
+  anchor: гражданская правосубъектность представляет собой особое субъективное право
+norms_at_source:
+- act: gk-op
+  article: '14'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '8'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- pravosubektnost-fizicheskikh-lits
+position_type: interpretation
+thesis: Гражданская правосубъектность есть особое субъективное право
+position: 'Автор считает правосубъектность особым субъективным правом (правом совершать сделки и иметь
+  права и обязанности), общим по отношению к конкретным субъективным правам. Он не соглашается с мнением,
+  что абстрактную правосубъектность нельзя представить как набор прав: ст. 14 ГК раскрывает ее содержание.
+  Из этого следует, что при ее осуществлении действует ст. 8 ГК (добросовестность, разумность, справедливость).'
+quote:
+  text: гражданская правосубъектность представляет собой особое субъективное право
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор главы в тексте не назван. Оппоненты («некоторые авторы») в тексте не названы.

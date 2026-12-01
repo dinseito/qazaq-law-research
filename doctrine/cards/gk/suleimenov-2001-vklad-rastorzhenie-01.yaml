@@ -1,0 +1,37 @@
+id: suleimenov-2001-vklad-rastorzhenie-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 38. Банковское обслуживание
+  anchor: банк правом одностороннего расторжения договора банковского вклада
+norms_at_source:
+- act: gk-osch
+  article: '765'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- bankovskiy-vklad-depozit
+- rastorzhenie-dogovora
+position_type: interpretation
+thesis: Банк не вправе расторгнуть вклад сам, вкладчик вправе всегда
+position: Поскольку ГК не устанавливает особого порядка расторжения вклада, авторы, по их выражению "на
+  наш взгляд", делают вывод, что банк правом одностороннего расторжения договора банковского вклада любого
+  вида не обладает, а вкладчик может расторгнуть его в любое время, истребовав деньги, включая срочный
+  и условный вклады.
+quote:
+  text: банк правом одностороннего расторжения договора банковского вклада (во всех его видах) не располагает
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

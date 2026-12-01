@@ -1,0 +1,32 @@
+id: moroz-2017-kodifikatsiya-pk-01
+source_id: moroz-2017-prava-investorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Актуальные вопросы защиты прав инвесторов (С. Мороз)
+  anchor: объединил все нормы, регулирующие предпринимательскую деятельность
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: critique
+thesis: ПК РК не объединил предпринимательское регулирование и раздут отсылочными нормами
+position: Мороз полагает, что цель Предпринимательского кодекса, а именно замена множества актов единым
+  регулированием предпринимательства, не достигнута. По его оценке, разработчики включили множество декларативных
+  и отсылочных норм и увеличили объем кодекса, что он называет непрофессиональным подходом к разработке
+  кодифицированного акта.
+quote:
+  text: это непрофессиональный подход к разработке кодифицированного акта
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка относится к ПК РК 2015 г. в первоначальной редакции; автор называет утратившими силу шесть
+  законов (о частном предпринимательстве, о конкуренции и др.).

@@ -1,0 +1,30 @@
+id: sholanov-2016-nulevoy-uk-01
+source_id: sholanov-2016-korp-otnosheniya-ch2
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел «Уставный капитал»: функции уставного капитала и нулевой размер'
+  anchor: нулевой размер уставного капитала не может
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+position_type: interpretation
+thesis: Нулевой уставный капитал не выполняет ни одной из традиционных функций
+position: 'Шоланов называет три традиционные функции уставного капитала: стартовый капитал, гарантия требований
+  кредиторов и определение соотношения долей. Поскольку законодатель допустил нулевой размер капитала
+  для малого предпринимательства, такой капитал, по его выводу, не может выполнять ни одной из этих функций.'
+quote:
+  text: нулевой размер уставного капитала не может выполнять ни одной из перечисленных выше функций
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о ТОО назван без указания статей.

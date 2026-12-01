@@ -1,0 +1,34 @@
+id: suleimenov-2001-podryad-trudovoy-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 32. Подряд, п. 2. Договор подряда в системе ГК
+  anchor: Нам представляется, что сегодня подряд
+norms_at_source: []
+concepts:
+- dogovor-podryada
+- granitsy-grazhdansko-pravovogo-dogovora
+position_type: interpretation
+thesis: Подряд отличается от трудового договора самостоятельностью исполнителя-предпринимателя
+position: 'Авторы признают, что прежние признаки (трудовой договор регулирует процесс труда, подряд результат;
+  подчинение режиму труда) сохраняют значение, но помогают не всегда. По их мнению, главный признак: исполнитель
+  работы выступает как самостоятельный субъект-предприниматель, а не выполняет прямые задания заказчика,
+  которые тот вправе менять в любое время. Границы между подрядом и трудовым договором названы условными
+  и подвижными.'
+quote:
+  text: подряд можно отличить от трудового договора по главному признаку
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

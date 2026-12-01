@@ -1,0 +1,42 @@
+id: karagusov-2006-kapitalizatsiya-droblenie-04
+source_id: karagusov-2006-kapitalizatsiya-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3. Возможность дробления размещенных акций как условия для возможной капитализации общества
+  anchor: дробление акций не является запрещенной операцией
+norms_at_source:
+- act: zakon-ao
+  article: '36'
+  point: '1'
+  edition: ред. 2006
+- act: zakon-ao
+  article: '13'
+  point: null
+  edition: ред. 2006
+concepts:
+- aktsii
+- aktsionernoe-obshchestvo
+- obshchee-sobranie-aktsionerov
+position_type: interpretation
+thesis: Дробление акций законом не запрещено и допустимо
+position: 'Автор считает, что после отказа законодателя от номинальной стоимости акций и прямой регламентации
+  сплита дробление не стало запрещенным: для него достаточно корпоративных решений совета директоров и
+  общего собрания. Он допускает дробление как всех оплаченных акций, так и только простых. Кроме того,
+  он полагает правильным, чтобы инициатива дробления исходила от акционеров, а не от менеджмента.'
+quote:
+  text: дробление акций не является запрещенной операцией
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: С тех пор в Закон об АО введено определение дробления акций (подп. 4-1 ст. 1 действующей редакции),
+  поэтому позиция написана до этого уточнения.

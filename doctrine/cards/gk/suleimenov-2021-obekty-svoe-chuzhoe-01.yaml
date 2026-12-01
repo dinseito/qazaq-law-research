@@ -1,0 +1,36 @@
+id: suleimenov-2021-obekty-svoe-chuzhoe-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 181
+  section: 34.2. Блага и права как объекты гражданских прав
+  anchor: основным будет деление благ не на материальные
+norms_at_source:
+- act: gk-op
+  article: '115'
+  point: '1'
+  edition: ред. 2021
+concepts:
+- obekty-grazhdanskikh-prav
+position_type: interpretation
+thesis: Объекты прав делятся на «свои» и «чужие» блага
+position: Сулейменов считает, что благо всегда конкретно, поэтому главное в его делении – принадлежность
+  благу субъекту. По его мнению, деление объектов в ст. 115 ГК РК на блага и права отражает деление на
+  свои блага (блага) и чужие блага (права на чужое благо). Отсюда он выводит, что владение, пользование
+  и распоряжение логичнее относить к имущественным благам, а не к имущественным правам, как у Б.В. Покровского.
+quote:
+  text: основным будет деление благ не на материальные и нематериальные
+  page: 181
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Автор называет деление «перспективным» (с. 180) и представляет его как свое мнение («мне представляется»,
+  «по моему мнению»). Критика Покровского: с. 182.'

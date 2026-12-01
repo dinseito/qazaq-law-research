@@ -1,0 +1,35 @@
+id: karagusov-2020-korp-upravlenie-struktura-smeshannaya-model-04
+source_id: karagusov-2020-korp-upravlenie-struktura
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 19. Модели корпоративной структуры
+  anchor: полноценное восприятие таких рекомендаций передовой практики корпоративного управления
+norms_at_source: []
+concepts:
+- korporativnoe-upravlenie
+- organy-yuridicheskogo-lica
+position_type: critique
+thesis: Казахстанская корпоративная структура АО не соответствует признанным моделям
+position: Карагусов называет современным подходом смешанное регулирование, при котором закон регулирует
+  монистическую и дуалистическую модели, а выбор между ними делает общее собрание. По его мнению, полноценное
+  восприятие стандартов передовой практики недостижимо, пока закон не регламентирует каждую модель и допускает
+  смешение элементов и «национальные особенности», как в Казахстане. Регулирование структуры АО и ТОО
+  нуждается в реформировании.
+quote:
+  text: полноценное восприятие таких рекомендаций передовой практики корпоративного управления является
+    недостижимым
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Описание иностранного регулирования (Франция, Модельный закон СНГ, EMCA, ОЭСР) использовано только
+  как опора автора.

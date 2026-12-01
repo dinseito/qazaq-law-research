@@ -1,0 +1,34 @@
+id: idrysheva-2020-publkomp-printsipy-oecd-04
+source_id: idrysheva-2020-publichnye-kompanii
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 5
+  section: Обсуждение
+  anchor: Если то или иное государство ставит цель привлечения инвесторов
+norms_at_source: []
+concepts:
+- korporativnoe-upravlenie
+- ao-s-goskapitalom
+position_type: critique
+thesis: Принципы ОЭСР надо применять ко всем корпорациям, не только госкомпаниям
+position: Авторы критикуют то, что акты об улучшении корпоративного управления в Казахстане направлены
+  только на АО с участием государства. По их мнению, принципы прозрачности и финансовой отчетности, подотчетности
+  топ-менеджеров и равенства прав участников должны применяться ко всем корпорациям, если государство
+  хочет привлечь инвесторов. Они же считают, что принципы корпоративного управления следует закреплять
+  на уровне законов, а не подзаконных актов.
+quote:
+  text: должны применяться ко всем корпорациям, а не только к госкомпаниям
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 73 + (N-1), т.е. PDF 5 = с. 77. Печатная с. 77.
+  Вывод о закреплении принципов на уровне закона взят из аннотации (PDF 1, с. 73).'

@@ -1,0 +1,34 @@
+id: suleimenov-2012-neprikosnovennost-sobstvennosti-01
+source_id: suleimenov-2012-kak-sozdavalsya-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Как принимали Гражданский кодекс, и его значение
+  anchor: Очень печально, когда допускаются нарушения этого принципа
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 2012
+concepts:
+- neprikosnovennost-sobstvennosti
+position_type: critique
+thesis: Принудительное изъятие акций банка при отрицательном капитале нарушает неприкосновенность собственности
+position: Автор называет неприкосновенность собственности фундаментальным принципом гражданского права
+  (ст. 2 ГК) и относит к его нарушениям установленную по инициативе Национального банка возможность принудительного
+  изъятия за бесценок акций акционеров коммерческого банка при отрицательном размере капитала.
+quote:
+  text: Очень печально, когда допускаются нарушения этого принципа, причем с вторжением в структуру Гражданского
+    Кодекса.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Конкретную норму автор не называет; оценка по состоянию на 2012 г.

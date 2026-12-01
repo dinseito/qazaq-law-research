@@ -1,0 +1,41 @@
+id: klimkin-2013-povtornoe-sobranie-vykup-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 34 Закона о ТОО
+  anchor: Правомерность данного решения было подтверждено судом первой инстанции
+norms_at_source:
+- act: zakon-too
+  article: '34'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '47'
+  point: '5'
+  edition: ред. 2013
+concepts:
+- prinuditelnyy-vykup-doli
+- resheniya-sobraniy
+position_type: practice-review
+thesis: Повторное собрание с менее чем половиной голосов не вправе решать о выкупе
+position: Климкин разбирает дело, где участник с 40% на повторном собрании, не явились участники с долями
+  30% и 30%, принял решение о принудительном выкупе их долей, и суд первой инстанции, а затем ВС признали
+  решение правомерным. По его оценке, суды упустили, что если на повторном собрании присутствуют участники
+  менее чем с половиной голосов, оно вправе решать лишь вопросы, не требующие квалифицированного большинства
+  или единогласия (ч. 2 п. 5 ст. 47).
+quote:
+  text: суды не учли то обстоятельство
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Реквизиты дела автор не приводит.

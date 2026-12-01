@@ -1,0 +1,33 @@
+id: didenko-nd-tselevye-vetvi-kompleksnye-02
+source_id: didenko-nd-tselevye-vetvi
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Целевые ветви права (А. Диденко)
+  anchor: одной и той же нормы не может существовать
+norms_at_source: []
+concepts:
+- sistema-prava
+- predprinimatelskoe-pravo
+position_type: critique
+thesis: Одна норма не может принадлежать разным отраслям, комплексных отраслей и институтов нет
+position: 'Диденко отрицает существование комплексных отраслей и комплексных институтов права: одна и
+  та же норма не может входить в разные отрасли и институты, поскольку при одинаковой диспозиции у норм
+  разных отраслей различаются гипотезы и санкции. Предпринимательский договор, по его мнению, не образует
+  особого института, а является собирательным понятием, выделяемым по практическому назначению. Новые
+  нормы внутри целевой ветви принадлежат тем отраслям, к которым относятся по своей природе.'
+quote:
+  text: одной и той же нормы не может существовать в различных правовых отраслях и институтах
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Год статьи в тексте не указан.

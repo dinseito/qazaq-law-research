@@ -1,0 +1,39 @@
+id: komm-gk-op-gryaznye-ruki-09
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 158 ГК (Общая часть)
+  anchor: сделка, нарушающая требования законодательства, не может быть признана
+norms_at_source:
+- act: gk-op
+  article: '158'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- nedeystvitelnost-sdelki
+- krug-lits-osparivanie
+- dobrosovestnost
+position_type: interpretation
+thesis: Нарушитель не вправе оспаривать сделку со ссылкой на собственное нарушение
+position: 'Комментарий толкует п. 3 ст. 158 так, что лицо, сознательно нарушившее закон при заключении
+  сделки, не вправе требовать признания ее недействительной, что соответствует принципу «чистых рук».
+  Публичный интерес защищают иные лица: сделка может быть оспорена лицензионным, налоговым органом, прокуратурой.
+  Для иллюстрации приведено дело банка, отказавшегося вернуть депозит.'
+quote:
+  text: нельзя идти в суд с грязными руками
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

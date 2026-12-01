@@ -1,0 +1,39 @@
+id: nukusheva-2018-korporativnyy-dogovor-potrebnost-01
+source_id: nukusheva-2018-korporativnyy-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 3
+  section: Основной текст, после проекта ст. 7-1 Закона об АО
+  anchor: there is a need to include in the Civil Code
+norms_at_source:
+- act: gk-op
+  article: '2'
+  point: '1'
+  edition: ред. 2018
+concepts:
+- korporativnyy-dogovor
+- prava-aktsionerov
+position_type: de-lege-ferenda
+thesis: ГК РК нуждается в институте корпоративного договора
+position: Авторы полагают, что в Казахстане, как и в России с 2014 г., в ГК нужно ввести институт корпоративного
+  договора. Пока его нет, акционерное соглашение приходится обосновывать общими нормами, а отсутствие
+  института создает трудности прежде всего иностранным участникам казахстанских компаний (со ссылкой на
+  интернет-публикацию).
+quote:
+  text: there is a need to include in the Civil Code Institute «Corporate Agreement»
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья на английском языке. Печатный номер страницы журнала 86. Автор называет ст. 23 п. 1 Закона
+  об АО и п. 2 ст. 1114 ГК как действующую основу (в корпусе ст. 23 Закона об АО посвящена дивидендам,
+  соответствие не проверено). Позиция высказана до введения ст. 41-1 и 7-1 (в тексте приведен проект);
+  см. также PDF 2 об отсутствии института и проекте закона.

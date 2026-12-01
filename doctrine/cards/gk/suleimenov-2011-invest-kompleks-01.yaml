@@ -1,0 +1,32 @@
+id: suleimenov-2011-invest-kompleks-01
+source_id: suleimenov-2011-invest-deyatelnost
+evidence: secondary-paraphrase
+reported_in:
+  source_id: didenko-nd-tselevye-vetvi
+  section: Целевые ветви права (А. Диденко)
+  anchor: Сопоставляя инвестиционное и предпринимательское право
+locator:
+  page: null
+  section: Целевые ветви права (А. Диденко)
+  anchor: Сопоставляя инвестиционное и предпринимательское право
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+- investitsii
+position_type: interpretation
+thesis: Инвестиционное и предпринимательское право комплексные отрасли с пересекающимися объемами
+position: По изложению Диденко, М. Сулейменов считает инвестиционное и предпринимательское право комплексными
+  отраслями и на основе их сопоставления приходит к выводу о перекрещивании их объемов.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Пересказ Диденко со ссылкой на: Сулейменов М. Всегда ли инвестиционная деятельность является предпринимательской?
+  Юрист, 2011, № 5. Первоисточник не проверялся; страница в нем не указана.'

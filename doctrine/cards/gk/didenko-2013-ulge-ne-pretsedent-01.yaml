@@ -1,0 +1,31 @@
+id: didenko-2013-ulge-ne-pretsedent-01
+source_id: didenko-2013-ulge
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. I. Ульге - один из путей укрепления судебной власти'
+  anchor: непродуктивным путь ориентации на прецедентную систему права
+norms_at_source: []
+concepts:
+- sudebnyy-pretsedent
+position_type: critique
+thesis: Заимствовать прецедентную систему права в Казахстане непродуктивно
+position: Диденко считает, что прецедентная система органично связана с менталитетом, традициями и судопроизводством
+  англо-американских стран и не может быть искусственно перенесена в казахстанскую правовую систему. По
+  его мнению, нельзя рассчитывать на заимствование не только слова «прецедент», но и сущностных признаков
+  явления, поэтому он не сторонник использования самого термина в казахстанском судоговорении.
+quote:
+  text: Мне кажется непродуктивным путь ориентации на прецедентную систему права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

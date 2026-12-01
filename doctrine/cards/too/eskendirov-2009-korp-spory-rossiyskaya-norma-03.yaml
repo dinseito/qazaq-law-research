@@ -1,0 +1,35 @@
+id: eskendirov-2009-korp-spory-rossiyskaya-norma-03
+source_id: eskendirov-2009-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Корпоративные споры, оспаривание решений общих собраний
+  anchor: внести аналогичные дополнения в статью 50
+norms_at_source:
+- act: zakon-too
+  article: '50'
+  point: null
+  edition: ред. 2009
+concepts:
+- resheniya-sobraniy
+position_type: de-lege-ferenda
+thesis: Дополнить закон правилом о сохранении решения при несущественном нарушении
+position: 'Ескендиров предлагает дополнить ст. 50 Закона о ТОО нормой по образцу российских законов: суд
+  вправе оставить решение в силе, если голос истца не мог повлиять на результат, нарушения несущественны
+  и убытков не причинено. По мнению судов Павлодарской области, такая норма соответствует общим началам
+  казахстанского законодательства и лишь конкретизирует обстоятельства, учитываемые судом.'
+quote:
+  text: внести аналогичные дополнения в статью 50
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Российская норма приведена автором как ориентир; позиция касается Закона о ТОО.

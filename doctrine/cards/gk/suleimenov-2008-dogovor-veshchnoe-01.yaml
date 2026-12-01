@@ -1,0 +1,38 @@
+id: suleimenov-2008-dogovor-veshchnoe-01
+source_id: suleimenov-2008-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Понятие договора
+  anchor: принципиально недопустимым смешение различных правоотношений
+norms_at_source:
+- act: gk-op
+  article: '379'
+  point: '1'
+  edition: ред. 2008
+concepts:
+- ponyatie-dogovora
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Из договора возникают разные правоотношения; смешивать вещное и обязательственное недопустимо
+position: 'Сулейменов отмечает, что по ГК РК из договора может возникнуть обязательственное, вещное, авторское
+  или иное правоотношение (п. 1 ст. 379). Из договора аренды или залога, по его мнению, возникают два
+  отдельных правоотношения: внутреннее обязательственное и внешнее вещное. Смешение их в «вещно-обязательственные»
+  он считает принципиально недопустимым.'
+quote:
+  text: принципиально недопустимым смешение различных правоотношений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор спорит с литературой, говорящей о вещно-обязательственных правоотношениях (сноска 1 в тексте
+  указана, но текста сноски в источнике нет), поэтому вторичная карточка и связь disputes не оформлены.
+  Статья 2008 г., ГК РК в редакции того времени.

@@ -1,0 +1,43 @@
+id: karagusov-2011-aktsioner-cherez-sobranie-05
+source_id: karagusov-2011-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Базовые концепции современного корпоративного права, п. 6 и оценка ст. 14 Закона об АО
+  anchor: Каждый отдельный акционер не может оспаривать решения
+norms_at_source:
+- act: zakon-ao
+  article: '14'
+  point: null
+  edition: ред. 2011
+- act: zakon-ao
+  article: '58'
+  point: null
+  edition: ред. 2011
+concepts:
+- prava-aktsionerov
+- obshchee-sobranie-aktsionerov
+position_type: de-lege-ferenda
+thesis: Акционер реализует права через общее собрание, не оспаривает решения органов
+position: Карагусов описывает как базовую концепцию, что отношения акционера и общества реализуются через
+  общее собрание и органы, а оспаривание решений органов и иск об убытках возможны только по решению собрания.
+  Отсюда он предлагает исключить из п. 1 ст. 14 Закона об АО подпункт, позволяющий каждому акционеру оспаривать
+  решения органов, и ограничить право на информацию. При этом он отмечает, что ст. 58 уже дает акционеру
+  право оспорить решение совета директоров.
+quote:
+  text: Каждый отдельный акционер не может оспаривать решения органов АО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ссылка автора на ст. 58 Закона об АО касается права акционера оспорить решение совета директоров
+  (в нынешнем корпусе ст. 58 посвящена заседанию совета директоров, нумерация в 2011 г. могла быть иной).
+  Предложение направлено на ограничение прав отдельного акционера.

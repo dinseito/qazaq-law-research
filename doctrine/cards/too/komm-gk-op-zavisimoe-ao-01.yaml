@@ -1,0 +1,38 @@
+id: komm-gk-op-zavisimoe-ao-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 95 ГК (Общая часть)
+  anchor: не порождают взаимной или дополнительной ответственности
+norms_at_source:
+- act: gk-op
+  article: '95'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- otvetstvennost-osnovnoy-organizatsii
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Зависимость АО от другого лица не порождает дополнительной ответственности по долгам
+position: Комментаторы считают, что отношения зависимости, при которых другое лицо имеет более 20% голосующих
+  акций, не порождают взаимной или дополнительной ответственности по долгам. Они требуют лишь публикации
+  этого обстоятельства участвующим юридическим лицом, но специальных актов об этом, по их замечанию, нет.
+quote:
+  text: не порождают взаимной или дополнительной ответственности по долгам
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий учитывает изменения ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах
+  и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

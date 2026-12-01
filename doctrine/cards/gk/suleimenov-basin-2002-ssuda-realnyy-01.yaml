@@ -1,0 +1,35 @@
+id: suleimenov-basin-2002-ssuda-realnyy-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 183
+  section: Глава 40. Безвозмездное пользование имуществом
+  anchor: Договор ссуды является реальным
+norms_at_source:
+- act: gk-osch
+  article: '604'
+  edition: ред. 2001
+concepts:
+- dogovor-bezvozmezdnogo-polzovaniya
+- realnyy-i-konsensualnyy-dogovor
+position_type: interpretation
+thesis: Ссуда по ст. 604 ГК реальный договор
+position: Авторы учебника выводят из смысла ст. 604 ГК, что договор ссуды реальный и считается заключенным
+  в момент передачи вещи. Они подчеркивают, что в этом отличие ГК РК от ГК РФ, где ссуда может быть и
+  реальной, и консенсуальной.
+quote:
+  text: Договор ссуды является реальным, так как исходя из смысла ст. 604 ГК
+  page: PDF 183
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

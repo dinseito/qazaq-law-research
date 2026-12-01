@@ -1,0 +1,43 @@
+id: komm-gk-op-filial-polozhenie-i-doverennost-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 43 ГК (Общая часть)
+  anchor: положение решает только внутренние вопросы филиала
+norms_at_source:
+- act: gk-op
+  article: '43'
+  point: '3'
+  edition: ред. 1998
+- act: gk-op
+  article: '43'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- filial-i-predstavitelstvo
+- doverennost
+position_type: interpretation
+thesis: Положение о филиале регулирует внутренние вопросы, доверенность внешние
+position: 'Авторы предлагают разграничить два документа: положение о филиале определяет внутрифилиальные
+  отношения и отношения с основным юридическим лицом, доверенность руководителя задает круг сделок и контрагентов.
+  Сделки, выходящие за рамки доверенности либо заключенные без нее, по их мнению, недействительны, если
+  основное юридическое лицо их не одобрило.'
+quote:
+  text: положение решает только внутренние вопросы филиала, доверенность - только внешние
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы подают ответ как собственное предложение («Мы предлагаем следующие ответы») и признают,
+  что ответ на оба практических вопроса «представляется» отрицательным. Позиция по редакции 1998 г.

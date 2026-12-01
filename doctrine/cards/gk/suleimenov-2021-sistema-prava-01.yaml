@@ -1,0 +1,31 @@
+id: suleimenov-2021-sistema-prava-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 71
+  section: 43.3. Место комплексных отраслей в системе права
+  anchor: На мой взгляд, частное право включает в себя
+norms_at_source: []
+concepts:
+- sistema-prava
+position_type: definition
+thesis: Гражданское право – системообразующая отрасль частного права
+position: 'Сулейменов относит к частному праву гражданское право (системообразующую отрасль), семейное,
+  частное трудовое, международное частное и частное процессуальное право (альтернативное разрешение споров).
+  Критерий деления: метод равенства сторон дает частное право, метод власти-подчинения дает публичное.'
+quote:
+  text: частное право включает в себя гражданское право (системообразующая отрасль)
+  page: 71
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Общетеоретическая позиция о месте гражданского права в системе права; норм ГК автор здесь не называет.
+  Развернута в «Право как система» (М.: Статут, 2016), на которую автор ссылается.'

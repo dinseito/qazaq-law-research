@@ -1,0 +1,42 @@
+id: smailova-nd-uvedomlenie-strakhovshchika-01
+source_id: smailova-nd-vred-zhizni-zdorovyu
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Применение законодательства о возмещении вреда, причиненного жизни или здоровью гражданина
+  anchor: несвоевременное уведомление страховщика о наступлении страхового случая не может служить основанием
+    для освобождения
+norms_at_source:
+- act: gk-osch
+  article: '835'
+  point: '3'
+  edition: ред. 2015
+- act: gk-osch
+  article: '839'
+  point: null
+  edition: ред. 2015
+concepts:
+- dogovor-strakhovaniya
+position_type: interpretation
+thesis: Несвоевременное уведомление страховщика не освобождает его от выплаты
+position: Автор разбирает противоречивую практику по обязательному страхованию работника от несчастных
+  случаев и приходит к выводу, что по ст. 835 и 839 ГК речь в подп. 5 п. 4 ст. 839 идет о неуведомлении
+  вообще, а не о запоздалом уведомлении. Поэтому несвоевременное уведомление не освобождает страховщика
+  от выплаты, если случай наступил в период действия договора и страховая премия уплачена.
+quote:
+  text: несвоевременное уведомление страховщика о наступлении страхового случая не может служить основанием
+    для освобождения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Выводы относятся и к специальному Закону об обязательном страховании работника от несчастных случаев
+  (в кодах актов отсутствует).

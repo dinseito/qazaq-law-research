@@ -1,0 +1,34 @@
+id: moroz-2017-pk-glava-investitsii-01
+source_id: moroz-2017-prava-investorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Актуальные вопросы защиты прав инвесторов (С. Мороз)
+  anchor: глава 25 ПК РК «Государственная поддержка инвестиционной деятельности»
+norms_at_source: []
+concepts:
+- investitsii
+- predprinimatelskoe-pravo
+position_type: critique
+thesis: Перенос Закона об инвестициях в ПК РК стал главной ошибкой разработчиков
+position: 'Мороз считает, что включение инвестиционных норм в Предпринимательский кодекс (гл. 25 ПК РК
+  фактически воспроизводит прежний Закон об инвестициях) было самой большой ошибкой разработчиков. Он
+  называет три недостатка: все инвесторы автоматически признаны предпринимателями, недостатки закона перешли
+  в кодекс, сфера регулирования сведена к государственной поддержке. Вывод автора: специального инвестиционного
+  законодательства в стране фактически не осталось.'
+quote:
+  text: Думается, что здесь разработчики допустили самую большую ошибку.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы ПК РК (глава 25) в словарь актов не входят, поэтому norms_at_source пуст. Позиция высказана
+  о ПК РК в редакции на 2016-2017 гг.

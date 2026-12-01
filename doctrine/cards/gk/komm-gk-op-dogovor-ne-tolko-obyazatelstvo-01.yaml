@@ -1,0 +1,44 @@
+id: komm-gk-op-dogovor-ne-tolko-obyazatelstvo-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 379 ГК (Общая часть)
+  anchor: что следует считать определенным пробелом ГК
+norms_at_source:
+- act: gk-op
+  article: '379'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '379'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- ponyatie-dogovora
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+- analogiya-zakona-i-prava
+position_type: interpretation
+thesis: Из договора возникают и необязательственные отношения; пробел закрывается аналогией
+position: 'Комментарий отмечает, что договор не сводится к обязательству: из договора о совместной деятельности
+  возникают относительные вещные отношения, а из учредительного договора комплекс вещных и обязательственных
+  отношений. Это отличает ГК РК от законодательства других стран СНГ. Ст. 379 не решает, применять ли
+  к таким отношениям положения об обязательствах, и авторы считают это пробелом, который заполняется по
+  аналогии закона.'
+quote:
+  text: что следует считать определенным пробелом ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

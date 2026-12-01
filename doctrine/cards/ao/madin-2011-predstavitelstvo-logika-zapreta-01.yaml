@@ -1,0 +1,40 @@
+id: madin-2011-predstavitelstvo-logika-zapreta-01
+source_id: madin-2011-predstavitelstvo-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовые проблемы представительства акционеров, п. 1 ст. 47
+  anchor: В чем логика запретительной нормы п. 1 ст. 47 Закона об АО?
+norms_at_source:
+- act: zakon-ao
+  article: '47'
+  point: '1'
+  edition: ред. 2011 (до Закона РК от 28.12.2011 № 524-IV)
+concepts:
+- predstavitelstvo
+- aktsionernoe-obshchestvo
+- sovet-direktorov
+- obshchee-sobranie-aktsionerov
+position_type: critique
+thesis: Запрет представлять акционера на собрании для членов органов нелогичен
+position: 'Мадин критикует запрет п. 1 ст. 47 для членов органов и работников общества выступать представителями
+  акционеров на общем собрании: член совета директоров весь год участвует в управлении, но однажды в год
+  лишен права представлять акционера. Он иллюстрирует это ситуациями гендиректора компании-акционера,
+  иностранных руководителей и родителей несовершеннолетних акционеров, которым приходится выдавать доверенности
+  другим лицам.'
+quote:
+  text: В чем логика запретительной нормы п. 1 ст. 47 Закона об АО?
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Редакция п. 1 ст. 47 изменена Законом РК от 28.12.2011 № 524-IV уже после статьи (запрет для работников
+  теперь с исключениями), поэтому критика относится к прежней норме.

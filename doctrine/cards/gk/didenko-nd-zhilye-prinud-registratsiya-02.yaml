@@ -1,0 +1,39 @@
+id: didenko-nd-zhilye-prinud-registratsiya-02
+source_id: didenko-nd-zhilye-doma
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Индивидуальные жилые дома как предмет сделок (А. Диденко)
+  anchor: Следует продумать вопрос об изменении законодательства
+norms_at_source:
+- act: gk-op
+  article: '155'
+  edition: ред. 2013
+concepts:
+- pravo-sobstvennosti-soderzhanie
+- gosudarstvennaya-registratsiya-nedvizhimosti
+position_type: de-lege-ferenda
+thesis: Нужна принудительная по суду регистрация права собственности на жилой дом
+position: Диденко отмечает, что ст. 155 ГК допускает принудительную регистрацию сделки, но не прав и обременений,
+  а без регистрации приобретатель или наследник не считается собственником, и взыскание на дом обратить
+  нельзя. Такое положение он вряд ли считает справедливым и предлагает продумать изменение законодательства,
+  чтобы по требованию заинтересованных лиц регистрация права собственности могла быть осуществлена по
+  решению суда. Он также указывает, что суды нередко не учитывают отсутствие такой нормы, обязывая приобретателя
+  регистрировать права.
+quote:
+  text: Следует продумать вопрос об изменении законодательства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Рассуждение привязано к отмене требования о регистрации сделок с недвижимостью Законом РК от 30
+  марта 2011 г.; автор называет и Закон «О регистрации прав на недвижимое имущество» (в norms_at_source
+  не включен).

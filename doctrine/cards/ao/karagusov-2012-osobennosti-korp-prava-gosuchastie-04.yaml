@@ -1,0 +1,35 @@
+id: karagusov-2012-osobennosti-korp-prava-gosuchastie-04
+source_id: karagusov-2012-osobennosti-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 5.1. Баланс государственных и частных интересов в корпоративном законодательстве
+  anchor: Думается, что это - тупиковый путь
+norms_at_source: []
+concepts:
+- ao-s-goskapitalom
+- korporativnoe-upravlenie
+position_type: critique
+thesis: Особенности для АО и ТОО с госучастием искажают частноправовую природу
+position: 'Карагусов критикует регулирование АО и ТОО с участием государства по Законам о государственном
+  имуществе и об АО: обязательное избрание в органы представителей госорганов, возложение бюджетных программ,
+  типовые правила закупок и публично-правовой характер ответственности должностных лиц. Он называет такой
+  путь тупиковым и считает целесообразнее использовать форму государственного предприятия, чем искажать
+  частноправовую природу этих лиц.'
+quote:
+  text: Целесообразнее и обоснованнее в таких случаях использовать формы государственного предприятия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: В работе 2020 г. автор прямо отмечает, что рекомендует уже отказаться от формы государственного
+  предприятия, в отличие от ранее высказанного мнения о ее сохранении для строго определенных целей (karagusov-2020-korp-upravlenie-struktura,
+  п. 21). Закон о государственном имуществе в norms_at_source не включен.

@@ -1,0 +1,30 @@
+id: suleimenov-2002-faktoring-termin-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 315
+  section: Глава 46. Финансирование под уступку денежного требования (факторинг)
+  anchor: Термин «факторинг» по казахстанскому законодательству применяется
+norms_at_source: []
+concepts:
+- finansirovanie-pod-ustupku
+position_type: interpretation
+thesis: Термин «факторинг» в ГК охватывает форфейтинг и иные виды финансирования
+position: Авторы учебника отмечают, что в международной практике факторинг и форфейтинг считаются разными
+  конструкциями, но казахстанское законодательство применяет термин «факторинг» ко всем видам финансирования
+  под уступку требования. ГК не выделяет отдельные формы, охватывая безоборотное и оборотное финансирование.
+quote:
+  text: Термин «факторинг» по казахстанскому законодательству применяется ко всем указанным видам финансирования.
+  page: PDF 315
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторство главы не указано. Страница указана по PDF-файлу; печатная нумерация учебника отличается.

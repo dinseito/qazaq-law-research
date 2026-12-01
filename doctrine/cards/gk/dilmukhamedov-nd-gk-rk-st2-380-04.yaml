@@ -1,0 +1,44 @@
+id: dilmukhamedov-nd-gk-rk-st2-380-04
+source_id: dilmukhamedov-nd-vyp57-nepoimenovannye
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Историко-правовые аспекты развития концепции непоименованных договоров в гражданском праве
+    Казахстана, Латвии и Германии (С. Дильмухамедов), раздел «Непоименованные договоры в современной Германии,
+    Казахстане и Латвии»
+  anchor: свобода заключения непредусмотренного законом договора является важнейшим началом гражданского
+    права
+norms_at_source:
+- act: gk-op
+  article: '2'
+  point: null
+  edition: ред. на 2019 г.
+- act: gk-op
+  article: '380'
+  point: null
+  edition: ред. на 2019 г.
+concepts:
+- svoboda-dogovora
+- nepoimenovannyy-dogovor
+position_type: interpretation
+thesis: Статьи 2 и 380 ГК РК закрепляют свободу заключения непоименованных договоров
+position: 'Автор указывает, что свободе заключения непоименованных договоров в современном Казахстане
+  посвящены статьи 2 и 380 ГК РК: стороны могут заключить договор, как предусмотренный, так и не предусмотренный
+  законодательством. Свободу заключения непредусмотренного законом договора он называет важнейшим началом
+  гражданского права.'
+quote:
+  text: свобода заключения непредусмотренного законом договора является важнейшим началом гражданского
+    права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Редакция ГК в тексте не указана, год публикации в тексте не назван.

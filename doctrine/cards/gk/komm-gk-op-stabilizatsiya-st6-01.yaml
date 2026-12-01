@@ -1,0 +1,39 @@
+id: komm-gk-op-stabilizatsiya-st6-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 383 ГК (Общая часть)
+  anchor: Статья 6 является одной из наиболее известных и спорных статей
+norms_at_source:
+- act: gk-op
+  article: '383'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- stabilizatsiya-zakonodatelstva
+position_type: interpretation
+thesis: Ст. 6 Закона об инвестициях применяется к налогам, кроме подакцизов
+position: Комментарий разбирает действие гарантии стабильности законодательства (ст. 6 Закона об иностранных
+  инвестициях) для налогов. Толкование налогового законодательства само по себе приводило бы к выводу
+  о неприменении ст. 6, но этот вывод опровергнут последующими изменениями. По оценке авторов, после включения
+  п. 4 в ст. 6 и исключения п. 2 ст. 94-3 из Указа о налогах гарантия применяется ко всем инвестициям,
+  включая недропользование, кроме оговоренных в п. 4.
+quote:
+  text: Статья 6 является одной из наиболее известных и спорных статей Закона об иностранных инвестициях.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон об иностранных инвестициях и налоговые акты не включены в norms_at_source. Позиция относится
+  к состоянию законодательства на 1998 г.

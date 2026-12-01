@@ -1,0 +1,42 @@
+id: komm-gk-op-raspredelenie-dokhodov-uprushchenie-25
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 230 ГК (Общая часть)
+  anchor: Определенным упущением ГК является отсутствие в нем нормы
+norms_at_source:
+- act: gk-op
+  article: '230'
+  point: null
+  edition: ред. 1998
+- act: gk-op
+  article: '214'
+  point: null
+  edition: ред. 1998
+concepts:
+- dogovor-o-sovmestnoy-deyatelnosti
+- raspredelenie-chistogo-dokhoda
+position_type: critique
+thesis: В ГК нет нормы о распределении доходов простого товарищества
+position: 'Комментарий называет упущением ГК отсутствие нормы о порядке распределения доходов простого
+  товарищества, особенно созданного для предпринимательской деятельности. Пробел предлагается заполнять
+  по аналогии ст. 214 ГК: доходы идут в общее имущество и делятся пропорционально долям, если нет иного
+  соглашения.'
+quote:
+  text: Определенным упущением ГК является отсутствие в нем нормы о порядке распределения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

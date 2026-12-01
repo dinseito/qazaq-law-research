@@ -1,0 +1,35 @@
+id: klimkin-2013-chastichnyy-vykup-doli-02
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 31 Закона о ТОО
+  anchor: Другая проблема связана с размером приобретаемой доли
+norms_at_source:
+- act: zakon-too
+  article: '31'
+  point: '3'
+  edition: ред. 2013
+concepts:
+- preimushchestvennoe-pravo-pokupki
+position_type: critique
+thesis: Выкуп участниками лишь части доли может нарушать интересы продавца
+position: 'Климкин указывает на проблему: право участников приобрести не всю предложенную долю, а лишь
+  часть, способно серьезно нарушать интересы продавца. Для активного инвестора важна значительная доля,
+  нередко же небольшой процент дает простое большинство; поэтому оставшаяся часть доли может остаться
+  нереализованной, даже если ее можно предложить третьему лицу.'
+quote:
+  text: способно серьезно нарушать интересы продавца доли
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

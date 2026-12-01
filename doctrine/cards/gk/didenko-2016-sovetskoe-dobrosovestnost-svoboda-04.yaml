@@ -1,0 +1,34 @@
+id: didenko-2016-sovetskoe-dobrosovestnost-svoboda-04
+source_id: didenko-2016-sovetskoe-nasledie
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О советском гражданско-правовом наследии (А. Диденко)
+  anchor: нельзя вовлечь в современный научный оборот концептуальные
+norms_at_source: []
+concepts:
+- sovetskoe-nasledie-v-grazhdanskom-prave
+- dobrosovestnost
+- svoboda-dogovora
+- operativnye-sanktsii
+position_type: interpretation
+thesis: Советские концепции о добросовестности и свободе договора неприменимы в современной науке
+position: Диденко считает, что нельзя вовлекать в современный научный оборот советские концептуальные
+  рассуждения о добросовестности, нравственности, справедливости, роли ответственности и свободе договора.
+  Роль понятий оперативных санкций и санкций, по его мнению, в корне изменилась, поэтому рецепции здесь
+  нет места, и вспоминать о них стоит лишь в истории права и личной научной биографии.
+quote:
+  text: нельзя вовлечь в современный научный оборот концептуальные советские рассуждения о добросовестности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

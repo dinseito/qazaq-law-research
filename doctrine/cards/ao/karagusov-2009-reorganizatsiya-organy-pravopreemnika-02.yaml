@@ -1,0 +1,50 @@
+id: karagusov-2009-reorganizatsiya-organy-pravopreemnika-02
+source_id: karagusov-2009-upravlenie-pri-reorganizatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Основная часть (слияние АО: формирование органов правопреемника)'
+  anchor: кем и когда формируются органы возникшего
+norms_at_source:
+- act: zakon-ao
+  article: '82'
+  point: null
+  edition: ред. 2009
+- act: zakon-ao
+  article: '1'
+  point: null
+  edition: ред. 2009
+- act: zakon-ao
+  article: '18'
+  point: null
+  edition: ред. 2009
+- act: gk-op
+  article: '37'
+  point: null
+  edition: ред. 2009
+concepts:
+- reorganizatsiya-ao
+- organy-yuridicheskogo-lica
+- aktsionernoe-obshchestvo
+position_type: critique
+thesis: Закон не определяет, кто и когда формирует органы правопреемника АО
+position: 'Карагусов показывает пробел: при слиянии закон не говорит, кем и когда формируются органы нового
+  общества. Права акционера возникают лишь после размещения акций и записи в реестре, а размещение возможно
+  только после регистрации выпуска, поэтому между регистрацией общества и появлением дееспособных органов
+  проходит долгий срок. При этом закон не дает правопреемнику отсрочек по обязательствам и отчетности.'
+quote:
+  text: действующее законодательство не регулирует вопрос о том, кем и когда формируются органы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается также на ст. 9, 11 Закона о рынке ценных бумаг (в карточку не включены). Номера
+  статей Закона об АО по тексту 2009 г.; ст. 82, 1, 18 в корпусе на 2026 г. соответствуют названным темам.

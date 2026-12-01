@@ -1,0 +1,37 @@
+id: karagusov-2009-reorganizatsiya-moment-zaversheniya-01
+source_id: karagusov-2009-upravlenie-pri-reorganizatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Основная часть (после анализа норм о слиянии)
+  anchor: нецелесообразным считать процесс реорганизации завершенным
+norms_at_source:
+- act: gk-op
+  article: '45'
+  point: '4'
+  edition: ред. 2009
+concepts:
+- reorganizatsiya-ao
+- organy-yuridicheskogo-lica
+position_type: de-lege-ferenda
+thesis: Реорганизацию нецелесообразно считать завершенной до начала эффективного управления
+position: Карагусов признает, что по закону реорганизация завершена с государственной регистрации, но
+  практика показывает, что новое общество еще долго не может эффективно управляться. Он полагает нецелесообразным
+  считать процесс завершенным, пока нет способности органов принимать ежедневные управленческие решения.
+  Причины он видит в содержании закона.
+quote:
+  text: представляется нецелесообразным считать процесс реорганизации завершенным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция de lege ferenda о моменте завершения реорганизации; п. 4 ст. 45 ГК автор называет. Статья
+  в «Зангер» 2009 г. № 5 (94), с. 18-22.

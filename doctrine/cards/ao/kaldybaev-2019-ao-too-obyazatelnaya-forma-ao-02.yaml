@@ -1,0 +1,32 @@
+id: kaldybaev-2019-ao-too-obyazatelnaya-forma-ao-02
+source_id: kaldybaev-2019-ao-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'АО и ТОО: особенности деятельности и регулирования'
+  anchor: смешиваются инструменты обеспечения интересов разных групп
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Обязательность формы АО для важных видов деятельности смешивает инструменты защиты
+position: Автор считает, что требование законов создавать банки и авиакомпании только в форме АО смешивает
+  инструменты защиты разных групп. Нормы Закона об АО защищают акционеров и отчасти кредиторов, а защита
+  потребителей и общества должна обеспечиваться лицензированием, проверками, квалификационными требованиями,
+  резервами, отчетностью и ответственностью.
+quote:
+  text: смешиваются инструменты обеспечения интересов разных групп
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

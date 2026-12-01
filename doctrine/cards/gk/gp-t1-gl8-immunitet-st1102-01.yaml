@@ -1,0 +1,38 @@
+id: gp-t1-gl8-immunitet-st1102-01
+source_id: duisenova-ilyasova-suleimenov-gp-t1-gl8
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 8, § 1. Особенности гражданской правосубъектности государства и административно-территориальной
+    единицы
+  anchor: Включение данной нормы в ГК представляется спорным
+norms_at_source:
+- act: gk-osch
+  article: '1102'
+  point: '2'
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- immunitet-gosudarstva
+- gosudarstvo-kak-subekt-mchp
+position_type: critique
+thesis: Норма ст. 1102 ГК об иммунитете государства спорна и противоречит Конвенции ООН
+position: 'Авторы считают включение в ГК нормы об абсолютном иммунитете РК спорным: иммунитет вытекает
+  из суверенитета и относится к публичному и процессуальному праву, а ГК действует лишь на территории
+  РК. Они также указывают, что ст. 1102 ГК противоречит Конвенции ООН о юрисдикционных иммунитетах государств
+  2004 г., основанной на концепции функционального иммунитета, ратифицированной Казахстаном без оговорок.'
+quote:
+  text: Включение данной нормы в ГК представляется спорным и подвергается серьезной критике
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критика опирается на более раннюю работу Сулейменова М.К. (Частное право РК, т. 2, 2011, с. 229-231),
+  приведенную в сноске. Ср. существующую карточку suleimenov-2021-immunitet-gk1102-01 из другого источника.

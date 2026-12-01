@@ -1,0 +1,42 @@
+id: komm-gk-osch-avtorskoe-pravo-ischerpanie-prav-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 50 ГК (авторское право)
+  anchor: Завершая обзор имущественных прав авторских прав
+norms_at_source:
+- act: gk-osch
+  article: '978'
+  point: '4'
+  edition: ред. 2001
+- act: gk-osch
+  article: '978'
+  point: '5'
+  edition: ред. 2001
+concepts:
+- avtorskoe-pravo
+- intellektualnaya-sobstvennost
+position_type: interpretation
+thesis: Редакция ст. 978 об исчерпании прав удачнее редакции Закона об авторском праве
+position: 'Комментарий сравнивает п. 4 ст. 978 ГК (отчуждение вообще) с ст. 16 Закона об авторском праве
+  (только продажа) и считает редакцию кодекса более удачной: иначе подаренные автором экземпляры нельзя
+  было бы далее дарить без его согласия. Он также отмечает, что буквально понятая норма применима и к
+  неопубликованным произведениям, но на практике будет работать для опубликованных.'
+quote:
+  text: Надо полагать, что редакция кодекса более удачна.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

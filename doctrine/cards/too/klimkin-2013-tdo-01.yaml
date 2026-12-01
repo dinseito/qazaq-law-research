@@ -1,0 +1,38 @@
+id: klimkin-2013-tdo-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Комментарий к ст. 3 Закона о ТОО, п. 5: товарищество с дополнительной ответственностью'
+  anchor: по своей сути является разновидностью товарищества
+norms_at_source:
+- act: zakon-too
+  article: '3'
+  point: null
+  edition: ред. 2013
+concepts:
+- tovarishchestvo-s-dopolnitelnoy-otvetstvennostyu
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: interpretation
+thesis: ТДО по своей сути является разновидностью ТОО
+position: 'По Климкину, с точки зрения пределов ответственности участников между ТОО и ТДО нет разницы:
+  в обоих случаях риск участника заранее ограничен известной суммой. Поэтому ТДО он считает разновидностью
+  ТОО и противопоставляет обе формы полным и коммандитным товариществам, где пределы ответственности участников
+  заранее неизвестны.'
+quote:
+  text: товарищество с дополнительной ответственностью по своей сути является разновидностью товарищества
+    с ограниченной ответственностью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в комментарии 2013 г. (на странице стоит дата 27.04.2012, в заголовке (2013));
+  ссылки на законы в тексте – по состоянию на 2013 г.

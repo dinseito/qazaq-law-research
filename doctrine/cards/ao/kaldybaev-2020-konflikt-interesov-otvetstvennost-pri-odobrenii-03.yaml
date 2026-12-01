@@ -1,0 +1,37 @@
+id: kaldybaev-2020-konflikt-interesov-otvetstvennost-pri-odobrenii-03
+source_id: kaldybaev-2020-konflikt-interesov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3.3. Обязанность получать одобрение на действия с конфликтом интересов
+  anchor: не может прикрываться решениями вышестоящих органов
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '1'
+  edition: ред. 2020
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- sdelki-s-zainteresovannostyu
+position_type: de-lege-ferenda
+thesis: Одобрение сделки органом не освобождает директора от убытков
+position: Калдыбаев считает, что директор отвечает убытками за невыгодную сделку с конфликтом интересов
+  даже при одобрении вышестоящим органом, так как у него самостоятельная обязанность действовать в интересах
+  компании. Для АО это следует из подп. 3 п. 1 ст. 63 Закона об АО. Для других юридических лиц он видит
+  основание в общих правилах об убытках и предлагает прямо закрепить такую норму в ГК для всех форм.
+quote:
+  text: не может прикрываться решениями вышестоящих органов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор добавляет, что одобрившие сделку участники и директора также могут отвечать, и предлагает
+  закрепить это в ГК. Ссылается на российский опыт (п. 7 Постановления Пленума ВАС РФ № 62).

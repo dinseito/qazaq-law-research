@@ -1,0 +1,56 @@
+id: karagusov-2004-nerazmeshchennye-aktsii-vykup-pogashenie-03
+source_id: karagusov-2004-nerazmeshchennye-aktsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: III. Выкупленные акции; IV. Повторное размещение
+  anchor: обязательства эмитента прекращаются совпадением должника и кредитора
+norms_at_source:
+- act: zakon-ao
+  article: '26'
+  point: null
+  edition: ред. 2004
+- act: zakon-ao
+  article: '27'
+  point: null
+  edition: ред. 2004
+- act: zakon-ao
+  article: '28'
+  point: null
+  edition: ред. 2004
+- act: gk-op
+  article: '371'
+  point: null
+  edition: ред. 2004
+- act: gk-op
+  article: '116'
+  point: '2'
+  edition: ред. 2004
+concepts:
+- vykup-aktsiy
+- aktsii
+- doveritelnoe-upravlenie
+position_type: interpretation
+thesis: Выкупленные акции перестают существовать, повторное размещение создает новое обязательство
+position: По мнению Карагусова, выкуп акций эмитентом прекращает его обязательства перед акционером совпадением
+  должника и кредитора в одном лице (ст. 371 ГК), и акции исчезают как объект гражданских прав. Последующее
+  размещение ранее выкупленных акций порождает новое обязательство перед новым акционером, а не возвращает
+  прежнюю акцию в оборот. Отсюда автор делает вывод, что эмитент не может передать выкупленные акции в
+  доверительное управление.
+quote:
+  text: поскольку общество не может быть кредитором самого себя
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор ссылается также на Комментарий к ГК РК (Общая часть) под ред. Сулейменова и Басина (2003,
+  с. 383), но саму цитату комментария не приводит. Рассуждение о бумажных акциях прежнего регулирования
+  дано как историческое пояснение.

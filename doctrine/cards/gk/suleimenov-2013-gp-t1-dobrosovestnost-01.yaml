@@ -1,0 +1,32 @@
+id: suleimenov-2013-gp-t1-dobrosovestnost-01
+source_id: suleimenov-2013-gp-t1
+evidence: secondary-paraphrase
+reported_in:
+  source_id: didenko-nd-spravedlivost
+  section: Категория справедливости в частном праве (А. Диденко)
+  anchor: Авторы казахстанского учебника по гражданскому праву
+locator:
+  page: null
+  section: Категория справедливости в частном праве (А. Диденко)
+  anchor: Авторы казахстанского учебника по гражданскому праву
+norms_at_source: []
+concepts:
+- dobrosovestnost
+position_type: interpretation
+thesis: Учебник трактует добросовестность как этически нейтральное неведение лица
+position: 'По изложению Диденко, авторы учебника «Гражданское право. Том 1. Общая часть» под ред. М. Сулейменова
+  воспроизводят трактовку В. Ема: добросовестность есть этически безразличное субъективное состояние лица,
+  которое не знает и не должно знать о факте, знание которого делает его поведение недобросовестным.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Пересказ Диденко; ссылка автора: Гражданское право. Том 1. Общая часть. Под ред. М. Сулейменова.
+  Алматы, 2013, с. 678. Первоисточник не проверялся.'

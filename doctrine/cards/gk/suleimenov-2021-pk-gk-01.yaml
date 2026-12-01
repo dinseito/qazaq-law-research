@@ -1,0 +1,31 @@
+id: suleimenov-2021-pk-gk-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 158
+  section: 47.2. Анализ всех вариантов проекта Предпринимательского кодекса РК
+  anchor: регулируются ли предпринимательские отношения нормами ГК
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: critique
+thesis: Проект ПК не решает вопроса о соотношении с ГК
+position: Сулейменов критикует проект ПК (вариант 2) за то, что п. 1 ст. 1 лишь исключает из предмета
+  кодекса отношения, регулируемые ГК, но не отвечает, регулируются ли предпринимательские отношения нормами
+  ГК. Из-за этого нормы о коммерческих организациях и договорах поставки и продажи предприятия «провисают»,
+  а однородные нормы искусственно разрываются между двумя кодексами.
+quote:
+  text: 'Остается без внимания главный вопрос: регулируются ли предпринимательские отношения нормами ГК?'
+  page: 158
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критика проекта (вариант 2), а не принятого ПК 2015 г.

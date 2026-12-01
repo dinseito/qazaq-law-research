@@ -1,0 +1,36 @@
+id: didenko-2006-otsenochnye-neopredelennye-01
+source_id: didenko-2006-otsenochnye
+evidence: primary
+reported_in: null
+locator:
+  page: 25
+  section: Определение и признаки оценочных понятий
+  anchor: Оценочные понятия следует отличать от недостаточно определенных
+norms_at_source:
+- act: gk-op
+  article: '165'
+  edition: ред. 2006
+concepts:
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Недостаточно определенные понятия нельзя смешивать с оценочными
+position: Диденко отличает оценочные понятия, специально оставляющие простор усмотрению, от недостаточно
+  определенных, объем которых раскрыт лишь частично и которые отражают дефект закона или невозможность
+  точного определения. Примером недостаточно определенного понятия он считает одобрение представляемым
+  сделки по ст. 165 ГК. Если стороны сами определили меру в оценочном понятии, суд не вправе действовать
+  вопреки их воле, а истолкование неопределенного понятия суд вправе не принять.
+quote:
+  text: Недостаточно определенные понятия не становятся оценочными.
+  page: 25
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Отличительный признак (возможность выделить общую разновидность понятия) сформулирован на с. 26
+  словами «Я полагаю».

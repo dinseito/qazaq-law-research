@@ -1,0 +1,39 @@
+id: komm-gk-op-analogiya-krainyaya-mera-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 5 ГК (Общая часть)
+  anchor: крайняя мера восполнения пробелов закона
+norms_at_source:
+- act: gk-op
+  article: '5'
+  edition: ред. 1998
+- act: gk-op
+  article: '84'
+  edition: ред. 1998
+concepts:
+- analogiya-zakona-i-prava
+position_type: interpretation
+thesis: Аналогия допустима лишь как крайняя мера восполнения пробелов
+position: 'Аналогия допускается, если пробел нельзя восполнить ни толкованием, ни обычаями. Авторы отличают
+  ее от прямого законодательного распространения правил одного института на другой (пример: ст. 84 ГК
+  о ТДО), а аналогию закона от аналогии права, при которой пробел восполняется общими началами, прежде
+  всего свободой договора.'
+quote:
+  text: Применение аналогии допускается лишь как крайняя мера восполнения пробелов закона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,36 @@
+id: komm-gk-op-lombard-realizatsiya-torgi-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 328 ГК (Общая часть)
+  anchor: Надо сказать, что это изменение вносит
+norms_at_source:
+- act: gk-op
+  article: '328'
+  point: '12'
+  edition: ред. 1998
+concepts:
+- zalog-ponyatie
+position_type: critique
+thesis: Правка п. 5 ст. 328 внесла путаницу; торги остаются обязательными
+position: 'Комментарий критикует изменение 1998 г.: оно создает путаницу, так как создает видимость освобождения
+  ломбарда от порядка ст. 318. По комментарию, это предположение неверно: ст. 318 императивно требует
+  реализации торгами, и ломбард обязан их применять.'
+quote:
+  text: Надо сказать, что это изменение вносит значительную путаницу в процедуру реализации заложенного
+    имущества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

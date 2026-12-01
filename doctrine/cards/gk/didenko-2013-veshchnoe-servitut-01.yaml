@@ -1,0 +1,32 @@
+id: didenko-2013-veshchnoe-servitut-01
+source_id: didenko-2013-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. II. К вопросу о понятии вещного права'
+  anchor: у сервитуария нет специальных правомочий пользования
+norms_at_source: []
+concepts:
+- veshchnye-prava
+position_type: interpretation
+thesis: У сервитуария нет отдельных правомочий владения, пользования и распоряжения
+position: 'Диденко считает, что сервитут нельзя разбить на правомочия: у сервитуария есть единое субъективное
+  право, определяющее границы его поведения, и ему не нужны специальные приемы защиты владения или пользования.
+  Правомочия распоряжения в сервитуте нет, а в большинстве сервитутов трудно усмотреть и владение. Сервитут,
+  в отличие от землепользования, не может быть самостоятельным предметом сделки, поэтому триада правомочий
+  не подходит ко всем вещным правам.'
+quote:
+  text: У сервитуария имеется единое субъективное право
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

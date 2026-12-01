@@ -1,0 +1,43 @@
+id: klimkin-2016-otv-po-dolgam-uchastnika-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 2 Закона о ТОО, п. 9 комментария
+  anchor: товарищество не отвечает по обязательствам своих участников
+norms_at_source:
+- act: zakon-too
+  article: '2'
+  point: '3'
+  edition: ред. 2016
+- act: gk-op
+  article: '83'
+  edition: ред. 2016
+- act: zakon-too
+  article: '37'
+  point: '2'
+  edition: ред. 2016
+concepts:
+- obrashchenie-vzyskaniya-na-dolyu
+- ustavnyy-kapital-too
+position_type: critique
+thesis: Правило о неответственности ТОО по долгам участников не абсолютно
+position: Климкин возражает против формулы п. 3 ст. 2 о том, что товарищество не отвечает по долгам участников.
+  По ст. 83 ГК при нехватке имущества участника кредиторы вправе требовать выделения его доли, которая
+  погашается, что уменьшает уставный капитал и чистые активы ТОО. П. 2 ст. 37 Закона допускает выкуп такой
+  доли самим товариществом.
+quote:
+  text: На самом деле это не совсем так
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

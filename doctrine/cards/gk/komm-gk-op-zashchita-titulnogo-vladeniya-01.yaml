@@ -1,0 +1,36 @@
+id: komm-gk-op-zashchita-titulnogo-vladeniya-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 265 ГК (Общая часть)
+  anchor: по существу устанавливает абсолютную, то есть
+norms_at_source:
+- act: gk-op
+  article: '265'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- veshchnye-prava
+- negatornyy-isk
+position_type: interpretation
+thesis: Ст. 265 дает вещно-правовую защиту всякому титульному владению
+position: Комментарий считает, что статья по существу устанавливает абсолютную, вещно-правовую защиту
+  не только права собственности и иных вещных прав, но и всякого законного титульного владения, в том
+  числе против самого собственника.
+quote:
+  text: по существу устанавливает абсолютную, то есть вещно-правовую защиту
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

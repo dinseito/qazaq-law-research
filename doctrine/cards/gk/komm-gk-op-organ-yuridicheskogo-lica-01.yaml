@@ -1,0 +1,38 @@
+id: komm-gk-op-organ-yuridicheskogo-lica-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 37 ГК (Общая часть)
+  anchor: не является самостоятельным субъектом права
+norms_at_source:
+- act: gk-op
+  article: '33'
+  edition: ред. 1998
+- act: gk-op
+  article: '37'
+  edition: ред. 1998
+concepts:
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: Орган юридического лица не субъект права, права и обязанности возникают у юрлица
+position: 'Орган, действуя как таковой, не приобретает для себя прав и обязанностей: их приобретает юридическое
+  лицо. Отсюда авторы выводят, что смена лиц, исполняющих функции органа, и реорганизация органов не меняют
+  и не прекращают права и обязанности, уже приобретенные юридическим лицом.'
+quote:
+  text: Орган юридического лица не является самостоятельным субъектом права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

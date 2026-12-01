@@ -1,0 +1,40 @@
+id: karagusov-2011-otv-dolzh-lits-sistema-organov-01
+source_id: karagusov-2011-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Базовые концепции современного корпоративного права (заключительный абзац после п. 10)
+  anchor: выбрана какая-то собственная система органов управления АО
+norms_at_source:
+- act: zakon-ao
+  article: '36'
+  point: null
+  edition: ред. 2011
+concepts:
+- obshchee-sobranie-aktsionerov
+- sovet-direktorov
+- ispolnitelnyy-organ-ao
+- otvetstvennost-dolzhnostnykh-lits
+position_type: critique
+thesis: Своеобразная иерархичная система органов АО несовершенна для ответственности
+position: 'Карагусов считает, что казахстанский законодатель выбрал собственную систему органов АО: совет
+  директоров назван органом управления, но обязателен исполнительный орган, а отношения построены иерархично.
+  Общее собрание по ст. 36 может отменить любое решение иных органов, а совету директоров запрещено принимать
+  решения, отнесенные к компетенции исполнительного органа. Эту специфику он считает причиной несовершенства
+  регулирования ответственности должностных лиц и неэффективности управления.'
+quote:
+  text: общее собрание может отменить любое решение иных органов общества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Дата статьи 17 апреля 2011 г. указана в конце текста; дата 16.02.2015 в начале есть дата публикации
+  на prg.kz. Оценка дана по редакции Закона об АО на 2011 г.

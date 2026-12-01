@@ -1,0 +1,45 @@
+id: suleimenov-2021-beznalichnye-dengi-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 161
+  section: 33.5. Деньги как объект гражданских прав
+  anchor: безналичные деньги (права требования по уплате денег)
+norms_at_source:
+- act: gk-op
+  article: '115'
+  point: 2-1
+  edition: ред. 2021
+- act: gk-op
+  article: 128-1
+  edition: ред. 2021
+concepts:
+- dengi-kak-obekt-prav
+- pravo-trebovaniya
+- pravovoy-rezhim-natsionalnogo-fonda
+position_type: interpretation
+thesis: Безналичные деньги не вещи, право собственности на них невозможно
+position: Сулейменов считает, что п. 2-1 ст. 115 ГК РК различает режим наличных денег как вещей и прав
+  требования по уплате денег как имущественных прав. Безналичные деньги вещами не являются, а право собственности
+  возможно только на вещи. Поэтому признание активов Национального фонда собственностью государства, поскольку
+  они в основном безналичные деньги, противоречит законодательству. Он не соглашается с Карагусовым, считающим
+  деньги особым объектом, не вещью и не правом требования.
+quote:
+  text: Право собственности по законодательству РК возможно только на вещи
+  page: 161
+relations:
+  disputes:
+  - karagusov-nd-dengi-01
+  - didenko-nd-nacfond-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Вывод о Нацфонде сформулирован на с. 168. Позиция написана в редакции ст. 115 ГК после Закона от
+  12.01.2007 № 225-III. Автор признает работу Карагусова по концепции денег как особого объекта полезной,
+  но считает вопрос требующим теоретического консенсуса (с. 163).

@@ -1,0 +1,39 @@
+id: komm-gk-op-pravomernaya-ugroza-14
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 159 ГК (Общая часть)
+  anchor: Основанием недействительности сделки может послужить и правомерная угроза
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: null
+  edition: ред. 1998
+concepts:
+- ugroza
+- nasilie
+- poroki-voli
+position_type: interpretation
+thesis: Угроза правомерными действиями может быть основанием недействительности
+position: Комментарий допускает, что основанием недействительности служит и правомерная угроза, то есть
+  угроза совершить действия, не запрещенные законом. Не учитывается лишь угроза осуществить право, которым
+  угрожающий уже обладает по отношению к угрожаемому. Несерьезная или нереальная угроза основанием не
+  является.
+quote:
+  text: Основанием недействительности сделки может послужить и правомерная угроза
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

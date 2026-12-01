@@ -1,0 +1,36 @@
+id: komm-gk-op-regress-dolevoy-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 289 ГК (Общая часть)
+  anchor: Регрессное обязательство в комментируемых отношениях является
+norms_at_source:
+- act: gk-op
+  article: '289'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- solidarnaya-otvetstvennost
+- regressnoe-obyazatelstvo
+position_type: interpretation
+thesis: Регресс при солидарной обязанности долевой, а не солидарный
+position: По комментарию, исполнивший солидарную обязанность должник может требовать с остальных лишь
+  равные доли с учетом собственной доли. Отступления допускаются законом (например, п. 2 ст. 70 ГК) или
+  договором.
+quote:
+  text: Регрессное обязательство в комментируемых отношениях является не солидарным, а долевым
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

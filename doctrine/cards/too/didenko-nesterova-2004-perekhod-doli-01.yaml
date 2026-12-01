@@ -1,0 +1,35 @@
+id: didenko-nesterova-2004-perekhod-doli-01
+source_id: didenko-nesterova-2004-kogda
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 238–239, 251
+locator:
+  page: 263
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- perekhod-doli
+position_type: interpretation
+thesis: Право на долю возникает с момента договора
+position: 'Диденко и Нестерова считают, что право приобретателя на долю возникает в момент заключения
+  договора купли-продажи доли: договор является правоустанавливающим фактом, перерегистрация правооформляющим.
+  До перерегистрации приобретатель, по их мнению, уже участник со всем объемом правомочий, но часть из
+  них (например, продать долю) реализовать не может.'
+quote:
+  text: такой субъект становится участником товарищества со всем объемом правомочий
+  page: null
+relations:
+  disputes:
+  - klimkin-2016-perekhod-doli-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата и страница 263 приведены по suleimenov-2021-t4, с. 251, сноска 1. Ранняя версия позиции:
+  didenko-nesterova-2003-vybytie.'

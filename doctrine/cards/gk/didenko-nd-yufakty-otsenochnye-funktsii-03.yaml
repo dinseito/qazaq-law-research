@@ -1,0 +1,33 @@
+id: didenko-nd-yufakty-otsenochnye-funktsii-03
+source_id: didenko-nd-vyzovy-yuridicheskie-fakty-izbr5
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: Оценочные юридические факты способны выполнять целый ряд позитивных функций
+norms_at_source: []
+concepts:
+- otsenochnye-ponyatiya
+- yuridicheskie-fakty
+position_type: interpretation
+thesis: Оценочные юридические факты улучшают судебную практику и заполняют пробелы закона
+position: 'Диденко указывает четыре позитивные функции оценочных юридических фактов: улучшение судебной
+  практики (за счет ее обобщения и единообразия), содействие принципам справедливости, вхождение в мировую
+  правовую систему и заполнение пробелов в законодательстве. Положения высказаны перечнем, без развернутого
+  обоснования в доступной части текста.'
+quote:
+  text: Оценочные юридические факты помогают заполнять пробелы в законодательстве.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Ряд абзацев раздела «Оценочные юридические факты» в этом выпуске пропущен (есть в вып. 41/42/44),
+  поэтому обоснование может быть неполным. Норм автор в этом месте не называет.

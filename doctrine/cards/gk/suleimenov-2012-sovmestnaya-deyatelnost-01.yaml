@@ -1,0 +1,31 @@
+id: suleimenov-2012-sovmestnaya-deyatelnost-01
+source_id: suleimenov-2012-kak-sozdavalsya-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Как принимали Гражданский кодекс, и его значение
+  anchor: возникают не обязательственные, а вещные относительные правоотношения
+norms_at_source: []
+concepts:
+- dogovor-o-sovmestnoy-deyatelnosti
+position_type: legislative-history
+thesis: Договор о совместной деятельности помещен в Общую часть как порождающий вещные отношения
+position: Автор объясняет, что исходил из концепции, по которой из договора о совместной деятельности
+  возникают не обязательственные, а вещные относительные правоотношения, и поэтому поместил главу о нем
+  в Общую часть ГК. Из-за этого нормы главы вступили в действие в 1995 г., что, по его мнению, принесло
+  практическую пользу при создании консорциума «Казахстанкаспийшельф».
+quote:
+  text: из договора о совместной деятельности возникают не обязательственные, а вещные относительные правоотношения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статьи ГК автор не называет.

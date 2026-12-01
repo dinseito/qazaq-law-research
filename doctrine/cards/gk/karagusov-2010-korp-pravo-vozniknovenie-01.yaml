@@ -1,0 +1,33 @@
+id: karagusov-2010-korp-pravo-vozniknovenie-01
+source_id: karagusov-2010-osnovy-korp-prava
+evidence: secondary-quote
+reported_in:
+  source_id: begazova-2023-korp-trebovaniya
+  page: PDF 3
+locator:
+  page: '87'
+  section: 'Введение / Обсуждение (по ссылке Карагусов 2010а: 87)'
+  anchor: корпоративтік құқық «бастапқыда азаматтық-құқықтық
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпоративное право возникло как вид гражданско-правовых отношений
+position: Карагусов, как его излагает Бегазова, считает, что корпоративное право первоначально возникло
+  как особый вид гражданско-правовых отношений, а позднее при рыночных отношениях предмет корпоративного
+  права расширился.
+quote:
+  text: бастапқыда азаматтық-құқықтық қатынастардың жеке түрі ретінде пайда болған
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: kk
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Вторичная цитата: страница 87 дана автором по ссылке «Карагусов 2010а: 87»; цитата в кавычках
+  внутри статьи Бегазовой (PDF 3, печатная с. 60). Оригинал не проверялся.'

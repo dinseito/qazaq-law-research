@@ -1,0 +1,33 @@
+id: didenko-nd-dogovor-zakonodatel-tekhnika-01
+source_id: didenko-nd-kategoriya-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Категория договора, ее место и значение в постсоветском праве (А. Диденко)
+  anchor: Это приспособление идет плохо.
+norms_at_source: []
+concepts:
+- kodifikatsiya-gk-rk
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: critique
+thesis: Казахстанский законодатель лишь приспосабливает чужое, и делает это плохо
+position: 'Диденко утверждает, что казахстанский законодатель не может создать новых категорий в договорном
+  праве и должен умело приспособить опыт развитых рыночных стран, но приспособление идет плохо. Он называет
+  дефекты законодательной техники: непонятно, почему одним новым видам договоров находится место в ГК,
+  а другим нет; сомнительны пропорции диспозитивных и императивных норм, а чрезмерная диспозитивность
+  может ущемлять слабую сторону.'
+quote:
+  text: Это приспособление идет плохо.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Год в тексте не указан. Часть абзацев статьи пропущена по условию задания.

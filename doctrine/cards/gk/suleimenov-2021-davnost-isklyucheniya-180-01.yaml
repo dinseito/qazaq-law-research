@@ -1,0 +1,47 @@
+id: suleimenov-2021-davnost-isklyucheniya-180-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 236
+  section: 35.6. Выводы
+  anchor: являются исключением из положений п.1
+norms_at_source:
+- act: gk-op
+  article: '180'
+  point: '1'
+  edition: ред. 2021
+- act: gk-op
+  article: '180'
+  point: '2'
+  edition: ред. 2021
+- act: gk-op
+  article: '180'
+  point: '3'
+  edition: ред. 2021
+concepts:
+- nachalo-techeniya-iskovoy-davnosti
+- iskovaya-davnost
+position_type: interpretation
+thesis: П. 2 и 3 ст. 180 ГК являются исключениями из п. 1
+position: 'Автор считает, что положения об исковой давности по обязательствам исключают общее правило
+  о субъективном критерии: здесь применим только объективный критерий. Они также опровергают определение
+  начала давности с момента нарушения права, так как в момент начала течения срока по п. 2 и 3 ст. 180
+  ГК РК никакого нарушения еще нет. Следовательно, п. 2 и 3 ст. 180 ГК РК являются исключением из п. 1
+  той же статьи.'
+quote:
+  text: являются исключением из положений п.1 ст. 180 ГК РК
+  page: 236
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор спорит с А.П. Сергеевым (российский автор, с. 220-221) и признает, что в Комментарии к ГК
+  РК под его редакцией (автор комментария Б.Б. Базарбаев) принято иное толкование (с. 219). Автор пишет
+  также, что положение о «нарушенных правах» – анахронизм, который должен быть устранен (с. 212).

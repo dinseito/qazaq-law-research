@@ -1,0 +1,39 @@
+id: komm-gk-op-ao-zapis-obyazatelstvennye-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 85 ГК (Общая часть)
+  anchor: складываются не вещные, а обязательственные отношения
+norms_at_source:
+- act: gk-op
+  article: '85'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- tsennye-bumagi
+- aktsionernoe-obshchestvo
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Права по бездокументарной акции опираются на запись и носят обязательственный характер
+position: Комментаторы указывают, что при бездокументарной форме именных акций акционер осуществляет и
+  передаёт права не ценной бумагой, а записью в реестре. По их мнению, по поводу таких записей складываются
+  обязательственные, а не вещные отношения, и эти способы фиксации допустимы только для именных акций.
+quote:
+  text: складываются не вещные, а обязательственные отношения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ссылки на Закон о ценных бумагах (ст. 7, 8). Комментарий учитывает изменения ГК по 1998 г. и опирается
+  на тогдашние Указ о хозяйственных товариществах и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

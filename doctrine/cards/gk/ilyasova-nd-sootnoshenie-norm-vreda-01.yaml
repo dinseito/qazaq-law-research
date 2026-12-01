@@ -1,0 +1,39 @@
+id: ilyasova-nd-sootnoshenie-norm-vreda-01
+source_id: ilyasova-nd-vozmeshchenie-vreda-prirodopolzovateli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Ильясова К. Возмещение вреда (ущерба), причиненного природопользователями окружающей среде
+    и имуществу: вопросы соотношения'
+  anchor: должны быть соотнесены между собой
+norms_at_source:
+- act: gk-osch
+  article: '934'
+  edition: ред. 2013
+concepts:
+- vozmeshchenie-ekologicheskogo-vreda
+- grazhdansko-pravovaya-otvetstvennost
+position_type: critique
+thesis: Экологическое законодательство не разграничивает возмещение вреда среде и имуществу
+position: Ильясова считает, что экологическое законодательство РК не позволяет дифференцировать правила
+  возмещения вреда окружающей среде и имуществу, входящему в ее состав. Затраты на восстановление имущества
+  (защита частных интересов, ст. 934 ГК) и на восстановление окружающей среды (защита публичных интересов)
+  могут частично совпадать, но требовать их вправе разные субъекты. Поэтому, по ее выводу, нормы о возмещении
+  вреда среде и имуществу необходимо соотнести между собой.
+quote:
+  text: должны быть соотнесены между собой
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Различие между режимами: при вреде имуществу действует полное возмещение (в т.ч. упущенная выгода,
+  ст. 9 и 917 ГК), при вреде среде экономическая оценка ущерба. Позиция высказана по ЭК РК в редакции
+  до 2021 г.'

@@ -1,0 +1,38 @@
+id: karagusov-nd-dengi-01
+source_id: karagusov-nd-pravovoy-rezhim-deneg
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 162
+locator:
+  page: 162
+  section: 33.5. Деньги как объект гражданских прав (цитата Карагусова)
+  anchor: ни при каких условиях правовой режим вещей
+norms_at_source:
+- act: gk-op
+  article: '115'
+  point: 2-1
+  edition: ред. 2021
+concepts:
+- dengi-kak-obekt-prav
+position_type: critique
+thesis: Деньги особый объект гражданских прав, не вещь и не право требования
+position: По изложению Сулейменова, Карагусов считает необоснованным применение к деньгам правового режима
+  вещей по п. 2-1 ст. 115 ГК и подчеркивает, что к безналичным деньгам такой режим неприменим. По его
+  мнению, деньги, наличные и безналичные, являются особым объектом гражданского права, не относящимся
+  ни к вещам, ни к правам требования по денежному обязательству.
+quote:
+  text: ни при каких условиях правовой режим вещей не может применяться в отношении безналичных денег
+  page: 162
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Карточка по цитате в книге Сулейменова, оригинал не проверялся. Сулейменов не соглашается и называет
+  Карагусова непоследовательным (с. 162-163). Источник дан в сноске только названием и URL, год не указан.

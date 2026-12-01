@@ -1,0 +1,34 @@
+id: karagusov-2012-osobennosti-korp-prava-ponyatie-korporatsii-01
+source_id: karagusov-2012-osobennosti-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 4. О содержании понятия «корпорация»
+  anchor: дефиниция отражала форму закрепления
+norms_at_source: []
+concepts:
+- korporatsiya
+- korporativnye-otnosheniya
+position_type: definition
+thesis: Корпорацию надо определять через передачу имущества и права членства
+position: Автор считает наиболее правильным определять корпорацию так, чтобы определение отражало форму
+  закрепления или передачи имущества корпорации учредителями в обмен на права членства и природу прав
+  членов в отношении ее имущества, но не самой корпорации. Такое определение, по его мнению, позволяет
+  отграничить предпринимательскую корпорацию от форм государственного предпринимательства и надлежаще
+  урегулировать корпоративную структуру и статус должностных лиц.
+quote:
+  text: дефиниция отражала форму закрепления (или передачи) имущества корпорации ее учредителями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Дата страницы на prg.kz 18.02.2015, дата документа в карточке 18.10.2012; содержание (проект Основ
+  по состоянию на 06.09.2012) относится к 2012 г.

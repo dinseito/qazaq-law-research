@@ -1,0 +1,31 @@
+id: basin-2006-opersankts-vina-01
+source_id: basin-2006-operativnye-sanktsii
+evidence: primary
+reported_in: null
+locator:
+  page: 99
+  section: Оперативные санкции (вина нарушителя)
+  anchor: есть все основания связывать применение оперативных санкций
+norms_at_source: []
+concepts:
+- operativnye-sanktsii
+position_type: de-lege-ferenda
+thesis: Оперативные санкции связаны не с виной, а с причинной зависимостью от кредитора
+position: 'Авторы считают, что правомерность оперативных санкций следует связывать не с виной нарушителя,
+  а с причинной зависимостью нарушения от поведения самого кредитора: санкция правомерна во всех случаях,
+  кроме тех, когда нарушение вызвано неправомерным действием кредитора. Они желают закрепить это в хозяйственном
+  законодательстве.'
+quote:
+  text: есть все основания связывать применение оперативных санкций не с виной нарушителя обязательства
+  page: 99
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

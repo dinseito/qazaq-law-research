@@ -1,0 +1,35 @@
+id: komm-gk-osch-darenie-dogovor-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 27. Дарение
+  anchor: дарение - это договор, а не односторонняя сделка
+norms_at_source:
+- act: gk-osch
+  article: '506'
+  point: null
+  edition: ред. 2001
+concepts:
+- dogovor-dareniya
+- ponyatie-sdelki
+position_type: interpretation
+thesis: Дарение является договором, а не односторонней сделкой
+position: Даритель не может быть принужден дарить, а одаряемый принимать дар, который может быть нежелательным
+  одолжением или замаскированной взяткой. Поэтому согласие одаряемого обязательно, и дарение комментарий
+  определяет как договор.
+quote:
+  text: дарение - это договор, а не односторонняя сделка
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

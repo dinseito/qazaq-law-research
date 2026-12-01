@@ -1,0 +1,40 @@
+id: basin-2006-bezvinovnaya-otvetstvennost-02
+source_id: basin-2006-vina
+evidence: primary
+reported_in: null
+locator:
+  page: 320
+  section: Понятие вины в гражданском праве
+  anchor: Такая безвиновная ответственность опирается на риск
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '2'
+  edition: ред. 2006
+- act: gk-op
+  article: '360'
+  edition: ред. 2006
+concepts:
+- bezvinovnaya-otvetstvennost
+position_type: interpretation
+thesis: Безвиновная ответственность предпринимателя опирается на предпринимательский риск
+position: 'Басин видит в ст. 359 и 360 ГК не правило и исключение, а равнозначные основания, применяемые
+  по-разному: не предприниматель отвечает при вине, а предприниматель отвечает и без вины, кроме непреодолимой
+  силы. Это, по Басину, опирается на риск, свойственный предпринимательству. Он считает, что гарантийная
+  ответственность должна наступать и при безвиновном нарушении, а правила ст. 359-360 носят диспозитивный
+  характер.'
+quote:
+  text: Такая безвиновная ответственность опирается на риск, свойственный предпринимательству.
+  page: 320
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор в тексте ссылается на ст. 259 ГК РК там, где по контексту имеется в виду ст. 359 (опечатка
+  автора). Статья написана до 2003 г.

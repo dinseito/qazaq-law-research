@@ -1,0 +1,32 @@
+id: suleimenov-basin-2002-kontraktatsiya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 71
+  section: Глава 33, § 4. Договор контрактации (сноска 6)
+  anchor: Данное мнение, на наш взгляд, является спорным
+norms_at_source: []
+concepts:
+- dogovor-kupli-prodazhi
+position_type: interpretation
+thesis: Государство может быть стороной договора контрактации
+position: Авторы учебника не согласны с мнением, что государство и граждане без статуса предпринимателя
+  не могут быть сторонами договора контрактации. Они указывают, что возможны закупки сельскохозяйственной
+  продукции для государственных нужд, где от имени государства выступают государственные заказчики.
+quote:
+  text: возможны случаи закупок сельскохозяйственной продукции для государственных нужд
+  page: PDF 71
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Позиция в сноске; оспариваемое мнение принадлежит
+  российским авторам (под ред. Ю.К. Толстого и А.П. Сергеева). Страница указана по PDF-файлу; печатная
+  нумерация учебника может отличаться.

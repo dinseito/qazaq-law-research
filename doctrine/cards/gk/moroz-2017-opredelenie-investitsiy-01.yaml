@@ -1,0 +1,33 @@
+id: moroz-2017-opredelenie-investitsiy-01
+source_id: moroz-2017-prava-investorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Актуальные вопросы защиты прав инвесторов (С. Мороз)
+  anchor: сохранилась старая формулировка понятия «инвестиции»
+norms_at_source: []
+concepts:
+- investitsii
+- predprinimatelskoe-pravo
+position_type: de-lege-ferenda
+thesis: Правовую защиту нужно обеспечить всем инвесторам, а не только прямым
+position: 'Мороз критикует определение инвестиций в п. 1 ст. 274 ПК РК: оно охватывает по сути только
+  прямые инвестиции, а прочие вложения и их участники остаются вне правового поля. Автор допускает, что
+  меры стимулирования предоставляются не всем, но настаивает, что правовая защита должна распространяться
+  на всех участников инвестиционной деятельности.'
+quote:
+  text: правовую защиту требуется обеспечить всем без исключения участникам инвестиционной деятельности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья 274 ПК РК не входит в список актов для norms_at_source. Автор также приводит нормы ГПК РК
+  о подсудности инвестиционных споров (ст. 27, 28) без собственной оценки.

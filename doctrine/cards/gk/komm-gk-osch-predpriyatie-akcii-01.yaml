@@ -1,0 +1,35 @@
+id: komm-gk-osch-predpriyatie-akcii-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 6. Продажа предприятия
+  anchor: при продаже акций не происходит смена собственника предприятия
+norms_at_source:
+- act: gk-osch
+  article: '493'
+  point: null
+  edition: ред. 2001
+concepts:
+- prodazha-predpriyatiya
+- dogovor-kupli-prodazhi
+position_type: interpretation
+thesis: Продажа акций АО не является продажей предприятия
+position: Комментарий разграничивает куплю-продажу предприятия как вещи и покупку 100% акций. В первом
+  случае покупатель становится собственником имущества, во втором приобретает лишь акции и право контроля,
+  а собственником имущества и прав остается само общество.
+quote:
+  text: при продаже акций не происходит смена собственника предприятия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

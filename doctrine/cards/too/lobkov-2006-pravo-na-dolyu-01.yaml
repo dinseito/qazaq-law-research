@@ -1,0 +1,32 @@
+id: lobkov-2006-pravo-na-dolyu-01
+source_id: lobkov-2006-ustavnyy-kapital-doli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел о долях участников: природа права участников на долю в имуществе ТОО'
+  anchor: право участников на долю в имуществе
+norms_at_source: []
+concepts:
+- pravo-na-dolyu-v-imushchestve
+- dolya-v-too
+position_type: interpretation
+thesis: Право участников на долю в имуществе ТОО обязательственное
+position: Лобков подчеркивает, что право участников на долю в имуществе имеет не вещный, а обязательственный
+  характер. Из этого он выводит, что собственником имущества является ТОО, участники не вправе требовать
+  выдела доли в натуре и получают имущество лишь по решению органов товарищества или при ликвидации.
+quote:
+  text: право участников на долю в имуществе носит не вещный, а обязательственный характер
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2006 г. (текст ссылается на статьи Закона о товариществах в редакции того времени,
+  МРП 1030 тенге); статьи автор для этой позиции не называет.

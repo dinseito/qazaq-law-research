@@ -1,0 +1,51 @@
+id: suleimenov-2013-lokalnye-akty-ne-pravovye-02
+source_id: suleimenov-2013-korporativnye-otnosheniya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Природа внутриорганизационных (локальных) нормативных актов
+  anchor: конкретный устав отдельного АО и ТОО
+norms_at_source:
+- act: gk-op
+  article: '58'
+  point: null
+  edition: ред. 2013
+- act: gk-op
+  article: '87'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '17'
+  point: null
+  edition: ред. 2013
+- act: zakon-ao
+  article: '9'
+  point: null
+  edition: ред. 2013
+concepts:
+- lokalnye-akty-organizatsii
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Устав конкретного АО или ТОО не правовая норма, а локальный акт
+position: 'Сулейменов различает нормативность и правовой характер: внутриорганизационные акты нормативны,
+  но не правовые, они относятся к социальным нормам организаций. Нормы ГК и законов об АО и ТОО о порядке
+  принятия и содержании устава правовые и обязательны для всех, а устав отдельного общества обязателен
+  только для него. Большинство авторов, по его оценке, признают локальные акты правовыми, он с ними не
+  согласен.'
+quote:
+  text: конкретный устав отдельного АО и ТОО - это не правовая норма
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Частично пересекается с suleimenov-2021-vnutriorg-otnosheniya-01 (там о внутриуправленческих отношениях),
+  но здесь обобщение на все внутриорганизационные акты, включая устав. Ссылки автора на статьи: 58, 87
+  ГК, ст. 17 Закона о ТОО, ст. 9 Закона об АО.'

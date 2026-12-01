@@ -1,0 +1,36 @@
+id: suleimenov-2016-istoriya-gk-01
+source_id: suleimenov-2016-predely
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: '1'
+  anchor: исторический способ толкования норм ГК
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 1994
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: legislative-history
+thesis: Разработчики ГК сознательно отказались от деления сделок
+position: 'По свидетельству Сулейменова, руководившего рабочей группой по проекту ГК, разработчики знали
+  о делении недействительных сделок на ничтожные и оспоримые в Модельном кодексе СНГ, но по предложению
+  Ю.Г. Басина не включили его в ГК: для признания любой сделки недействительной должно требоваться решение
+  суда, иначе возможны злоупотребления.'
+quote:
+  text: Ю.Г. Басин предложил не включать эти понятия в ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

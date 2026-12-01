@@ -1,0 +1,35 @@
+id: karagusov-2020-korp-struktura-formirovanie-organov-obyazannost-04
+source_id: karagusov-2020-modernizatsiya-korp-struktury
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 10
+  anchor: формирование органов управления компании - это не столько право, но (даже в большей степени)
+    обязанность
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- organy-yuridicheskogo-lica
+- obshchee-sobranie-aktsionerov
+position_type: de-lege-ferenda
+thesis: Формирование органов управления компании является обязанностью учредителей и акционеров
+position: Карагусов предлагает закрепить в законе, что формирование органов управления компании является
+  не столько правом, сколько обязанностью учредителей, участников или акционеров, возникающей с принятия
+  решения об учреждении. Полномочия и ответственность избранных членов органов должны возникать с государственной
+  регистрации компании. Действующий режим, по его мнению, не позволяет надлежащим образом учредить АО,
+  так как органы создаются только после регистрации выпуска акций.
+quote:
+  text: формирование органов управления компании - это не столько право, но (даже в большей степени) обязанность
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Схожие проблемы, по автору, возникают при некоторых формах реорганизации АО.

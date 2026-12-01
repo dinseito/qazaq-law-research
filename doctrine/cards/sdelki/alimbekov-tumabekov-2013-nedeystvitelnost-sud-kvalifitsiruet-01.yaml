@@ -1,0 +1,44 @@
+id: alimbekov-tumabekov-2013-nedeystvitelnost-sud-kvalifitsiruet-01
+source_id: alimbekov-tumabekov-2013-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О некоторых вопросах недействительности сделок и об истребовании имущества из чужого незаконного
+    владения
+  anchor: обязан установить должна ли эта сделка
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 2013
+- act: gk-op
+  article: '9'
+  point: '1'
+  edition: ред. 2013
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: practice-review
+thesis: Суд сам квалифицирует сделку; ничтожность не требует отдельного иска
+position: Авторы считают, что суд, оценивающий сделку как доказательство, обязан установить, оспорима
+  она или ничтожна. Оспоримую сделку суд оценивает и разъясняет сторонам право на самостоятельный иск,
+  а ничтожную квалифицирует как недействительную и применяет последствия без отдельного иска. Они критикуют
+  судебную практику, которая этого не делает и порождает лишние процессы, но допускают, что заинтересованные
+  лица вправе заявить иск и по ничтожной сделке, так как признание сделки недействительной является способом
+  защиты.
+quote:
+  text: порождает целую массу дополнительных судебных процессов по признанию сделок недействительными
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана до Закона РК от 27.02.2017 № 49-VI, изложившего ст. 157 ГК в новой редакции и
+  добавившего ст. 157-1; нумерация статей ГК приведена по тексту 2013 г.

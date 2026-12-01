@@ -1,0 +1,39 @@
+id: didenko-2012-krupnyy-uchastnik-sdelka-pritvornaya-05
+source_id: didenko-2012-krupnyy-uchastnik-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Проблемы возникновения правового статуса крупного участника АО, последствия сделок
+  anchor: Такая сделка не может считаться притворной.
+norms_at_source:
+- act: gk-op
+  article: '160'
+  point: '2'
+  edition: ред. 2012
+concepts:
+- mnimye-i-pritvornye-sdelki
+- nedeystvitelnost-sdelki
+- krupnyy-aktsioner
+position_type: interpretation
+thesis: Покупка акций ради крупного влияния не притворная и не мнимая
+position: Диденко считает, что сделка купли-продажи акций, совершенная ради получения решающего влияния
+  в АО без согласия уполномоченного органа, не является ни притворной (нет другой сделки, которую стороны
+  имели в виду), ни мнимой (права и обязанности возникают). Негативные мотивы могут свидетельствовать
+  о недобросовестности. Лишь при многочисленных подобных сделках, по его мнению, можно ставить вопрос
+  о недействительности как противоречащих основам правопорядка.
+quote:
+  text: Такая сделка не может считаться притворной.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Вывод для отдельно взятой сделки; оговорка о возможной недействительности при массовых сделках
+  выражена осторожно ("может быть поставлен вопрос").

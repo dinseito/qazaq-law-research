@@ -1,0 +1,34 @@
+id: karagusov-2020-korp-struktura-monizm-dualizm-ao-02
+source_id: karagusov-2020-modernizatsiya-korp-struktury
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 6-7
+  anchor: предлагается регулирование и монистической, и дуалистической модели корпоративной структуры
+norms_at_source: []
+concepts:
+- korporativnoe-upravlenie
+- sovet-direktorov
+- ispolnitelnyy-organ-ao
+position_type: de-lege-ferenda
+thesis: Закон об АО должен урегулировать монистическую и дуалистическую модели
+position: 'Карагусов оценивает корпоративную структуру казахстанского АО как приближенную к монистической
+  модели, но заметно своеобразную: совет директоров обязан формировать исполнительный орган, а его исключительная
+  компетенция условна. Для АО он предлагает закрепить обе модели с выбором в уставе, а для ТОО сохранить
+  дуалистическую модель с диспозитивностью. Он также предлагает запретить создание иных органов вне избранной
+  модели.'
+quote:
+  text: предлагается регулирование и монистической, и дуалистической модели корпоративной структуры
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Сравни karagusov-2022-korp-struktura-01 (корпоративная структура ТОО, более поздняя работа).

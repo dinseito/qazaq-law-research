@@ -1,0 +1,42 @@
+id: karagusov-2022-korp-struktura-01
+source_id: karagusov-2022-modernizatsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Регулирование корпоративной структуры казахстанского ТОО является императивным
+  anchor: Регулирование корпоративной структуры казахстанского ТОО является императивным
+norms_at_source:
+- act: gk-op
+  article: '60'
+  point: '2'
+  edition: ред. 2022
+- act: gk-op
+  article: '79'
+  point: null
+  edition: ред. 2022
+- act: zakon-too
+  article: '57'
+  point: '1'
+  edition: ред. 2022
+concepts:
+- korporativnaya-struktura-too
+position_type: interpretation
+thesis: Корпоративная структура ТОО императивна и дуалистична
+position: Карагусов утверждает, что законодательство РК закрепило для ТОО дуалистическую модель корпоративного
+  устройства (исполнительный орган и наблюдательный совет) и регулирует ее императивно. Специальную функцию
+  стратегического руководства закон за каким-либо органом ТОО не закрепляет.
+quote:
+  text: Регулирование корпоративной структуры казахстанского ТОО является императивным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нумерация пунктов статьи автора (п. 3-7 раздела) сохранена как в тексте; страниц нет.

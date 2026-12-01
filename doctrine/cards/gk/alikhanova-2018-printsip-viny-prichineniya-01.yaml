@@ -1,0 +1,46 @@
+id: alikhanova-2018-printsip-viny-prichineniya-01
+source_id: alikhanova-2018-ispolnenie-deliktnogo-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Алиханова Г. Исполнение деликтного обязательства
+  anchor: принцип вины должен применяться только в тех случаях
+norms_at_source:
+- act: gk-osch
+  article: '922'
+  point: '1'
+  edition: ред. 2018
+- act: gk-osch
+  article: '923'
+  edition: ред. 2018
+- act: gk-osch
+  article: '951'
+  point: '3'
+  edition: ред. 2018
+concepts:
+- vina-kak-uslovie-otvetstvennosti
+- bezvinovnaya-otvetstvennost
+- deliktnoe-obyazatelstvo
+position_type: de-lege-ferenda
+thesis: Вина как основание деликтной ответственности должна быть исключением
+position: Алиханова отмечает расширение случаев безвиновной ответственности в деликтных обязательствах
+  (вред от актов госорганов, незаконного осуждения и т.п.) и сокращение сферы принципа вины в пользу принципа
+  причинения. Она полагает, что принцип вины следует применять только там, где это прямо предусмотрено
+  законодательными актами, а в остальных случаях принцип причинения.
+quote:
+  text: принцип вины должен применяться только в тех случаях, когда это прямо определено законодательными
+    актами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Год выпуска 55 в тексте не указан; 2018 выведен по фразе статьи о 35-летии книги 1983 г. Страниц
+  нет (HTML).

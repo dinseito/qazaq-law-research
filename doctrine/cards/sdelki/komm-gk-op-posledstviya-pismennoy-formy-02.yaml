@@ -1,0 +1,43 @@
+id: komm-gk-op-posledstviya-pismennoy-formy-02
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 153 ГК (Общая часть)
+  anchor: нарушение простой письменной формы не влечет недействительности сделки
+norms_at_source:
+- act: gk-op
+  article: '153'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '153'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- forma-sdelki
+- nedeystvitelnost-sdelki
+- posledstviya-nedeystvitelnosti
+position_type: interpretation
+thesis: Нарушение простой письменной формы по общему правилу не влечет недействительность
+position: Комментарий различает общее правило и исключение. По общему правилу сделка сохраняет силу, если
+  стороны не спорят о факте ее заключения и условиях, а нарушение формы лишает лишь права ссылаться на
+  свидетельские показания. Недействительность наступает, только если закон или соглашение прямо связывают
+  с формой такое последствие.
+quote:
+  text: серьезно затрудняет доказывание ее существования и ее условий
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

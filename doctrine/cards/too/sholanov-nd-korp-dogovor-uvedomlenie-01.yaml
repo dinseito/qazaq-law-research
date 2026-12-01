@@ -1,0 +1,33 @@
+id: sholanov-nd-korp-dogovor-uvedomlenie-01
+source_id: sholanov-nd-korporativnyy-dogovor-ch2
+evidence: primary
+reported_in: null
+locator:
+  page: 1
+  section: Потенциальная казахстанская модель
+  anchor: Мы разделяем данное мнение и на данном этапе
+norms_at_source: []
+concepts:
+- korporativnyy-dogovor
+position_type: critique
+thesis: Убытки от неуведомления о корпоративном договоре доказать крайне сложно
+position: Автор разделяет мнение авторов, высказанное об аналогичной российской норме, что доказать наличие
+  и размер убытков от неуведомления компании о корпоративном договоре будет крайне сложно. Ему трудно
+  представить такие убытки у участников, не являющихся сторонами, поскольку договор не создает для них
+  обязанностей.
+quote:
+  text: Мы разделяем данное мнение и на данном этапе нам также сложно представить
+  page: 1
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья комментирует проект ст. 41-1 ГК о корпоративном договоре; статус и редакция нормы по состоянию
+  на сегодня не проверялись. Год публикации в тексте не указан (текст не ранее 27.02.2017). Мнение российских
+  авторов не карточено.

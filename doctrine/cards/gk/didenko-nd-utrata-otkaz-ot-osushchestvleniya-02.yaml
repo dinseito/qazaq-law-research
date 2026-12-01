@@ -1,0 +1,39 @@
+id: didenko-nd-utrata-otkaz-ot-osushchestvleniya-02
+source_id: didenko-nd-utrata-prav
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии «утрата гражданских прав»
+  anchor: отказ от осуществления права равнозначен неосуществлению права
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '2'
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+concepts:
+- utrata-grazhdanskikh-prav
+- predely-osushchestvleniya-prav
+position_type: interpretation
+thesis: Отказ от осуществления права равнозначен неосуществлению права, а не отказу от права
+position: 'Диденко считает формулировку п. 2 ст. 8 ГК неудачной и полагает, что отказ как понятие можно
+  связать только с самим правом, а не с его осуществлением. Отказ от осуществления права равнозначен пассивному
+  неосуществлению. Поэтому, в отличие от Басина, он не видит оснований для единых последствий: отказ от
+  права ведет к утрате, а неосуществление только в случаях, прямо указанных в законе.'
+quote:
+  text: отказ от осуществления права равнозначен неосуществлению права, выражающемуся в пассивном поведении
+    правообладателя
+  page: null
+relations:
+  disputes:
+  - basin-2008-st8-p2-otkaz-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор не предлагает исключить п. 2 ст. 8, как Басин, а выбирает «иной путь» уточнения толкования.
+  Ссылки на Земельный кодекс (ст. 82, 92) в карточку не включены.

@@ -1,0 +1,40 @@
+id: basin-2006-svoboda-dogovora-01
+source_id: basin-2006-printsipy
+evidence: primary
+reported_in: null
+locator:
+  page: 86
+  section: Принципы гражданского законодательства (свобода договора)
+  anchor: Свобода договора, но не свобода от договора
+norms_at_source:
+- act: gk-op
+  article: '380'
+  edition: ред. 2006
+- act: gk-op
+  article: '401'
+  edition: ред. 2006
+- act: gk-op
+  article: '158'
+  edition: ред. 2006
+concepts:
+- svoboda-dogovora
+position_type: interpretation
+thesis: Свобода договора не означает свободы от принятого договора
+position: 'Басин различает свободу договора и самоограничения, которые стороны возлагают на себя при заключении
+  договора: они обязательны, и односторонний отказ от них недопустим (ст. 401 ГК). Свобода договора также
+  ограничена запретами и императивными нормами, договоры с запрещенными условиями признаются недействительными
+  по ст. 158 ГК.'
+quote:
+  text: Свобода договора, но не свобода от договора.
+  page: 86
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

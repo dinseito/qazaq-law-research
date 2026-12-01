@@ -1,0 +1,31 @@
+id: suleimenov-basin-2002-lizing-zemlya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 151
+  section: Глава 38, § 2. Понятие, формы и виды лизинга
+  anchor: считаем необоснованным
+norms_at_source: []
+concepts:
+- dogovor-lizinga
+position_type: critique
+thesis: Запрет лизинга сельхозземель необоснован
+position: Авторы учебника отмечают, что из-за требования приобрести предмет лизинга в собственность лизингодателя
+  ограничивается лизинг земель сельскохозяйственного назначения, которые не могут ему принадлежать на
+  праве собственности. Такое ограничение они считают необоснованным.
+quote:
+  text: Такое ограничение для земель сельскохозяйственного назначения считаем необоснованным
+  page: PDF 151
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Нормы Закона о земле и Закона о лизинге в norms_at_source
+  не включены (не относятся к ГК). Страница указана по PDF-файлу; печатная нумерация учебника может отличаться.

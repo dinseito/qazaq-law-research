@@ -1,0 +1,35 @@
+id: karagusov-2011-kapital-02
+source_id: karagusov-2011-osnovy-korp-prava
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: без осуществления имущественного взноса (вклада) в уставный капитал
+locator:
+  page: 128, 129, 131
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+- dolya-v-too
+position_type: interpretation
+thesis: Имущественные права участника возникают из вклада в уставный капитал
+position: Карагусов полагает, что формирование уставного капитала имущественными вкладами порождает у
+  учредителей имущественные права по отношению к созданной ими компании. Без имущественного вклада лицо
+  не может стать участником ТОО и у него не возникают обязательственные права на имущество компании.
+quote:
+  text: формирование уставного капитала посредством осуществления имущественных вкладов в него со стороны
+    учредителей
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страницы как в подборке (С. 128, 129, 131); точная страница не установлена. Автор говорит об «обязательственных
+  правах на имущество компании».

@@ -1,0 +1,34 @@
+id: pokrovskiy-2000-imushchestvennye-blaga-01
+source_id: pokrovskiy-2000-obekty-prav
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 181
+locator:
+  page: 228
+  section: Покровский Б.В., глава об объектах гражданских прав
+  anchor: Под имущественными благами понимаются те материальные
+norms_at_source: []
+concepts:
+- obekty-grazhdanskikh-prav
+position_type: definition
+thesis: Имущественные блага – материальные предметы и иные ценности, подлежащие денежной оценке
+position: Покровский определяет имущественные блага как материальные предметы и иные ценности, удовлетворяющие
+  потребности субъектов права, как правило денежно оцениваемые. Имущественные права он понимает как субъективные
+  гражданские права на имущественные блага, включая права пользования, владения и распоряжения. Сулейменов
+  возражает против последнего примера (с. 182).
+quote:
+  text: Под имущественными благами понимаются те материальные предметы
+  page: 181
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница в locator – страница источника (с. 228 по сноске Сулейменова); текст цитаты приведен на
+  с. 181 книги Сулейменова. Определение дано в учебнике под ред. Сулейменова и Басина (Алматы, 2000).

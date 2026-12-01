@@ -1,0 +1,33 @@
+id: didenko-nd-dogovor-avtonomiya-sobstvennikov-03
+source_id: didenko-nd-kategoriya-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Категория договора, ее место и значение в постсоветском праве (А. Диденко)
+  anchor: плохо обеспечена автономия воли частных собственников по распоряжению своим товаром
+norms_at_source: []
+concepts:
+- svoboda-dogovora
+- neprikosnovennost-sobstvennosti
+position_type: critique
+thesis: Слабость постсоветского договора объясняется плохой защитой автономии частных собственников
+position: Диденко считает, что договоры в постсоветском обществе слабы и ненадежны не из-за плохого механизма
+  обеспечения исполнения, а потому, что слабо обеспечена автономия воли частных собственников в распоряжении
+  товаром. Он приводит в пример государственные заказы, обязательное заключение договоров и недостатки
+  в защите частной собственности в актах о компетенции Правительства. Лишь всеобъемлющее обеспечение частной
+  собственности позволит договору выполнить свое назначение.
+quote:
+  text: потому, что плохо обеспечена автономия воли частных собственников по распоряжению своим товаром
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Год в тексте не указан. Часть абзацев статьи пропущена по условию задания.

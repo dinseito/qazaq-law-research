@@ -1,0 +1,43 @@
+id: karagusov-2020-korp-struktura-izbranie-soveta-direktorov-05
+source_id: karagusov-2020-modernizatsiya-korp-struktury
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 11-14
+  anchor: ни одно лицо не может быть членом совета, если оно не избрано в качестве такового
+norms_at_source:
+- act: zakon-ao
+  article: '36'
+  point: '1'
+  edition: ред. 2020
+- act: zakon-ao
+  article: '54'
+  edition: ред. 2020
+concepts:
+- sovet-direktorov
+- obshchee-sobranie-aktsionerov
+- ao-s-goskapitalom
+position_type: interpretation
+thesis: Членом совета директоров АО можно стать только по избранию общим собранием
+position: Карагусов делает вывод, что единственный способ формирования совета директоров АО состоит в
+  избрании общим собранием акционеров, а закон может лишь устанавливать процедуры отбора и номинирования.
+  Отсюда он считает необоснованной норму Закона о рынке ценных бумаг, позволяющую уполномоченному органу
+  подзаконным актом определять порядок формирования совета центрального депозитария, и предлагает избрание
+  представителя регулятора по его представлению.
+quote:
+  text: ни одно лицо не может быть членом совета, если оно не избрано в качестве такового
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор приводит как пример Фонд «Самрук-Казына», где часть директоров входит в совет ex officio,
+  но избираются все члены единственным акционером. Нормы Закона о рынке ценных бумаг в словарь актов не
+  входят (п. 1 и п. 2 ст. 79).

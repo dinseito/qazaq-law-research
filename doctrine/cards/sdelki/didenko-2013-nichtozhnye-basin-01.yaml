@@ -1,0 +1,35 @@
+id: didenko-2013-nichtozhnye-basin-01
+source_id: didenko-2013-ocherk-basin
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Очерк о научном творчестве Ю.Г. Басина (А. Диденко)
+  anchor: не утвердилась позиция об оспоримом характере
+norms_at_source: []
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: legislative-history
+thesis: Позиция Басина об оспоримости всех недействительных сделок не утвердилась
+position: 'Диденко констатирует, что не прошла проверку временем позиция Ю.Г. Басина, которую тот проводил
+  при комментировании статей ГК РК о сделках: все недействительные сделки оспоримы, а ничтожные из их
+  состава исключаются. Диденко относит это к результатам, не оказавшимся теоретически безупречными, и
+  считает такую судьбу обычной для научных трудов.
+
+  '
+quote:
+  text: не утвердилась позиция об оспоримом характере всех недействительных сделок
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Очерк написан в 2013 г., до Закона РК от 27.02.2017 № 49-VI (ст. 157 ГК) и НП ВС № 6 от 2016 г.;
+  ссылки на конкретные работы Басина нет.

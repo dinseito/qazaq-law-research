@@ -1,0 +1,42 @@
+id: zhanabilova-2013-subekty-nasledovaniya-umysel-01
+source_id: zhanabilova-2013-subekty-nasledovaniya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Субъекты наследования по закону и недостойные наследники
+  anchor: Мы не можем согласиться с мнением М. Пульман
+norms_at_source:
+- act: gk-osch
+  article: '1045'
+  point: '1'
+  edition: ред. 2013
+- act: gk-osch
+  article: '1045'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- nedostoynyy-naslednik
+- nasledovanie
+position_type: interpretation
+thesis: Недостойным наследником признается лишь действовавший умышленно
+position: 'Жанабилова считает, что основанием для устранения от наследства служат только умышленные противоправные
+  действия (в том числе бездействие), направленные против наследодателя, наследника или осуществления
+  последней воли завещателя. Позицию Пульман о безразличии направленности умысла она отвергает: без субъективной
+  стороны нет состава и оснований ограничивать права личности. Неосторожные действия, а также действия
+  лиц младше 14 лет и недееспособных недостаточны для признания недостойным наследником.'
+quote:
+  text: в любом противозаконном действии без субъективной стороны нет состава
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиции по ст. 1044 и 1045 ГК даны по тексту 2013 г. Позиция М. Пульман (Де-Юре, 2007, № 1) в
+  карточку не вынесена: гражданство автора по тексту не ясно.'

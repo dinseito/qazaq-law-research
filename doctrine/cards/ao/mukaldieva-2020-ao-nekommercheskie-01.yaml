@@ -1,0 +1,36 @@
+id: mukaldieva-2020-ao-nekommercheskie-01
+source_id: mukaldieva-2020-sravnitelnyy-analiz-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Main part
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '34'
+  point: '3'
+  edition: ред. 2020
+concepts:
+- aktsionernoe-obshchestvo
+position_type: critique
+thesis: АО в форме некоммерческой организации теоретически необоснованно
+position: Авторы считают допущение некоммерческих организаций в форме АО теоретически необоснованным и
+  не дающим значимой экономической или социальной пользы. Они приходят к выводу, что созданные в форме
+  АО юридические лица следует признавать коммерческими организациями.
+quote:
+  text: non-profit organizations in the form of joint stock company first of all theoretically, unjustified
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 77 + (N-1), т.е. PDF 4 = с. 80. Печатная с. 80.
+  Англоязычный текст статьи плохо переведен (машинный перевод), смысл приведен осторожно. Ссылка авторов
+  на ст. 34 ГК: п. 3 допускает АО как некоммерческую организацию.'

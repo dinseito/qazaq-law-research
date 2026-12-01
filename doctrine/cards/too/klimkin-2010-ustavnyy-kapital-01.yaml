@@ -1,0 +1,37 @@
+id: klimkin-2010-ustavnyy-kapital-01
+source_id: klimkin-2010-yurist-too
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: Утверждение, что уставный фонд не является какой-либо гарантией
+locator:
+  page: null
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: critique
+thesis: Уставный капитал гарантирует интересы кредиторов и оправдывает ограниченную ответственность
+position: 'Климкин возражает против довода, что уставный капитал (фонд) не гарантирует интересы кредиторов:
+  гарантийную функцию надо оценивать вместе с другими механизмами защиты кредиторов. По его мнению, за
+  ограничение ответственности участники должны платить взносом в уставный капитал, а резкое уменьшение
+  минимума выхолащивает эту идею.'
+quote:
+  text: Утверждение, что уставный фонд не является какой-либо гарантией для кредиторов, просто-напросто
+    некорректно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Фрагмент из материала 1997 г. (об Указе «О хозяйственных товариществах»), воспроизведенного в статье
+  «ЮРИСТ», 2010, № 3; страницы нет. Позиция высказана до принятия действующего Закона о ТОО и до обнуления
+  минимального капитала.

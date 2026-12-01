@@ -1,0 +1,33 @@
+id: suleimenov-basin-2002-perevozka-realnyy-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 236
+  section: Глава 43, § 3. Понятие и виды договоров перевозки
+  anchor: Мы считаем правильным мнение, что договорное
+norms_at_source: []
+concepts:
+- dogovor-perevozki
+- realnyy-i-konsensualnyy-dogovor
+position_type: interpretation
+thesis: Договорное регулирование перевозок не сводится к реальному договору
+position: 'Авторы учебника разделяют мнение, что договорное регулирование перевозок грузов не исчерпывается
+  реальным договором перевозки груза, а начинается с подачи транспортных средств под погрузку и предъявления
+  груза к перевозке: уже на этой стадии возникают обязательства между грузоотправителем и перевозчиком.'
+quote:
+  text: Мы считаем правильным мнение, что договорное регулирование перевозок грузов сегодня не исчерпывается
+  page: PDF 236
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Глава 43 выходит за перечень глав задания, но
+  попадает в диапазон страниц 1–300. Страница указана по PDF-файлу; печатная нумерация учебника может
+  отличаться.

@@ -1,0 +1,34 @@
+id: bratus-2006-zalog-aktsiy-01
+source_id: bratus-2006-zalog-prav
+evidence: primary
+reported_in: null
+locator:
+  page: 311
+  section: 3. Залог обязательственных прав (залог акций)
+  anchor: неприемлемо для гражданского права Казахстана
+norms_at_source: []
+concepts:
+- zalog-imushchestvennykh-prav
+- zalog-aktsiy
+position_type: interpretation
+thesis: Залог акций нельзя подменять цессией
+position: Братусь считает спорным утверждение, что имущественные права из акции передаются только уступкой
+  требования, так что залог акций невозможен. Он ссылается на ряд авторов, оспаривающих это, и оценивает
+  подмену сущности залога акций родовой категорией «уступка требования» как неприемлемую для гражданского
+  права Казахстана. В подтверждение приводит императивные правила Закона об акционерных обществах о залоге
+  ценных бумаг.
+quote:
+  text: неприемлемо для гражданского права Казахстана
+  page: 311
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон РК об акционерных обществах от 10.07.1998 вне списка кодов актов; спорящие авторы (Суханов,
+  Белов, Ломакин) российские. Статья написана до 2003 г.

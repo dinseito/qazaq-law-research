@@ -1,0 +1,37 @@
+id: suleimenov-2001-zaym-predprinimatelstvo-zapret-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 36. Заем
+  anchor: разовое или эпизодическое взятие денег
+norms_at_source:
+- act: gk-osch
+  article: '715'
+  point: '3'
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-zaima
+- predprinimatelskoe-pravo
+position_type: interpretation
+thesis: Запрет привлекать деньги граждан касается только систематического заимствования
+position: Авторы толкуют запрет привлекать деньги граждан в виде займа в качестве предпринимательской
+  деятельности (п.3 ст.715 ГК) через признак постоянства и систематичности предпринимательства. Разовое
+  или эпизодическое взятие денег в долг, по их мнению, предпринимательством не является и не влечет недействительности
+  займа. Запрет, как они указывают, направлен на заемщиков и не распространяется на займодателей.
+quote:
+  text: в долг не может рассматриваться в качестве предпринимательства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

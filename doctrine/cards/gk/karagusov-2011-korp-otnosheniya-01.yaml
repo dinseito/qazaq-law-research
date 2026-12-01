@@ -1,0 +1,34 @@
+id: karagusov-2011-korp-otnosheniya-01
+source_id: karagusov-2011-osnovy-korp-prava
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t5
+  page: 127
+locator:
+  page: 68
+  section: 45.6. Корпоративные отношения (изложение Сулейменова, с. 127)
+  anchor: вовлекают в свою орбиту не только АО
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: definition
+thesis: Корпоративные отношения гражданско-правовые, но затрагивают и публичных субъектов
+position: По изложению Сулейменова, Карагусов относит корпоративные отношения к гражданско-правовым и
+  признает влияние норм публичного права. Но он считает, что корпоративные отношения вовлекают в свою
+  орбиту не только АО, их органы и должностных лиц, но и государственные органы, регистрирующие корпорации,
+  другие юридические лица при реорганизации, потенциальных инвесторов и профессиональных участников рынка
+  ценных бумаг.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Пересказ Сулейменова; оригинал не проверялся. Страницы по сноске Сулейменова: С. 68-69 (о круге
+  участников), отождествление с акционерными отношениями: С. 27-29, 65. Сулейменов с расширением круга
+  не согласен.'

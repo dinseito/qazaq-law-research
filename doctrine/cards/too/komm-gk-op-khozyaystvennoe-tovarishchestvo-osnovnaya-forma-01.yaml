@@ -1,0 +1,42 @@
+id: komm-gk-op-khozyaystvennoe-tovarishchestvo-osnovnaya-forma-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 58 ГК (Общая часть)
+  anchor: являются основной формой предпринимательской деятельности
+norms_at_source:
+- act: gk-op
+  article: '34'
+  edition: ред. 1998
+- act: gk-op
+  article: '58'
+  edition: ред. 1998
+concepts:
+- vidy-khozyaystvennykh-tovarishchestv
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: interpretation
+thesis: Хозяйственные товарищества – основная форма предпринимательства
+position: 'Из исчерпывающего перечня форм коммерческих юридических лиц в ст. 34 ГК авторы выводят, что
+  хозяйственные товарищества являются основной формой предпринимательской деятельности: госпредприятия
+  относятся к госсектору, а производственные кооперативы строятся на личном труде. Товарищество может
+  быть учреждено одним лицом, а юридические лица, по мнению авторов, не могут быть участниками полного
+  товарищества из-за его личного характера.'
+quote:
+  text: хозяйственные товарищества являются основной формой предпринимательской деятельности в Казахстане
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Текст по редакции ГК и Указа о хозяйственных товариществах 1998 г.; Закон о ТОО 1998 г. (а не действующий
+  Закон о ТОО).

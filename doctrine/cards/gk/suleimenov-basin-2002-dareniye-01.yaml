@@ -1,0 +1,35 @@
+id: suleimenov-basin-2002-dareniye-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 98
+  section: Глава 35. Договор дарения
+  anchor: может рассматриваться как реальный и как консенсуальный
+norms_at_source:
+- act: gk-osch
+  article: '506'
+  edition: ред. 2001
+concepts:
+- dogovor-dareniya
+- realnyy-i-konsensualnyy-dogovor
+position_type: interpretation
+thesis: Дарение по ст. 506 ГК может быть реальным и консенсуальным
+position: Авторы учебника выводят из определения ст. 506 ГК, что дарение имеет место и при безвозмездной
+  передаче имущества, и при обязательстве передать его. Поэтому договор дарения может быть как реальным,
+  так и консенсуальным.
+quote:
+  text: договор дарения может рассматриваться как реальный и как консенсуальный
+  page: PDF 98
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

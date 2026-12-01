@@ -1,0 +1,35 @@
+id: suleimenov-basin-2002-energiya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 75
+  section: Глава 33, § 5. Договор энергоснабжения
+  anchor: Говорить об энергии как вещи некорректно
+norms_at_source:
+- act: gk-op
+  article: '115'
+  edition: ред. 2001
+concepts:
+- obekty-grazhdanskikh-prav
+- dogovor-kupli-prodazhi
+position_type: definition
+thesis: Энергия есть имущественное благо, а не вещь
+position: 'Авторы учебника считают некорректным называть энергию вещью: она не вещь, а имущественное благо,
+  и потому входит в объекты гражданских прав по ст. 115 ГК. Исходя из этого они предлагают собственное
+  определение энергии как специфического объекта гражданских прав.'
+quote:
+  text: Говорить об энергии как вещи некорректно в силу ее специфических особенностей
+  page: PDF 75
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Определение энергии дано на с. 76. Страница указана
+  по PDF-файлу; печатная нумерация учебника может отличаться.

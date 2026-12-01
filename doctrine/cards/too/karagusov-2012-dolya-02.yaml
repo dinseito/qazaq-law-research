@@ -1,0 +1,34 @@
+id: karagusov-2012-dolya-02
+source_id: karagusov-2012-pravovoe-polozhenie
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: Собственно доля участия в капитале
+locator:
+  page: 79
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- dolya-v-too
+position_type: definition
+thesis: Доля есть имущество участника
+position: 'Карагусов рассматривает долю участия в капитале и имуществе хозяйственного товарищества как
+  имущество, принадлежащее участнику: это оборотоспособный объект гражданских прав, имеющий стоимость.'
+quote:
+  text: имеющий стоимость оборотоспособный объект гражданских прав
+  page: 79
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '3'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата взята из подборки, составленной самими авторами; страница 79 указана в подборке перед выдержкой.
+  Исправлено в 0.3: в 0.1 позиция ошибочно приписана Климкину.'

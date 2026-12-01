@@ -1,0 +1,42 @@
+id: madin-2011-predstavitelstvo-chlen-sd-02
+source_id: madin-2011-predstavitelstvo-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовые проблемы представительства акционеров, роль совета директоров
+  anchor: член совета директоров является законным и правомочным представителем акционеров в АО
+norms_at_source:
+- act: zakon-ao
+  article: '47'
+  point: '1'
+  edition: ред. 2011 (до Закона РК от 28.12.2011 № 524-IV)
+- act: zakon-ao
+  article: '33'
+  point: null
+  edition: ред. 2011 (до Закона РК от 28.12.2011 № 524-IV)
+concepts:
+- sovet-direktorov
+- predstavitelstvo
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Член совета директоров является представителем акционеров
+position: Автор исходит из того, что член совета директоров как участник второго по иерархии органа общества
+  является законным и правомочным представителем акционеров в управлении АО, а его обязанность действовать
+  в интересах общества значительно строже, чем у рядового акционера. Независимые директора, напротив,
+  по его мнению, фактически не являются представителями акционеров.
+quote:
+  text: член совета директоров является законным и правомочным представителем акционеров в АО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Квалификация члена совета директоров как "представителя акционеров" сформулирована автором без
+  ссылки на норму, сверять с общей доктриной органов АО.

@@ -1,0 +1,46 @@
+id: sekerbekov-nd-priobretatelnaya-davnost-zhilische-01
+source_id: sekerbekov-nd-zhilische-sudebnaya-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права собственности на жилище в судебной практике
+  anchor: необходимы в совокупности следующие три условия
+norms_at_source:
+- act: gk-op
+  article: '240'
+  edition: ред. 2015
+- act: gk-op
+  article: '240'
+  point: '4'
+  edition: ред. 2015
+- act: gk-op
+  article: '235'
+  point: '3'
+  edition: ред. 2015
+concepts:
+- priobretatelnaya-davnost
+position_type: interpretation
+thesis: Приобретательная давность возможна и на жилище, оставленное собственником
+position: 'Секербеков считает, что право собственности на жилище по приобретательной давности может возникнуть
+  как на имущество без собственника или с неизвестным собственником, так и на имущество, которое собственник
+  оставил или право на которое утратил. Он называет три совокупных условия: лицо не является собственником,
+  добросовестно, открыто и непрерывно владеет жилищем как своим и владеет им 10 лет (3 года исковой давности
+  и 7 лет). Время владения по договорным обязательствам и на праве хозяйственного ведения или оперативного
+  управления в срок не засчитывается.'
+quote:
+  text: необходимы в совокупности следующие три условия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В источнике ст. 240 ГК сначала цитируется со сроком пятнадцати лет, а далее автор исчисляет срок
+  как 10 лет (3 + 7); расхождение в тексте не устранено. Автор ссылается на НП ВС о жилище, оставленном
+  собственником.

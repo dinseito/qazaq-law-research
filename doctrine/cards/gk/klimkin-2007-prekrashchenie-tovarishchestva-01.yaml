@@ -1,0 +1,35 @@
+id: klimkin-2007-prekrashchenie-tovarishchestva-01
+source_id: klimkin-2007-spravka-khoz-tovarishchestva
+evidence: primary
+reported_in: null
+locator:
+  page: 2
+  section: Справка, п. 5
+  anchor: «автоматическое» прекращение юридического лица невозможно
+norms_at_source:
+- act: gk-op
+  article: '49'
+  edition: ред. 2007
+concepts:
+- vidy-khozyaystvennykh-tovarishchestv
+position_type: critique
+thesis: Истечение срока и достижение цели не прекращают товарищество автоматически
+position: 'Автор называет нелепыми такие основания прекращения товарищества, как истечение срока и достижение
+  цели: автоматическое прекращение юридического лица невозможно, оно происходит принудительно или добровольно
+  (ст. 49 ГК). Эти обстоятельства, по его мнению, нужно установить и зафиксировать в протоколе общего
+  собрания, поэтому они подпадают под основание о решении участников.'
+quote:
+  text: «автоматическое» прекращение юридического лица невозможно
+  page: 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция высказана по состоянию на 01.08.2007. Номера страниц: страницы PDF (печатная с. = с. PDF
+  + 130). Критикуются подпункты 1 и 2 п. 1 ст. 9 Закона от 02.05.1995 (в norms_at_source не включены).'

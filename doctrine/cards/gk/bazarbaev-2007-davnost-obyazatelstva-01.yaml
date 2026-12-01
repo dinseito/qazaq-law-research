@@ -1,0 +1,44 @@
+id: bazarbaev-2007-davnost-obyazatelstva-01
+source_id: bazarbaev-2007-komm-gk-180
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 219
+locator:
+  page: 568
+  section: Комментарий к ст. 180 ГК РК (автор комментария Б.Б. Базарбаев)
+  anchor: являются уточнением п.1 ст. 180 ГК
+norms_at_source:
+- act: gk-op
+  article: '180'
+  point: '1'
+  edition: ред. 2021
+- act: gk-op
+  article: '180'
+  point: '2'
+  edition: ред. 2021
+- act: gk-op
+  article: '180'
+  point: '3'
+  edition: ред. 2021
+concepts:
+- nachalo-techeniya-iskovoy-davnosti
+position_type: interpretation
+thesis: П. 2 и 3 ст. 180 ГК уточняют п. 1
+position: По пересказу Сулейменова, в комментарии к ст. 180 ГК РК Базарбаев считает п. 2 и 3 уточнением
+  п. 1, а в перечень исключений из общего правила они не включены. Сулейменов отмечает, что это личное
+  мнение автора комментария, а в учебнике 2013 г. и новом комментарии НИИ частного права принято иное
+  толкование.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страницы 568-569 даны по сноске Сулейменова (3-е изд., 2007, Кн. 1). Сулейменов как редактор комментария
+  это мнение не разделяет (с. 219).

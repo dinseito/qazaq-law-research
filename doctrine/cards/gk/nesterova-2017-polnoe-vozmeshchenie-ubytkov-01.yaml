@@ -1,0 +1,37 @@
+id: nesterova-2017-polnoe-vozmeshchenie-ubytkov-01
+source_id: nesterova-2017-dogovornaya-otvetstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Е. Нестерова. Совершенствование норм о договорной ответственности на основе положений английского
+    права и Модельных правил европейского частного права
+  anchor: ввести соответствующую норму в п. 4
+norms_at_source:
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2017
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+- vozmeshchenie-ubytkov
+position_type: de-lege-ferenda
+thesis: Дополнить п. 4 ст. 9 ГК нормой об объеме убытков (позитивный интерес)
+position: 'По образцу английского права (положительный договорный интерес) и DCFR (III.-3:702) автор предлагает
+  закрепить в п. 4 ст. 9 ГК РК правило об общем объеме возмещения: кредитор должен оказаться в положении,
+  как если бы договор был исполнен надлежащим образом. Цель предложения, по ее словам, усилить компенсационный
+  принцип гражданско-правовой ответственности.'
+quote:
+  text: в целях усиления компенсационного принципа гражданско-правовой ответственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение de lege ferenda, основано на английском праве и DCFR.

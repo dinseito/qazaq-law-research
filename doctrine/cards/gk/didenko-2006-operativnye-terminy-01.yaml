@@ -1,0 +1,30 @@
+id: didenko-2006-operativnye-terminy-01
+source_id: didenko-2006-poznanie
+evidence: primary
+reported_in: null
+locator:
+  page: 9
+  section: О познании правовой действительности (понятия)
+  anchor: разные по понятийному содержанию термины
+norms_at_source: []
+concepts:
+- operativnye-sanktsii
+position_type: interpretation
+thesis: Оперативные санкции гражданского и административного права только омонимы
+position: Диденко считает, что гражданско-правовые и административно-правовые оперативные санкции нельзя
+  рассматривать как виды единого понятия. Их объединяет лишь внешний признак самоприменения, а по содержанию
+  это разные термины, не имеющие общего научного корня.
+quote:
+  text: разные по понятийному содержанию термины, не имеющие общего научного корня
+  page: 9
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

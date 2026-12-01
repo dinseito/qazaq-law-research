@@ -1,0 +1,36 @@
+id: gp-t1-yuridicheskie-fakty-perechen-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 5, § 4
+  anchor: названных ст. 7, не является исчерпывающим
+norms_at_source:
+- act: gk-op
+  article: '7'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- yuridicheskie-fakty
+- svoboda-dogovora
+position_type: interpretation
+thesis: Перечень оснований возникновения прав в ст. 7 ГК не исчерпывающий
+position: 'Автор считает перечень юридических фактов в ст. 7 ГК открытым: поскольку разрешено все, что
+  прямо не запрещено, участники могут создавать права и обязанности и действиями, в статье не названными.
+  Пример: соглашение об участии в финансировании прямо законом не названо, но не запрещено и потому порождает
+  права и обязанности.'
+quote:
+  text: перечень юридических фактов, названных ст. 7, не является исчерпывающим
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

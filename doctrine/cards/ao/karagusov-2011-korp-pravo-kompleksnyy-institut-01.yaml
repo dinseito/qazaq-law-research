@@ -1,0 +1,33 @@
+id: karagusov-2011-korp-pravo-kompleksnyy-institut-01
+source_id: karagusov-2011-ponyatie-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии корпоративного права
+  anchor: корпоративное право следует рассматривать как комплексный правовой институт
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- aktsionernoe-obshchestvo
+position_type: definition
+thesis: Корпоративное право есть комплексный правовой институт
+position: Карагусов определяет корпоративное право как комплексный институт, регулирующий отношения по
+  организации и деятельности акционерных обществ между обществом, акционерами и третьими лицами, а также
+  государственными органами. Частноправовая часть входит в институт юридических лиц, остальные нормы по
+  природе публичные, преимущественно административно-правовые.
+quote:
+  text: корпоративное право следует рассматривать как комплексный правовой институт
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор прямо называет позицию «на наш взгляд». Он не принимает ни чисто частноправовой характер
+  корпоративного права, ни условность его выделения.

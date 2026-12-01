@@ -1,0 +1,33 @@
+id: suleimenov-2002-faktoring-licenz-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 306
+  section: Глава 46. Финансирование под уступку денежного требования (факторинг)
+  anchor: деятельность финансового агента не лицензируется
+norms_at_source: []
+concepts:
+- finansirovanie-pod-ustupku
+position_type: interpretation
+thesis: Факторинг лицензируется только если финагент банк или банковская организация
+position: Авторы учебника, проанализировав ГК, банковское законодательство и законодательство о лицензировании,
+  заключают, что деятельность финансового агента лицензируется лишь когда им выступает банк или небанковская
+  организация с отдельными банковскими операциями. В остальных случаях лицензия не нужна, а ограничений
+  для факторинга вне банковской сферы нет.
+quote:
+  text: деятельность финансового агента не лицензируется
+  page: PDF 306
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы о лицензировании и банковские законы вне перечня кодов актов, поэтому norms_at_source пуст.
+  Вывод дан по законодательству на 31.12.2001. Авторство не указано. Страница указана по PDF-файлу; печатная
+  нумерация учебника отличается.

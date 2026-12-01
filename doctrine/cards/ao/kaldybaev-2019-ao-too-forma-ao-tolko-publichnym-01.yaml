@@ -1,0 +1,34 @@
+id: kaldybaev-2019-ao-too-forma-ao-tolko-publichnym-01
+source_id: kaldybaev-2019-ao-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'АО и ТОО: особенности деятельности и регулирования'
+  anchor: считаем, что в форме АО могут создаваться
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+- publichnaya-kompaniya
+position_type: de-lege-ferenda
+thesis: В форме АО должны создаваться лишь публичные компании
+position: Калдыбаев считает, что в форме АО должны создаваться только компании, намеренные быть публичными,
+  то есть с котируемыми акциями и большим числом акционеров. Остальные компании, включая государственные,
+  по его мнению, следует преобразовать в иные организационно-правовые формы.
+quote:
+  text: в форме АО могут создаваться лишь те компании, которые намерены быть публичными
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор исходит из того, что ТОО отличаются ограниченным кругом участников, а АО должно быть публичной
+  компанией; фондовый рынок в Казахстане, по его словам, не развит. Нормы ЗРК «О банках» и «Об использовании
+  воздушного пространства» вне кодов актов.

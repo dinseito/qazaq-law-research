@@ -1,0 +1,47 @@
+id: didenko-nd-obeshchanie-yuridicheskiy-fakt-01
+source_id: didenko-nd-vyzovy-vremeni-yuridicheskie-fakty
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: 'следует законодательно закрепить: обещание является юридическим фактом'
+norms_at_source:
+- act: gk-osch
+  article: '506'
+  edition: ред. 2015
+- act: gk-osch
+  article: '508'
+  edition: ред. 2015
+- act: gk-op
+  article: '346'
+  edition: ред. 2015
+- act: gk-op
+  article: '348'
+  edition: ред. 2015
+concepts:
+- obeshchanie-v-grazhdanskom-prave
+- yuridicheskie-fakty
+position_type: de-lege-ferenda
+thesis: Обещание является юридическим фактом лишь в случаях, указанных законом или договором
+position: Диденко предлагает закрепить, что обещание порождает правовые последствия только когда это прямо
+  предусмотрено законодательством или договором, только в имущественных отношениях и в письменной форме
+  под страхом недействительности. Одностороннее обещание государства погасить долг созданного им юридического
+  лица, по его мнению, не является ни односторонней сделкой, ни переводом долга, ни дарением. Оно может
+  подтверждать долг юридического лица, но не создает гражданско-правовой обязанности государства.
+quote:
+  text: обещание является юридическим фактом только тогда, когда это прямо предусмотрено законодательством
+    или договором
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложения повторены в итоговом перечне (пп. 7-9); п. 8 исключает из имущественного режима обещания
+  жениться и усыновить.

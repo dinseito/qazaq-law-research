@@ -1,0 +1,32 @@
+id: komm-gk-op-chastnye-zakony-i-gk-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предисловие
+  anchor: частные законы должны опираться на общие положения Гражданского кодекса
+norms_at_source: []
+concepts:
+- kodifikatsiya-i-rol-gk
+position_type: interpretation
+thesis: Частные законы должны опираться на ГК, при коллизии применяется ГК
+position: 'Авторы называют три условия эффективности системы законов: частные законы опираются на общие
+  положения ГК, при противоречии нормам частного закона применяются нормы ГК, сами частные законы согласованы
+  между собой.'
+quote:
+  text: частные законы должны опираться на общие положения Гражданского кодекса
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: См. также комментарий к ст. 3 ГК (приоритет норм ГК, п. 7 комментария).

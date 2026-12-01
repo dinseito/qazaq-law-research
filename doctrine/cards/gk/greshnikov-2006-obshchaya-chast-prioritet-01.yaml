@@ -1,0 +1,38 @@
+id: greshnikov-2006-obshchaya-chast-prioritet-01
+source_id: greshnikov-2006-gk-obshchaya-chast
+evidence: primary
+reported_in: null
+locator:
+  page: 51
+  section: 'Гражданский кодекс РК: единство и соотношение частей'
+  anchor: приоритет должен быть отдан нормам Общей части
+norms_at_source:
+- act: gk-op
+  article: '3'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- sootnoshenie-obshchey-i-osobennoy-chasti-gk
+position_type: interpretation
+thesis: Части ГК единый акт; при явном противоречии приоритет у Общей
+position: 'Грешников считает Общую и Особенную части ГК РК единым нормативным актом с общей нумерацией,
+  а любые противоречия между отдельными нормами не способными изменить принцип единства. Противоречия
+  между частями решаются каждый раз конкретно, но при явном конфликте приоритет должен быть отдан Общей
+  части, иначе теряет смысл ее существование. Он возражает Климкину: разные названия органов и даты принятия
+  юридическую силу частей не определяют (с. 50, сноска).'
+quote:
+  text: приоритет должен быть отдан нормам Общей части ГК РК
+  page: 51
+relations:
+  disputes:
+  - klimkin-2002-obshchaya-osobennaya-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2006 г. (текст статьи написан по ГК в ред. до 2006 г.). Единство частей обосновано
+  на с. 50, приоритет Общей части на с. 51.

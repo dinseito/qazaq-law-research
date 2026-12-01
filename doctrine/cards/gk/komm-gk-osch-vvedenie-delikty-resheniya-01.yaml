@@ -1,0 +1,30 @@
+id: komm-gk-osch-vvedenie-delikty-resheniya-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к Закону о введении в действие ГК (Особенная часть), п. 9
+  anchor: Полагаем, что это правило должно применяться
+norms_at_source: []
+concepts:
+- deliktnoe-obyazatelstvo
+position_type: interpretation
+thesis: Новые деликтные нормы применимы и к делам с уже вынесенными решениями
+position: Комментарий допускает применение норм Особенной части о возмещении вреда к деликтам до 1 июля
+  1999 г. в пределах трехлетнего срока. Авторы полагают, что это правило должно действовать и по делам,
+  по которым судебные решения уже были вынесены.
+quote:
+  text: Полагаем, что это правило должно применяться и к тем деликтным делам
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция по переходным нормам Закона о введении в действие, не ГК.

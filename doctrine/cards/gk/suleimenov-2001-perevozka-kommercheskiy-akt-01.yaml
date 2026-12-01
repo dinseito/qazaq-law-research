@@ -1,0 +1,40 @@
+id: suleimenov-2001-perevozka-kommercheskiy-akt-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 34. Перевозка, п. 10 (ответственность)
+  anchor: такой документ как коммерческий акт
+norms_at_source:
+- act: gk-osch
+  article: '705'
+  point: '4'
+  edition: ред. 1999 (первоначальная)
+- act: gk-op
+  article: '349'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-perevozki
+position_type: interpretation
+thesis: Коммерческий акт перевозчика утратил преимущественную доказательную силу
+position: 'Авторы называют существенной новеллой п.4 ст.705 ГК: документы о причинах несохранности груза,
+  составленные перевозчиком в одностороннем порядке, суд оценивает наравне с другими доказательствами.
+  Из этого они делают вывод, что коммерческий акт потерял прежнее значение, а нормы транспортного законодательства
+  о бремени доказывания, возлагавшие его на грузовладельца, утратили силу.'
+quote:
+  text: имевший силу подобно "царице доказательств" на железнодорожном транспорте потерял свое значение
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

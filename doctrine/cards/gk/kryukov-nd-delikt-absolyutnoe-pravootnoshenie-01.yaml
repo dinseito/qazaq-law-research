@@ -1,0 +1,33 @@
+id: kryukov-nd-delikt-absolyutnoe-pravootnoshenie-01
+source_id: kryukov-nd-dogovornaya-deliktnaya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О разграничении договорной и деликтной ответственности
+  anchor: Специфика внедоговорной, или деликтной, ответственности
+norms_at_source: []
+concepts:
+- deliktnoe-obyazatelstvo
+- grazhdansko-pravovaya-otvetstvennost
+- vnedogovornye-obyazatelstva
+position_type: definition
+thesis: Деликтная ответственность наступает как следствие нарушения абсолютного правоотношения
+position: 'Автор разграничивает ответственность: договорная есть ответственность за нарушение существующего
+  между сторонами обязательства, а при деликте причинитель нарушает не конкретную обязанность перед потерпевшим,
+  а общую обязанность воздерживаться от посягательства на чужие блага. Специфика деликта в том, что он
+  следствие нарушения абсолютного правоотношения.'
+quote:
+  text: она наступает как следствие нарушения абсолютного правоотношения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается на гл. 47 ГК без указания статей, поэтому norms_at_source пусто.

@@ -1,0 +1,36 @@
+id: gp-t1-predprinimatelstvo-priznaki-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 12, § 2. Защита гражданских прав
+  anchor: Таковы основные признаки предпринимательства
+norms_at_source:
+- act: gk-op
+  article: '10'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- predprinimatelskoe-pravo
+position_type: definition
+thesis: Предпринимательство определяется четырьмя необходимыми признаками
+position: 'Из определения ст. 10 ГК авторы выводят четыре необходимых признака предпринимательства: направленность
+  на доход от свободной продажи на рынке, инициативность, полная имущественная самостоятельность и риск,
+  выступление от своего имени. Отсутствие хотя бы одного признака означает, что деятельность не является
+  предпринимательской, даже если она возмездна. Признаки проявляются неодинаково, полнее всего в частном
+  предпринимательстве, слабее у государственных предприятий.'
+quote:
+  text: при отсутствии хотя бы одного из которых хозяйственную деятельность нельзя считать предпринимательством
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,35 @@
+id: karagusov-2020-korp-upravlenie-struktura-too-tdo-ne-tovarishchestva-02
+source_id: karagusov-2020-korp-upravlenie-struktura
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 6. Хозяйственные общества
+  anchor: ТОО и ТДО необоснованно отнесены к хозяйственным товариществам
+norms_at_source: []
+concepts:
+- too-kak-khozyaystvennoe-tovarishchestvo
+- too-i-ao-sootnoshenie
+- vidy-khozyaystvennykh-tovarishchestv
+position_type: critique
+thesis: ТОО и ТДО необоснованно отнесены к хозяйственным товариществам
+position: Карагусов считает, что в казахстанском праве ТОО и ТДО необоснованно отнесены к хозяйственным
+  товариществам, поскольку участие в их капитале не требует участия в деятельности и не влечет солидарной
+  или субсидиарной ответственности по долгам. По его мнению, казахстанское ТОО, как и АО, является или
+  должно быть компанией, а не партнерством, и имеет корпоративную структуру, схожую с АО.
+quote:
+  text: ТОО и ТДО необоснованно отнесены к хозяйственным товариществам
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Карточка касается ТОО, но размещена в блоке АО из-за общей рамки корпоративной структуры. Эта позиция
+  сочетается с карточками по ТОО (см. existing karagusov-2022-korp-struktura-01), прямых связей автор
+  не указывает.

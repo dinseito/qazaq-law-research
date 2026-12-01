@@ -1,0 +1,46 @@
+id: karagusov-2006-kapitalizatsiya-konvertiruemye-03
+source_id: karagusov-2006-kapitalizatsiya-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 2. В) конвертируемые ценные бумаги
+  anchor: Причем, мы допускаем конвертирование как привилегированных акций в простые
+norms_at_source:
+- act: zakon-ao
+  article: '30'
+  point: null
+  edition: ред. 2006
+- act: zakon-ao
+  article: '13'
+  point: null
+  edition: ред. 2006
+- act: zakon-ao
+  article: '12'
+  point: '6'
+  edition: ред. 2006
+concepts:
+- aktsii
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Конвертируемые ценные бумаги допустимы, но не акции в облигации
+position: Карагусов выводит из Закона об АО, что конвертируемые ценные бумаги составляют отдельный вид
+  ценных бумаг общества. Он допускает конвертацию привилегированных акций в простые и обратно (с учетом
+  предельной доли привилегированных акций) и облигаций в акции. Обратная конвертация акций в облигации,
+  по его мнению, невозможна, поскольку закон не предполагает уменьшения количества объявленных акций.
+  Саму ст. 30 он считает требующей развития, так как она не указывает исходные и конечные виды бумаг.
+quote:
+  text: мы допускаем конвертирование как привилегированных акций в простые, так и наоборот
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция по редакции 2006 г.; определение конвертируемой ценной бумаги и порядок выпуска в действующем
+  законе стоит сверять отдельно.

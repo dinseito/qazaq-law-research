@@ -1,0 +1,37 @@
+id: karagusov-2019-proizvodnyy-isk-st63-neeffektivna-01
+source_id: karagusov-2019-proizvodnyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: основной текст, обсуждение ст. 63 Закона об АО
+  anchor: содержание ст. 63 Закона об АО представляется не только несоответствующим
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  edition: ред. 2019
+concepts:
+- proizvodnyy-isk
+- zashchita-minoritariev
+- otvetstvennost-dolzhnostnykh-lits
+position_type: critique
+thesis: Ст. 63 Закона об АО провоцирует корпоративные конфликты, процедура иска неэффективна
+position: Карагусов считает, что ст. 63 Закона об АО не отвечает принципам надлежащего корпоративного
+  управления и задаче предотвращения корпоративных конфликтов. Он называет совершенно неэффективной процедуру
+  подачи иска миноритарием через обращение к совету директоров и указывает, что иск против номинантов
+  крупного акционера неизбежно создает конфликт.
+quote:
+  text: предоставляет благодатную почву для возникновения и неконтролируемого развития таких конфликтов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Доклад от 25.01.2019; ст. 63 затем изменялась Законом от 02.04.2019 № 241-VI, поэтому оценка относится
+  к редакции на январь 2019 г.

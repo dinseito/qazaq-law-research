@@ -1,0 +1,40 @@
+id: suleimenov-2016-perechen-narusheniy-01
+source_id: suleimenov-2016-predely
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Ответ на первое обвинение (п. 1 статьи)
+  anchor: перечислены все возможные виды нарушений
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nedeystvitelnost-sdelki
+- osporimaya-sdelka
+- nichtozhnaya-sdelka
+position_type: interpretation
+thesis: П. 1 ст. 157 ГК перечисляет нарушения, а не основания
+position: При систематическом толковании Сулейменов видит в п. 1 ст. 157 ГК полный перечень видов нарушений
+  (форма, содержание, участники, свобода волеизъявления). Это, по его мнению, не основания недействительности,
+  которые раскрываются в последующих статьях. Деление сделок на ничтожные и оспоримые юридически безразлично,
+  пока суд не признал сделку недействительной.
+quote:
+  text: Это полный перечень нарушений, приводящих к признанию сделки недействительной
+  page: null
+relations:
+  disputes:
+  - didenko-2016-nichtozhnye-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция к ГК до 10.03.2017. Спор с Диденко в тексте прямой по ст. 157, но конкретно этот довод
+  Сулейменов Диденко не адресует; связь проставлена по общему предмету толкования п. 1 ст. 157, при необходимости
+  ее можно снять.

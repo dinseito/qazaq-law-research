@@ -1,0 +1,39 @@
+id: suleimenov-2001-zaym-sobstvennost-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 36. Заем
+  anchor: предмет займа передается заемщику в собственность
+norms_at_source:
+- act: gk-osch
+  article: '715'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-zaima
+- bankovskiy-vklad-depozit
+- dengi-kak-obekt-prav
+position_type: interpretation
+thesis: Предмет займа переходит в собственность заемщика, в том числе при вкладе
+position: Авторы подчеркивают, что предмет займа переходит в собственность заемщика, а возврат обусловлен
+  обязательством вернуть равное, а не сохранением права собственности займодателя. Это положение, по их
+  мнению, следует учитывать при оценке любых сделок с элементами займа, включая банковский вклад и возвратно-накопительное
+  страхование, и они возражают против бытующего мнения о сохранении права собственности клиента на такие
+  деньги.
+quote:
+  text: следует учитывать при оценке любых сделок, содержащих элементы займа
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

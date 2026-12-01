@@ -1,0 +1,33 @@
+id: didenko-nd-dogovor-svoboda-dogovora-plan-02
+source_id: didenko-nd-kategoriya-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Категория договора, ее место и значение в постсоветском праве (А. Диденко)
+  anchor: Одна законодательная фраза - «принцип свободы договора» подрубила корень
+norms_at_source: []
+concepts:
+- svoboda-dogovora
+- ponyatie-dogovora
+position_type: interpretation
+thesis: 'Свобода договора: отказ от плана, но еще не переход к капитализму'
+position: 'Диденко пишет, что ядром договора является свобода воли участников и что один лишь принцип
+  свободы договора в законе подорвал плановую систему. По его мнению, закрепление этого принципа означает
+  отказ от плановой системы, но еще не переход к капиталистическим отношениям. В постсоветском договоре,
+  по его словам, нет ни максимальной автономии сторон, ни подчиненности плану: при доминировании частной
+  собственности сохраняется решающая зависимость собственников от государства.'
+quote:
+  text: Ядром договора является свобода воли его участников.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Год в тексте не указан. Часть абзацев статьи пропущена по условию задания.

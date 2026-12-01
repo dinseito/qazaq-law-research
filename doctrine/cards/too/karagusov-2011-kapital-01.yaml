@@ -1,0 +1,34 @@
+id: karagusov-2011-kapital-01
+source_id: karagusov-2011-osnovy-korp-prava
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: если нет уставного капитала, то не может быть и доли
+locator:
+  page: 128, 129, 131
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+- dolya-v-too
+position_type: interpretation
+thesis: Без уставного капитала положительной стоимости нет и доли участия
+position: Карагусов считает формирование и поддержание уставного капитала на разумном уровне существенным
+  требованием для ТОО. По его мнению, если уставный капитал отсутствует или равен нулю, то у доли не может
+  быть положительной стоимости, а значит, и доли участия.
+quote:
+  text: если нет уставного капитала, то не может быть и доли участия в уставном капитале
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страницы указаны как в подборке (С. 128, 129, 131); какая именно страница у фрагмента, не установлено.
+  Позиция 2011 г., до обнуления минимального капитала для малого бизнеса.

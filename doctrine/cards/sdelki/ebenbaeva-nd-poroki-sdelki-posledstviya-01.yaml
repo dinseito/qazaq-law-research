@@ -1,0 +1,38 @@
+id: ebenbaeva-nd-poroki-sdelki-posledstviya-01
+source_id: ebenbaeva-nd-dogovornye-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Судебная практика по спорам об ответственности за нарушение договорных обязательств с участием
+    граждан
+  anchor: выявляет один или несколько пороков сделки
+norms_at_source:
+- act: gk-op
+  article: 157-160
+  point: null
+  edition: ред. 2015
+concepts:
+- nedeystvitelnost-sdelki
+- poroki-voli
+- posledstviya-nedeystvitelnosti
+position_type: practice-review
+thesis: Суд сначала выявляет порок сделки и только затем применяет последствия недействительности
+position: 'Автор описывает практику: суд выявляет один или несколько пороков сделки (порок воли, порок
+  волеизъявления, порок формы, порок содержания) и только после этого применяет последствия признания
+  ее недействительной. Общие последствия, по ее оценке, различны и зависят от правоотношения, субъектов
+  и вида имущества.'
+quote:
+  text: порок воли, порок волеизъявления, порок формы или порок содержания
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Описание практики, а не оценка нормы; классификация пороков дана автором без ссылки на источник.

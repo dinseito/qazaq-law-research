@@ -1,0 +1,33 @@
+id: karagusov-2020-rekomendatsii-vykhod-minoritariev-02
+source_id: karagusov-2020-rekomendatsii-korp-zakonodatelstvo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Регулирование компаний (6)
+  anchor: механизм защиты права мелких акционеров
+norms_at_source: []
+concepts:
+- zashchita-minoritariev
+- vykup-aktsiy
+- krupnyy-aktsioner
+position_type: de-lege-ferenda
+thesis: Мелким акционерам нужно право выхода при смене контролирующего акционера
+position: 'Автор предлагает предусмотреть механизм защиты мелких акционеров и владельцев привилегированных
+  акций: право выйти из состава акционеров при смене контролирующего акционера. Право требовать выкупа
+  акций он предлагает дать и привилегированным акционерам.'
+quote:
+  text: в случае изменения контролирующего акционера
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Сформулировано как рекомендация в презентации; привязки к статьям действующего Закона об АО автор
+  не дает.

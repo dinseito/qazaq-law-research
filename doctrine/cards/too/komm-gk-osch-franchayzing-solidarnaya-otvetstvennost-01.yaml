@@ -1,0 +1,39 @@
+id: komm-gk-osch-franchayzing-solidarnaya-otvetstvennost-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 45 ГК (комплексная предпринимательская лицензия, франчайзинг)
+  anchor: Российское законодательство содержит еще одно условие
+norms_at_source:
+- act: gk-osch
+  article: '901'
+  point: null
+  edition: ред. 2001
+concepts:
+- kompleksnaya-predprinimatelskaya-litsenziya
+- subsidiarnaya-otvetstvennost
+position_type: critique
+thesis: Отсутствие солидарной ответственности лицензиара названо упущением
+position: 'По ГК РК лицензиар отвечает по качеству товаров лицензиата субсидиарно. Комментарий отмечает,
+  что норма ГК РФ о солидарной ответственности правообладателя не воспринята, и сожалеет об этом: она
+  противоречит принципу самостоятельной ответственности юридического лица, но последовательнее защищает
+  потребителей.'
+quote:
+  text: Российское законодательство содержит еще одно условие, к сожалению, не воспринятое казахстанским
+    законодателем
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ст. 901 ГК названа автором комментария по тексту о субсидиарной ответственности лицензиара.

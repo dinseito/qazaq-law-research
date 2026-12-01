@@ -1,0 +1,34 @@
+id: karagusov-2014-organy-ao-gk-resheniya-sobraniy-05
+source_id: karagusov-2014-organy-ao-dobrosovestnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3. Должностные лица АО; правовое положение членов совета директоров
+  anchor: указанием на решения собраний как основание
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- resheniya-sobraniy
+- sovet-direktorov
+position_type: de-lege-ferenda
+thesis: Дополнение ГК корпоративными отношениями уточнит гражданско-правовой статус директоров
+position: Карагусов считает, что дополнение ГК положениями о регулировании корпоративных отношений и указанием
+  на решения собраний как основание возникновения гражданских прав и обязанностей позволит с большей однозначностью
+  отнести правовой статус членов совета директоров к гражданскому законодательству. Он отмечает, что такие
+  дополнения уже внесены в ГК РФ (Закон от 30.12.2012 № 302-ФЗ).
+quote:
+  text: указанием на решения собраний как основание возникновения гражданских прав и обязанностей
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор говорит, что дополнение «позволит с большей однозначностью» отнести регулирование к гражданскому
+  праву; формулировки «следует внести» в тексте нет, поэтому тип позиции отнесен к предложениям условно.

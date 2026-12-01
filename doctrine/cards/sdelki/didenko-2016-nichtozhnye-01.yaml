@@ -1,0 +1,38 @@
+id: didenko-2016-nichtozhnye-01
+source_id: didenko-2016-nichtozhnye
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2016-predely
+  section: '1'
+  anchor: А.Г.Диденко и Д.А. Тумабеков трактуют слова
+locator:
+  page: 15–16
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: до 27.02.2017
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: interpretation
+thesis: Ничтожная сделка недействительна и без суда
+position: По изложению Сулейменова, Диденко понимает слова «может быть признана недействительной» в п.
+  1 ст. 157 ГК (ред. до 2017 г.) так, что сделка может быть признана недействительной судом, а может быть
+  недействительной и без суда, в силу закона.
+quote: null
+relations:
+  disputes:
+  - suleimenov-2016-osporimost-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: false
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Прямой цитаты Диденко нет: позиция известна в пересказе оппонента. Перед использованием сверить
+  с первоисточником.'

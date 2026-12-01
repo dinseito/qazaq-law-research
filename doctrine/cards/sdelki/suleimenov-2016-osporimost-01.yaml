@@ -1,0 +1,41 @@
+id: suleimenov-2016-osporimost-01
+source_id: suleimenov-2016-predely
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: '1'
+  anchor: Если применить грамматический способ толкования
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: до 27.02.2017
+concepts:
+- nedeystvitelnost-sdelki
+- osporimaya-sdelka
+- nichtozhnaya-sdelka
+position_type: interpretation
+thesis: Сделка недействительна только по решению суда
+position: 'Сулейменов толкует п. 1 ст. 157 ГК (в редакции до 2017 г.) грамматически, систематически и
+  исторически и делает вывод: любая сделка может быть признана недействительной только по иску, то есть
+  только судом; пока суд ее не признал, она действительна. Деления на ничтожные и оспоримые сделки в ГК,
+  по его мнению, нет.'
+quote:
+  text: сделка может быть признана недействительной только по иску, то есть судом, и только судом
+  page: null
+relations:
+  disputes:
+  - didenko-2016-nichtozhnye-01
+  - tumabekov-2016-np-vs-01
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

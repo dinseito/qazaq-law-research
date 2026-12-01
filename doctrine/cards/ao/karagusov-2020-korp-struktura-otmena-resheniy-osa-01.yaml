@@ -1,0 +1,37 @@
+id: karagusov-2020-korp-struktura-otmena-resheniy-osa-01
+source_id: karagusov-2020-modernizatsiya-korp-struktury
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 9
+  anchor: необходимо отказаться от предоставления общему собранию права отменять решения органов компании
+norms_at_source:
+- act: zakon-ao
+  article: '36'
+  point: '4'
+  edition: ред. 2020
+concepts:
+- obshchee-sobranie-aktsionerov
+- sovet-direktorov
+position_type: de-lege-ferenda
+thesis: Общему собранию АО не следует давать право отменять решения органов
+position: 'Карагусов считает, что при модернизации законодательства надо отказаться от права общего собрания
+  отменять решения органов компании, предусмотренного п. 4 ст. 36 Закона об АО. Он исходит из принципа
+  отделения участия от управления: компетенция собрания ограничена органическими вопросами. При несогласии
+  с решением органов акционеры вправе оспорить его и поставить вопрос об ответственности должностных лиц,
+  но не вмешиваться в компетенцию органов управления.'
+quote:
+  text: необходимо отказаться от предоставления общему собранию права отменять решения органов компании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Ранее, в п. 6, автор называет оговорку о «внутренней деятельности общества» необоснованной и малопонятной.

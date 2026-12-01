@@ -1,0 +1,33 @@
+id: baikenzhina-2025-sravnenie-01
+source_id: baikenzhina-2025-korporativnye-spory-sravnenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 5
+  section: Results and discussions
+  anchor: a broad legislative interpretation of the concept
+norms_at_source: []
+concepts:
+- korporativnye-spory
+- zashchita-minoritariev
+position_type: interpretation
+thesis: Широкое законодательное понимание корпоративного спора оправдано
+position: 'Авторы не согласны с российским автором Вялых, считающим широкую квалификацию корпоративных
+  споров искусственной, и полагают, что широкое понимание корпоративного спора оправдано: оно отвечает
+  практике, обеспечивает единообразие и не ухудшает защиту, прежде всего миноритарных инвесторов.'
+quote:
+  text: a broad legislative interpretation of the concept of a corporate dispute is justified
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 109. Спор ведется в контексте главы 28.1 АПК РФ; прямой привязки к праву РК в
+  абзаце нет, но статья посвящена адаптации к законодательству РК. Позиция Вялых (2018) не оформлена карточкой
+  (российский автор).

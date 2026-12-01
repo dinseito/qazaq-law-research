@@ -1,0 +1,35 @@
+id: akimbekova-2025-reorg-uvedomlenie-kreditorov-garantiya-01
+source_id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 7
+  section: 4. Компетенция общего собрания акционеров
+  anchor: как гарантийный механизм, обеспечивающий баланс интересов
+norms_at_source:
+- act: zakon-ao
+  article: '83'
+  point: '5'
+  edition: ред. 2025
+concepts:
+- reorganizatsiya-ao
+- obshchee-sobranie-aktsionerov
+position_type: interpretation
+thesis: Уведомление кредиторов при присоединении есть гарантийный механизм баланса интересов
+position: Авторы оценивают стадию уведомления кредиторов и публичного раскрытия информации как гарантийный
+  механизм, обеспечивающий баланс интересов участников корпоративных отношений и принцип добросовестности
+  при реорганизации.
+quote:
+  text: как гарантийный механизм, обеспечивающий баланс интересов участников корпоративных отношений
+  page: PDF 7
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 126.

@@ -1,0 +1,44 @@
+id: alimbekov-tumabekov-2013-nedeystvitelnost-delenie-01
+source_id: alimbekov-tumabekov-2013-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О некоторых вопросах недействительности сделок и об истребовании имущества из чужого незаконного
+    владения
+  anchor: следует согласиться с А.Г. Диденко
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 2013
+- act: gk-op
+  article: '159'
+  edition: ред. 2013
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+- nedeystvitelnost-sdelki
+position_type: interpretation
+thesis: Деление недействительных сделок на ничтожные и оспоримые следует из формулировок ГК
+position: 'Авторы поддерживают Диденко: различие формулировок закона («сделка недействительна» и «сделка
+  может быть признана недействительной») позволяет делить недействительные сделки на ничтожные и оспоримые,
+  хотя ГК этих терминов прямо не использует. Заголовок ст. 159 ГК «Основания недействительности сделок»
+  они понимают как охват и оснований признания судом, и недействительности в силу закона. В пользу деления
+  они ссылаются на Модельный ГК СНГ и законодательство России, Беларуси и Украины.'
+quote:
+  text: позволяют провести деление недействительных сделок на ничтожные и оспоримые
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - didenko-2006-nichtozhnye-bez-protsedury-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана до Закона РК от 27.02.2017 № 49-VI, изложившего ст. 157 ГК в новой редакции и
+  добавившего ст. 157-1; нумерация статей ГК приведена по тексту 2013 г.

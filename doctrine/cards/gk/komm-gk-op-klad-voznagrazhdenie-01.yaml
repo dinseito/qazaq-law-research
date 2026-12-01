@@ -1,0 +1,35 @@
+id: komm-gk-op-klad-voznagrazhdenie-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 247 ГК (Общая часть)
+  anchor: Комментируемая статья не отвечает на вопрос,
+norms_at_source:
+- act: gk-op
+  article: '247'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- nakhodka-i-klad
+position_type: critique
+thesis: Статья о кладе не решает вопрос о вознаграждении работников-кладоискателей
+position: 'Комментарий отмечает пробел: статья не говорит, вправе ли на вознаграждение лица, в служебные
+  обязанности которых входил поиск клада. Исходя из смысла статьи, комментарий приходит к выводу, что
+  субъектом права на вознаграждение будет юридическое лицо, а не его сотрудники.'
+quote:
+  text: Комментируемая статья не отвечает на вопрос, имеют ли право на вознаграждение лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

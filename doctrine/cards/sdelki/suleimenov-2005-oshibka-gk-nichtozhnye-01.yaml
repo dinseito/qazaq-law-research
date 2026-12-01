@@ -1,0 +1,41 @@
+id: suleimenov-2005-oshibka-gk-nichtozhnye-01
+source_id: suleimenov-2005-zashchita-grazhdanskikh-prav
+evidence: secondary-quote
+reported_in:
+  source_id: didenko-nd-vyzovy-nedeystvitelnye-sdelki
+  section: 'Вызовы времени: теория недействительных сделок и ее отражение в современной правовой действительности'
+  anchor: Мы сейчас признаём, что нами при подготовке проекта ГК
+locator:
+  page: null
+  section: 'Вызовы времени: теория недействительных сделок и ее отражение в современной правовой действительности'
+  anchor: Мы сейчас признаём, что нами при подготовке проекта ГК была допущена ошибка
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: null
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+- nedeystvitelnost-sdelki
+position_type: critique
+thesis: 'Сулейменов (2005): отказ от деления сделок ошибочен, ввести ничтожные и оспоримые'
+position: 'По цитате в статье Диденко, Сулейменов признавал, что при подготовке проекта ГК допущена ошибка:
+  любая, даже явно незаконная сделка может быть признана недействительной только по решению суда, и с
+  пропуском исковой давности ее уже нельзя оспорить. Поэтому, по Сулейменову, необходимо срочно ввести
+  в ГК РК понятия ничтожных и оспоримых сделок.'
+quote:
+  text: Необходимо срочно ввести в ГК РК понятия ничтожных и оспоримых сделок
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Позиция 2005 г. противоположна позиции Сулейменова 2016 г. (см. suleimenov-2016-osporimost-01,
+  suleimenov-2016-nichtozhnaya-01). Страница оригинала по сноске: с. 28.'

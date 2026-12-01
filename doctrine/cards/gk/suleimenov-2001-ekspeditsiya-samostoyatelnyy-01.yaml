@@ -1,0 +1,38 @@
+id: suleimenov-2001-ekspeditsiya-samostoyatelnyy-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 35. Транспортная экспедиция, п. 1
+  anchor: впервые регулирует договор транспортной экспедиции как самостоятельный
+norms_at_source:
+- act: gk-osch
+  article: '708'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- transportnaya-ekspeditsiya
+- dogovor-porucheniya
+- dogovor-komissii
+position_type: legislative-history
+thesis: ГК впервые выделил транспортную экспедицию как самостоятельный договор
+position: 'По описанию авторов, в литературе о природе экспедиции существовали три позиции: разновидность
+  поручения, разновидность комиссии или самостоятельный договор. Новый ГК, по их оценке, впервые регулирует
+  транспортную экспедицию как самостоятельный и исключительно транспортно-вспомогательный договор, к которому
+  в неурегулированной части применяются нормы о поручении или комиссии.'
+quote:
+  text: договор транспортной экспедиции как самостоятельный гражданско-правовой договор
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

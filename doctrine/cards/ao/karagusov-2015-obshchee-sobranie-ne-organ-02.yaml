@@ -1,0 +1,43 @@
+id: karagusov-2015-obshchee-sobranie-ne-organ-02
+source_id: karagusov-2015-sovershenstvovanie-korp-zakonodatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3. Надлежащая регламентация организационной структуры (модели корпоративного управления)
+  anchor: необоснованность в признании общего собрания
+norms_at_source:
+- act: gk-op
+  article: '37'
+  point: null
+  edition: ред. 2015
+- act: zakon-ao
+  article: '33'
+  point: null
+  edition: ред. 2015
+concepts:
+- obshchee-sobranie-aktsionerov
+- organy-yuridicheskogo-lica
+position_type: critique
+thesis: Общее собрание акционеров нельзя признавать органом общества
+position: Карагусов считает необоснованным признание общего собрания, пусть и высшего, органом хозяйственного
+  общества. По концепции ст. 37 ГК собрание не управляет делами общества, не представляет его и не отвечает
+  за его деятельность, а это допустимо лишь в товариществах, где участие не отделено от управления. Неясность
+  на уровне концепции, по его мнению, ведет к несовершенству норм, например п. 2 ст. 921 ГК об ответственности
+  корпораций за вред от участников.
+quote:
+  text: необоснованность в признании общего собрания (пусть и высшим) органом хозяйственного общества
+    очевидна
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор называет ст. 33 Закона об АО, где общее собрание названо высшим органом. Также называет п.
+  2 ст. 921 ГК (в карточку не вынесена). Редакции норм по 2015 г.

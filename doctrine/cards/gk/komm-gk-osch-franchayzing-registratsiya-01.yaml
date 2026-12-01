@@ -1,0 +1,37 @@
+id: komm-gk-osch-franchayzing-registratsiya-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 45 ГК (комплексная предпринимательская лицензия, франчайзинг)
+  anchor: Предвидя развитие франчайзинговых отношений между Республикой Казахстан
+norms_at_source:
+- act: gk-osch
+  article: '896'
+  point: null
+  edition: ред. 2001
+concepts:
+- kompleksnaya-predprinimatelskaya-litsenziya
+position_type: de-lege-ferenda
+thesis: Желательно ввести регистрацию договора франчайзинга
+position: ГК РК не требует регистрации договора комплексной предпринимательской лицензии, в отличие от
+  российской коммерческой концессии. Комментарий считает желательным ввести такую регистрацию в законодательстве
+  о франчайзинге, ссылаясь на защиту потребителей и унификацию с российским правом.
+quote:
+  text: желательно в законодательстве, обеспечивающем франчайзинговую деятельность, ввести необходимость
+    регистрации договора комплексной предпринимательской лицензии
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение к будущему законодательству; нормы о регистрации в ГК РК на момент текста нет.

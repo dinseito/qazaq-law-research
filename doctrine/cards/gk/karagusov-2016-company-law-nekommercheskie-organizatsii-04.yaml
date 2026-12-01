@@ -1,0 +1,36 @@
+id: karagusov-2016-company-law-nekommercheskie-organizatsii-04
+source_id: karagusov-2016-development-company-law
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 8. Main trends in the development of company/corporate law in Kazakhstan
+  anchor: it appears to be more practicable if corporate law (or company law) were institutionalised in
+    Kazakhstan primarily (or only)
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- klassifikatsiya-yuridicheskikh-lits
+position_type: de-lege-ferenda
+thesis: Корпоративное право РК лучше ограничить коммерческими корпорациями
+position: Карагусов предлагает институционализировать корпоративное право в РК преимущественно или только
+  как право об имущественных интересах участников коммерческих корпораций. Участие в некоммерческих организациях,
+  по его мнению, должно регулироваться отдельно, так как там защищаются публичные и неимущественные интересы.
+  Двойную классификацию российского ГК (корпорации и некорпоративные организации поверх деления на коммерческие
+  и некоммерческие) он считает излишним усложнением.
+quote:
+  text: more practicable if corporate law (or company law) were institutionalised in Kazakhstan primarily
+    (or only)
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция противопоставлена российскому подходу после реформы ГК РФ, российские авторы не цитируются
+  как источник позиции.

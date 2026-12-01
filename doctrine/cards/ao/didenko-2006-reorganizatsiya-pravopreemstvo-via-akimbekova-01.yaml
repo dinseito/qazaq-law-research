@@ -1,0 +1,36 @@
+id: didenko-2006-reorganizatsiya-pravopreemstvo-via-akimbekova-01
+source_id: didenko-2006-grazhdanskoe-pravo-kurs-lektsiy
+evidence: secondary-quote
+reported_in:
+  source_id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+  page: PDF 2
+  section: Результаты и обсуждение
+  anchor: А.Г. Диденко в своих работах указывает
+locator:
+  page: 145
+  section: null
+  anchor: реорганизация влечет возникновение правопреемства
+norms_at_source: []
+concepts:
+- reorganizatsiya-ao
+- ponyatie-yuridicheskogo-litsa
+position_type: definition
+thesis: Реорганизация влечет универсальное правопреемство, в отличие от ликвидации
+position: 'По изложению Акимбековой и соавторов, Диденко рассматривает реорганизацию и ликвидацию как
+  формы прекращения юридического лица, но реорганизация, в отличие от ликвидации, влечет универсальное
+  правопреемство: переход всех прав и обязанностей к правопреемникам.'
+quote:
+  text: реорганизация влечет возникновение правопреемства, причем универсального
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница 145 по сноске [2, с. 145] статьи. Автор в сноске не назван, указано только заглавие сборника;
+  авторство Диденко взято из текста статьи. Первоисточник не проверялся.

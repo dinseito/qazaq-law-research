@@ -1,0 +1,40 @@
+id: suleimenov-basin-2002-podryad-garantiya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 205
+  section: Глава 41, § 3. Обязанности подрядчика (ответственность за недостатки)
+  anchor: подобное толкование закона представляется неправильным
+norms_at_source:
+- act: gk-osch
+  article: '665'
+  point: '2'
+  edition: ред. 2001
+- act: gk-osch
+  article: '652'
+  point: '1'
+  edition: ред. 2001
+concepts:
+- dogovor-podryada
+position_type: interpretation
+thesis: Подрядчик не отвечает за недостатки от действий третьих лиц
+position: 'Авторы учебника считают неправильным буквальное прочтение п. 2 ст. 665 ГК, по которому строительный
+  подрядчик устраняет недостатки и тогда, когда их причиной стали действия третьих лиц или случайные обстоятельства:
+  между действиями подрядчика и недостатками нет причинной связи, а такое толкование противоречит п. 1
+  ст. 652 ГК о риске подрядчика.'
+quote:
+  text: подобное толкование закона представляется неправильным
+  page: PDF 205
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

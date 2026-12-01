@@ -1,0 +1,38 @@
+id: karagusov-2019-proizvodnyy-isk-pravo-minoritariya-04
+source_id: karagusov-2019-proizvodnyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: выводы (третий вывод)
+  anchor: право на производный иск является правом миноритарного или иного, не являющегося крупным, акционера
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- proizvodnyy-isk
+- zashchita-minoritariev
+- krupnyy-aktsioner
+position_type: critique
+thesis: Право на производный иск принадлежит миноритарию, а не любому владельцу 5 процентов
+position: Карагусов указывает, что Закон об АО дает право на иск любому акционеру с пятью и более процентами
+  голосующих акций, но игнорирует, что это право именно миноритарного акционера. Контролирующий акционер
+  может привлечь должностных лиц к ответственности через общее собрание. Отсутствие законодательных процедур
+  способствует дестабилизации компаний и ущемлению законных интересов.
+quote:
+  text: игнорируется тот факт, что право на производный иск является правом миноритарного
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Текст ст. 63 п. 2 в позднейшей редакции допускает иск и от самого общества по решению общего собрания;
+  автор писал к редакции на январь 2019 г.

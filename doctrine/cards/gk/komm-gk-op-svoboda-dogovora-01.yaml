@@ -1,0 +1,42 @@
+id: komm-gk-op-svoboda-dogovora-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 380 ГК (Общая часть)
+  anchor: Теперь понуждение к заключению договора допускается только как исключение
+norms_at_source:
+- act: gk-op
+  article: '380'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '380'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- svoboda-dogovora
+position_type: interpretation
+thesis: Свобода договора принципиально нова; допустимы и непоименованные договоры
+position: Комментарий считает норму о свободе договора принципиально новой по сравнению с плановой экономикой,
+  где договор был формальным и определялся плановым актом. Понуждение к заключению допускается лишь как
+  исключение. Авторы подчеркивают, что ст. 380 говорит о законодательстве, а не о законодательных актах,
+  поэтому новые виды договоров могут вводиться и подзаконными актами, а стороны вправе заключать непоименованные
+  договоры.
+quote:
+  text: Теперь понуждение к заключению договора допускается только как исключение из общего правила.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

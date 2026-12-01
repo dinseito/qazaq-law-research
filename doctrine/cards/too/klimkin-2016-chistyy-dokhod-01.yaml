@@ -1,0 +1,48 @@
+id: klimkin-2016-chistyy-dokhod-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: О распределении чистого дохода между участниками ТОО'
+  anchor: не наличие в норме упоминавшихся выше
+norms_at_source:
+- act: zakon-too
+  article: '40'
+  point: '2'
+  edition: ред. 2004
+- act: gk-op
+  article: '61'
+  edition: ред. 2004
+- act: gk-op
+  article: '77'
+  point: '6'
+  edition: ред. 2004
+- act: gk-op
+  article: '382'
+  point: '1'
+  edition: ред. 2004
+concepts:
+- raspredelenie-chistogo-dokhoda
+position_type: interpretation
+thesis: П. 2 ст. 40 императивен, но желательно диспозитивное регулирование
+position: 'Климкин спорит с А.Г. Диденко и утверждает, что п. 2 ст. 40 Закона императивен: императивность
+  определяется отсутствием дозволения менять правило, а не словами вроде «строго». Доводы он строит на
+  буквальном (союз «и» в ст. 61 ГК), историческом и системном толковании, в том числе п. 6 ст. 77 ГК.
+  Одновременно он поддерживает идею Колупаева о диспозитивном регулировании de lege ferenda и допускает
+  изменение пропорции единогласным решением собрания.'
+quote:
+  text: предписан императивный порядок, не допускающий его изменения учредительными документами
+  page: null
+relations:
+  disputes:
+  - didenko-2004-chistyy-dokhod-via-klimkin-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2004, № 5.'

@@ -1,0 +1,45 @@
+id: klimkin-2016-otsenka-vkladov-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Вопросы оценки вкладов в уставный капитал'
+  anchor: На основании вышеизложенного считаем необходимым
+norms_at_source:
+- act: gk-op
+  article: '59'
+  point: '1'
+  edition: ред. 2003
+- act: zakon-too
+  article: '23'
+  point: '2'
+  edition: ред. 2003
+- act: zakon-too
+  article: '26'
+  point: '2'
+  edition: ред. 2003
+concepts:
+- otsenka-vkladov-v-ustavnyy-kapital
+- ustavnyy-kapital-too
+position_type: de-lege-ferenda
+thesis: Вернуть обязательную независимую оценку вкладов и поднять минимум капитала до 1000 МРП
+position: 'Климкин критикует правило п. 1 ст. 59 ГК об оценке экспертом вкладов лишь свыше 20 000 МРП:
+  порог категоричен, а режим ответственности за завышение оценки неясен. Он предлагает вернуться к независимой
+  оценке любого неденежного вклада и поднять минимальный уставный капитал ТОО до 1000 МРП. Он также считает,
+  что надо отказаться от увеличения капитала за счет собственного капитала, потому что реального приращения
+  имущества при этом нет.'
+quote:
+  text: Отказаться от сложного и запутанного подхода к оценке имущественных вкладов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2003, № 10. Позиция по норме ГК в редакции того времени.'

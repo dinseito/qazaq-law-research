@@ -1,0 +1,37 @@
+id: mambetova-nd-isklyuchitelnoe-pravo-imushchestvennoe-01
+source_id: mambetova-nd-tovarnye-znaki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Товарные знаки как объекты права интеллектуальной собственности
+  anchor: нарушение исключительных прав правообладателя есть нарушение имущественных прав
+norms_at_source:
+- act: gk-osch
+  article: '1032'
+  point: null
+  edition: ред. 2015
+concepts:
+- intellektualnaya-sobstvennost
+- imushchestvennye-prava
+position_type: interpretation
+thesis: Нарушение исключительного права на знак есть нарушение имущественных прав и влечет убытки
+position: Автор возражает истцам, сводящим защиту знака к праву правообладателя определять импортера товара.
+  Исключительное право, по ее мнению, есть имущественное право использовать знак по своему усмотрению,
+  поэтому его нарушение есть нарушение имущественных прав и означает причинение убытков. Нарушитель обязан
+  прекратить нарушение и возместить убытки, и эти два действия взаимосвязаны.
+quote:
+  text: нарушение исключительных прав правообладателя есть нарушение имущественных прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция сформулирована в споре о ввозе оригинальных товаров без согласия правообладателя; вывод
+  о допустимости ввоза автор прямо не формулирует.

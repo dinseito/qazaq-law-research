@@ -1,0 +1,35 @@
+id: klimkin-2019-otv-osnovnoy-01
+source_id: klimkin-2019-vestnik-izpi
+evidence: primary
+reported_in: null
+locator:
+  page: 116
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '94'
+  point: '3'
+  edition: ред. 2019
+concepts:
+- otvetstvennost-osnovnoy-organizatsii
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: critique
+thesis: Иск миноритариев к основной организации подрывает ограниченную ответственность
+position: 'Климкин критикует право участников дочерней организации требовать от основной организации возмещения
+  убытков, причиненных дочерней по ее вине: миноритарии почти ничем не рискуют, вся ответственность ложится
+  на преобладающего участника, и это подрывает принцип ограниченной ответственности участников ТОО.'
+quote:
+  text: дискредитирует идею ограниченной ответственности участников ТОО
+  page: 116
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

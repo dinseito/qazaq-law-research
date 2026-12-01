@@ -1,0 +1,41 @@
+id: bazarbaev-2006-iskovaya-davnost-01
+source_id: bazarbaev-2006-moralnyy-vred
+evidence: primary
+reported_in: null
+locator:
+  page: 118
+  section: Давность и ограничительные сроки
+  anchor: трехлетний период в этой норме не является исковой давностью
+norms_at_source:
+- act: gk-op
+  article: '187'
+  point: '3'
+  edition: ред. 2006
+- act: gk-osch
+  article: '923'
+  point: '1'
+  edition: ред. 2006
+concepts:
+- moralnyy-vred
+- iskovaya-davnost
+position_type: de-lege-ferenda
+thesis: П. 3 ст. 187 ГК не давность, моральный вред без срока
+position: Базарбаев считает, что требование о компенсации морального вреда, как посягательство на нематериальные
+  блага, не ограничено сроком. Трехлетний период в п. 3 ст. 187 ГК и в п. 8 Закона о введении в действие
+  Особенной части он трактует как временной предел взыскания неполученных доходов, и предлагает исключить
+  из п. 3 ст. 187 слова об исковой давности.
+quote:
+  text: трехлетний период в этой норме не является исковой давностью
+  page: 118
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Основное изложение о моральном вреде за незаконное осуждение на с. 116-117; автор предлагает уточнить
+  п. 4 НП ВС от 21.06.2001 (не входит в перечень кодов).

@@ -1,0 +1,36 @@
+id: greshnikov-2006-obshchee-spetsialnoe-01
+source_id: greshnikov-2006-gk-obshchaya-chast
+evidence: primary
+reported_in: null
+locator:
+  page: 52
+  section: 'Гражданский кодекс РК: единство и соотношение частей'
+  anchor: Представляется, что принцип соотношения юридической силы
+norms_at_source:
+- act: gk-op
+  article: '3'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- sootnoshenie-obshchey-i-osobennoy-chasti-gk
+position_type: critique
+thesis: Правило «специальный закон над общим» неприменимо к Общей и Особенной частям
+position: 'Грешников критикует позицию Сулейменова и Басина о приоритете Особенной части по принципу соотношения
+  общего и специального законов. По его мнению, происходит смешение понятий разрешения противоречий между
+  нормами и регулирования особенностей и исключений: между общим и специальным законом противоречий нет,
+  они соотносятся как правило и исключение.'
+quote:
+  text: к случаям противоречий норм Общей и Особенной частей ГК применим быть не может
+  page: 52
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критикуются Комментарий к ГК (Особенная часть) 2000, с. 4-5, и предложение Басина дополнить п.
+  2 ст. 3 ГК (с. 51 сборника). Первоисточники не просмотрены.

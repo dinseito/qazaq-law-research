@@ -1,0 +1,37 @@
+id: abzhanov-2019-razumnost-obektivnyy-standart-05
+source_id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: более объективного подхода в оценке действий
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 2019
+concepts:
+- dobrosovestnost
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Разумная осмотрительность оценивается по объективному стандарту, а не по осведомленности
+position: Абжанов различает добросовестность, которая оценивается знанием о возможности причинить вред
+  другому, и разумность, оценивающую действия по объективному эталону среднего человека. Конструкция «знал
+  или должен был знать» отражает субъективное отношение участника, а разумная осмотрительность требует
+  более объективной оценки. Определение разумности невозможно, поэтому практичнее выявлять стандарт поведения
+  для групп субъектов, например банков.
+quote:
+  text: «разумная осмотрительность» требует более объективного подхода в оценке действий
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор отмечает, что ГК РК не знает понятия «разумная осмотрительность», а определения нет ни в
+  законе, ни в судебной практике.

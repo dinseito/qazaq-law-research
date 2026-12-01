@@ -1,0 +1,32 @@
+id: mukaldieva-2020-klassifikatsiya-korporatsiy-03
+source_id: mukaldieva-2020-sravnitelnyy-analiz-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Main part
+  anchor: null
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+position_type: definition
+thesis: 'Предложена классификация корпораций: обычные, транснациональные, социально-предпринимательские'
+position: 'Авторы предлагают для Казахстана классификацию корпораций: обычные, транснациональные, социально-предпринимательские.
+  Обычная корпорация, по их определению, есть коммерческое юридическое лицо в форме АО или ТОО, созданное
+  для ведения крупного бизнеса на территории РК.'
+quote:
+  text: we propose the following classification of corporations, characteristic of our country
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 77 + (N-1), т.е. PDF 4 = с. 80. Печатная с. 80-81
+  (определение продолжается на PDF 5). Остальные виды корпораций авторы описывают по зарубежным и справочным
+  источникам.'

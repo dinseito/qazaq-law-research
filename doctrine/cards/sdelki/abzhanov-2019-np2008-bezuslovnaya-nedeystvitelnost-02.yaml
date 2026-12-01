@@ -1,0 +1,38 @@
+id: abzhanov-2019-np2008-bezuslovnaya-nedeystvitelnost-02
+source_id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: отсутствует указание на то, что недействительность решения
+norms_at_source: []
+concepts:
+- resheniya-sobraniy
+- nedeystvitelnost-sdelki
+- korporativnaya-struktura-too
+position_type: critique
+thesis: 'НП ВС о ТОО: безусловная недействительность решения и молчание о сделке'
+position: 'Абжанов критикует п. 13 нормативного постановления Верховного Суда о ТОО: он называет безусловной
+  недействительность решений собрания при нарушении квалифицированного большинства, повестки и порядка
+  извещения, из чего следует, что суды вправе не выяснять влияние нарушения. Нормативное постановление,
+  по его оценке, не указывает, что недействительность решения не обязательно влечет недействительность
+  сделки, и на практике сделка с банком признается недействительной без выяснения его осведомленности.'
+quote:
+  text: отсутствует указание на то, что недействительность решения общего собрания не обязательно влечет
+    за собой
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '13'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Аналогичную критику автор адресует нормативному постановлению о АО (п. 7, 19, 20); она отдельной
+  карточкой не оформлена, как касающаяся Закона об АО.

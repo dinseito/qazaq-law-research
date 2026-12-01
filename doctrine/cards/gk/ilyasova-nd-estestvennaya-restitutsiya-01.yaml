@@ -1,0 +1,37 @@
+id: ilyasova-nd-estestvennaya-restitutsiya-01
+source_id: ilyasova-nd-vozmeshchenie-vreda-prirodopolzovateli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Ильясова К. Возмещение вреда (ущерба), причиненного природопользователями окружающей среде
+    и имуществу: вопросы соотношения'
+  anchor: возмещение ущерба путем естественной реституции является приоритетным
+norms_at_source:
+- act: gk-osch
+  article: '934'
+  edition: ред. 2013
+concepts:
+- vozmeshchenie-ekologicheskogo-vreda
+position_type: de-lege-ferenda
+thesis: Возмещение экологического вреда в натуре приоритетнее денежной компенсации
+position: Ильясова соглашается с тем, что на практике экологический вред чаще возмещается деньгами, но
+  этот способ не решает проблему в полном объеме, поэтому приоритетным следует считать возмещение путем
+  естественной реституции. Традиционные гражданско-правовые способы (ст. 934 ГК) не всегда учитывают особенности
+  среды, так как последствия могут наступить позднее или быть необратимыми. В итоге она называет реформу
+  экологического законодательства о возмещении вреда среде весьма актуальной.
+quote:
+  text: возмещение ущерба путем естественной реституции является приоритетным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Вывод сформулирован как согласие с позицией литературы (в сноске А.Л. Иванова, российский автор),
+  а не как собственное предложение изменить норму.

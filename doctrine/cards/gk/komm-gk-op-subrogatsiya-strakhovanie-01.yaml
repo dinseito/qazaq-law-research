@@ -1,0 +1,44 @@
+id: komm-gk-op-subrogatsiya-strakhovanie-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 344 ГК (Общая часть)
+  anchor: Налицо явное противоречие между п. 1 ст. 399, ст. 344 ГК
+norms_at_source:
+- act: gk-op
+  article: '344'
+  point: '5'
+  edition: ред. 1998
+- act: gk-op
+  article: '399'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- pravo-trebovaniya
+- ustupka-trebovaniya
+position_type: critique
+thesis: Указ о страховании противоречит ГК в трактовке суброгации; применять ГК
+position: 'Комментарий отличает суброгацию от цессии: права переходят не по договору, а в силу факта выплаты
+  возмещения. Он отмечает коллизию: Указ о страховании строит переход прав к страховщику как регрессное
+  требование, тогда как по ГК правила о переходе прав кредитора к регрессным требованиям не применяются.
+  Одно и то же отношение не может трактоваться двояко; Указ следует привести в соответствие с ГК, а пока
+  руководствоваться ГК.'
+quote:
+  text: Необходимо Указ о страховании привести в соответствие с ГК, а до этого руководствоваться нормами
+    ГК.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Указ о страховании в norms_at_source не включен (акт вне перечня кодов).

@@ -1,0 +1,31 @@
+id: begazova-2024-korp-otnosheniya-ne-predprinim-01
+source_id: begazova-2024-kaz-model-korp-upravleniya
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Аннотация (русская версия)
+  anchor: Некоторые ученые-цивилисты относят корпоративные отношения
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпоративные отношения не сводятся к предпринимательским правоотношениям
+position: 'Авторы не соглашаются с учеными-цивилистами, которые включают корпоративные отношения в состав
+  предпринимательских правоотношений. Довод: корпоративные отношения затрагивают интересы многих сфер
+  права, в частности административных и трудовых отношений.'
+quote:
+  text: корпоративные отношения охватывают интересы многих сфер права
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 72 + (N-1), т.е. PDF 3 = с. 74. Позиция высказана
+  в аннотации (русская версия); в основном тексте на казахском она не развита.'

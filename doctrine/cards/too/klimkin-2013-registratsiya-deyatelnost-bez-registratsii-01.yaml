@@ -1,0 +1,36 @@
+id: klimkin-2013-registratsiya-deyatelnost-bez-registratsii-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 19 Закона о ТОО
+  anchor: данное положение лишено смысла
+norms_at_source:
+- act: zakon-too
+  article: '19'
+  point: null
+  edition: ред. 2013
+concepts:
+- sozdanie-too
+position_type: critique
+thesis: Запрет деятельности юридического лица без регистрации лишен смысла
+position: 'Климкин считает лишенным смысла положение ч. 1 ст. 18 Закона о государственной регистрации
+  юридических лиц, запрещающее деятельность в качестве юридического лица без регистрации. Как не рожденный
+  человек не может совершать сделок, так не зарегистрированное юридическое лицо можно упоминать только
+  в кавычках: регистрация и есть факт его возникновения.'
+quote:
+  text: Лишь государственная регистрация являет собой факт «рождения» юридического лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критикуется норма Закона о госрегистрации, названная в комментарии к ст. 19 Закона о ТОО; сам этот
+  акт в norms_at_source не включен.

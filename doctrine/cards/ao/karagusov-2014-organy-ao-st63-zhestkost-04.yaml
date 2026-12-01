@@ -1,0 +1,42 @@
+id: karagusov-2014-organy-ao-st63-zhestkost-04
+source_id: karagusov-2014-organy-ao-dobrosovestnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 4. Ответственность должностных лиц АО
+  anchor: чрезмерная и дестимулирующая управленческую деятельность жесткость
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: null
+  edition: ред. 2014
+- act: zakon-ao
+  article: '62'
+  point: null
+  edition: ред. 2014
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- sovet-direktorov
+position_type: critique
+thesis: Поправки 2011 г. к ст. 63 прогрессивны, но чрезмерно жестки
+position: Автор оценивает изменения ст. 63 Закона об АО по Закону РК от 10.02.2011 как серьезное развитие
+  законодательства в сторону международных стандартов. Вместе с тем он указывает на недоработанность и
+  противоречивость формулировок и на чрезмерную жесткость оснований имущественной ответственности, которая
+  дестимулирует управленческую деятельность. Наиболее целесообразным он считает максимально полное восприятие
+  Модельного закона об АО для стран СНГ (ст. 135-137).
+quote:
+  text: чрезмерная и дестимулирующая управленческую деятельность жесткость
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Закон РК от 10.02.2011 № 406-IV. Ссылки автора на Модельный закон СНГ и иностранное право использованы
+  только как опора.

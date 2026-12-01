@@ -1,0 +1,38 @@
+id: didenko-2006-obeshchanie-udocherenie-01
+source_id: didenko-2006-obeshchanie
+evidence: primary
+reported_in: null
+locator:
+  page: 73
+  section: Обещание и моральный вред (судебная практика)
+  anchor: Обещание удочерить, как мы показывали выше
+norms_at_source:
+- act: gk-op
+  article: '1'
+  point: '3'
+  edition: ред. 2006
+concepts:
+- obeshchanie-v-grazhdanskom-prave
+- moralnyy-vred
+position_type: practice-review
+thesis: Обещание удочерить не порождает обязанности и ответственности за моральный вред
+position: Разбирая дело Алматинского городского суда, Диденко допускает применение ГК к семейным отношениям
+  по п. 3 ст. 1 ГК, но не считает моральный вред противоправным действием сам по себе. Ответственность
+  возможна лишь при противоправных действиях, а обещание удочерить порождает обязанность только в случаях,
+  предусмотренных законом или сделкой, поэтому ответчик по делу ответственности не несет.
+quote:
+  text: порождает обязанность только в случаях, предусмотренных законодательством или сделкой
+  page: 73
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается на нормативное постановление ВС РК от 21.06.2001 № 3 о возмещении морального вреда
+  (не входит в перечень кодов); суд по делу взыскал 50 тыс. тенге, автор с этим решением не согласен по
+  существу.

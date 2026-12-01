@@ -1,0 +1,39 @@
+id: suleimenov-2002-strakhovaya-premiya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 449
+  section: Глава 49. Страхование, § 1. Понятие страхования, его элементы и виды
+  anchor: Вряд ли это определение страховой премии
+norms_at_source:
+- act: gk-osch
+  article: '818'
+  point: '1'
+  edition: ред. 2001
+- act: gk-osch
+  article: 809-1
+  edition: ред. 2001
+concepts:
+- dogovor-strakhovaniya
+position_type: critique
+thesis: Определение страховой премии и термин «аннуитет» неудачны
+position: 'Авторы учебника критикуют определение страховой премии в п. 1 ст. 818 ГК: страхователь платит
+  за страховую защиту, а не только за обязательство произвести выплату. Введение термина «аннуитет» (ст.
+  809-1) они называют неудачным словотворчеством, а термин «страховая премия» менее точным, чем прежний
+  «страховой платеж».'
+quote:
+  text: Вряд ли это определение страховой премии является удачным.
+  page: PDF 449
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Речь идет о дополнениях в ГК, появившихся после принятия Особенной части. Авторство не указано.
+  Страница указана по PDF-файлу; печатная нумерация учебника отличается.

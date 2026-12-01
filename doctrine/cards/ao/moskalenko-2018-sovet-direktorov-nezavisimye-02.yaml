@@ -1,0 +1,44 @@
+id: moskalenko-2018-sovet-direktorov-nezavisimye-02
+source_id: moskalenko-2018-sovet-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вторая проблема: независимые директора'
+  anchor: при отставке независимого директора в обществах
+norms_at_source:
+- act: zakon-ao
+  article: '54'
+  point: '4'
+  edition: ред. 2018
+- act: zakon-ao
+  article: '55'
+  point: '4'
+  edition: ред. 2018
+- act: zakon-ao
+  article: '41'
+  edition: ред. 2018
+concepts:
+- sovet-direktorov
+- korporativnoe-upravlenie
+position_type: critique
+thesis: Отставка независимого директора ведет к нарушению требования о кворуме независимых
+position: Автор показывает, что при отставке независимого директора в обществе, где независимые составляют
+  минимальные 30 процентов, требование к составу совета оказывается нарушенным до избрания нового директора,
+  до двух месяцев. Она считает целесообразным усовершенствовать механизм отставки либо предусмотреть исключение
+  на период до избрания преемника.
+quote:
+  text: представляется целесообразным усовершенствовать механизм отставки независимых директоров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Нумерация пунктов дана автором по редакции 2018 г.; в действующей редакции требование о 30 процентах
+  независимых директоров содержится в п. 5 ст. 54.

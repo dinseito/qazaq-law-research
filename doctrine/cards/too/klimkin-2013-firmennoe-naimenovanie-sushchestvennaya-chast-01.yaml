@@ -1,0 +1,39 @@
+id: klimkin-2013-firmennoe-naimenovanie-sushchestvennaya-chast-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 4 Закона о ТОО
+  anchor: выражение «или в существенной части»
+norms_at_source:
+- act: zakon-too
+  article: '4'
+  point: null
+  edition: ред. 2013
+- act: gk-op
+  article: '38'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- firmennoe-naimenovanie-too
+position_type: interpretation
+thesis: Запрет дублировать наименование в существенной части относится лишь к названию
+position: 'Климкин критикует новеллу п. 2 ст. 38 ГК (2011 г.) о недопустимости дублирования наименования
+  «полностью или в существенной части»: она оценочна и неясна. Поскольку наименование состоит из указания
+  на форму и названия, при буквальном прочтении все ТОО после первого оказались бы созданными с нарушением.
+  Поэтому он считает, что речь идет лишь о названии, то есть «фирме» или «бренде».'
+quote:
+  text: речь должна идти не о наименовании юридического лица в целом, а лишь о его названии
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма ГК названа автором как новелла Закона РК от 25.03.2011 № 421-IV.

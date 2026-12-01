@@ -1,0 +1,50 @@
+id: suleimenov-2001-podryad-intellektualnaya-sobstvennost-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 32. Подряд, п. 13. Конфиденциальность в договоре подряда
+  anchor: все объекты такой собственности принадлежат подрядчику
+norms_at_source:
+- act: gk-osch
+  article: '638'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '676'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '677'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '679'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-podryada
+- intellektualnaya-sobstvennost
+position_type: interpretation
+thesis: Объекты интеллектуальной собственности принадлежат подрядчику, заказчику передаются для использования
+position: 'Авторы напоминают, что при толковании статей об охране интеллектуальной собственности в подряде
+  все такие объекты принадлежат подрядчику, а заказчику передаются лишь для использования. Ограничения
+  подрядчика во времени они, по своему мнению, определяют по характеру объекта: для неохраняемого объекта
+  ограничения действуют в пределах договора или его условий, для охраняемого объекта с исключительной
+  лицензией до окончания срока лицензии.'
+quote:
+  text: все объекты такой собственности принадлежат подрядчику; заказчику они передаются только для использования
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

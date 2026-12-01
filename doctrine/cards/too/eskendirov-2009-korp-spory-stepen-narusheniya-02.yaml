@@ -1,0 +1,46 @@
+id: eskendirov-2009-korp-spory-stepen-narusheniya-02
+source_id: eskendirov-2009-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Корпоративные споры, оспаривание решений общих собраний
+  anchor: необходимо также обязательно учитывать степень нарушения прав истца
+norms_at_source:
+- act: zakon-too
+  article: '50'
+  point: null
+  edition: ред. 2009
+- act: zakon-too
+  article: '47'
+  point: '9'
+  edition: ред. 2009
+concepts:
+- resheniya-sobraniy
+- osporimaya-sdelka
+position_type: practice-review
+thesis: Для отмены решения собрания мало факта нарушения, нужна степень нарушения
+position: 'Автор излагает практику судов Павлодарской области, одобренную областным судом: нарушение закона
+  само по себе не ведет к отмене решения, суд оценивает, насколько нарушены права истца и не приведет
+  ли удовлетворение иска к более значительным нарушениям прав других лиц. Он видит в этом законное право
+  суда, вытекающее из ст. 50 Закона о ТОО, и отмечает, что безусловно недействительным закон делает лишь
+  решение, принятое до констатации кворума.'
+quote:
+  text: необходимо также обязательно учитывать степень нарушения прав истца
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '12'
+- act: np-vs-2008-2
+  point: '13'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Практика обобщена для ТОО и акционеров; автор прямо распространяет вывод и на решения собраний
+  акционеров.

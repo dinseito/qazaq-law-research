@@ -1,0 +1,34 @@
+id: nurakhmetova-2014-usloviya-nedvizhimosti-01
+source_id: nurakhmetova-2014-sovmestnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: 4
+  section: Основная часть (условия признания недвижимости совместной собственностью)
+  anchor: нед ви жи мое имущество, на наш взгляд
+norms_at_source:
+- act: gk-op
+  article: '223'
+  edition: ред. 2014
+concepts:
+- sovmestnaya-sobstvennost-suprugov
+position_type: definition
+thesis: Недвижимость совместна, если приобретена в браке, возмездно, на общие доходы
+position: 'По мнению автора, недвижимое имущество является совместной собственностью супругов, если оно
+  приобретено во время брака, по возмездной сделке, за счет общих доходов и брачным договором не изменен
+  режим совместной собственности. При отсутствии хотя бы одного условия имущество совместным быть не может.
+  Автор описывает собственную практику: при приобретении за счет личных средств она истребует заявление
+  второго супруга о неиспользовании общих средств, после чего согласие супруга на распоряжение не требуется.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'В текстовом слое PDF разрывы внутри слов, поэтому дословная цитата не приводится, а опорная фраза
+  скопирована как в тексте. Номера страниц: страницы PDF (печатная с. = с. PDF + 117). '

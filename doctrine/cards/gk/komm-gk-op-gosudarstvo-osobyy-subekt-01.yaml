@@ -1,0 +1,37 @@
+id: komm-gk-op-gosudarstvo-osobyy-subekt-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 111 ГК (Общая часть)
+  anchor: не является юридическим лицом. Однако она,
+norms_at_source:
+- act: gk-op
+  article: '111'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- gosudarstvo-kak-subekt-mchp
+position_type: interpretation
+thesis: Республика Казахстан не юридическое лицо, а особый субъект гражданских правоотношений
+position: Комментаторы утверждают, что Республика Казахстан не является юридическим лицом, но как особый
+  субъект обладает всеми правами субъекта гражданских правоотношений и ограничена в правосубъектности
+  только своим законодательством.
+quote:
+  text: не является юридическим лицом. Однако она, как особый субъект
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий учитывает изменения ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах
+  и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

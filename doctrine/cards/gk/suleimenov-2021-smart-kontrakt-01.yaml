@@ -1,0 +1,35 @@
+id: suleimenov-2021-smart-kontrakt-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 110
+  section: 44.4. Выводы
+  anchor: аналогичную норму надо было включить в ГК РК
+norms_at_source:
+- act: gk-op
+  article: '272'
+  point: '2'
+  edition: ред. 2021
+concepts:
+- smart-kontrakt
+position_type: de-lege-ferenda
+thesis: Норму о смарт-контрактах следовало включить в п. 2 ст. 272 ГК
+position: Сулейменов считает необходимым заимствовать из российских изменений норму о смарт-контрактах
+  (ст. 309 ГК РФ) и включить аналогичную норму в ГК РК. Место для нее он видит в п. 2 ст. 272 ГК (надлежащее
+  исполнение обязательства).
+quote:
+  text: аналогичную норму надо было включить в ГК РК в качестве п. 2 ст. 272
+  page: 110
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Предлагаемый п. 2 ст. 272 ГК как отдельного пункта в тексте на 2021 г. не существует: автор предлагает
+  его добавить. Ст. 309 ГК РФ упомянута как образец.'

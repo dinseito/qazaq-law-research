@@ -1,0 +1,37 @@
+id: kaldybaev-2020-konflikt-interesov-interes-kompanii-01
+source_id: kaldybaev-2020-konflikt-interesov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3.1. Обязанность избегать конфликта интересов
+  anchor: директор должен действовать именно в интересах компании
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: '1'
+  edition: ред. 2020
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnoe-upravlenie
+position_type: critique
+thesis: Директор обязан действовать в интересах общества, а не акционеров
+position: 'Калдыбаев указывает на риск формулировки подп. 1 п. 1 ст. 62 Закона об АО: ссылаясь на «интересы
+  акционеров», директор может оправдать вред обществу. Он считает, что директор должен действовать именно
+  в интересах компании, и тогда его действия автоматически соответствуют интересам акционеров и кредиторов.
+  Тот же подход он переносит на холдинг.'
+quote:
+  text: директор должен действовать именно в интересах компании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор опирается на отчет Института законодательства РК (см. вторичную карточку) и ссылается на
+  ситуации с АО «БТА Банк» и АО «Альянс Банк». Позиция высказана по ст. 62 в редакции на 2020 г.

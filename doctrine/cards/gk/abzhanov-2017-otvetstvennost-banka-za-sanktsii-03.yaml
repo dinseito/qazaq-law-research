@@ -1,0 +1,46 @@
+id: abzhanov-2017-otvetstvennost-banka-za-sanktsii-03
+source_id: abzhanov-2017-otvetstvennost-banka-zaimodatelya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Д. Абжанов. Об ответственности банка - заимодателя по договору банковского займа
+  anchor: было бы справедливым предусмотреть в казахстанском законодательстве норму
+norms_at_source:
+- act: gk-op
+  article: '375'
+  point: null
+  edition: ред. 2017
+- act: gk-op
+  article: '9'
+  point: '5'
+  edition: ред. 2017
+- act: gk-osch
+  article: '922'
+  point: null
+  edition: ред. 2017
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+- bankovskiy-zaym
+- vozmeshchenie-ubytkov
+position_type: de-lege-ferenda
+thesis: Закон должен возлагать на банк ответственность за убытки заемщика при санкциях регулятора
+position: Автор считает несправедливым, что при прекращении обязательства из-за предписания или санкций
+  регулятора заемщик остается без возмещения убытков. Меры воздействия применяются к банку из-за его собственных
+  нарушений, а соблюдение законодательства и наличие лицензий находятся в сфере контроля банка. Поэтому
+  он предлагает ввести норму об ответственности банка за убытки заемщика, возникшие из-за невозможности
+  исполнить непредоставленную часть займа.
+quote:
+  text: Думается, такое положение вряд ли можно считать справедливым.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ст. 9 п. 5 и ст. 922 ГК автор называет как случаи возмещения убытков от незаконного акта госоргана.

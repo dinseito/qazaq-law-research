@@ -1,0 +1,37 @@
+id: klimkin-2016-preimushchestvennoe-pravo-02
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права преимущественной покупки доли в уставном капитале ТОО, п. 3
+  anchor: Как представляется, выход один
+norms_at_source:
+- act: zakon-too
+  article: '31'
+  point: ''
+  edition: ред. 2016
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- otchuzhdenie-doli-tretim-litsam
+position_type: de-lege-ferenda
+thesis: Порядок продажи доли надо привести к ст. 216 ГК
+position: 'По мнению Климкина, механизм преимущественного права покупки по ст. 31 Закона о ТОО может нарушать
+  интересы участника-продавца. Выход он видит в том, чтобы привести его к модели продажи доли в общей
+  долевой собственности (ст. 216 ГК): продавец сначала согласует условия с третьим лицом, а договор с
+  ним по природе заключен под отлагательным условием (п. 1 ст. 150 ГК) отказа других участников.'
+quote:
+  text: механизм реализации права преимущественной покупки доли в уставном капитале ТОО должен концептуально
+    соответствовать
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

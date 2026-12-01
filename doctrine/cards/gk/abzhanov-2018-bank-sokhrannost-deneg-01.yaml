@@ -1,0 +1,44 @@
+id: abzhanov-2018-bank-sokhrannost-deneg-01
+source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: ГК не возлагает на банк обязанность по обеспечению сохранности денег
+norms_at_source:
+- act: gk-osch
+  article: '739'
+  point: '3'
+  edition: ред. 2018
+- act: gk-osch
+  article: '750'
+  point: '1'
+  edition: ред. 2018
+- act: gk-osch
+  article: '775'
+  edition: ред. 2018
+concepts:
+- dengi-na-bankovskom-schete
+- bankovskoe-obsluzhivanie
+position_type: interpretation
+thesis: У банка нет обязанности обеспечивать сохранность денег на счёте
+position: 'Автор исходит из п. 3 ст. 739 и п. 1 ст. 750 ГК РК: банк вправе использовать деньги на счёте,
+  гарантируя клиенту право беспрепятственно ими распоряжаться. Сохранность денег он, в отличие от хранителя
+  по ст. 775, обеспечивать не обязан, а важна своевременность исполнения указаний клиента. Автор соглашается
+  с Беловым (российский автор), что счёт есть запись о долге банка.'
+quote:
+  text: ГК не возлагает на банк обязанность по обеспечению сохранности денег на клиентском счете
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Год выпуска 55 в тексте не указан; 2018 выведен по фразе статьи о 35-летии книги 1983 г. Страниц
+  нет (HTML).

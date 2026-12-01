@@ -1,0 +1,41 @@
+id: buribaev-2013-doverennosti-otmena-01
+source_id: buribaev-2013-doverennosti
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые аспекты нотариального удостоверения доверенностей
+  anchor: Отмена доверенности означает отзыв ранее переданных доверителем полномочий
+norms_at_source:
+- act: gk-op
+  article: '170'
+  point: '1'
+  edition: ред. 2013
+- act: gk-op
+  article: '170'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- doverennost
+- predstavitelstvo
+- peredoverie
+position_type: interpretation
+thesis: При нескольких поверенных доверенность нельзя отменить в отношении одного
+position: Бурибаев считает, что отмена доверенности означает отзыв всех переданных полномочий, а не только
+  полномочий одного из нескольких поверенных, и доверенность не может прекращаться «наполовину». Так же,
+  по его мнению, другие основания прекращения по ст. 170 ГК (отказ поверенного, смерть, недееспособность)
+  не могут частично прекращать доверенность при множественности субъектов, что создает трудности для остальных.
+quote:
+  text: а не «наполовину» в отношении конкретного лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

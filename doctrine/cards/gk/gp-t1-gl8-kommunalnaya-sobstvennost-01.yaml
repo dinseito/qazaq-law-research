@@ -1,0 +1,38 @@
+id: gp-t1-gl8-kommunalnaya-sobstvennost-01
+source_id: duisenova-ilyasova-suleimenov-gp-t1-gl8
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 8, § 2. Формы участия государства в гражданском обороте
+  anchor: деление государственной собственности на республиканскую и коммунальную
+norms_at_source:
+- act: gk-op
+  article: '192'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- gosudarstvennaya-sobstvennost
+- kommunalnaya-sobstvennost
+position_type: interpretation
+thesis: Республиканская и коммунальная собственность принадлежат единому собственнику, государству
+position: Из ст. 6 Конституции, знающей лишь государственную и частную собственность, авторы выводят,
+  что коммунальная собственность является государственной, то есть собственностью Республики Казахстан.
+  Деление государственной собственности на республиканскую и коммунальную они считают не способом определения
+  субъекта права собственности, а определением уровней управления единой государственной собственностью.
+quote:
+  text: деление государственной собственности на республиканскую и коммунальную - это определение уровней
+    управления единой государственной собственностью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы сравнивают с РФ, где муниципальная собственность признана отдельной формой (ст. 8 Конституции
+  РФ, ст. 212 ГК РФ).

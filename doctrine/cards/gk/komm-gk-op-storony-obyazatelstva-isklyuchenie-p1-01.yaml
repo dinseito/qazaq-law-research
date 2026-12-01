@@ -1,0 +1,35 @@
+id: komm-gk-op-storony-obyazatelstva-isklyuchenie-p1-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 269 ГК (Общая часть)
+  anchor: данное положение касается не сторон обязательства,
+norms_at_source:
+- act: gk-op
+  article: '269'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- storony-i-uchastniki-obyazatelstva
+position_type: legislative-history
+thesis: Прежний п. 1 ст. 269 исключен как относящийся ко всем гражданским правоотношениям
+position: Комментарий поясняет, что исключенное Законом от 2 марта 1998 г. положение о гражданах, юридических
+  лицах и государстве как сторонах обязательства касалось субъектов любых гражданских правоотношений и
+  ничего нового по сравнению с главой 2 не содержало.
+quote:
+  text: данное положение касается не сторон обязательства, а субъектов всех гражданских правоотношений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

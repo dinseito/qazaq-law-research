@@ -1,0 +1,35 @@
+id: didenko-2004-chistyy-dokhod-via-klimkin-01
+source_id: didenko-2004-raspredelenie-dokhoda
+evidence: secondary-quote
+reported_in:
+  source_id: klimkin-2016-kommentariy-too
+  section: 'Публикации: О распределении чистого дохода между участниками ТОО'
+  anchor: не препятствует им по собственному соглашению
+locator:
+  page: 56
+  section: null
+  anchor: не препятствует им по собственному соглашению
+norms_at_source: []
+concepts:
+- raspredelenie-chistogo-dokhoda
+position_type: interpretation
+thesis: Участники вправе распределять доход в иной пропорции, чем доли
+position: По изложению Климкина, Диденко считает, что гражданское законодательство, закрепляя право на
+  часть дохода по доле, не мешает участникам ТОО по соглашению в учредительных документах распределить
+  доход в иной пропорции, чем размер долей.
+quote:
+  text: по собственному соглашению, закрепленному учредительными документами, распределить полученный
+    доход в иной пропорции
+  page: 56
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата и страница (56) даны по статье Климкина (сноска 2); оригинал Диденко не проверялся. Возражает
+  Климкин: klimkin-2016-chistyy-dokhod-01.'

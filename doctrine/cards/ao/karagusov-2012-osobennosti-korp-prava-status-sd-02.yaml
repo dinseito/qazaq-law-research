@@ -1,0 +1,43 @@
+id: karagusov-2012-osobennosti-korp-prava-status-sd-02
+source_id: karagusov-2012-osobennosti-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 5.3. Регламентация организационной структуры хозяйственных обществ
+  anchor: некорректно определяется статус совета директоров
+norms_at_source:
+- act: zakon-ao
+  article: '53'
+  point: null
+  edition: ред. 2012
+- act: zakon-ao
+  article: '33'
+  point: null
+  edition: ред. 2012
+concepts:
+- sovet-direktorov
+- ispolnitelnyy-organ-ao
+- korporativnoe-upravlenie
+position_type: critique
+thesis: Закон об АО некорректно определяет статус совета директоров
+position: По мнению Карагусова, ст. 53 Закона об АО ограничивает управленческие полномочия совета директоров,
+  запрещая ему решать вопросы, отнесенные уставом к исполнительному органу, и принимать решения, противоречащие
+  решениям общего собрания. Он считает, что это противоречит статусу совета как органа, отвечающего за
+  руководство обществом. Императивность исполнительного органа, по его мнению, размывает ответственность
+  органов, а иных органов, кроме совета директоров, закон предусматривать не должен.
+quote:
+  text: Такая формулировка противоречит статусу совета директоров как органа управления
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Ст. 33 Закона об АО автор называет в связи с «иными органами» общества; нумерация статей соответствует
+  редакции на 2012 г. и может не совпадать с действующей.

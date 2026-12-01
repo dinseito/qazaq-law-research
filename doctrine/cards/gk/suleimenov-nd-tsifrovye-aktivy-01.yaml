@@ -1,0 +1,40 @@
+id: suleimenov-nd-tsifrovye-aktivy-01
+source_id: suleimenov-nd-cifrovizaciya-gk
+evidence: secondary-quote
+reported_in:
+  source_id: idrysheva-2020-reformirovanie-gk
+  page: null
+  section: Объекты гражданских прав (п. 1, ст. 115 ГК РК)
+  anchor: Цифровой актив является не имуществом
+locator:
+  page: null
+  section: Объекты гражданских прав (п. 1, ст. 115 ГК РК)
+  anchor: Цифровой актив является не имуществом
+norms_at_source:
+- act: gk-op
+  article: '115'
+  edition: ред. 2020
+concepts:
+- tsifrovye-aktivy
+position_type: critique
+thesis: Цифровой актив не имущество, а средство удостоверения имущественных прав
+position: 'По изложению Идрышевой, Сулейменов считает определение цифровых активов в ст. 115 ГК, введенное
+  в 2020 г., неверным: термин «активы» относится к финансовому и бухгалтерскому законодательству, а цифровой
+  актив является средством удостоверения имущественных прав. Он полагает достаточным указать в ст. 115,
+  что имущественные права могут выступать в электронно-цифровой форме.'
+quote:
+  text: Цифровой актив является не имуществом, а средством удостоверения имущественных прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Карточка по цитате в статье Идрышевой, оригинал не проверялся. Идрышева заявляет «полную солидарность»
+  с этой позицией. Номер сноски в тексте (27) не совпадает с нумерацией списка литературы (29 пунктов);
+  источник отнесен по автору и теме (п. 19 списка), год в списке не указан.

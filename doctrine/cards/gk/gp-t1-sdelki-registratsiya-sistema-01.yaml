@@ -1,0 +1,41 @@
+id: gp-t1-sdelki-registratsiya-sistema-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 11, § 2. Форма сделки и ее значение
+  anchor: скорейшее создание полной и независимой от ведомственных интересов системы регистрации
+norms_at_source:
+- act: gk-op
+  article: '155'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+- act: gk-op
+  article: '154'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- registratsiya-sdelok-i-prav
+position_type: de-lege-ferenda
+thesis: Для реализации ст. 155 ГК нужна единая независимая система регистрации
+position: Авторы считают, что для реализации требований ст. 155 ГК о государственной регистрации необходимо
+  скорейшее создание полной регистрационной системы, независимой от ведомственных интересов и безотказно
+  дающей информацию заинтересованным лицам за необременительную плату. Проблему достоверности нотариальных
+  и регистрационных действий они видят решаемой только установлением ответственности нотариусов и регистрирующих
+  органов (или государства) за причиненный ущерб.
+quote:
+  text: необходимо скорейшее создание полной и независимой от ведомственных интересов системы регистрации
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ссылки на Закон о нотариате и Указ о регистрации прав на недвижимость даны в тексте, в norms_at_source
+  не включены.

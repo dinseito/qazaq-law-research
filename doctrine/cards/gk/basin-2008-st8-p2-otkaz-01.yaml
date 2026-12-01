@@ -1,0 +1,45 @@
+id: basin-2008-st8-p2-otkaz-01
+source_id: basin-2008-kontseptualnye-izmeneniya-gk-izbr2
+evidence: secondary-quote
+reported_in:
+  source_id: didenko-nd-utrata-prav
+  section: О понятии «утрата гражданских прав»
+  anchor: Ю.Г. Басин отмечал, что «формулировка ст. 8 ГК
+locator:
+  page: null
+  section: О понятии «утрата гражданских прав»
+  anchor: Ю.Г. Басин отмечал, что «формулировка ст. 8 ГК
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '2'
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+- act: gk-op
+  article: '373'
+  point: null
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+concepts:
+- utrata-grazhdanskikh-prav
+- predely-osushchestvleniya-prav
+position_type: critique
+thesis: 'Басин: формулировка п. 2 ст. 8 ГК вызывает затруднения, нужно исключить пункт'
+position: По изложению Диденко, Басин считал, что формулировка п. 2 ст. 8 ГК об отказе от осуществления
+  прав не позволяет четко отличить отказ от права от отказа от его осуществления. Для устранения трудностей,
+  по Басину, нужны единообразные последствия обоих отказов, и он предложил исключить п. 2 из ст. 8 ГК.
+quote:
+  text: Именно эти трудности толкования вызывают необходимость установления единообразных последствий
+    отказа
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Прямая цитата из статьи Басина в тексте Диденко. Страницы оригинала по сноске: с. 135-136 (т.
+  2 «Избранного», 2008). Вероятно, перепечатка статьи 2002 г. (basin-2002-kontseptualnye-izmeneniya-gk);
+  сверить с первоисточником. Редакция ГК в статье Басина не указана.'

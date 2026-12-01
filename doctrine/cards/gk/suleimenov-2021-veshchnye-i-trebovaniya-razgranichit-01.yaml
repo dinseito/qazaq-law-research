@@ -1,0 +1,46 @@
+id: suleimenov-2021-veshchnye-i-trebovaniya-razgranichit-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 176
+  section: 33.8. Выводы и практические предложения, п. 2
+  anchor: Надо провести ревизию всего ГК
+norms_at_source:
+- act: gk-op
+  article: '115'
+  edition: ред. 2021
+- act: gk-osch
+  article: '884'
+  point: '1'
+  edition: ред. 2021
+- act: gk-osch
+  article: '885'
+  edition: ред. 2021
+concepts:
+- obekty-grazhdanskikh-prav
+- pravo-trebovaniya
+- doverit-upravlenie-imushchestvom
+position_type: de-lege-ferenda
+thesis: Нужно разграничить вещные права и права требования во всем ГК
+position: Сулейменов предлагает четко разграничить вещное право как право на вещи и право требования как
+  право на нематериальные активы, поскольку ГК этого не делает и распространяет на права требования правила
+  для вещных прав. Показательные примеры автор видит в главе 44 ГК о доверительном управлении, где говорится
+  о владении, пользовании и распоряжении, и в п. 1 ст. 884, где учредителем названы только субъекты вещных
+  прав. Он предлагает ревизию всего ГК и выработку терминов, приемлемых для прав требования.
+quote:
+  text: Надо провести ревизию всего ГК на предмет устранения подобных нелепых положений
+  page: 176
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страница начала вывода: с. 175. В тех же выводах автор предлагает ликвидировать государственные
+  предприятия и учреждения и права хозяйственного ведения и оперативного управления (с. 176) и определиться
+  с организационно-правовой формой Нацбанка (с. 176): отдельными карточками не оформлены из-за лимита.'

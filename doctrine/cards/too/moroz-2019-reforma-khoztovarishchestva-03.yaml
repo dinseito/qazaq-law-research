@@ -1,0 +1,35 @@
+id: moroz-2019-reforma-khoztovarishchestva-03
+source_id: moroz-2019-reformirovanie-angliyskoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Реформирование гражданского законодательства Республики Казахстан с учетом имплементации положений
+    английского права (С. Мороз)
+  anchor: законодательство о хозяйственных товариществах тоже можно было бы
+norms_at_source: []
+concepts:
+- vidy-khozyaystvennykh-tovarishchestv
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: de-lege-ferenda
+thesis: Законодательство о хозяйственных товариществах можно модернизировать, учитывая особенности их
+  видов
+position: Мороз полагает, что законодательство о хозяйственных товариществах тоже можно было бы модернизировать,
+  поскольку особенности правового статуса отдельных их видов отражены в нем не в полной мере. Она отмечает,
+  что субъекты оборота выбирают в основном ТОО, и ставит вопрос о том, насколько полно закреплены особенности
+  каждого вида товариществ, а не только о том, зачем в законе столько видов.
+quote:
+  text: законодательство о хозяйственных товариществах тоже можно было бы модернизировать
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сравнение с ФРГ (полное товарищество и налоговые льготы) приведено автором в качестве иллюстрации;
+  поправок к конкретным нормам она не предлагает.

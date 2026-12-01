@@ -1,0 +1,54 @@
+id: suleimenov-2001-perevozka-vina-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 34. Перевозка, п. 10 (ответственность)
+  anchor: Принцип вины действует и в транспортных обязательствах
+norms_at_source:
+- act: gk-osch
+  article: '701'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '702'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '704'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '705'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-op
+  article: '359'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-perevozki
+- vina-kak-uslovie-otvetstvennosti
+- prezumptsiya-vinovnosti
+position_type: interpretation
+thesis: Ответственность перевозчика строится на принципе вины
+position: 'Авторы подчеркивают, что ГК РК применяет принцип вины и в транспортных обязательствах. Ответственность
+  независимо от вины, ранее связанная с планом перевозок, по их оценке изменена: за неподачу транспортных
+  средств и их неиспользование отвечают на основании вины, а перевозчик отвечает за утрату груза, если
+  не докажет отсутствие своей вины.'
+quote:
+  text: Принцип вины действует и в транспортных обязательствах.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

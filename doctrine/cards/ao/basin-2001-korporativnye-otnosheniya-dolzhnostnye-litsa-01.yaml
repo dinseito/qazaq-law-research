@@ -1,0 +1,37 @@
+id: basin-2001-korporativnye-otnosheniya-dolzhnostnye-litsa-01
+source_id: basin-2001-kommercheskie-korporativnye-otnosheniya
+evidence: secondary-quote
+reported_in:
+  source_id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+  page: null
+  section: Правовая природа отношений АО и должностных лиц
+  anchor: Такой позиции придерживался Ю.Г. Басин
+locator:
+  page: 42
+  section: null
+  anchor: внутрикорпоративные отношения с должностными лицами
+norms_at_source: []
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Отношения с должностными лицами АО делятся на корпоративные и трудовые
+position: По изложению Диденко и Нестеровой, Басин предложил различать внутрикорпоративные отношения с
+  должностными лицами, избранными или назначенными в порядке управления обществом, и трудовые отношения
+  с работниками, в том числе действующими как должностные лица. При трудовых отношениях споры, включая
+  возмещение вреда, по Басину разрешаются по трудовому законодательству.
+quote:
+  text: внутрикорпоративные отношения с должностными лицами, избранными или назначенными
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница 42 указана по сноске 10 статьи Диденко и Нестеровой, сам текст Басина не проверялся. Авторы
+  статьи отмечают, что грань между группами отношений зыбкая.

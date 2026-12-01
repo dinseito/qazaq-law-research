@@ -1,0 +1,36 @@
+id: klimkin-2013-raspredelenie-dokhoda-sroki-i-poryadok-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 40 Закона о ТОО
+  anchor: Комментируемая норма ставит на практике два серьезных вопроса
+norms_at_source:
+- act: zakon-too
+  article: '40'
+  point: null
+  edition: ред. 2013
+concepts:
+- raspredelenie-chistogo-dokhoda
+position_type: interpretation
+thesis: Распределять чистый доход можно лишь по итогам года и пропорционально долям
+position: 'Климкин отвечает отрицательно на оба вопроса: можно ли распределять чистый доход по итогам
+  не года, а, например, квартала, и можно ли распределять его не пропорционально долям. Нормы императивны;
+  годовой срок защищает кредиторов и бюджет (пример прибыльного квартала и убыточного года). По историческому
+  толкованию прежний Закон 1995 г. содержал диспозитивную норму, а действующий иной порядок не допускает.'
+quote:
+  text: Ответы на оба поставленных вопросы должны быть отрицательными
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'См. также klimkin-2016-chistyy-dokhod-01 (другая книга): там п. 2 ст. 40 назван императивным,
+  но желательно диспозитивное регулирование.'

@@ -1,0 +1,43 @@
+id: shiktybaev-2016-st157-igra-slov-01
+source_id: shiktybaev-2016-semantika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Семантика и правовая природа сделки и недействительной сделки
+  anchor: всего лишь игра слов
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '159'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nedeystvitelnost-sdelki
+- osporimaya-sdelka
+- nichtozhnaya-sdelka
+position_type: interpretation
+thesis: Формулировки ст. 157 ГК равнозначны, иск нужен всегда
+position: Шиктыбаев считает, что выражения «недействительные сделки» и «сделка может быть признана недействительной»
+  в ГК обозначают одно и то же явление, и потому из различия формулировок нельзя выводить деление на ничтожные
+  и оспоримые. Ст. 157 ГК, по его мнению, не дает суду права признавать сделку недействительной по своей
+  инициативе, поэтому во всех случаях требуется иск.
+quote:
+  text: всего лишь игра слов и разное внешнее языковое оформление одного правового явления
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - basin-1996-sdelki-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор возражает «авторам» без указания фамилий; по смыслу возражение обращено к аргументации о
+  делении (см. tumabekov-2016-np-vs-01), но прямо Тумабеков в этом месте не назван, поэтому связь disputes
+  не проставлена. С Басиным автор согласен прямо («Глубоко прав Ю.Г. Басин»). Редакция ГК до 10.03.2017.

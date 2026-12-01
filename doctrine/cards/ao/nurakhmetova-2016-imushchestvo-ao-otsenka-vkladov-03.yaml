@@ -1,0 +1,35 @@
+id: nurakhmetova-2016-imushchestvo-ao-otsenka-vkladov-03
+source_id: nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Основной текст, о вкладах неденежным имуществом
+  anchor: necessary in law to establish the period of validity
+norms_at_source:
+- act: zakon-ao
+  article: '21'
+  edition: ред. 2016
+concepts:
+- ustavnyy-kapital-ao
+- otsenka-vkladov-v-ustavnyy-kapital
+position_type: de-lege-ferenda
+thesis: В законе нужен срок действительности оценки неденежного вклада
+position: При оплате акций неденежным имуществом оценка делается по текущей рыночной цене, но к моменту
+  фактического внесения имущество может подешеветь или обесцениться. Авторы считают необходимым установить
+  в законе срок действия оценки, если время оценки и внесения не совпадают.
+quote:
+  text: it is necessary in law to establish the period of validity of the property assessment
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья на английском языке. Печатный номер страницы журнала 127. Авторы также ставят вопрос об
+  оплате акций иностранной валютой, без вывода.

@@ -1,0 +1,44 @@
+id: klimkin-2016-korporatsiya-02
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Корпорации и корпоративное право в Казахстане: что включают в себя эти понятия'
+  anchor: понимание ТОО как объединения лиц
+norms_at_source:
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2011
+- act: gk-op
+  article: '58'
+  point: '9'
+  edition: ред. 2011
+- act: gk-op
+  article: '77'
+  point: '2'
+  edition: ред. 2011
+concepts:
+- too-i-ao-sootnoshenie
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: legislative-history
+thesis: После поправок 2003 и 2005 гг. ТОО как объединение лиц утратило смысл
+position: Климкин считает, что законодатель коренно изменил понимание сути ТОО. После Закона № 416-II
+  2003 г. (снят предел числа участников, перерегистрация при смене состава не требуется для товариществ
+  со 100 и более участниками) и Закона № 72-III 2005 г. (реестр у регистратора) идея ТОО как объединения
+  лиц лишилась смысла, а положение ТОО максимально приблизилось к положению АО.
+quote:
+  text: понимание ТОО как объединения лиц, по нашему мнению, оказалось лишенным смысла
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2011, № 7.'

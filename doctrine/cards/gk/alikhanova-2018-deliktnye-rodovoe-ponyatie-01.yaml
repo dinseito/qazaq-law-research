@@ -1,0 +1,39 @@
+id: alikhanova-2018-deliktnye-rodovoe-ponyatie-01
+source_id: alikhanova-2018-ispolnenie-deliktnogo-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Алиханова Г. Исполнение деликтного обязательства
+  anchor: обязательства, возникающие вследствие причинения вреда - это родовое понятие
+norms_at_source:
+- act: gk-osch
+  article: '919'
+  edition: ред. 2018
+- act: gk-osch
+  article: '920'
+  edition: ред. 2018
+concepts:
+- deliktnoe-obyazatelstvo
+- vnedogovornye-obyazatelstva
+position_type: definition
+thesis: Деликтное обязательство – лишь вид обязательств из причинения вреда
+position: Алиханова возражает против названия «деликтные обязательства» как родового, так как вред бывает
+  причинён и правомерными действиями (необходимая оборона, крайняя необходимость). Родовым понятием она
+  считает обязательства из причинения вреда, внутри которых выделяет деликтные (из неправомерных действий)
+  и вытекающие из правомерных действий.
+quote:
+  text: деликтные обязательства являются видом обязательств, возникающих вследствие причинения вреда
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Год выпуска 55 в тексте не указан; 2018 выведен по фразе статьи о 35-летии книги 1983 г. Страниц
+  нет (HTML).

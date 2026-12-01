@@ -1,0 +1,38 @@
+id: komm-gk-op-realnoe-ispolnenie-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 354 ГК (Общая часть)
+  anchor: принципом реального исполнения обязательства
+norms_at_source:
+- act: gk-op
+  article: '354'
+  point: null
+  edition: ред. 1998
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+position_type: legislative-history
+thesis: Ст. 354 отказалась от принципа реального исполнения, свойственного плановой экономике
+position: Комментарий видит в ст. 354 изменение прежнего принципа реального исполнения, который опирался
+  на планово-приказную систему. Теперь при ненадлежащем исполнении должник обязан его исправить, а при
+  неисполнении после полного возмещения убытков или уплаты неустойки может не исполнять обязательство
+  в натуре, так как в рыночной экономике кредитор приобретет желаемое на полученные деньги. Оба правила
+  диспозитивны.
+quote:
+  text: Принцип опирался на планово-приказную систему управления хозяйством.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Текст учитывает ГК по состоянию на 1998 г.

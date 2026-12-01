@@ -1,0 +1,32 @@
+id: didenko-2006-otsenochnye-metod-01
+source_id: didenko-2006-otsenochnye
+evidence: primary
+reported_in: null
+locator:
+  page: 44
+  section: Заключение статьи
+  anchor: оценочный метод является самостоятельным методом гражданско-правового регулирования
+norms_at_source: []
+concepts:
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Оценочный метод есть самостоятельный метод гражданско-правового регулирования
+position: Диденко приходит к выводу, что рост числа норм с оценочными понятиями, охват ими практически
+  всех институтов и отличие от обычных приемов регулирования позволяют говорить об оценочном методе как
+  о самостоятельном методе гражданско-правового регулирования. Он определяет его как предоставление законодательством
+  управомоченным субъектам возможности самостоятельно устанавливать предписание для конкретного случая
+  в общих границах закона.
+quote:
+  text: оценочный метод является самостоятельным методом гражданско-правового регулирования
+  page: 44
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

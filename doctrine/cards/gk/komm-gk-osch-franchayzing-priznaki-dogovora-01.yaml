@@ -1,0 +1,37 @@
+id: komm-gk-osch-franchayzing-priznaki-dogovora-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 45 ГК (комплексная предпринимательская лицензия, франчайзинг)
+  anchor: Невключение в договор этих элементов не позволяет считать
+norms_at_source:
+- act: gk-osch
+  article: '896'
+  point: '1'
+  edition: ред. 2001
+concepts:
+- kompleksnaya-predprinimatelskaya-litsenziya
+position_type: interpretation
+thesis: Без фирменного наименования и коммерческой информации договор не франчайзинг
+position: 'Комментарий считает фирменное наименование и охраняемую коммерческую информацию обязательными
+  объектами договора: без них соглашение не признается франчайзингом даже при таком названии. К таким
+  договорам применяются общие нормы и условия сторон, а правила главы 45 действуют, если стороны на них
+  сослались; это правомерно и не является притворной сделкой.'
+quote:
+  text: Невключение в договор этих элементов не позволяет считать подписанное соглашение договором франчайзинга
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

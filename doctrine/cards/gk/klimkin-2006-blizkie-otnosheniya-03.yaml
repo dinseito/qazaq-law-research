@@ -1,0 +1,42 @@
+id: klimkin-2006-blizkie-otnosheniya-03
+source_id: klimkin-2006-otgranichenie-sdelok
+evidence: primary
+reported_in: null
+locator:
+  page: 244
+  section: Отграничение сделок от действий неюридического характера
+  anchor: ГК не делает отличий между имущественными отношениями
+norms_at_source:
+- act: gk-osch
+  article: '514'
+  edition: ред. 2006
+- act: gk-osch
+  article: '515'
+  edition: ред. 2006
+- act: gk-osch
+  article: '772'
+  point: '3'
+  edition: ред. 2006
+concepts:
+- ponyatie-sdelki
+position_type: interpretation
+thesis: ГК не различает отношения родственников и посторонних лиц
+position: 'Климкин приводит примеры из ГК, где закон регулирует отношения близких лиц так же жестко, как
+  остальные: вред одаряемому (ст. 514), обещание дарения (ст. 515), ссуда, безвозмездные поручение и хранение,
+  совместная деятельность. Он делает второй вывод: ГК не отличает отношения родственников и друзей от
+  отношений посторонних лиц и бытовые услуги от иных действий. Общий итог: отграничение сделок от неюридических
+  действий не зависит ни от возмездности, ни от личных связей сторон.'
+quote:
+  text: ГК не делает отличий между имущественными отношениями, возникающими между родственниками, друзьями
+  page: 244
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана после принятия Особенной части ГК (1999) и до 2003 г.

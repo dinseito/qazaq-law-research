@@ -1,0 +1,32 @@
+id: suleimenov-basin-2002-naym-chastnoe-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 179
+  section: Глава 39, § 5. Договор найма частного жилища
+  anchor: основные условия содержания договоров совпадают
+norms_at_source: []
+concepts:
+- naym-zhilogo-pomeshcheniya
+position_type: interpretation
+thesis: Условия найма частного жилья определяются соглашением сторон
+position: Авторы учебника считают, что из-за общности экономических оснований найма для доходных квартир
+  и для жилища, в котором живет сам собственник, основные условия обоих договоров совпадают и определяются
+  соглашением сторон. Нормы Закона о жилищных отношениях преимущественно диспозитивны, а пробелы заполняются
+  общими нормами об аренде.
+quote:
+  text: основные условия содержания договоров совпадают и определяются соглашением сторон
+  page: PDF 179
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

@@ -1,0 +1,38 @@
+id: didenko-2006-nichtozhnye-bez-protsedury-01
+source_id: didenko-2006-kurs-obshchaya-chast
+evidence: secondary-quote
+reported_in:
+  source_id: alimbekov-tumabekov-2013-nedeystvitelnost
+  section: О некоторых вопросах недействительности сделок и об истребовании имущества из чужого незаконного
+    владения
+  anchor: Суть этого весьма удачно выразил А.Г. Диденко
+locator:
+  page: 321
+  section: null
+  anchor: Достаточной правовой реакцией на такие сделки
+norms_at_source: []
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: interpretation
+thesis: Деление на ничтожные и оспоримые сделки нужно по идейным и практическим причинам
+position: Диденко, как его излагают Алимбеков и Тумабеков, обосновывает деление недействительных сделок
+  тем, что очевидно беззаконные или безнравственные сделки (например, заказное преступление) нельзя считать
+  действительными до судебного признания. Для строго определенных сделок достаточной реакцией права он
+  считает игнорирование последствий, на которые они направлены, без специальной судебной процедуры.
+quote:
+  text: Достаточной правовой реакцией на такие сделки является игнорирование последствий, на которые они
+    были направлены
+  page: 321
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата сверена с текстом статьи Алимбекова и Тумабекова, не с оригиналом курса лекций. Страница
+  321 взята из сноски 2 к цитате. Позиция 2006 г., до Закона РК № 49-VI от 27.02.2017.

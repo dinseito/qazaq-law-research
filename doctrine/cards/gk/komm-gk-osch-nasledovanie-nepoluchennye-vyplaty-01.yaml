@@ -1,0 +1,33 @@
+id: komm-gk-osch-nasledovanie-nepoluchennye-vyplaty-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу VI ГК (наследственное право), 1.3. Состав наследства
+  anchor: Считаем, что поскольку такие средства причитались наследодателю
+norms_at_source: []
+concepts:
+- nasledovanie
+- sostav-nasledstva
+position_type: interpretation
+thesis: Начисленные, но не выплаченные наследодателю средства входят в наследство
+position: Хотя право на возмещение вреда, алименты и пенсии в состав наследства не входят, комментарий
+  считает, что причитавшиеся наследодателю при жизни, но не полученные суммы должны войти в наследство.
+  Иначе на стороне обязанных лиц возникает неосновательное обогащение.
+quote:
+  text: они должны войти в состав наследства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья ГК в тексте не названа (речь о нормах об исключении отдельных прав из состава наследства).

@@ -1,0 +1,37 @@
+id: didenko-nd-osnovaniya-vozniknoveniya-st7-01
+source_id: didenko-nd-vyzovy-vremeni-yuridicheskie-fakty
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: никакой практической нужды в этом перечне
+norms_at_source:
+- act: gk-op
+  article: '7'
+  point: '1'
+  edition: ред. 2015
+concepts:
+- yuridicheskie-fakty
+position_type: de-lege-ferenda
+thesis: Перечень оснований возникновения прав в ст. 7 ГК избыточен
+position: 'Диденко считает, что перечень оснований возникновения гражданских прав и обязанностей во второй
+  части п. 1 ст. 7 ГК сегодня практически не нужен: он появился в кодексах 1960-х годов по идеологическим
+  причинам. Достаточно сохранить первую часть пункта об основаниях, предусмотренных законодательством,
+  и о действиях, порождающих права в силу общих начал и смысла законодательства. Конкретные основания
+  можно закрепить в специальных нормах, а классификацию юридических фактов он предлагает оставить науке.'
+quote:
+  text: никакой практической нужды в этом перечне в современный период не существует
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Тот же вывод автор повторяет первым пунктом итоговых предложений по совершенствованию законодательства
+  (удалить ч. 2 из ст. 7 ГК).

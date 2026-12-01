@@ -1,0 +1,36 @@
+id: gp-t1-zabluzhdenie-sushchestvennost-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 11, § 3. Недействительные сделки
+  anchor: существенность заблуждения должна носить объективный характер
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '8'
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- zabluzhdenie
+- poroki-voli
+position_type: interpretation
+thesis: Существенность заблуждения оценивается объективно, мотив не основание
+position: 'Авторы полагают, что существенность заблуждения должна быть объективной: искажение представления
+  о сделке должно быть таким, без которого обычный участник оборота сделку не заключил бы. Заблуждение
+  в мотивах, не включенных в содержание сделки, не влечет недействительности, что особенно важно для предпринимательских
+  договоров.'
+quote:
+  text: существенность заблуждения должна носить объективный характер
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,42 @@
+id: galinskaya-2017-obespechitelnaya-ustupka-02
+source_id: galinskaya-2017-obespechenie-chehiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Ю. Галинская. Способы обеспечения исполнения обязательства в Гражданском кодексе Чешской Республики
+  anchor: имеет смысл закрепление соответствующих норм именно в способах
+norms_at_source:
+- act: gk-osch
+  article: '729'
+  point: '1'
+  edition: ред. 2017
+- act: gk-osch
+  article: '731'
+  point: '2'
+  edition: ред. 2017
+concepts:
+- sposoby-obespecheniya-obyazatelstv
+- pravo-trebovaniya
+- finansirovanie-pod-ustupku
+position_type: de-lege-ferenda
+thesis: Закрепить обеспечительную уступку права требования в способах обеспечения
+position: Автор отмечает, что в ГК РК обеспечительная уступка в виде условной цессии предусмотрена лишь
+  в рамках факторинга, а гл. 19 о перемене лиц в обязательстве такой возможности не содержит. Опираясь
+  на §§ 2040-2044 ГК Чехии, она считает целесообразным закрепить нормы об обеспечительной цессии в разделе
+  о способах обеспечения исполнения в виде отдельного параграфа.
+quote:
+  text: вообще не закладывает возможности проведения обеспечительной цессии
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор указывает, что такая поправка предлагалась ранее (ссылка на ее статью 2009 г. в «Научных
+  трудах «Әділет»»).

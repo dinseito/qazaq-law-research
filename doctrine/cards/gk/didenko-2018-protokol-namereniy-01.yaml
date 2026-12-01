@@ -1,0 +1,40 @@
+id: didenko-2018-protokol-namereniy-01
+source_id: didenko-2018-usloviya-predvaritelnogo-dogovora
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 268
+locator:
+  page: 268
+  section: Глава 37. Преддоговорные отношения, 37.2. Соглашение о намерениях
+  anchor: Наименование договора не является элементом его содержания
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '7'
+  edition: ред. 2021
+concepts:
+- preddogovornye-peregovory
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: Природа документа определяется содержанием, наименование лишь доказательство намерений
+position: А.Г. Диденко считает, что при несоответствии названия «протокол о намерениях» и содержания (существенные
+  условия основного договора) следует исходить из содержания. Наименование, по его мнению, не атрибутивное
+  свойство соглашения, а лишь одно из доказательств намерения сторон не придавать ему силу предварительного
+  договора. Сулейменов критикует эту позицию как противоречащую п. 7 ст. 390 ГК.
+quote:
+  text: Наименование договора не является элементом его содержания, поэтому не может характеризовать природу
+    договора.
+  page: 268
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата приведена Сулейменовым по: Диденко А.Г. Условия предварительного договора и их значение
+  (Алматы: Каспийский университет, 2018), с. 26. Страница 268 указана по тексту Сулейменова, а не по первоисточнику.'

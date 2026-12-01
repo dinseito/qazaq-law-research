@@ -1,0 +1,59 @@
+id: suleimenov-2021-kobs-imperativ-01
+source_id: suleimenov-2021-t6
+evidence: primary
+reported_in: null
+locator:
+  page: 89
+  section: 58.1. Понятие международного семейного права
+  anchor: Вряд ли это утверждение является верным
+norms_at_source:
+- act: gk-osch
+  article: '1085'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1086'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1087'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1089'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1091'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1092'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1093'
+  edition: ред. 2021
+- act: gk-op
+  article: '1'
+  point: '3'
+  edition: ред. 2021
+concepts:
+- mezhdunarodnoe-semeynoe-pravo
+position_type: interpretation
+thesis: К семейным коллизиям применимы нормы ГК, кроме правила об императивных нормах
+position: 'Сулейменов полагает, что при коллизионных вопросах семейного права по п. 3 ст. 1 ГК могут применяться
+  общие коллизионные нормы раздела VII ГК (квалификация, содержание иностранного права, обратная отсылка,
+  взаимность, множественность правовых систем, реторсия). Применение правила об императивных нормах он,
+  в отличие от части российских авторов, для Казахстана считает неверным, так как семейное законодательство
+  содержит более жесткое правило: противоречие любому акту РК влечет неприменение иностранного права.'
+quote:
+  text: Вряд ли это утверждение является верным, во всяком случае для Казахстана
+  page: 89
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается на ст. 212 «Закона о браке и семье» (в тексте так названо) и на ст. 1192 ГК РФ
+  как предмет позиции российской литературы; эти нормы в norms_at_source не включены. Продолжение на с.
+  90.

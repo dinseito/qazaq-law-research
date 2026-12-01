@@ -1,0 +1,1629 @@
+# Словарь понятий. Коды постоянные: менять код нельзя, только добавлять новые через PR.
+# Список карточек по понятию собирает scripts/find.py по полю concepts в карточках.
+# history: изменения закона и практики, без которых старые позиции читаются неверно.
+
+- id: nedeystvitelnost-sdelki
+  label_ru: Недействительность сделки (общее понятие)
+  norms: [{act: gk-op, article: "157"}, {act: gk-op, article: "157-1"}]
+  related: [nichtozhnaya-sdelka, osporimaya-sdelka, posledstviya-nedeystvitelnosti]
+
+- id: nichtozhnaya-sdelka
+  label_ru: Ничтожная сделка
+  norms: [{act: gk-op, article: "157", point: "1"}]
+  related: [osporimaya-sdelka, tolkovanie-vs]
+  court: [{act: np-vs-2016-6, point: "1"}, {act: np-vs-2016-6, point: "7"}]
+  history:
+    - date: 1994-12-27
+      event: "ГК принят без деления недействительных сделок на ничтожные и оспоримые (по свидетельству разработчиков: suleimenov-2016-istoriya-gk-01)."
+    - date: 2016-07-07
+      event: "НП ВС № 6 вводит в судебную практику понятия ничтожной и оспоримой сделки; спор о пределах толкования ГК Верховным Судом (suleimenov-2016-tolkovanie-vs-01, tumabekov-2016-np-vs-01)."
+    - date: 2017-02-27
+      event: "Закон РК № 49-VI излагает ст. 157 ГК в новой редакции с прямым делением сделок на оспоримые и ничтожные и добавляет ст. 157-1. Позиции 2016 г. о п. 1 ст. 157 относятся к прежнему тексту."
+
+- id: osporimaya-sdelka
+  label_ru: Оспоримая сделка
+  norms: [{act: gk-op, article: "157", point: "1"}]
+  related: [nichtozhnaya-sdelka, krug-lits-osparivanie]
+
+- id: krug-lits-osparivanie
+  label_ru: Круг лиц, вправе требовать признания сделки недействительной
+  norms: [{act: gk-op, article: "157", point: "3"}, {act: gk-op, article: "157-1", point: "1"}]
+  related: [osporimaya-sdelka]
+
+- id: poroki-voli
+  label_ru: Пороки воли (общее понятие)
+  norms: [{act: gk-op, article: "159"}]
+  related: [nasilie, ugroza, obman, zabluzhdenie, kabalnaya-sdelka]
+
+- id: nasilie
+  label_ru: Сделка, совершенная под влиянием насилия
+  norms: [{act: gk-op, article: "159", point: "9"}, {act: gk-op, article: "162", point: "2"}]
+  related: [poroki-voli]
+
+- id: ugroza
+  label_ru: Сделка, совершенная под влиянием угрозы
+  norms: [{act: gk-op, article: "159", point: "9"}, {act: gk-op, article: "162", point: "2"}]
+  related: [poroki-voli]
+
+- id: obman
+  label_ru: Сделка, совершенная под влиянием обмана
+  norms: [{act: gk-op, article: "159", point: "9"}, {act: gk-op, article: "162", point: "2"}]
+  related: [poroki-voli]
+
+- id: zabluzhdenie
+  label_ru: Сделка, совершенная под влиянием существенного заблуждения
+  norms: [{act: gk-op, article: "159", point: "8"}]
+  related: [poroki-voli]
+
+- id: kabalnaya-sdelka
+  label_ru: Кабальная сделка
+  norms: [{act: gk-op, article: "159", point: "9"}]
+  related: [poroki-voli]
+
+- id: posledstviya-nedeystvitelnosti
+  label_ru: Последствия недействительности сделки, реституция
+  norms: [{act: gk-op, article: "157-1"}]
+  related: [nedeystvitelnost-sdelki]
+  history:
+    - date: 2017-02-27
+      event: "Общие положения о последствиях недействительности выделены в новую ст. 157-1 ГК (Закон РК № 49-VI)."
+
+- id: dobrosovestnost
+  label_ru: Добросовестность
+  norms: [{act: gk-op, article: "8", point: "4"}, {act: gk-op, article: "8", point: "6"}]
+  related: []
+
+- id: tolkovanie-vs
+  label_ru: Пределы толкования норм ГК Верховным Судом
+  norms: []
+  related: [nichtozhnaya-sdelka]
+  court: [{act: np-vs-2016-6}]
+
+- id: dolya-v-too
+  label_ru: Доля в уставном капитале ТОО, правовая природа
+  norms: [{act: zakon-too, article: "28"}]
+  related: [pravo-na-dolyu-v-imushchestve, perekhod-doli, ustavnyy-kapital-too]
+  court: [{act: np-vs-2008-2, point: "3"}]
+
+- id: pravo-na-dolyu-v-imushchestve
+  label_ru: Право участника на долю в имуществе ТОО
+  norms: [{act: zakon-too, article: "28", point: "4"}, {act: gk-op, article: "36", point: "2"}]
+  related: [dolya-v-too]
+  court: [{act: np-vs-2008-2, point: "3"}]
+
+- id: perekhod-doli
+  label_ru: Переход права на долю, момент перехода
+  norms: [{act: zakon-too, article: "29"}, {act: zakon-too, article: "37-1"}]
+  related: [dolya-v-too]
+  court: [{act: np-vs-2008-2, point: "6"}]
+  history:
+    - date: 2003-2004
+      event: "Дискуссия: Диденко и Нестерова (право с момента договора) против Климкина (с момента перерегистрации)."
+    - date: 2018-06-29
+      event: "НП ВС № 11 излагает п. 6 НП ВС № 2 от 10.07.2008 в новой редакции: право на долю переходит с момента перерегистрации или записи в реестр (suleimenov-2021-perekhod-doli-03)."
+    - date: 2019-01-21
+      event: "Закон РК № 217-VI дополняет Закон о ТОО ст. 37-1 о моменте возникновения права участника. Позиции, написанные раньше, этой нормы не учитывают."
+
+- id: ustavnyy-kapital-too
+  label_ru: Уставный капитал ТОО
+  norms: [{act: zakon-too, article: "23"}, {act: zakon-too, article: "25"}]
+  related: [dolya-v-too]
+
+- id: otvetstvennost-uchastnikov-too
+  label_ru: Ответственность участников ТОО
+  norms: [{act: zakon-too, article: "2", point: "4"}, {act: zakon-too, article: "21"}, {act: zakon-too, article: "25", point: "3"}]
+  related: [subsidiarnaya-otvetstvennost, ogranichennaya-otvetstvennost-uchastnikov]
+
+- id: ogranichennaya-otvetstvennost-uchastnikov
+  label_ru: Принцип ограниченной ответственности участников
+  norms: [{act: zakon-too, article: "2", point: "1"}]
+  related: [otvetstvennost-uchastnikov-too, otvetstvennost-osnovnoy-organizatsii]
+
+- id: subsidiarnaya-otvetstvennost
+  label_ru: Субсидиарная ответственность
+  norms: [{act: zakon-too, article: "25", point: "3"}, {act: gk-op, article: "94", point: "2"}]
+  related: [otvetstvennost-uchastnikov-too]
+
+- id: otvetstvennost-osnovnoy-organizatsii
+  label_ru: Ответственность основной организации по обязательствам дочерней
+  norms: [{act: gk-op, article: "94"}]
+  related: [subsidiarnaya-otvetstvennost, ogranichennaya-otvetstvennost-uchastnikov]
+
+- id: korporativnyy-dogovor
+  label_ru: Корпоративный договор, соглашение участников
+  norms: []
+  related: []
+
+- id: prinuditelnyy-vykup-doli
+  label_ru: Принудительный выкуп доли
+  norms: [{act: zakon-too, article: "34"}]
+  related: [dolya-v-too]
+  court: [{act: np-vs-2008-2, point: "4"}, {act: np-vs-2008-2, point: "5"}]
+
+- id: too-kak-khozyaystvennoe-tovarishchestvo
+  label_ru: ТОО как вид хозяйственного товарищества
+  norms: []
+  related: [dolya-v-too]
+
+- id: otchuzhdenie-doli-tretim-litsam
+  label_ru: Отчуждение доли в ТОО третьим лицам
+  norms: [{act: zakon-too, article: "29"}, {act: zakon-too, article: "30"}, {act: zakon-too, article: "31"}, {act: zakon-too, article: "32"}]
+  related: [preimushchestvennoe-pravo-pokupki, perekhod-doli, zalog-doli]
+  court: [{act: np-vs-2008-2, point: "7"}, {act: np-vs-2008-2, point: "8"}]
+
+- id: preimushchestvennoe-pravo-pokupki
+  label_ru: Преимущественное право покупки доли в ТОО
+  norms: [{act: zakon-too, article: "31"}]
+  related: [otchuzhdenie-doli-tretim-litsam]
+  court: [{act: np-vs-2008-2, point: "8"}, {act: np-vs-2008-2, point: "9"}]
+
+- id: zalog-doli
+  label_ru: Залог доли в ТОО
+  norms: [{act: zakon-too, article: "29", point: "3"}, {act: zakon-too, article: "30", point: "1"}]
+  related: [otchuzhdenie-doli-tretim-litsam]
+  court: [{act: np-vs-2008-2, point: "7"}]
+
+- id: analogiya-zakona-i-prava
+  label_ru: Аналогия закона и аналогия права
+  norms:
+  - act: gk-op
+    article: '5'
+  related: []
+- id: bankovskiy-vklad-depozit
+  label_ru: Банковский вклад и депозит
+  norms:
+  - act: gk-osch
+    article: '715'
+  - act: gk-osch
+    article: '758'
+  related: []
+- id: bankovskiy-zaym
+  label_ru: Договор банковского займа
+  norms: []
+  related: []
+- id: deliktnoe-obyazatelstvo
+  label_ru: Деликтное обязательство
+  norms: []
+  related: []
+- id: delovaya-reputatsiya
+  label_ru: Деловая репутация
+  norms:
+  - act: gk-op
+    article: '143'
+  related: []
+- id: dengi-kak-obekt-prav
+  label_ru: Деньги как объект гражданских прав, наличные и безналичные
+  norms:
+  - act: gk-op
+    article: '115'
+  - act: gk-op
+    article: 128-1
+  related: []
+- id: deystviya-v-chuzhom-interese
+  label_ru: Действия в чужом интересе без поручения
+  norms:
+  - act: gk-osch
+    article: '855'
+  related: []
+- id: dogovor-prisoedineniya
+  label_ru: Договор присоединения
+  norms: []
+  related: []
+- id: dogovor-sovmestnoy-deyatelnosti
+  label_ru: Договор о совместной деятельности
+  norms: []
+  related: []
+- id: doverit-upravlenie-imushchestvom
+  label_ru: Доверительное управление имуществом
+  norms:
+  - act: gk-osch
+    article: '883'
+  - act: gk-osch
+    article: '885'
+  related: []
+- id: doveritelnoe-upravlenie-too
+  label_ru: Передача ТОО или доли в доверительное (внешнее) управление
+  norms:
+  - act: zakon-too
+    article: '56'
+  related: []
+- id: gosudarstvo-kak-subekt-mchp
+  label_ru: Государство как субъект гражданско-правовых отношений с иностранным элементом
+  norms:
+  - act: gk-op
+    article: '111'
+  - act: gk-op
+    article: '114'
+  - act: gk-osch
+    article: '1102'
+  related: []
+- id: granitsy-grazhdansko-pravovogo-dogovora
+  label_ru: Границы гражданско-правового договора (частное и публичное право, договор с государством)
+  norms:
+  - act: gk-op
+    article: '1'
+  - act: gk-op
+    article: '111'
+  - act: gk-op
+    article: '2'
+  related: []
+- id: grazhdansko-pravovaya-otvetstvennost
+  label_ru: Гражданско-правовая ответственность (функции, вина и причинение)
+  norms: []
+  related: []
+- id: immunitet-gosudarstva
+  label_ru: Юрисдикционный иммунитет государства
+  norms:
+  - act: gk-osch
+    article: '1102'
+  related: []
+- id: immunitet-mezhdunarodnoy-organizatsii
+  label_ru: Иммунитет международной организации
+  norms: []
+  related: []
+- id: investitsii
+  label_ru: Понятие инвестиций и инвестиционной деятельности в законодательстве РК
+  norms:
+  - act: gk-op
+    article: '115'
+  related: []
+- id: iskovaya-davnost
+  label_ru: Исковая давность
+  norms:
+  - act: gk-op
+    article: '177'
+  - act: gk-op
+    article: '178'
+  - act: gk-op
+    article: '180'
+  related: []
+- id: ispolnitelnyy-organ-too
+  label_ru: Исполнительный орган ТОО (полномочия, срок, ответственность)
+  norms:
+  - act: zakon-too
+    article: '51'
+  - act: zakon-too
+    article: '52'
+  related: []
+- id: izveshchenie-o-priobretenii-kontrolnoy-doli
+  label_ru: Извещение о намерении приобрести 50 и более процентов долей
+  norms:
+  - act: zakon-too
+    article: '29'
+  related: []
+- id: klassifikatsiya-yuridicheskikh-lits
+  label_ru: Классификация юридических лиц (корпорации и учреждения)
+  norms:
+  - act: gk-op
+    article: '36'
+  related: []
+- id: kodifikatsiya-i-rol-gk
+  label_ru: Кодификация законодательства и системообразующая роль ГК
+  norms: []
+  related: []
+- id: korporativnaya-struktura-too
+  label_ru: Корпоративная структура (органы) ТОО
+  norms:
+  - act: gk-op
+    article: '60'
+  - act: gk-op
+    article: '79'
+  related: []
+- id: korporativnye-otnosheniya
+  label_ru: 'Корпоративные отношения и корпоративное право: природа, место в гражданском праве, кодификация'
+  norms: []
+  related: []
+- id: krupnye-sdelki-too
+  label_ru: Крупные сделки ТОО и их одобрение общим собранием
+  norms:
+  - act: zakon-too
+    article: '43'
+  related: []
+- id: likvidatsiya-i-prekrashchenie-too
+  label_ru: Ликвидация и прекращение ТОО
+  norms:
+  - act: zakon-too
+    article: '68'
+  - act: zakon-too
+    article: '69'
+  related: []
+- id: mchp-ponyatie
+  label_ru: 'Международное частное право: предмет, иностранный элемент, место в системе права'
+  norms:
+  - act: gk-osch
+    article: '1084'
+  related: []
+- id: mezhdunarodnoe-semeynoe-pravo
+  label_ru: Международное семейное право
+  norms:
+  - act: gk-osch
+    article: '1124'
+  related: []
+- id: moralnyy-vred
+  label_ru: Моральный вред (в т.ч. юридическому лицу)
+  norms:
+  - act: gk-op
+    article: '143'
+  related: []
+- id: nachalo-techeniya-iskovoy-davnosti
+  label_ru: Начало течения срока исковой давности
+  norms:
+  - act: gk-op
+    article: '180'
+  related: []
+- id: nedropolzovanie-grazhdanskoe
+  label_ru: Гражданско-правовые аспекты недропользования (контракт, право недропользования, приоритетное право)
+  norms:
+  - act: gk-op
+    article: '265'
+  related: []
+- id: neimushchestvennye-prava
+  label_ru: Неимущественные права (в т.ч. юридических лиц)
+  norms:
+  - act: gk-op
+    article: '115'
+  - act: gk-op
+    article: '141'
+  related: []
+- id: neustoyka
+  label_ru: Неустойка (пеня)
+  norms: []
+  related: []
+- id: obekty-grazhdanskikh-prav
+  label_ru: Система объектов гражданских прав
+  norms:
+  - act: gk-op
+    article: '115'
+  related: []
+- id: obrashchenie-vzyskaniya-na-dolyu
+  label_ru: Обращение взыскания на долю в ТОО
+  norms:
+  - act: gk-op
+    article: '83'
+  - act: zakon-too
+    article: '37'
+  related: []
+- id: otsenka-vkladov-v-ustavnyy-kapital
+  label_ru: Оценка вкладов в уставный капитал
+  norms:
+  - act: gk-op
+    article: '59'
+    point: '1'
+  related: []
+- id: ponyatie-dogovora
+  label_ru: Понятие и виды договора (соглашение, юридический факт, обязательство, документ)
+  norms:
+  - act: gk-op
+    article: '378'
+  - act: gk-op
+    article: '379'
+  - act: gk-op
+    article: '148'
+  related: []
+- id: pravo-trebovaniya
+  label_ru: Право требования как объект гражданских прав
+  norms:
+  - act: gk-op
+    article: '115'
+  - act: gk-op
+    article: '268'
+  related: []
+- id: pravosubektnost-natsionalnogo-banka
+  label_ru: Правосубъектность Национального Банка РК, отличная от государства
+  norms:
+  - act: gk-op
+    article: '33'
+  - act: gk-op
+    article: '111'
+  related: []
+- id: pravovoy-rezhim-natsionalnogo-fonda
+  label_ru: Правовой режим Национального фонда РК
+  norms: []
+  related: []
+- id: preddogovornye-peregovory
+  label_ru: Преддоговорные переговоры (недобросовестные переговоры, culpa in contrahendo, протокол о намерениях)
+  norms:
+  - act: gk-op
+    article: '390'
+  related: []
+- id: predprinimatelskoe-pravo
+  label_ru: 'Предпринимательское (хозяйственное) право и Предпринимательский кодекс: соотношение с гражданским правом'
+  norms: []
+  related: []
+- id: predvaritelnyy-dogovor
+  label_ru: Предварительный договор
+  norms:
+  - act: gk-op
+    article: '390'
+  related: []
+- id: publichnyy-dogovor
+  label_ru: Публичный договор
+  norms: []
+  related: []
+- id: raspredelenie-chistogo-dokhoda
+  label_ru: Распределение чистого дохода между участниками ТОО
+  norms:
+  - act: zakon-too
+    article: '40'
+    point: '2'
+  related: []
+- id: rastorzhenie-dogovora
+  label_ru: Расторжение договора и его последствия
+  norms:
+  - act: gk-op
+    article: '403'
+  related: []
+- id: sistema-prava
+  label_ru: 'Система права: отрасли, комплексные отрасли, место гражданского и цифрового права'
+  norms: []
+  related: []
+- id: smart-kontrakt
+  label_ru: Смарт-контракт
+  norms:
+  - act: gk-op
+    article: '272'
+  related: []
+- id: soglasie-suprugi-na-otchuzhdenie-doli
+  label_ru: Согласие супруга на отчуждение доли в ТОО
+  norms:
+  - act: gk-op
+    article: '220'
+    point: '3'
+  related: []
+- id: spetsialnye-dogovornye-konstruktsii
+  label_ru: Специальные договорные конструкции (общие договоры)
+  norms:
+  - act: gk-op
+    article: '387'
+  - act: gk-op
+    article: '389'
+  - act: gk-op
+    article: '390'
+  - act: gk-op
+    article: '391'
+  related: []
+- id: stabilizatsiya-zakonodatelstva
+  label_ru: Стабильность законодательства для договора, «дедушкина оговорка»
+  norms:
+  - act: gk-op
+    article: '383'
+  related: []
+- id: sudebnyy-pretsedent
+  label_ru: Судебный прецедент и образцовые решения (Үлгі)
+  norms:
+  - act: gk-op
+    article: '6'
+  related: []
+- id: sushchestvennoe-izmenenie-obstoyatelstv
+  label_ru: Изменение и расторжение договора при существенном изменении обстоятельств (clausula rebus sic stantibus)
+  norms: []
+  related: []
+- id: svoboda-dogovora
+  label_ru: Свобода договора
+  norms:
+  - act: gk-op
+    article: '2'
+  related: []
+- id: tolkovanie-dogovora
+  label_ru: Толкование договора (ст. 392 ГК), включая восполнительное
+  norms:
+  - act: gk-op
+    article: '392'
+  related: []
+- id: tolkovanie-norm-gk
+  label_ru: Толкование норм гражданского законодательства (ст. 6 ГК)
+  norms:
+  - act: gk-op
+    article: '6'
+  related: []
+- id: too-i-ao-sootnoshenie
+  label_ru: 'Соотношение ТОО и АО: разграничение, сближение режимов, понятие корпорации'
+  norms: []
+  related: []
+- id: tovarishchestvo-s-dopolnitelnoy-otvetstvennostyu
+  label_ru: Товарищество с дополнительной ответственностью (ТДО)
+  norms:
+  - act: zakon-too
+    article: '3'
+  - act: gk-op
+    article: '84'
+  related: []
+- id: tseli-i-printsipy-zakona-too
+  label_ru: Цели, задачи и принципы Закона о ТОО
+  norms:
+  - act: zakon-too
+    article: 1-1
+  related: []
+- id: tsifrovye-aktivy
+  label_ru: Цифровые активы и цифровые права как объекты гражданских прав
+  norms:
+  - act: gk-op
+    article: '115'
+  related: []
+- id: ustav-too-publichnost
+  label_ru: 'Устав ТОО: регистрация и публичность'
+  norms:
+  - act: zakon-too
+    article: '17'
+  - act: zakon-too
+    article: '19'
+  related: []
+- id: veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+  label_ru: Разграничение вещного и обязательственного правоотношений, возникающих из договора
+  norms:
+  - act: gk-op
+    article: '379'
+  related: []
+- id: vnedogovornye-obyazatelstva
+  label_ru: Внедоговорные обязательства
+  norms: []
+  related: []
+- id: vnesenie-vkladov-v-ustavnyy-kapital
+  label_ru: Внесение вкладов в уставный капитал и последствия неисполнения
+  norms:
+  - act: zakon-too
+    article: '24'
+  - act: zakon-too
+    article: '29'
+    point: '1'
+  related: []
+
+- id: bezvestnoe-otsutstvie
+  label_ru: Признание гражданина безвестно отсутствующим
+  norms:
+  - act: gk-op
+    article: '28'
+  related: []
+- id: bezvinovnaya-otvetstvennost
+  label_ru: Безвиновная ответственность и предпринимательский риск
+  norms:
+  - act: gk-op
+    article: '359'
+  - act: gk-op
+    article: '360'
+  related: []
+- id: bezvozmezdnye-dogovory
+  label_ru: Безвозмездные договоры
+  norms:
+  - act: gk-op
+    article: '384'
+  related: []
+- id: dogovor-eskro
+  label_ru: Договор эскро
+  norms: []
+  related: []
+- id: dogovor-o-sovmestnoy-deyatelnosti
+  label_ru: Договор о совместной деятельности
+  norms: []
+  related: []
+- id: doverennost
+  label_ru: Доверенность
+  norms:
+  - act: gk-op
+    article: '167'
+  - act: gk-op
+    article: '170'
+  related: []
+- id: dualizm-chastnogo-prava
+  label_ru: Хозяйственный (Предпринимательский) кодекс и ГК, дуализм частного права
+  norms:
+  - act: gk-op
+    article: '1'
+  related: []
+- id: dvoynoe-skladskoe-svidetelstvo
+  label_ru: Двойное складское и залоговое свидетельство
+  norms:
+  - act: gk-osch
+    article: '797'
+  - act: gk-osch
+    article: '800'
+  related: []
+- id: gosudarstvennaya-sobstvennost
+  label_ru: Государственная собственность
+  norms:
+  - act: gk-op
+    article: '192'
+  related: []
+- id: imushchestvennye-prava
+  label_ru: Имущественные права как объект
+  norms:
+  - act: gk-op
+    article: '116'
+  related: []
+- id: intellektualnaya-sobstvennost
+  label_ru: Интеллектуальная собственность и исключительные права
+  norms:
+  - act: gk-op
+    article: '125'
+  - act: gk-osch
+    article: '961'
+  - act: gk-osch
+    article: '965'
+  related: []
+- id: ipotechnoe-svidetelstvo
+  label_ru: Ипотечное свидетельство как ценная бумага
+  norms: []
+  related: []
+- id: ipoteka
+  label_ru: Ипотека
+  norms: []
+  related: []
+- id: kodifikatsiya-gk-rk
+  label_ru: Разработка и принятие ГК РК (заимствование моделей)
+  norms: []
+  related: []
+- id: kommunalnaya-sobstvennost
+  label_ru: Коммунальная собственность
+  norms:
+  - act: gk-op
+    article: '192'
+  related: []
+- id: kriptovalyuta
+  label_ru: Криптовалюта, ее регулирование и правовой режим
+  norms:
+  - act: gk-op
+    article: '115'
+  related: []
+- id: lokalnye-akty-organizatsii
+  label_ru: Локальные (внутриорганизационные) акты, устав
+  norms: []
+  related: []
+- id: nasledovanie
+  label_ru: Наследование
+  norms:
+  - act: gk-osch
+    article: '1040'
+  related: []
+- id: negatornyy-isk
+  label_ru: Негаторный иск
+  norms:
+  - act: gk-op
+    article: '264'
+  related: []
+- id: neprikosnovennost-sobstvennosti
+  label_ru: Принцип неприкосновенности собственности
+  norms:
+  - act: gk-op
+    article: '2'
+  related: []
+- id: obeshchanie-dareniya
+  label_ru: Обещание дарения
+  norms:
+  - act: gk-osch
+    article: '506'
+  related: []
+- id: obeshchanie-v-grazhdanskom-prave
+  label_ru: Обещание в гражданском праве
+  norms:
+  - act: gk-osch
+    article: '506'
+  - act: gk-osch
+    article: '911'
+  related: []
+- id: obyavlenie-umershim
+  label_ru: Объявление гражданина умершим
+  norms:
+  - act: gk-op
+    article: '31'
+  related: []
+- id: operativnye-sanktsii
+  label_ru: Оперативные санкции
+  norms:
+  - act: gk-op
+    article: '9'
+  related: []
+- id: organy-yuridicheskogo-lica
+  label_ru: Органы юридического лица
+  norms:
+  - act: gk-op
+    article: '37'
+  related: []
+- id: otsenochnye-ponyatiya
+  label_ru: Оценочные понятия в гражданском законодательстве
+  norms:
+  - act: gk-op
+    article: '8'
+  - act: gk-op
+    article: '297'
+  related: []
+- id: peredoverie
+  label_ru: Передоверие
+  norms:
+  - act: gk-op
+    article: '169'
+  related: []
+- id: ponyatie-sdelki
+  label_ru: Понятие сделки, отграничение от неюридических действий
+  norms: []
+  related: []
+- id: pravo-sobstvennosti-soderzhanie
+  label_ru: Содержание права собственности
+  norms:
+  - act: gk-op
+    article: '188'
+  related: []
+- id: predmet-i-obekt-dogovora
+  label_ru: Предмет и объект договора и обязательства
+  norms:
+  - act: gk-op
+    article: '268'
+  related: []
+- id: predstavitelstvo
+  label_ru: Представительство
+  norms:
+  - act: gk-op
+    article: '163'
+  related: []
+- id: prezumptsiya-vinovnosti
+  label_ru: Презумпция виновности нарушителя
+  norms:
+  - act: gk-op
+    article: '359'
+  related: []
+- id: printsipy-grazhdanskogo-prava
+  label_ru: Принципы гражданского законодательства
+  norms:
+  - act: gk-op
+    article: '2'
+  related: []
+- id: realnyy-i-konsensualnyy-dogovor
+  label_ru: Реальные и консенсуальные договоры
+  norms: []
+  related: []
+- id: reforma-grazhdanskogo-zakonodatelstva
+  label_ru: Принятие, кодификация и реформирование гражданского законодательства РК
+  norms: []
+  related: []
+- id: resheniya-sobraniy
+  label_ru: Решения собраний как юридические факты
+  norms: []
+  related: []
+- id: samozashchita
+  label_ru: Самозащита гражданских прав
+  norms:
+  - act: gk-op
+    article: '9'
+  related: []
+- id: smeshannyy-dogovor
+  label_ru: Смешанный договор
+  norms:
+  - act: gk-op
+    article: '381'
+  related: []
+- id: sootnoshenie-obshchey-i-osobennoy-chasti-gk
+  label_ru: Соотношение Общей и Особенной частей ГК
+  norms:
+  - act: gk-op
+    article: '3'
+  related: []
+- id: sovmestnaya-sobstvennost-suprugov
+  label_ru: Совместная собственность супругов
+  norms:
+  - act: gk-op
+    article: '220'
+  - act: gk-op
+    article: '223'
+  related: []
+- id: upravlenie-gosimushchestvom
+  label_ru: Управление государственным имуществом
+  norms: []
+  related: []
+- id: uslovnaya-sdelka
+  label_ru: Условная сделка и потенциальное состояние прав
+  norms: []
+  related: []
+- id: veshchnoe-pravo-polzovaniya
+  label_ru: Вещное право пользования на чужую вещь
+  norms:
+  - act: gk-op
+    article: '195'
+  related: []
+- id: veshchnye-prava
+  label_ru: Вещные права, перечень и ограничения
+  norms:
+  - act: gk-op
+    article: '195'
+  related: []
+- id: vidy-khozyaystvennykh-tovarishchestv
+  label_ru: 'Хозяйственные товарищества: виды, прекращение, выход участников'
+  norms:
+  - act: gk-op
+    article: '58'
+  - act: gk-op
+    article: '49'
+  related: []
+- id: vina-kak-uslovie-otvetstvennosti
+  label_ru: Вина как условие ответственности за нарушение обязательства
+  norms:
+  - act: gk-op
+    article: '359'
+  related: []
+- id: vozmezdnost-dogovora
+  label_ru: Возмездность договора
+  norms:
+  - act: gk-op
+    article: '384'
+  related: []
+- id: yuridicheskie-fakty
+  label_ru: Юридические факты (понятие, классификация)
+  norms:
+  - act: gk-op
+    article: '7'
+  related: []
+- id: yuridicheskoe-litso-nematerialnye-blaga
+  label_ru: Нематериальные блага и защита юридического лица
+  norms:
+  - act: gk-op
+    article: '142'
+  related: []
+- id: zalog-aktsiy
+  label_ru: Залог акций
+  norms: []
+  related: []
+- id: zalog-imushchestvennykh-prav
+  label_ru: Залог имущественных прав
+  norms:
+  - act: gk-op
+    article: '299'
+  - act: gk-op
+    article: '301'
+  related: []
+
+- id: bankovskoe-obsluzhivanie
+  label_ru: Договор банковского обслуживания
+  norms:
+  - act: gk-osch
+    article: '739'
+  related: []
+- id: dengi-na-bankovskom-schete
+  label_ru: Права на деньги на банковском счете (наличные и безналичные деньги)
+  norms:
+  - act: gk-osch
+    article: '739'
+  related: []
+- id: dogovor-komissii
+  label_ru: Договор комиссии
+  norms:
+  - act: gk-osch
+    article: '865'
+  related: []
+- id: dogovor-porucheniya
+  label_ru: Договор поручения и представительство
+  norms:
+  - act: gk-osch
+    article: '846'
+  related: []
+- id: dogovor-strakhovaniya
+  label_ru: Договор страхования
+  norms:
+  - act: gk-osch
+    article: '818'
+  related: []
+- id: dogovor-zaima
+  label_ru: Договор займа (включая банковский и государственный заем)
+  norms:
+  - act: gk-osch
+    article: '715'
+  - act: gk-osch
+    article: '727'
+  related: []
+- id: doveritelnoe-upravlenie
+  label_ru: Доверительное управление имуществом
+  norms:
+  - act: gk-osch
+    article: '883'
+  related: []
+- id: finansirovanie-pod-ustupku
+  label_ru: Финансирование под уступку денежного требования (факторинг)
+  norms:
+  - act: gk-osch
+    article: '729'
+  - act: gk-osch
+    article: '738'
+  related: []
+- id: kompleksnaya-predprinimatelskaya-litsenziya
+  label_ru: Комплексная предпринимательская лицензия (франчайзинг)
+  norms:
+  - act: gk-osch
+    article: '896'
+  related: []
+- id: perestrakhovanie
+  label_ru: Перестрахование
+  norms: []
+  related: []
+
+- id: dogovor-bezvozmezdnogo-polzovaniya
+  label_ru: Договор безвозмездного пользования имуществом (ссуда)
+  norms:
+  - act: gk-osch
+    article: '604'
+  related: []
+- id: dogovor-dareniya
+  label_ru: Договор дарения
+  norms:
+  - act: gk-osch
+    article: '506'
+  related: []
+- id: dogovor-imushchestvennogo-nayma
+  label_ru: Договор имущественного найма (аренды)
+  norms:
+  - act: gk-osch
+    article: '541'
+  related: []
+- id: dogovor-kupli-prodazhi
+  label_ru: Договор купли-продажи (включая поставку, контрактацию, энергоснабжение)
+  norms:
+  - act: gk-osch
+    article: '406'
+  related: []
+- id: dogovor-lizinga
+  label_ru: Договор лизинга
+  norms: []
+  related: []
+- id: dogovor-meny
+  label_ru: Договор мены
+  norms:
+  - act: gk-osch
+    article: '501'
+  related: []
+- id: dogovor-okazaniya-uslug
+  label_ru: Договор возмездного оказания услуг
+  norms:
+  - act: gk-osch
+    article: '683'
+  related: []
+- id: dogovor-perevozki
+  label_ru: Договор перевозки
+  norms: []
+  related: []
+- id: dogovor-podryada
+  label_ru: Договор подряда
+  norms:
+  - act: gk-osch
+    article: '616'
+  related: []
+- id: dogovor-renty
+  label_ru: Договор ренты
+  norms:
+  - act: gk-osch
+    article: '517'
+  related: []
+- id: dogovor-zayma
+  label_ru: Договор займа
+  norms:
+  - act: gk-osch
+    article: '716'
+  related: []
+- id: naym-zhilogo-pomeshcheniya
+  label_ru: Наем жилого помещения (жилища)
+  norms: []
+  related: []
+
+- id: firmennoe-naimenovanie-too
+  label_ru: Фирменное наименование ТОО
+  norms:
+  - act: zakon-too
+    article: '4'
+  - act: gk-op
+    article: '38'
+  related: []
+- id: reorganizatsiya-too
+  label_ru: Реорганизация ТОО
+  norms:
+  - act: zakon-too
+    article: '66'
+  - act: zakon-too
+    article: '67'
+  related: []
+- id: sozdanie-too
+  label_ru: Создание ТОО (учредители, процедура, регистрация)
+  norms:
+  - act: zakon-too
+    article: '13'
+  - act: zakon-too
+    article: '21'
+  related: []
+- id: too-edinstvennyy-uchastnik
+  label_ru: ТОО с единственным участником
+  norms:
+  - act: zakon-too
+    article: '10'
+  - act: gk-op
+    article: '77'
+  related: []
+- id: uchreditelnye-dokumenty-too
+  label_ru: Учредительные документы ТОО (договор и устав)
+  norms:
+  - act: zakon-too
+    article: '14'
+  - act: zakon-too
+    article: '17'
+  - act: zakon-too
+    article: '22'
+  related: []
+
+- id: aktsionernoe-obshchestvo
+  label_ru: Акционерное общество
+  norms:
+  - act: gk-op
+    article: '85'
+  - act: gk-op
+    article: '95'
+  related: []
+- id: avtorskoe-pravo
+  label_ru: Авторское право
+  norms:
+  - act: gk-osch
+    article: '978'
+  related: []
+- id: denezhnoe-obyazatelstvo
+  label_ru: Денежное обязательство
+  norms:
+  - act: gk-op
+    article: '282'
+  related: []
+- id: dogovor-dolevogo-uchastiya
+  label_ru: Договор долевого участия в жилищном строительстве
+  norms: []
+  related: []
+- id: dogovor-energosnabzheniya
+  label_ru: Договор энергоснабжения
+  norms:
+  - act: gk-osch
+    article: '483'
+  related: []
+- id: dogovor-gchp
+  label_ru: Договор государственно-частного партнерства (ГЧП)
+  norms: []
+  related: []
+- id: dogovor-khraneniya
+  label_ru: Договор хранения
+  norms:
+  - act: gk-osch
+    article: '768'
+  related: []
+- id: dogovor-v-polzu-tretego-litsa
+  label_ru: Договор в пользу третьего лица
+  norms:
+  - act: gk-op
+    article: '391'
+  related: []
+- id: filial-i-predstavitelstvo
+  label_ru: Филиалы и представительства юридического лица
+  norms:
+  - act: gk-op
+    article: '43'
+  related: []
+- id: firmennoe-naimenovanie
+  label_ru: Фирменное наименование
+  norms:
+  - act: gk-osch
+    article: '1020'
+  related: []
+- id: forma-sdelki
+  label_ru: Форма сделки
+  norms:
+  - act: gk-op
+    article: '151'
+  - act: gk-op
+    article: '152'
+  - act: gk-op
+    article: '153'
+  - act: gk-op
+    article: '154'
+  related: []
+- id: gosudarstvennaya-registratsiya-nedvizhimosti
+  label_ru: Государственная регистрация прав на недвижимость и ее последствия
+  norms:
+  - act: gk-op
+    article: '155'
+  related: []
+- id: gosudarstvo-kak-subekt-grazhdanskogo-prava
+  label_ru: Государство как субъект гражданского права (внутренний оборот)
+  norms:
+  - act: gk-op
+    article: '111'
+  - act: gk-op
+    article: '112'
+  related: []
+- id: kollizii-norm
+  label_ru: Коллизии норм (приоритет более поздней и специальной нормы)
+  norms:
+  - act: gk-op
+    article: '58'
+  - act: gk-op
+    article: '71'
+  related: []
+- id: konkursnye-obyazatelstva
+  label_ru: Конкурсные обязательства (публичное обещание награды
+  norms:
+  - act: gk-osch
+    article: '910'
+  - act: gk-osch
+    article: '915'
+  - act: gk-osch
+    article: '916'
+  related: []
+- id: litsenzionnyy-dogovor
+  label_ru: Лицензионный договор на объекты интеллектуальной собственности
+  norms:
+  - act: gk-osch
+    article: '966'
+  related: []
+- id: mnimye-i-pritvornye-sdelki
+  label_ru: Мнимые и притворные сделки
+  norms:
+  - act: gk-op
+    article: '160'
+  related: []
+- id: nakhodka-i-klad
+  label_ru: Находка и клад
+  norms:
+  - act: gk-op
+    article: '245'
+  - act: gk-op
+    article: '247'
+  related: []
+- id: nedostoynyy-naslednik
+  label_ru: Недостойный наследник
+  norms:
+  - act: gk-osch
+    article: '1046'
+  related: []
+- id: neosnovatelnoe-obogashchenie
+  label_ru: Неосновательное обогащение
+  norms:
+  - act: gk-osch
+    article: '953'
+  related: []
+- id: nepoimenovannyy-dogovor
+  label_ru: Непоименованный (непредусмотренный законом) договор
+  norms:
+  - act: gk-op
+    article: '2'
+  - act: gk-op
+    article: '380'
+  related: []
+- id: obshchaya-sobstvennost
+  label_ru: Общая собственность (долевая и совместная)
+  norms:
+  - act: gk-op
+    article: '209'
+  - act: gk-op
+    article: '219'
+  related: []
+- id: obyazatelstvo-ponyatie
+  label_ru: Понятие обязательства
+  norms:
+  - act: gk-op
+    article: '268'
+  related: []
+- id: otchuzhdenie-imushchestva-podopechnogo
+  label_ru: Отчуждение имущества подопечного с согласия органов опеки и попечительства
+  norms: []
+  related: []
+- id: otkaz-ot-nasledstva
+  label_ru: Отказ от наследства
+  norms:
+  - act: gk-osch
+    article: '1074'
+  related: []
+- id: otvetstvennost-yuridicheskogo-lica
+  label_ru: Ответственность юридического лица (в т.ч. за действия органа)
+  norms:
+  - act: gk-op
+    article: '44'
+  related: []
+- id: ponyatie-yuridicheskogo-litsa
+  label_ru: Понятие и признаки юридического лица
+  norms:
+  - act: gk-op
+    article: '33'
+  related: []
+- id: poruchitelstvo-i-garantiya
+  label_ru: Поручительство и гарантия как способы обеспечения
+  norms:
+  - act: gk-op
+    article: '336'
+  related: []
+- id: pravosposobnost-yuridicheskogo-lica
+  label_ru: Правоспособность юридического лица (общая и специальная)
+  norms:
+  - act: gk-op
+    article: '35'
+  related: []
+- id: pravosubektnost-fizicheskikh-lits
+  label_ru: Правосубъектность и правоспособность физических лиц
+  norms:
+  - act: gk-op
+    article: '13'
+  - act: gk-op
+    article: '14'
+  related: []
+- id: predely-osushchestvleniya-prav
+  label_ru: Пределы осуществления гражданских прав (добросовестность, разумность, справедливость)
+  norms:
+  - act: gk-op
+    article: '8'
+  related: []
+- id: predmet-i-metod-grazhdanskogo-prava
+  label_ru: Предмет и метод гражданского права, равенство и независимость участников
+  norms:
+  - act: gk-op
+    article: '1'
+  related: []
+- id: prekrashchenie-obyazatelstva-aktom-gosorgana
+  label_ru: Прекращение обязательства на основании акта государственного органа
+  norms:
+  - act: gk-op
+    article: '375'
+  related: []
+- id: prekrashchenie-prava-sobstvennosti
+  label_ru: Прекращение права собственности
+  norms:
+  - act: gk-op
+    article: '249'
+  - act: gk-op
+    article: '250'
+  - act: gk-op
+    article: '253'
+  - act: gk-op
+    article: '257'
+  related: []
+- id: prezumptsii-v-grazhdanskom-prave
+  label_ru: Презумпции в гражданском праве (назначение, бремя доказывания)
+  norms: []
+  related: []
+- id: prichinnaya-svyaz
+  label_ru: Причинная связь как условие гражданско-правовой ответственности
+  norms:
+  - act: gk-op
+    article: '9'
+  - act: gk-op
+    article: '350'
+  related: []
+- id: priobretatelnaya-davnost
+  label_ru: Приобретательная давность
+  norms:
+  - act: gk-op
+    article: '240'
+  related: []
+- id: prodazha-predpriyatiya
+  label_ru: Продажа предприятия как имущественного комплекса
+  norms:
+  - act: gk-osch
+    article: '493'
+  related: []
+- id: registratsiya-prav-na-dvizhimoe-imushchestvo
+  label_ru: Регистрация прав на движимое имущество (транспортные средства)
+  norms:
+  - act: gk-op
+    article: '117'
+  related: []
+- id: registratsiya-sdelok-i-prav
+  label_ru: Государственная регистрация сделок и прав
+  norms:
+  - act: gk-op
+    article: '155'
+  related: []
+- id: regressnoe-obyazatelstvo
+  label_ru: Регрессное обязательство
+  norms:
+  - act: gk-op
+    article: '289'
+  related: []
+- id: samovolnaya-postroyka
+  label_ru: Самовольная постройка
+  norms:
+  - act: gk-op
+    article: '244'
+  related: []
+- id: solidarnaya-otvetstvennost
+  label_ru: Солидарное обязательство
+  norms:
+  - act: gk-op
+    article: '287'
+  related: []
+- id: solidarnaya-otvetstvennost-gruppy-lits
+  label_ru: Солидарная ответственность и распространение последствий недействительности на группу лиц
+  norms:
+  - act: gk-op
+    article: '157'
+  - act: gk-osch
+    article: '932'
+  related: []
+- id: sostav-nasledstva
+  label_ru: Состав наследства
+  norms:
+  - act: gk-osch
+    article: '1040'
+  related: []
+- id: sovetskoe-nasledie-v-grazhdanskom-prave
+  label_ru: Советское наследие и рецепция советской цивилистической доктрины
+  norms: []
+  related: []
+- id: sposoby-obespecheniya-obyazatelstv
+  label_ru: Способы обеспечения исполнения обязательств
+  norms:
+  - act: gk-op
+    article: '292'
+  related: []
+- id: sposoby-zashchity-grazhdanskikh-prav
+  label_ru: Способы и средства защиты гражданских прав
+  norms:
+  - act: gk-op
+    article: '9'
+  related: []
+- id: storony-i-uchastniki-obyazatelstva
+  label_ru: Стороны и участники обязательства
+  norms:
+  - act: gk-op
+    article: '269'
+  - act: gk-op
+    article: '270'
+  related: []
+- id: tovarnyy-znak
+  label_ru: 'Товарный знак: регистрация, использование, защита права'
+  norms:
+  - act: gk-osch
+    article: '1031'
+  related: []
+- id: transportnaya-ekspeditsiya
+  label_ru: Договор транспортной экспедиции
+  norms:
+  - act: gk-osch
+    article: '708'
+  related: []
+- id: trast
+  label_ru: Траст (доверительная собственность)
+  norms:
+  - act: gk-op
+    article: '188'
+  related: []
+- id: tsennye-bumagi
+  label_ru: Ценные бумаги (понятие, бездокументарная форма, выписка из реестра)
+  norms:
+  - act: gk-op
+    article: '129'
+  - act: gk-op
+    article: '139'
+  related: []
+- id: ugroza-prichineniya-vreda
+  label_ru: Угроза причинения вреда как самостоятельное основание защиты и ответственности
+  norms:
+  - act: gk-op
+    article: '9'
+  - act: gk-osch
+    article: '918'
+  related: []
+- id: ustupka-trebovaniya
+  label_ru: Уступка требования, переход прав кредитора, суброгация
+  norms:
+  - act: gk-op
+    article: '339'
+  - act: gk-op
+    article: '344'
+  related: []
+- id: utrata-grazhdanskikh-prav
+  label_ru: Утрата гражданских прав (лишение, отказ от права, неосуществление права)
+  norms:
+  - act: gk-op
+    article: '7'
+  - act: gk-op
+    article: '8'
+  related: []
+- id: veshchnoe-poruchitelstvo
+  label_ru: Вещное поручительство (залог третьим лицом)
+  norms:
+  - act: gk-op
+    article: '305'
+  related: []
+- id: vindikatsiya-i-veshchnye-iski
+  label_ru: Виндикация и иные вещно-правовые иски
+  norms:
+  - act: gk-op
+    article: '259'
+  - act: gk-op
+    article: '260'
+  - act: gk-op
+    article: '261'
+  - act: gk-op
+    article: '262'
+  related: []
+- id: vozmeshchenie-ekologicheskogo-vreda
+  label_ru: Возмещение экологического вреда (вреда окружающей среде и имуществу природопользователями)
+  norms:
+  - act: gk-osch
+    article: '917'
+  - act: gk-osch
+    article: '934'
+  related: []
+- id: vozmeshchenie-ubytkov
+  label_ru: Возмещение убытков (реальный ущерб, упущенная выгода)
+  norms:
+  - act: gk-op
+    article: '9'
+  - act: gk-op
+    article: '350'
+  related: []
+- id: vozmeshchenie-vreda-zhizni-zdorovyu
+  label_ru: Возмещение вреда, причиненного жизни или здоровью гражданина
+  norms:
+  - act: gk-osch
+    article: '938'
+  - act: gk-osch
+    article: '941'
+  related: []
+- id: zadatok
+  label_ru: Задаток
+  norms:
+  - act: gk-op
+    article: '337'
+  - act: gk-op
+    article: '338'
+  related: []
+- id: zalog-ponyatie
+  label_ru: Залог
+  norms:
+  - act: gk-op
+    article: '299'
+  - act: gk-op
+    article: '328'
+  related: []
+- id: zaveshchanie
+  label_ru: Завещание
+  norms:
+  - act: gk-osch
+    article: '1047'
+  related: []
+
+- id: affilirovannye-litsa
+  label_ru: Аффилированные лица
+  norms:
+  - act: zakon-ao
+    article: '64'
+  related: []
+- id: aktsii
+  label_ru: Акции акционерного общества
+  norms:
+  - act: zakon-ao
+    article: '12'
+  related: []
+- id: ao-s-goskapitalom
+  label_ru: АО с государственным участием
+  norms: []
+  related: []
+- id: dividendy
+  label_ru: Дивиденды
+  norms:
+  - act: zakon-ao
+    article: '22'
+  related: []
+- id: gosudarstvennye-aktivy
+  label_ru: Государственные активы
+  norms:
+  - act: gk-op
+    article: '114'
+  related: []
+- id: imushchestvo-ao
+  label_ru: Имущество акционерного общества
+  norms: []
+  related: []
+- id: ispolnitelnyy-organ-ao
+  label_ru: Исполнительный орган АО
+  norms:
+  - act: zakon-ao
+    article: '33'
+  related: []
+- id: korporativnoe-upravlenie
+  label_ru: Корпоративное управление
+  norms: []
+  related: []
+- id: korporativnye-spory
+  label_ru: Корпоративные споры
+  norms: []
+  related: []
+- id: korporativnyy-sekretar
+  label_ru: Корпоративный секретарь
+  norms: []
+  related: []
+- id: korporatsiya
+  label_ru: Понятие корпорации
+  norms: []
+  related: []
+- id: krupnye-sdelki
+  label_ru: Крупные сделки АО
+  norms:
+  - act: zakon-ao
+    article: '68'
+  - act: zakon-ao
+    article: '70'
+  related: []
+- id: krupnyy-aktsioner
+  label_ru: Крупный акционер (участник) АО
+  norms:
+  - act: zakon-ao
+    article: '1'
+  - act: zakon-ao
+    article: '14'
+  related: []
+- id: obshchee-sobranie-aktsionerov
+  label_ru: Общее собрание акционеров
+  norms:
+  - act: zakon-ao
+    article: '36'
+  related: []
+- id: otvetstvennost-dolzhnostnykh-lits
+  label_ru: Ответственность должностных лиц АО
+  norms:
+  - act: zakon-ao
+    article: '63'
+  related: []
+- id: prava-aktsionerov
+  label_ru: Права акционеров
+  norms:
+  - act: zakon-ao
+    article: '25'
+  related: []
+- id: proizvodnyy-isk
+  label_ru: Производный иск акционера
+  norms:
+  - act: zakon-ao
+    article: '63'
+  related: []
+- id: publichnaya-kompaniya
+  label_ru: Публичная компания
+  norms:
+  - act: zakon-ao
+    article: 4-1
+  related: []
+- id: reorganizatsiya-ao
+  label_ru: Реорганизация АО
+  norms:
+  - act: zakon-ao
+    article: '71'
+  - act: zakon-ao
+    article: '83'
+  related: []
+- id: sdelki-s-zainteresovannostyu
+  label_ru: Сделки с заинтересованностью
+  norms:
+  - act: zakon-ao
+    article: '71'
+  - act: zakon-ao
+    article: '73'
+  related: []
+- id: sovet-direktorov
+  label_ru: Совет директоров АО
+  norms:
+  - act: zakon-ao
+    article: '52'
+  - act: zakon-ao
+    article: '62'
+  related: []
+- id: ustavnyy-kapital-ao
+  label_ru: Уставный капитал АО
+  norms:
+  - act: zakon-ao
+    article: '10'
+  - act: zakon-ao
+    article: '21'
+  related: []
+- id: vykup-aktsiy
+  label_ru: Выкуп акций обществом
+  norms:
+  - act: zakon-ao
+    article: '28'
+  related: []
+- id: zashchita-kreditorov
+  label_ru: Защита кредиторов АО
+  norms:
+  - act: zakon-ao
+    article: '26'
+  related: []
+- id: zashchita-minoritariev
+  label_ru: Защита миноритарных акционеров
+  norms:
+  - act: zakon-ao
+    article: '63'
+  related: []

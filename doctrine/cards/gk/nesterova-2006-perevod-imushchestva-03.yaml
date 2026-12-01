@@ -1,0 +1,37 @@
+id: nesterova-2006-perevod-imushchestva-03
+source_id: nesterova-2006-gossobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: 293
+  section: Перевод государственного имущества из одного вида собственности в другой
+  anchor: необходимо законодательно регламентировать процедуру перевода имущества
+norms_at_source:
+- act: gk-op
+  article: '192'
+  point: '6'
+  edition: ред. 2006
+concepts:
+- gosudarstvennaya-sobstvennost
+position_type: de-lege-ferenda
+thesis: Нужно законодательно урегулировать перевод имущества между видами госсобственности
+position: Нестерова на материале судебных споров показывает, что при отсутствии единой процедуры передачи
+  имущества из республиканской собственности в коммунальную и обратно суды и органы расходятся в вопросе,
+  кто вправе принимать решение (правительство, терком, аким). Она заключает, что процедуру перевода необходимо
+  регламентировать законом, а также установить общие принципы деления на республиканскую и коммунальную
+  собственность.
+quote:
+  text: необходимо законодательно регламентировать процедуру перевода имущества из одного вида
+  page: 293
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: П. 6 ст. 192 ГК о порядке, определяемом Правительством, включен Законом от 21.05.2002 (сноска на
+  с. 291).

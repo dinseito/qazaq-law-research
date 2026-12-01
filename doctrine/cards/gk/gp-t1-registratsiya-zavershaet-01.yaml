@@ -1,0 +1,40 @@
+id: gp-t1-registratsiya-zavershaet-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 5, § 4
+  anchor: Регистрация сама по себе не порождает, не изменяет
+norms_at_source:
+- act: gk-op
+  article: '118'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '155'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- yuridicheskie-fakty
+- veshchnye-prava
+position_type: interpretation
+thesis: Регистрация завершает возникновение права, но сама его не порождает
+position: Автор рассматривает обязательную регистрацию как особый юридический факт, который не создает
+  права, а завершает его возникновение. До регистрации право уже подлежит защите, но отчуждать его нельзя.
+  Регистрация должна быть проведена по одностороннему требованию приобретателя, даже если отчуждатель
+  возражает.
+quote:
+  text: но она завершает их возникновение (изменение, прекращение)
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

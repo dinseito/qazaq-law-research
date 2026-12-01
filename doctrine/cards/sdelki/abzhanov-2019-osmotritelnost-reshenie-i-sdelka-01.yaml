@@ -1,0 +1,38 @@
+id: abzhanov-2019-osmotritelnost-reshenie-i-sdelka-01
+source_id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: необходимость доказывания того, знал ли банк
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '11'
+  edition: ред. 2019
+concepts:
+- resheniya-sobraniy
+- nedeystvitelnost-sdelki
+- dobrosovestnost
+position_type: interpretation
+thesis: Недействительность сделки с банком зависит от того, знал ли он о нарушении
+position: Абжанов считает, что необходимость доказывать, знал ли банк о процедурном нарушении товарищества
+  или должен был знать, вытекает из п. 11 ст. 159 ГК. Он обосновывает это презумпцией добросовестности
+  контрагента и тем, что процедура созыва собрания находится вне его контроля. Поэтому недействительность
+  решения собрания, по его мнению, не должна обязательно влечь недействительность сделки, заключенной
+  во исполнение этого решения.
+quote:
+  text: вытекает из содержания нормы п. 11 ст. 159 ГК РК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нумерация п. 11 ст. 159 ГК дана по тексту автора (ред. 2019).

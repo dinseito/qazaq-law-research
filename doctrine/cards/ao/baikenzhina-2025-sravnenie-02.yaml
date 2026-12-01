@@ -1,0 +1,30 @@
+id: baikenzhina-2025-sravnenie-02
+source_id: baikenzhina-2025-korporativnye-spory-sravnenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 8
+  section: Conclusion
+  anchor: is possible and desirable, but requires a step-by-step
+norms_at_source: []
+concepts:
+- korporativnye-spory
+position_type: de-lege-ferenda
+thesis: Заимствование иностранных подходов к корпоративным спорам возможно и желательно поэтапно
+position: Авторы заключают, что адаптация иностранных институциональных подходов к разрешению корпоративных
+  споров в Казахстане возможна и желательна, но требует поэтапного, продуманного и учитывающего контекст
+  внедрения; успех зависит от правовой реформы, институциональной поддержки и правовой грамотности бизнеса.
+quote:
+  text: is possible and desirable, but requires a step-by-step, thoughtful and contextual implementation
+  page: PDF 8
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 112.

@@ -1,0 +1,36 @@
+id: komm-gk-op-isk-o-priznanii-prava-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 259 ГК (Общая часть)
+  anchor: прекратив, таким образом, споры о правовой
+norms_at_source:
+- act: gk-op
+  article: '259'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- vindikatsiya-i-veshchnye-iski
+- veshchnye-prava
+position_type: interpretation
+thesis: Иск о признании права собственности закреплен как самостоятельный вещный иск
+position: В отличие от ГК КазССР и нового ГК РФ, по комментарию, ст. 259 предусматривает иск о признании
+  права как самостоятельное вещно-правовое требование. Это прекратило споры о том, считать его виндикационным,
+  негаторным или договорным.
+quote:
+  text: прекратив, таким образом, споры о правовой природе такого иска
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сравнение с ГК РФ приведено как оценка авторов комментария о нормативной новизне ст. 259. Авторы
+  отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998 г.

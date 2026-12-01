@@ -1,0 +1,34 @@
+id: karagusov-2024-korp-pravo-ao-too-kriteriy-01
+source_id: karagusov-2024-korporativnoe-pravo-konferentsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: В. Заметки в связи с выступлением, п. 5
+  anchor: уставный капитал АО формируется за счет выпуска и размещения акций
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+- aktsii
+position_type: definition
+thesis: 'Единственное различие АО и ТОО: капитал АО формируется выпуском акций'
+position: 'Карагусов настаивает, что АО является формой крупного предпринимательства, а ТОО подходит для
+  малого и среднего бизнеса. Разграничивающий критерий он видит в том, что уставный капитал АО формируется
+  выпуском и размещением акций, а число участников для различия не годится: любая компания может быть
+  учреждена одним лицом. Мнение о числе акционеров как критерии он называет необоснованным.'
+quote:
+  text: единственное, в чем эта разница заключается
+  page: null
+relations:
+  disputes:
+  - karagusov-2024-kaldybaev-chislo-uchastnikov-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Полемика с Климкиным упомянута без библиографии, поэтому вторичная карточка по нему не заведена.

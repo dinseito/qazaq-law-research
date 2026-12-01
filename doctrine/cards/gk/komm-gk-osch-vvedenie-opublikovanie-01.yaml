@@ -1,0 +1,30 @@
+id: komm-gk-osch-vvedenie-opublikovanie-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к Закону о введении в действие ГК (Особенная часть), п. 1
+  anchor: Такое положение явно противоречит пункту 4 статьи 4 Конституции
+norms_at_source: []
+concepts:
+- kodifikatsiya-gk-rk
+position_type: critique
+thesis: Немедленное введение Особенной части противоречило Конституции
+position: Комментарий указывает, что введение Особенной части в действие в день подписания, до завершения
+  официального опубликования, явно противоречило п. 4 ст. 4 Конституции. Для исправления положения Пленум
+  Верховного суда разъяснил, что применять кодексы можно только после опубликования.
+quote:
+  text: Такое положение явно противоречит пункту 4 статьи 4 Конституции Республики Казахстан
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Норма Конституции, а не ГК: norms_at_source пуст. Оценка относится к 1999 г.'

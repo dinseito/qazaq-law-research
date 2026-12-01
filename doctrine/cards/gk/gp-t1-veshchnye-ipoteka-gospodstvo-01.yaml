@@ -1,0 +1,31 @@
+id: gp-t1-veshchnye-ipoteka-gospodstvo-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 15, § 1. Понятие вещных прав
+  anchor: залогодержатель имеет как бы право вето
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- ipoteka
+position_type: interpretation
+thesis: При ипотеке фактическое господство над вещью выражено как право вето
+position: Авторы предостерегают от упрощенного понимания признака фактического господства над вещью. При
+  ипотеке залогодатель остается в имуществе, но господство залогодержателя состоит в ограничении права
+  собственника распоряжаться вещью без согласия залогодержателя, то есть в своего рода праве вето.
+quote:
+  text: залогодержатель имеет как бы право вето на распоряжение заложенной вещью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

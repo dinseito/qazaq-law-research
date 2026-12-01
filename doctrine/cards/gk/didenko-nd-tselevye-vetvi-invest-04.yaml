@@ -1,0 +1,35 @@
+id: didenko-nd-tselevye-vetvi-invest-04
+source_id: didenko-nd-tselevye-vetvi
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Целевые ветви права (А. Диденко)
+  anchor: назвал такое явление удвоенной комплексностью
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+- investitsii
+- sistema-prava
+position_type: critique
+thesis: Инвестиционное и предпринимательское право не могут пересекаться по объему
+position: 'Диденко возражает М. Сулейменову, допускающему перекрещивание объемов инвестиционного и предпринимательского
+  права: он называет это удвоенной комплексностью и считает недоказанным выделение инвестиционного права
+  в комплексное правовое образование. Даже при признании инвестиционного права целевой ветвью оно, по
+  его мнению, стояло бы в одном ряду с предпринимательским без пересечения, поскольку институты принадлежат
+  отраслям права, а не комплексным образованиям.'
+quote:
+  text: Я бы назвал такое явление удвоенной комплексностью
+  page: null
+relations:
+  disputes:
+  - suleimenov-2011-invest-kompleks-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Год статьи в тексте не указан.

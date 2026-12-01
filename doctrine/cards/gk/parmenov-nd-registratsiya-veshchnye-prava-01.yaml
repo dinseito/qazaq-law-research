@@ -1,0 +1,37 @@
+id: parmenov-nd-registratsiya-veshchnye-prava-01
+source_id: parmenov-nd-zemelnye-uchastki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Защита прав граждан на земельные участки
+  anchor: Подобное мнение является ошибочным
+norms_at_source:
+- act: gk-op
+  article: '118'
+  point: null
+  edition: ред. 2015
+concepts:
+- veshchnye-prava
+- pravo-sobstvennosti-soderzhanie
+position_type: interpretation
+thesis: Одних акта акима и госакта недостаточно, право возникает с регистрации
+position: Автор называет ошибочным мнение граждан о том, что акта местного исполнительного органа и государственного
+  акта на землю достаточно для возникновения права на участок. Право собственности и право землепользования,
+  по его мнению, вещные права и в силу ст. 118 ГК возникают с момента государственной регистрации, а при
+  споре приоритет имеют зарегистрированные права.
+quote:
+  text: Право собственности и право землепользования являются вещными правами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Опирается также на Земельный кодекс и Закон о государственной регистрации прав на недвижимое имущество
+  (в кодах актов отсутствуют). Слова «Подобное мнение является ошибочным» вынесены в anchor.

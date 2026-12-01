@@ -1,0 +1,38 @@
+id: komm-gk-op-vina-povedencheskaya-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 359 ГК (Общая часть)
+  anchor: Комментируемая статья раскрывает вину через поведенческие категории
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- vina-kak-uslovie-otvetstvennosti
+position_type: interpretation
+thesis: Вина по ст. 359 определяется через непринятие мер, а не через психологию
+position: 'Комментарий считает, что ст. 359 изменила понятие вины: вместо умысла и неосторожности вина
+  выявляется через поведение нарушителя, не принявшего всех зависящих от него мер. Умысел и неосторожность
+  не теряют значения (например, при вине обеих сторон), но критерий установления вины смещается к оценке
+  использования возможности предотвратить нарушение.'
+quote:
+  text: критерий установления вины явно сместился к оценке использования должником возможности предотвращения
+    нарушения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сравнение с ГК КазССР (ст. 212) приведено в самом комментарии.

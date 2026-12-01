@@ -1,0 +1,37 @@
+id: gp-t1-bankovskoe-zakonodatelstvo-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 2, § 2
+  anchor: явно нарушало принципы размежевания между гражданской
+norms_at_source:
+- act: gk-op
+  article: '3'
+  point: '3'
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- kodifikatsiya-i-rol-gk
+- sistema-prava
+position_type: critique
+thesis: Приоритет банковского законодательства над ГК (1995) нарушал размежевание отраслей
+position: 'Авторы критикуют изменение п. 3 ст. 3 ГК Указом 1995 года, отдавшее приоритет банковскому законодательству
+  при любых противоречиях: оно нарушало принципы размежевания гражданского и иных отраслей права. По их
+  оценке, редакция 1998 года восстановила эти принципы: вертикальные банковские отношения регулирует банковское
+  законодательство, горизонтальные отношения банков с клиентами гражданское.'
+quote:
+  text: явно нарушало принципы размежевания между гражданской
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка относится к редакциям п. 3 ст. 3 ГК 1995 и 1998 годов; действующую редакцию нужно проверять
+  отдельно.

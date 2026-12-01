@@ -1,0 +1,34 @@
+id: akimbekova-2025-reorg-universalnoe-pravopreemstvo-01
+source_id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 10
+  section: Заключение
+  anchor: Центральным элементом данного правового механизма
+norms_at_source:
+- act: zakon-ao
+  article: '83'
+  point: '1'
+  edition: ред. 2025
+concepts:
+- reorganizatsiya-ao
+position_type: interpretation
+thesis: 'Центр присоединения АО: универсальное правопреемство, закрепляемое передаточным актом'
+position: Авторы считают центральным элементом присоединения институт универсального правопреемства, юридически
+  закрепляемого утверждением передаточного акта, который определяет объем переходящих активов, прав и
+  обязательств.
+quote:
+  text: Центральным элементом данного правового механизма выступает институт универсального правопреемства
+  page: PDF 10
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 129.

@@ -1,0 +1,30 @@
+id: baikenzhina-2025-sravnenie-03
+source_id: baikenzhina-2025-korporativnye-spory-sravnenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 8
+  section: Table 1
+  anchor: The possibility of filing a claim in
+norms_at_source: []
+concepts:
+- zashchita-minoritariev
+- korporativnye-spory
+position_type: de-lege-ferenda
+thesis: Иск миноритария в интересах общества из США и Великобритании требует изменения закона
+position: В таблице 1 авторы предлагают рассмотреть заимствование из США и Великобритании производных
+  и коллективных исков, то есть возможности подать иск в интересах общества миноритарным акционером, и
+  отмечают, что это потребует законодательных изменений.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 112. Таблица двухколоночная, поэтому дословная цитата не взята. Нормы РК авторы
+  не называют.

@@ -1,0 +1,34 @@
+id: suleimenov-2021-analogiya-neobkhodima-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 95
+  section: 30.3-30.4. Применение гражданского законодательства по аналогии (гл. 30)
+  anchor: аналогия абсолютно необходима
+norms_at_source:
+- act: gk-op
+  article: '5'
+  edition: ред. 2021
+concepts:
+- analogiya-zakona-i-prava
+position_type: interpretation
+thesis: В гражданском праве аналогия абсолютно необходима
+position: 'Сулейменов называет применение законодательства по аналогии чисто гражданско-правовым явлением.
+  В публичном, особенно уголовном, праве она недопустима, а в гражданском необходима, поскольку правомерно
+  любое не запрещенное законом действие: без аналогии лицо, совершившее правомерное, но не предусмотренное
+  законом действие, осталось бы беззащитным перед нарушителями.'
+quote:
+  text: В гражданском праве, напротив, аналогия абсолютно необходима
+  page: 95
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

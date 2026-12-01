@@ -1,0 +1,38 @@
+id: komm-gk-op-poruchitelstvo-sroki-presekatelnye-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 336 ГК (Общая часть)
+  anchor: Следовательно, указанные сроки являются пресекательными
+norms_at_source:
+- act: gk-op
+  article: '336'
+  point: '6'
+  edition: ред. 1998
+concepts:
+- poruchitelstvo-i-garantiya
+- iskovaya-davnost
+position_type: interpretation
+thesis: Сроки прекращения гарантии и поручительства по ст. 336 пресекательные
+position: 'Комментарий толкует предельные сроки по п. 6 ст. 336 (один год, а для бессрочных и по востребованию
+  два года) как пресекательные: их истечение прекращает не только право на иск, но и саму гарантию или
+  поручительство. Поэтому правила восстановления сроков исковой давности к ним не применяются. Срок, прямо
+  указанный в договоре, по мнению авторов, должен быть больше срока основного обязательства.'
+quote:
+  text: Следовательно, указанные сроки являются пресекательными
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нумерация пунктов дана по комментарию; позиция высказана по ст. 336 ГК в редакции 1997 г.

@@ -1,0 +1,36 @@
+id: shiktybaev-2016-osporimaya-01
+source_id: shiktybaev-2016-semantika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Семантика и правовая природа оспоримой сделки
+  anchor: Оспоримая сделка это категория процессуального права
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- osporimaya-sdelka
+- nedeystvitelnost-sdelki
+position_type: definition
+thesis: Оспоримая сделка есть процессуальная категория между сделкой и недействительной сделкой
+position: По Шиктыбаеву, оспоримость отражает сомнение заинтересованного лица, а не порок самой сделки,
+  поэтому оспоримая сделка не вид недействительной. Она появляется с предъявлением иска и до вступления
+  решения суда в силу остается и действительной, и оспоримой; затем либо сохраняет действительность, либо
+  становится недействительной.
+quote:
+  text: Оспоримая сделка это категория процессуального права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор выводит схему «сделка - оспоримая сделка - недействительная сделка» и считает оспоримость
+  свойством любого правового акта. Позиция высказана к ГК до 10.03.2017.

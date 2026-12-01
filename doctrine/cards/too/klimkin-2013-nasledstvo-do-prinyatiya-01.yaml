@@ -1,0 +1,37 @@
+id: klimkin-2013-nasledstvo-do-prinyatiya-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 35 Закона о ТОО
+  anchor: Закон не содержит ответа на вопрос, какова процедура
+norms_at_source:
+- act: zakon-too
+  article: '35'
+  point: null
+  edition: ред. 2013
+concepts:
+- perekhod-doli
+- nasledovanie
+- raspredelenie-chistogo-dokhoda
+position_type: interpretation
+thesis: До принятия наследства голоса умершего не учитываются, доход не распределяется
+position: Климкин отмечает, что Закон не определяет порядок голосования и распределения чистого дохода
+  в период между открытием наследства и его принятием. По его мнению, в этот период голосование в высшем
+  органе должно проводиться без голосов умершего участника, а чистый доход распределению не подлежит.
+quote:
+  text: голосование в высшем органе товарищества должно проводиться без учета голосов, принадлежавших
+    умершему участнику
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция выведена автором для пробела в Законе.

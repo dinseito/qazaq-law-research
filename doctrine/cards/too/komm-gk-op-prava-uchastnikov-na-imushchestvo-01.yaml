@@ -1,0 +1,39 @@
+id: komm-gk-op-prava-uchastnikov-na-imushchestvo-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 36 ГК (Общая часть)
+  anchor: моносубъектная собственность юридического лица
+norms_at_source:
+- act: gk-op
+  article: '36'
+  edition: ред. 1998
+concepts:
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+- pravo-na-dolyu-v-imushchestve
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: interpretation
+thesis: У участников хозтоварищества только обязательственное право, имущество принадлежит юрлицу
+position: 'Участникам хозяйственного товарищества и кооператива, по мнению авторов, принадлежит лишь обязательственное
+  право: они вправе претендовать на долю в суммарном выражении, но не на часть вещей. Имущество товарищества
+  есть не общая собственность участников, а моносубъектная собственность юридического лица. Акционер имеет
+  право собственности только на акции.'
+quote:
+  text: это не общая собственность членов товарищества (кооператива), а моносубъектная собственность юридического
+    лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция по состоянию на 1998 г. и по редакции ст. 36 ГК того времени.

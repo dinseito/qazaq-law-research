@@ -1,0 +1,39 @@
+id: suleimenov-2001-zaym-edinyy-dogovor-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 36. Заем
+  anchor: ГК избрал другое решение вопроса, установив конструкцию единого договора займа
+norms_at_source:
+- act: gk-osch
+  article: '715'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-zaima
+- realnyy-i-konsensualnyy-dogovor
+- bankovskiy-zaym
+position_type: interpretation
+thesis: ГК избрал единый договор займа, реальный или консенсуальный
+position: Авторы поясняют, что ГК не разделил заем и кредитный договор, как в РФ, а установил единый договор
+  займа, который по усмотрению сторон может быть реальным или консенсуальным. Допущение консенсуального
+  займа, по их мнению, требует пересмотра традиционного взгляда на заем как односторонний договор. Кредит
+  они считают экономической категорией, а заем правовой формой того же отношения.
+quote:
+  text: данное общественное отношение с экономической точки зрения является кредитным, а с правовой -
+    заемным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

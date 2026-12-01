@@ -1,0 +1,37 @@
+id: gp-t1-universalnye-sredstva-zashchity-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 1, § 3
+  anchor: законодательство выработало универсальные средства его защиты
+norms_at_source:
+- act: gk-op
+  article: '9'
+  point: '1'
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- sposoby-zashchity-grazhdanskikh-prav
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Возмещение убытков применимо и без прямого указания закона или договора
+position: Авторы считают, что защита гражданских прав носит абсолютный характер, поэтому есть универсальные
+  средства (прежде всего возмещение убытков, признание права, пресечение нарушающих действий), применимые
+  независимо от их закрепления в законе или договоре. Отказ судей взыскать убытки по мотиву отсутствия
+  прямого указания они оценивают как свидетельство юридической неграмотности. Неустойка и задаток, напротив,
+  требуют прямого предписания.
+quote:
+  text: универсальные средства его защиты, которые применимы во всех случаях нарушений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

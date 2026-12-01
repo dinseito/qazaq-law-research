@@ -1,0 +1,33 @@
+id: klimkin-2006-bytovye-uslugi-02
+source_id: klimkin-2006-otgranichenie-sdelok
+evidence: primary
+reported_in: null
+locator:
+  page: 244
+  section: Отграничение сделок от действий неюридического характера
+  anchor: рискуют привнести в них известную неопределенность
+norms_at_source: []
+concepts:
+- ponyatie-sdelki
+position_type: critique
+thesis: Законодательное отграничение бытовых услуг от сделок внесет неопределенность
+position: Климкин возражает против предложения Басина закрепить в статье о сделке правило, что действия
+  близких лиц по бытовой помощи не признаются сделками. По его оценке, попытки «четкого» разграничения
+  таких отношений на уровне закона вряд ли приведут к стабильности гражданских правоотношений и, как представляется,
+  рискуют внести в них неопределенность. Предложение он связывает с влиянием англо-американского понятия
+  consideration (с. 240).
+quote:
+  text: рискуют привнести в них известную неопределенность
+  page: 244
+relations:
+  disputes:
+  - basin-2002-sdelka-neyuridicheskie-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана после принятия Особенной части ГК (1999) и до 2003 г.

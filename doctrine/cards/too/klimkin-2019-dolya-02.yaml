@@ -1,0 +1,40 @@
+id: klimkin-2019-dolya-02
+source_id: klimkin-2019-zigzagi
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: перекочевало
+locator:
+  page: 91
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '36'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- dolya-v-too
+- pravo-na-dolyu-v-imushchestve
+position_type: critique
+thesis: Выражение «доля в имуществе ТОО» некорректно
+position: 'Климкин считает некорректным выражение «доля в имуществе ТОО», которое перешло в нормативное
+  постановление ВС из Закона о ТОО: оно создает впечатление вещных прав участников на имущество товарищества,
+  тогда как по п. 2 ст. 36 ГК у участников обязательственные права.'
+quote:
+  text: может создать впечатление о наличии у участников вещных прав на имущество товарищества
+  page: 91
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '3'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата взята из подборки, составленной самими авторами; источник и страница указаны в подборке
+  перед выдержкой. Исправлено в 0.3: в 0.1 источником ошибочно указан Вестник ИЗПИ.'

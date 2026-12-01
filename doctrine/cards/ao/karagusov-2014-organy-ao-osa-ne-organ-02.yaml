@@ -1,0 +1,47 @@
+id: karagusov-2014-organy-ao-osa-ne-organ-02
+source_id: karagusov-2014-organy-ao-dobrosovestnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 5. Общее собрание акционеров как «высший орган»
+  anchor: с большой долей условности
+norms_at_source:
+- act: zakon-ao
+  article: '36'
+  point: null
+  edition: ред. 2014
+- act: zakon-ao
+  article: '14'
+  point: null
+  edition: ред. 2014
+- act: gk-op
+  article: '37'
+  point: '2'
+  edition: ред. 2014
+concepts:
+- obshchee-sobranie-aktsionerov
+- organy-yuridicheskogo-lica
+position_type: critique
+thesis: Общее собрание акционеров лишь условно можно назвать органом АО
+position: Автор полагает, что с позиций ГК называть общее собрание акционеров органом АО можно только
+  с большой долей условности. Орган формируется назначением или избранием (п. 2 ст. 37 ГК), а собрание
+  так не формируется, его состав нестабилен, акционеры не должностные лица и не отвечают за законность
+  деятельности общества. Единственным органом, уполномоченным управлять, он считает орган управления,
+  а ответственность за ведение дел с акционеров снимает, оставляя за ними обязанность сформировать надлежащие
+  органы.
+quote:
+  text: называть ОСА органом АО (даже с учетом его исключительной компетенции) можно с большой долей условности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Эта же мысль развита в более поздней работе автора (2020, п. 7), где карточка не дублируется. Сравнительные
+  ссылки автора на германское и российское право не включены.

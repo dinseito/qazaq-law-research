@@ -1,0 +1,36 @@
+id: kaudyrov-2019-ravenstvo-st2-realnoe-02
+source_id: kaudyrov-2019-prozrachnost-bankovskikh-zaymov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Гражданско-правовые способы обеспечения прозрачности банковских займов (Т. Каудыров), 3. Законодательные
+    меры обеспечения прозрачности банковских займов
+  anchor: Механическое, формальное применение нормы статьи 2
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 2019
+concepts:
+- printsipy-grazhdanskogo-prava
+- bankovskiy-zaym
+position_type: critique
+thesis: Формальное равенство по ст. 2 ГК поощряет фактическое неравенство банка и заемщика
+position: Каудыров считает, что в отношениях банка и заемщика необходимо добиваться реального, а не формального
+  равенства сторон. Механическое применение нормы ст. 2 ГК о равенстве участников гражданских правоотношений,
+  по его мнению, поощряло бы фактическое неравенство сторон договора банковского займа. Он выделяет договорную,
+  информационную и процессуальную диспропорции и предлагает заимствовать зарубежный опыт.
+quote:
+  text: будет поощрением фактического неравенства сторон договора банковского займа
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана до реформ законодательства о банковском займе после 2019 г.

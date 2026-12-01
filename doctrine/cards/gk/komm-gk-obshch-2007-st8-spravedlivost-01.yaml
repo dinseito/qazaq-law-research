@@ -1,0 +1,40 @@
+id: komm-gk-obshch-2007-st8-spravedlivost-01
+source_id: komm-gk-obshch-2007
+evidence: secondary-quote
+reported_in:
+  source_id: didenko-nd-spravedlivost
+  section: Категория справедливости в частном праве (А. Диденко)
+  anchor: вносит в осуществление права этические принципы
+locator:
+  page: null
+  section: Категория справедливости в частном праве (А. Диденко)
+  anchor: вносит в осуществление права этические принципы
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '4'
+  edition: ред. на момент статьи (год не указан)
+concepts:
+- dobrosovestnost
+- printsipy-grazhdanskogo-prava
+position_type: interpretation
+thesis: Комментарий вносит в п. 4 ст. 8 ГК этические начала справедливости
+position: По цитате Диденко, Комментарий к ГК РК (Общая часть) под ред. М. Сулейменова толкует п. 4 ст.
+  8 ГК как вносящий в осуществление права этические принципы справедливости и добросовестности. Как пример
+  приведено несправедливое определение долей расходов и доходов участников общей деятельности явно не
+  по степени участия.
+quote:
+  text: 'вносит в осуществление права этические принципы: справедливость, добросовестность'
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата сверена только по статье Диденко, а не по Комментарию; ссылка автора: Комментарий, изд.
+  3, 2007, с. 114-115 (точная страница не указана). Автор данного комментария к ст. 8 в тексте не назван.'

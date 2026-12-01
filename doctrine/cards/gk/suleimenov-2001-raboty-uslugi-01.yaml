@@ -1,0 +1,37 @@
+id: suleimenov-2001-raboty-uslugi-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 32. Подряд, п. 2. Договор подряда в системе ГК
+  anchor: Прежде всего, следует различать работы и услуги
+norms_at_source:
+- act: gk-osch
+  article: '683'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-podryada
+- dogovor-okazaniya-uslug
+position_type: interpretation
+thesis: Работа ведет к изменению материального мира, услуга нет; граница условна
+position: 'Авторы разграничивают подряд и возмездное оказание услуг: под работой понимаются действия неюридического
+  характера, ведущие к заметным изменениям во внешнем материальном мире, а услуги дают нематериализованный
+  результат или меняют духовную либо физическую сферу заказчика. Перечень исключений в ст.683 ГК они считают
+  условным и отмечают, что ряд услуг на практике охватывает и фактические, и юридические действия.'
+quote:
+  text: Все отграничения здесь, как видим, весьма условны.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

@@ -1,0 +1,36 @@
+id: makhanov-2019-korp-sekretar-oklad-kompetentsiya-soveta-03
+source_id: makhanov-2019-korporativnyy-sekretar
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Определение размера должностного оклада
+  anchor: определение должностного оклада является исключительной компетенцией совета директоров
+norms_at_source:
+- act: zakon-ao
+  article: '53'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- korporativnyy-sekretar
+- sovet-direktorov
+position_type: interpretation
+thesis: Оклад корпоративного секретаря определяет только совет директоров
+position: 'Маханов толкует подп. 10-1 п. 2 ст. 53 Закона об АО буквально: определение оклада корпоративного
+  секретаря входит в исключительную компетенцию совета директоров. Практику, когда штатное расписание
+  утверждает исполнительный орган, а совет лишь одобряет, он считает нарушением закона и независимости
+  секретаря.'
+quote:
+  text: определение должностного оклада является исключительной компетенцией совета директоров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор также ссылается на «аналогию права»; в действующей редакции подп. 10-1 п. 2 ст. 53 сохраняется.

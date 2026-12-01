@@ -1,0 +1,37 @@
+id: suleimenov-2001-faktoring-cessiya-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 37. Финансирование под уступку денежного требования (факторинг)
+  anchor: является разновидностью общегражданской цессии
+norms_at_source:
+- act: gk-osch
+  article: '729'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- finansirovanie-pod-ustupku
+- pravo-trebovaniya
+position_type: interpretation
+thesis: Факторинг есть разновидность цессии со специальным субъектом и объектом
+position: 'Авторы считают договор финансирования под уступку денежного требования разновидностью общегражданской
+  цессии, выделенной в отдельное обязательство по специфике субъектного состава и объекта: финансовый
+  агент действует профессионально, предмет только денежные требования. Они выводят из законодательства
+  о лицензировании и банковского законодательства необходимость специальной лицензии для финансового агента.'
+quote:
+  text: является разновидностью общегражданской цессии
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Вывод о лицензировании финансового агента отличается по формулировке от карточки suleimenov-2002-faktoring-licenz-01
+  (другой источник, законодательство на 31.12.2001); сопоставлять осторожно.

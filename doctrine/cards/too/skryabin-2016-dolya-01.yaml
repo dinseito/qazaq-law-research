@@ -1,0 +1,37 @@
+id: skryabin-2016-dolya-01
+source_id: skryabin-2016-dolya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые особенности правового режима доли
+  anchor: 1) законодательное определение доли
+norms_at_source:
+- act: zakon-too
+  article: '28'
+  point: '4'
+  edition: ред. 2016
+concepts:
+- dolya-v-too
+- pravo-na-dolyu-v-imushchestve
+position_type: interpretation
+thesis: Доля есть обязательственное право
+position: 'Скрябин считает законодательное определение доли в ТОО как обязательственного права оптимальным.
+  Это относительное правоотношение: обязанными лицами могут быть само ТОО и обладатели других долей; при
+  выкупе доли самим ТОО кредитор и должник совпадают.'
+quote:
+  text: законодательное определение доли в уставном капитале ТОО как обязательственного права нам представляется
+    оптимальным
+  page: null
+relations:
+  disputes:
+  - didenko-nd-dolya-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Скрябин ссылается не на п. 4 ст. 28 Закона о ТОО явно; привязка к норме сделана составителем, сверить.

@@ -1,0 +1,36 @@
+id: makhanov-2019-korp-sekretar-ne-dolzhnostnoe-litso-01
+source_id: makhanov-2019-korporativnyy-sekretar
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Назначение
+  anchor: не является должностным лицом компании
+norms_at_source:
+- act: zakon-ao
+  article: '53'
+  point: '2'
+  edition: ред. 2019
+concepts:
+- korporativnyy-sekretar
+- sovet-direktorov
+position_type: definition
+thesis: Корпоративный секретарь работник по трудовому договору, не должностное лицо
+position: 'Маханов считает, что корпоративный секретарь не должностное лицо компании и не участвует в
+  управлении и предпринимательской деятельности: он работник, которого совет директоров назначает на основании
+  трудового договора. Порядок назначения определяется уставом, положением и локальными актами.'
+quote:
+  text: не является должностным лицом компании и не имеет отношения к управлению
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор – практикующий корпоративный секретарь АО. Подпункт 10-1 п. 2 ст. 53 указан автором при описании
+  компетенции совета директоров.

@@ -1,0 +1,47 @@
+id: karagusov-2019-proizvodnyy-isk-protivorechie-gk-02
+source_id: karagusov-2019-proizvodnyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: основной текст, анализ соответствия ст. 63 Закона об АО общим положениям ГК
+  anchor: небрежно заимствованная из иностранного права норма о таких правомочиях акционеров
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  edition: ред. 2019
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2019
+- act: gk-op
+  article: '37'
+  edition: ред. 2019
+- act: gk-osch
+  article: 855-864
+  edition: ред. 2019
+concepts:
+- proizvodnyy-isk
+- deystviya-v-chuzhom-interese
+- prava-aktsionerov
+position_type: critique
+thesis: Иск акционера в интересах АО не согласован с общими положениями ГК
+position: Карагусов полагает, что иск миноритария к должностным лицам в интересах общества не согласуется
+  с ГК. Право на возмещение убытков принадлежит тому, чье право нарушено (п. 4 ст. 9 ГК), а действия в
+  чужом интересе без поручения (гл. 42 ГК) могут обернуться негативными последствиями для самого истца.
+  Оговорку п. 4 ст. 9 ГК он относит скорее к ограничению права потерпевшего, чем к основанию для иска
+  в чужом интересе.
+quote:
+  text: небрежно заимствованная из иностранного права норма
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статьи 855-864 ГК приведены как диапазон в поле article; автор называет их напрямую.

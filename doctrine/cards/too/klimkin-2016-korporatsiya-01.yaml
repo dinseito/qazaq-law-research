@@ -1,0 +1,43 @@
+id: klimkin-2016-korporatsiya-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Корпорации и корпоративное право в Казахстане: что включают в себя эти понятия'
+  anchor: Товарищества с ограниченной ответственностью являются равноправными
+norms_at_source:
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2011
+- act: gk-op
+  article: '58'
+  point: '9'
+  edition: ред. 2011
+concepts:
+- too-i-ao-sootnoshenie
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: critique
+thesis: ТОО равноправны с АО как субъекты корпоративного права
+position: Климкин спорит с Ф.С. Карагусовым, считающим корпорациями только акционерные общества. Он называет
+  такую позицию излишне категоричной и смешивающей широкий предмет корпоративного права с правом акционерным.
+  После поправок 2003 и 2005 гг. признаков, значимо отграничивающих ТОО от АО, по его оценке не осталось,
+  и ТОО используется для крупного бизнеса не хуже АО.
+quote:
+  text: Товарищества с ограниченной ответственностью являются равноправными с акционерными обществами
+    субъектами корпоративного права
+  page: null
+relations:
+  disputes:
+  - karagusov-2011-korporatsii-via-klimkin-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2011, № 7. Не включены отдельно: изложение мнений Жанайдарова, Сахиповой,
+  Шакирова.'

@@ -1,0 +1,31 @@
+id: didenko-2006-dublirovanie-gk-01
+source_id: didenko-2006-poznanie
+evidence: primary
+reported_in: null
+locator:
+  page: 18
+  section: О познании правовой действительности (сравнительный анализ)
+  anchor: процесс дублирования модельного ГК и ГК РФ
+norms_at_source: []
+concepts:
+- kodifikatsiya-gk-rk
+position_type: legislative-history
+thesis: ГК РК продублировал модельный ГК и ГК РФ, шанс утрачен
+position: По мнению Диденко, в Казахстане не потребовалось преодолевать идейных трудностей при создании
+  ГК, и модельный ГК и ГК РФ были продублированы поспешно. В результате был утрачен шанс создать технически
+  лучший, а не ухудшенный вариант образцов, не считая отдельных частных вопросов, урегулированных лучше.
+quote:
+  text: Поспешно был проведен процесс дублирования модельного ГК и ГК РФ
+  page: 18
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: С этой оценкой явно не согласен Грешников (с. 54 сборника, возражает, что модельный ГК плод совместных
+  усилий российских и казахстанских цивилистов). Карточка на возражение Грешникова не делалась.

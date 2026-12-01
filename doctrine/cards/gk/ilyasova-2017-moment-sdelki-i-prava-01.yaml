@@ -1,0 +1,37 @@
+id: ilyasova-2017-moment-sdelki-i-prava-01
+source_id: ilyasova-2017-obekty-registratsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Объекты государственной регистрации в правовом кадастре (К. Ильясова)
+  anchor: должны проверяться на предмет их соответствия законодательству
+norms_at_source:
+- act: gk-osch
+  article: '518'
+  edition: ред. 2017
+concepts:
+- gosudarstvennaya-registratsiya-nedvizhimosti
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: critique
+thesis: Нормы о регистрации не согласованы в вопросе о дате совершения сделки
+position: Ильясова полагает, что при регистрации прав сделка считается заключенной с момента соглашения
+  по существенным условиям и придания ей надлежащей формы, а право возникает, как правило, с регистрации;
+  эти моменты не должны совпадать. Закон о регистрации при этом проверяет сделку на момент подачи заявления,
+  а не на момент ее совершения. Из-за такой несогласованности норм об объектах, значении и процедуре регистрации
+  возникает неопределенность в вопросе о дате сделки.
+quote:
+  text: момент возникновения обязательственных правоотношений и момент возникновения вещных прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ст. 518 ГК упоминается как пример нотариально удостоверяемого договора. Нормы Закона о регистрации
+  прав (ст. 20, 24) в словарь актов не входят.

@@ -1,0 +1,48 @@
+id: klimkin-2016-likvidatsiya-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 69 Закона о ТОО, п. 4 комментария
+  anchor: Считаем, что данное положение порочно
+norms_at_source:
+- act: zakon-too
+  article: '69'
+  point: '3'
+  edition: ред. 2016
+- act: zakon-too
+  article: '23'
+  point: '2'
+  edition: ред. 2016
+- act: zakon-too
+  article: '24'
+  edition: ред. 2016
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2016
+concepts:
+- ustavnyy-kapital-too
+- likvidatsiya-i-prekrashchenie-too
+position_type: critique
+thesis: Норма ст. 69 о допвкладах за год порочна и коллидирует с ГК
+position: 'Климкин считает порочным правило п. 3 ст. 69: если капитал упал ниже минимума, участники должны
+  в течение года внести дополнительные вклады, иначе ТОО ликвидируют. Во-первых, по ст. 42 ГК уменьшение
+  капитала требует перерегистрации, и регистрирующий орган обязан отказать в ней при решении об уменьшении
+  ниже минимума (кроме малого предпринимательства). Во-вторых, норма не согласуется с п. 3, 4 ст. 24 Закона,
+  и эту коллизию можно решить только совершенствованием самого Закона.'
+quote:
+  text: данное положение порочно по двум основаниям
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,31 @@
+id: didenko-2011-tsvp-bez-sobstvennykh-norm-01
+source_id: didenko-2011-kompleksnye-obrazovaniya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Природа комплексных правовых образований (А. Диденко)
+  anchor: ЦВП не знает собственных норм и институтов
+norms_at_source: []
+concepts:
+- sistema-prava
+position_type: definition
+thesis: Целевая ветвь права не имеет собственных норм и институтов
+position: 'Диденко отличает теорию целевых ветвей права от теории комплексных отраслей: в целевой ветви
+  регулирующие нормы подбираются из существующих отраслей или создаются новые исходя из общей нацеленности.
+  Однонаправленность норм не означает единой внутренней природы, поэтому общие правила и принципы ветви
+  относятся к направленности, а не к природе.'
+quote:
+  text: ЦВП не знает собственных норм и институтов.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

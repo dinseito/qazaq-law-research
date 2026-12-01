@@ -1,0 +1,35 @@
+id: karagusov-2016-company-law-reforma-ao-05
+source_id: karagusov-2016-development-company-law
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 8. Main trends in the development of company/corporate law in Kazakhstan
+  anchor: shall be based on imperative legal regulations and companies' professional management
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- korporativnoe-upravlenie
+- zashchita-minoritariev
+position_type: de-lege-ferenda
+thesis: Законодательство об АО нуждается в модернизации на императивной основе
+position: Карагусов считает, что законодательство об АО нуждается в существенной модернизации. АО должно
+  служить формой крупного и квалифицированного бизнеса, прежде всего в финансовой сфере, а его правовая
+  основа должна строиться на императивных нормах и профессиональном управлении. Это нужно для прозрачного
+  корпоративного управления, защиты прав акционеров и интересов кредиторов, соотнесения деятельности общества
+  с публичными интересами.
+quote:
+  text: shall be based on imperative legal regulations and companies' professional management
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор перечисляет изменения Закона об АО 2007, 2008 и 2011-2014 гг. как этапы, но оценочный вывод
+  о модернизации относится к состоянию на 2016 г.

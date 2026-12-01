@@ -1,0 +1,39 @@
+id: klimkin-2016-preimushchestvennoe-pravo-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права преимущественной покупки доли в уставном капитале ТОО, п. 3
+  anchor: Верховному суду не удалось
+norms_at_source:
+- act: zakon-too
+  article: '31'
+  point: '5'
+  edition: ред. 2016
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- otchuzhdenie-doli-tretim-litsam
+position_type: critique
+thesis: ВС неверно истолковал преимущественное право покупки доли
+position: Климкин считает, что ВС в части первой п. 8 НП № 2 неверно истолковал преимущественное право
+  покупки доли. Если третье лицо отказалось от покупки и условия изменились, участник по этому разъяснению
+  обязан снова предлагать долю участникам и ТОО, каждый раз выжидая месячный срок по п. 5 ст. 31 Закона
+  о ТОО; неопределенность для продавца может длиться сколько угодно.
+quote:
+  text: Верховному суду не удалось, как представляется, дать верное толкование
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '8'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: П. 8 НП ВС № 2 изменялся нормативным постановлением от 29.06.2018 № 11; затронута ли часть первая,
+  не сверено.

@@ -1,0 +1,37 @@
+id: khudyakov-2008-vidy-strakhovaniya-otvetstvennosti-01
+source_id: khudyakov-2008-strakhovoe-pravo
+evidence: secondary-quote
+reported_in:
+  source_id: kryukov-nd-dogovornaya-deliktnaya
+  section: О разграничении договорной и деликтной ответственности
+  anchor: А.И. Худяков обоснованно указывает, что
+locator:
+  page: null
+  section: О разграничении договорной и деликтной ответственности
+  anchor: эти виды страхования существуют как факт
+norms_at_source: []
+concepts:
+- dogovor-strakhovaniya
+position_type: interpretation
+thesis: Страхование ответственности за вред и по договору существуют как разные виды
+position: Худяков указывает, что хотя Закон о страховой деятельности не выделяет самостоятельно страхование
+  ответственности за причинение вреда и страхование гражданско-правовой ответственности по договору, по
+  всем теоретическим воззрениям и многовековой практике эти виды существуют как объективная реальность
+  и существенно различаются.
+quote:
+  text: эти виды страхования существуют как факт объективной реальности, существенно различаясь друг от
+    друга
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страница издания не указана: у Крюкова сноска «Там же» к предыдущей (Худяков А.И. Страховое право
+  Республики Казахстан: Учебник. Алматы: Норма-К, 2008. С. 225). Цитата проверена по тексту Крюкова, не
+  по оригиналу.'

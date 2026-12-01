@@ -1,0 +1,31 @@
+id: sholanov-2016-umenshenie-uk-01
+source_id: sholanov-2016-korp-otnosheniya-ch2
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел «Уставный капитал»: права кредиторов при уменьшении уставного капитала'
+  anchor: только в пределах суммы, на которую уменьшается
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+position_type: de-lege-ferenda
+thesis: Требования кредиторов при уменьшении капитала надо ограничить суммой уменьшения
+position: 'Шоланов считает несоразмерным право кредиторов требовать досрочного исполнения обязательств
+  и возмещения убытков при любом уменьшении уставного капитала в условиях либерального подхода к его размеру:
+  оно может оказаться несправедливо обременительным для добросовестного должника. Чтобы уравновесить риски
+  сторон, он предлагает допускать такие требования только в пределах суммы уменьшения.'
+quote:
+  text: могут заявляться только в пределах суммы, на которую уменьшается уставный капитал
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья Закона о ТОО автором не названа. Позиция высказана в 2016 г.

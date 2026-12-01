@@ -1,0 +1,36 @@
+id: komm-gk-op-osushchestvlenie-prava-usmotrenie-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 8 ГК (Общая часть)
+  anchor: сфера свободного усмотрения правообладателя
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 1998
+concepts:
+- predely-osushchestvleniya-prav
+position_type: interpretation
+thesis: Осуществление права есть усмотрение правообладателя, а не его обязанность
+position: Осуществление гражданского права авторы относят к сфере свободного усмотрения правообладателя
+  и критикуют прежнюю трактовку в литературе, где оно мыслилось как обязанность, особенно госорганизации.
+  По их оценке, там смешивались гражданское правоотношение, в котором санкция есть право кредитора, и
+  административное, где ее взыскание было обязанностью организации перед государством.
+quote:
+  text: Осуществление гражданских прав - это сфера свободного усмотрения правообладателя
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

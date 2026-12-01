@@ -1,0 +1,38 @@
+id: suleimenov-2002-zernovaya-raspiska-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 433
+  section: Глава 48. Хранение, § 3. Хранение на товарном складе (зерновые расписки)
+  anchor: требуют признания зерновых расписок отдельным видом
+norms_at_source:
+- act: gk-osch
+  article: '799'
+  edition: ред. 2001
+- act: gk-osch
+  article: '800'
+  edition: ред. 2001
+concepts:
+- dvoynoe-skladskoe-svidetelstvo
+position_type: critique
+thesis: Закон о зерне нужно переделать или заменить отсылкой к ГК
+position: 'Авторы учебника критикуют Закон о зерне: его регулирование зерновой расписки расходится с ГК
+  о двойных складских свидетельствах, поэтому ГК к ним применять нельзя и расписка становится отдельной
+  ценной бумагой, что вредит рынку. Они предлагают либо существенно изменить Закон о зерне, либо исключить
+  ст. 39–41 и ограничиться отсылкой к ГК.'
+quote:
+  text: требуют признания зерновых расписок отдельным видом неэмиссионных ценных бумаг
+  page: PDF 433
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о зерне вне перечня кодов актов, упомянут только в тексте. Авторство не указано. Страница
+  указана по PDF-файлу; печатная нумерация учебника отличается.

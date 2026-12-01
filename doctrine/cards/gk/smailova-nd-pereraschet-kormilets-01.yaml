@@ -1,0 +1,41 @@
+id: smailova-nd-pereraschet-kormilets-01
+source_id: smailova-nd-vred-zhizni-zdorovyu
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Применение законодательства о возмещении вреда, причиненного жизни или здоровью гражданина
+  anchor: данная норма не устанавливает запрет или ограничение на применение п. 6 ст. 938 ГК
+norms_at_source:
+- act: gk-osch
+  article: '938'
+  point: '6'
+  edition: ред. 2015
+- act: gk-osch
+  article: '941'
+  point: '3'
+  edition: ред. 2015
+concepts:
+- vozmeshchenie-vreda-zhizni-zdorovyu
+- deliktnoe-obyazatelstvo
+position_type: interpretation
+thesis: Пункт 3 статьи 941 не запрещает перерасчет утраченного заработка при потере кормильца
+position: Автор отвергает позицию судов, отказывающих в перерасчете возмещения по правилам п. 6 ст. 938
+  ГК при смерти кормильца со ссылкой на п. 3 ст. 941 ГК. По буквальному толкованию п. 3 ст. 941 запрещает
+  перерасчет доли заработка, установленной каждому из получателей, но не исключает применения п. 6 ст.
+  938.
+quote:
+  text: данная норма не устанавливает запрет или ограничение на применение п. 6 ст. 938 ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Судебный обзор судьи Карагандинской области; позиция высказана в части практики по искам из несчастных
+  случаев на производстве.

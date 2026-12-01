@@ -1,0 +1,46 @@
+id: karagusov-2004-nerazmeshchennye-aktsii-ne-imushchestvo-01
+source_id: karagusov-2004-nerazmeshchennye-aktsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: II. Понятие неразмещенных акций; момент появления акций как имущества
+  anchor: до полной оплаты размещаемых акций эмитента
+norms_at_source:
+- act: zakon-ao
+  article: '12'
+  point: null
+  edition: ред. 2004
+- act: gk-op
+  article: '129'
+  point: null
+  edition: ред. 2004
+- act: gk-op
+  article: '130'
+  point: null
+  edition: ред. 2004
+concepts:
+- aktsii
+- obekty-grazhdanskikh-prav
+- doveritelnoe-upravlenie
+position_type: interpretation
+thesis: Размещаемые акции до зачисления на лицевой счет не являются имуществом
+position: Карагусов исходит из того, что бездокументарная акция существует как запись на лицевом счете
+  в реестре. До полной оплаты и зачисления на счет инвестора размещаемые акции не объект гражданских прав
+  и не оборотоспособное имущество. Поэтому ни эмитент, ни оплативший их инвестор не могут передать такие
+  акции в доверительное управление.
+quote:
+  text: рассматривать их в качества объектов гражданских прав и оборотоспособного имущества нельзя
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция высказана применительно к Закону об АО 2003 г. и Закону о рынке ценных бумаг 2003 г. (последний
+  в norms_at_source не включен). Опечатка «в качества» сохранена в цитате как в источнике.

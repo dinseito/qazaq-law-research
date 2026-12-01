@@ -1,0 +1,44 @@
+id: karagusov-2014-organy-ao-chleny-sd-grazhdanskoe-pravo-01
+source_id: karagusov-2014-organy-ao-dobrosovestnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3. Должностные лица АО; правовое положение членов совета директоров
+  anchor: не усматривается весомых оснований для заключения
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: null
+  edition: ред. 2014
+- act: zakon-ao
+  article: '63'
+  point: null
+  edition: ред. 2014
+concepts:
+- sovet-direktorov
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Члены совета директоров действуют вне трудовых отношений, как субъекты гражданского права
+position: 'Карагусов указывает, что закон не содержит однозначных правил о применении к членам совета
+  директоров трудового права. Он считает, что трудовые договоры с ними заключать не нужно: права и обязанности
+  члена совета возникают из решения общего собрания акционеров. Поэтому, по его мнению, целесообразно
+  рассматривать их как самостоятельных субъектов гражданского права и корпоративных отношений, самостоятельно
+  отвечающих перед обществом по ст. 62 и 63 Закона об АО.'
+quote:
+  text: не усматривается весомых оснований для заключения с ними трудовых договоров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: В тексте в одном месте указана ст. 33 Закона об АО как определяющая совет директоров органом управления;
+  в norms_at_source взяты только статьи 62 и 63, которые автор называет прямо в выводе. Номера статей
+  в 2014 г. и в действующей редакции могут не совпадать.

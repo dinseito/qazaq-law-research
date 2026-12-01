@@ -1,0 +1,42 @@
+id: klimkin-2013-subsidiarnaya-bankrotstvo-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Комментарий к ст. 2 Закона о ТОО, п. 3: субсидиарная ответственность участников при банкротстве'
+  anchor: действий, умышленно направленных на доведение
+norms_at_source:
+- act: gk-op
+  article: '44'
+  point: '3'
+  edition: ред. 2013
+- act: zakon-too
+  article: '2'
+  point: null
+  edition: ред. 2013
+concepts:
+- subsidiarnaya-otvetstvennost
+- otvetstvennost-uchastnikov-too
+position_type: interpretation
+thesis: Участника ТОО можно привлечь по ст. 44 ГК лишь за умышленное банкротство
+position: Климкин отмечает расхождение между п. 3 ст. 44 ГК и Законом о банкротстве (умысел, действие
+  и бездействие) и признает, что по Закону о нормативных правовых актах приоритет у Кодекса. Но с учетом
+  системного толкования, по его мнению, привлечь участников ТОО к субсидиарной ответственности по долгам
+  можно только при доказанных действиях, умышленно направленных на доведение товарищества до банкротства.
+quote:
+  text: действий, умышленно направленных на доведение товарищества до банкротства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в комментарии 2013 г. (на странице стоит дата 27.04.2012, в заголовке (2013));
+  ссылки на законы в тексте – по состоянию на 2013 г. Закон о банкротстве и Закон о НПА упомянуты в тексте
+  автора, в norms_at_source не включены.

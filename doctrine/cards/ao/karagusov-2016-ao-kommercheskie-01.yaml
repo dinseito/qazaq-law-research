@@ -1,0 +1,35 @@
+id: karagusov-2016-ao-kommercheskie-01
+source_id: karagusov-2016-osnovy-korp-prava
+evidence: secondary-paraphrase
+reported_in:
+  source_id: mukaldieva-2020-sravnitelnyy-analiz-ao
+  page: PDF 4
+locator:
+  page: '12'
+  section: 'Main part (по ссылке Karagusov, 2016: 12)'
+  anchor: must be considered as the commercial organizations
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+position_type: interpretation
+thesis: АО и корпорации следует признавать коммерческими организациями
+position: Авторы со ссылкой на Карагусова утверждают, что юридические лица в форме акционерных обществ,
+  корпоративных компаний и корпораций должны рассматриваться как коммерческие организации.
+quote:
+  text: joint-stock companies, corporate companies and corporations must be considered as the commercial
+    organizations
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Вторичный пересказ со ссылкой «Karagusov, 2016: 12»; в статье PDF 4 (печатная с. 80). Библиография
+  в списке литературы статьи неполная (название искажено, года нет); год 2016 взят из ссылки в тексте.
+  Оригинал не проверялся.'

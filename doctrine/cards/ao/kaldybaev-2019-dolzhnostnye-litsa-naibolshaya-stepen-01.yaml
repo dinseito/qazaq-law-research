@@ -1,0 +1,36 @@
+id: kaldybaev-2019-dolzhnostnye-litsa-naibolshaya-stepen-01
+source_id: kaldybaev-asainova-2019-obyazannosti-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: II. Обзор казахстанского законодательства
+  anchor: является некорректной, так как включает в себя оценочное
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: '1'
+  edition: ред. 2019
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- otsenochnye-ponyatiya
+position_type: critique
+thesis: Обязанность действовать «в наибольшей степени» в интересах общества сформулирована некорректно
+position: 'Авторы считают, что подп. 1 п. 1 ст. 62 Закона об АО некорректно требует использовать способы,
+  наиболее полно отражающие интересы общества: оценочное понятие создает неоднозначность и затрудняет
+  привлечение директора к ответственности. Они предлагают исходить из того, что действия директора либо
+  в интересах компании, либо нет, с учетом всех обстоятельств.'
+quote:
+  text: включает в себя оценочное понятие, создающее неоднозначное понимание конкретной обязанности директора
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

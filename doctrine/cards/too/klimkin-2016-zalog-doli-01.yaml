@@ -1,0 +1,37 @@
+id: klimkin-2016-zalog-doli-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права преимущественной покупки доли в уставном капитале ТОО, п. 4
+  anchor: На основании изложенного мы приходим к выводу
+norms_at_source:
+- act: zakon-too
+  article: '30'
+  point: '1'
+  edition: ред. 2016
+concepts:
+- zalog-doli
+- otchuzhdenie-doli-tretim-litsam
+position_type: interpretation
+thesis: Доля может быть заложена за долг третьего лица
+position: Толкуя п. 1 ст. 30 Закона о ТОО во взаимосвязи с нормами ГК о праве распоряжения и о залоге
+  прав, Климкин приходит к выводу, что доля участника может быть предметом залога в обеспечение не только
+  его собственного обязательства, но и обязательства третьего лица.
+quote:
+  text: предметом залога не только в обеспечение обязательства самого участника, но и третьего лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '7'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

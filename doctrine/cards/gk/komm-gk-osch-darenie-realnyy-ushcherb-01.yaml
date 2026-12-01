@@ -1,0 +1,35 @@
+id: komm-gk-osch-darenie-realnyy-ushcherb-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 27. Дарение (отказ одаряемого от дара)
+  anchor: Под реальным ущербом следует понимать
+norms_at_source:
+- act: gk-osch
+  article: '507'
+  point: null
+  edition: ред. 2001
+concepts:
+- dogovor-dareniya
+position_type: interpretation
+thesis: Реальный ущерб при отказе от дара включает упущенную выгоду
+position: Комментарий толкует «реальный ущерб», подлежащий возмещению дарителю при отказе одаряемого принять
+  дар, как понесенные расходы и неполученные доходы. Таким образом упущенная выгода включена в реальный
+  ущерб.
+quote:
+  text: Под реальным ущербом следует понимать понесенные расходы и неполученные доходы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пункт ст. 507 в тексте при этом положении не назван. Толкование расходится с классическим разграничением
+  реального ущерба и упущенной выгоды.

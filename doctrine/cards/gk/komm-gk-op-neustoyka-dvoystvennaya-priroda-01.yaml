@@ -1,0 +1,37 @@
+id: komm-gk-op-neustoyka-dvoystvennaya-priroda-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 293 ГК (Общая часть)
+  anchor: неустойка помимо того, что является способом
+norms_at_source:
+- act: gk-op
+  article: '293'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- neustoyka
+- sposoby-obespecheniya-obyazatelstv
+position_type: interpretation
+thesis: Неустойка одновременно способ обеспечения и мера ответственности
+position: 'Комментарий разграничивает два качества неустойки: как способ обеспечения она взыскивается
+  без доказывания убытков, как мера ответственности требует условий привлечения к ответственности. Право
+  на неустойку не отменяет права должника на уменьшение ответственности и снижения судом.'
+quote:
+  text: неустойка помимо того, что является способом обеспечения исполнения обязательства, выступает и
+    мерой ответственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

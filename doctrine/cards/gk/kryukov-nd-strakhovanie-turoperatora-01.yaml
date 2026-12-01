@@ -1,0 +1,44 @@
+id: kryukov-nd-strakhovanie-turoperatora-01
+source_id: kryukov-nd-dogovornaya-deliktnaya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О разграничении договорной и деликтной ответственности
+  anchor: объектом страхования выступает риск причинения вреда
+norms_at_source:
+- act: gk-op
+  article: '350'
+  point: null
+  edition: ред. 2015
+- act: gk-osch
+  article: '809'
+  point: '5'
+  edition: ред. 2015
+concepts:
+- dogovor-strakhovaniya
+- deliktnoe-obyazatelstvo
+- grazhdansko-pravovaya-otvetstvennost
+position_type: practice-review
+thesis: Обязательное страхование туроператора покрывает деликт, а не договорную ответственность
+position: На примере иска туриста к страховщику автор утверждает, что объектом обязательного страхования
+  ответственности туроператора и турагента является риск причинения вреда интересам туриста вне договорных
+  отношений. Риск ответственности по договору на туристическое обслуживание объектом такого страхования
+  не является, поэтому страховщик за неисполнение договора не отвечает, а ответственность турагента возможна
+  по ст. 350 ГК. В иске к страховщику, по мнению автора, следовало отказать.
+quote:
+  text: объектом страхования выступает риск причинения вреда имущественным и (или) иным интересам туриста
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Опирается на Закон об обязательном страховании гражданско-правовой ответственности туроператора
+  и турагента (в кодах актов отсутствует). Автор делает вывод и о добровольном страховании договорной
+  ответственности, которое Законом не регулируется.

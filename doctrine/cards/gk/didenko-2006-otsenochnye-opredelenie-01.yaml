@@ -1,0 +1,36 @@
+id: didenko-2006-otsenochnye-opredelenie-01
+source_id: didenko-2006-otsenochnye
+evidence: primary
+reported_in: null
+locator:
+  page: 22
+  section: Определение и признаки оценочных понятий
+  anchor: Оценочным является понятие, посредством которого
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 2006
+concepts:
+- otsenochnye-ponyatiya
+- dobrosovestnost
+position_type: definition
+thesis: Оценочное понятие отдает определение меры на усмотрение субъектов права
+position: Диденко определяет оценочное понятие как такое, посредством которого законодатель предоставляет
+  субъектам реализации норм самим определять меру, отделяющую одно правовое состояние от другого или правовое
+  от неправового. Среди примеров он называет добросовестность, разумность и справедливость по ст. 8 ГК.
+  Субъектом оценки в гражданском праве выступает не только суд, но и сами контрагенты.
+quote:
+  text: Оценочным является понятие, посредством которого законодатель предоставляет субъектам реализации
+    правовых норм
+  page: 22
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

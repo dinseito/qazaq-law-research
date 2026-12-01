@@ -1,0 +1,37 @@
+id: komm-gk-op-tolkovanie-terminy-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 6 ГК (Общая часть)
+  anchor: точное установление их действительного смысла
+norms_at_source:
+- act: gk-op
+  article: '6'
+  edition: ред. 1998
+concepts:
+- tolkovanie-norm-gk
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Толкование начинается с обычного смысла слов, но юридические термины имеют собственное содержание
+position: 'Толкованием авторы называют точное установление действительного смысла нормы: слова понимаются
+  как в литературной речи, но юридические термины (ответственность, должник, кредитор) имеют специальное
+  значение. Коллизии разрешаются приоритетом акта высшей силы, а между актами равной силы обычно приоритетом
+  более позднего.'
+quote:
+  text: Под толкованием правовых норм понимается точное установление их действительного смысла
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

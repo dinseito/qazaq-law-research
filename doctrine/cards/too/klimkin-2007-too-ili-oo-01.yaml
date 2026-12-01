@@ -1,0 +1,33 @@
+id: klimkin-2007-too-ili-oo-01
+source_id: klimkin-2007-spravka-khoz-tovarishchestva
+evidence: primary
+reported_in: null
+locator:
+  page: 2
+  section: Справка, п. 6
+  anchor: Мы скептически относимся к этой позиции
+norms_at_source: []
+concepts:
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: critique
+thesis: Замена «товарищества» на «общество» для ТОО бесперспективна
+position: 'Автор скептически относится к предложению заменить термин «товарищество с ограниченной ответственностью»
+  на «общество с ограниченной ответственностью» и считает исследования в этом направлении бесперспективными:
+  и товарищество, и общество с ограниченной ответственностью могут быть созданы одним учредителем, поэтому,
+  по его словам, оба термина порочны.'
+quote:
+  text: Мы скептически относимся к этой позиции
+  page: 2
+relations:
+  disputes:
+  - kolupaev-2003-too-vmesto-oo-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция высказана по состоянию на 01.08.2007. Номера страниц: страницы PDF (печатная с. = с. PDF
+  + 130). '

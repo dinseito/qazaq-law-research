@@ -1,0 +1,36 @@
+id: basin-kolupaev-2004-dolya-01
+source_id: basin-kolupaev-2004-too
+evidence: secondary-quote
+reported_in:
+  source_id: skryabin-2016-dolya
+  section: Общие положения о долях в уставном капитале как имуществе
+  anchor: Колупаев и Ю.Г. Басин предлагают
+locator:
+  page: null
+  section: Глава 4, § 3 «Товарищество с ограниченной ответственностью»
+  anchor: четко отличать юридическое значение доли
+norms_at_source: []
+concepts:
+- dolya-v-too
+- pravo-na-dolyu-v-imushchestve
+position_type: definition
+thesis: Доля в уставном капитале отличается от доли в имуществе ТОО
+position: 'Басин и Колупаев (в изложении Скрябина) предлагают различать значение доли в уставном капитале
+  и доли в имуществе ТОО: доля в капитале выражается через вклад, а затем в процентах и служит показателем
+  объема прав участника, тогда как доля в имуществе в деньгах определяется по бухгалтерским документам.'
+quote:
+  text: четко отличать юридическое значение доли в уставном капитале от значения доли в имуществе ТОО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Текст сносок в HTML-версии отсутствует (сохранена только сноска [1]); библиография авторской работы
+  взята из списка литературы статьи (Басин Ю.Г., Колупаев И.А., гл. 4 § 3, Алматы, 2004), страница не
+  установлена.

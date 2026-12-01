@@ -1,0 +1,32 @@
+id: suleimenov-2001-du-risk-obezlichennoe-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 44. Доверительное управление имуществом
+  anchor: собственник несет риск случайной гибели пропорционально
+norms_at_source: []
+concepts:
+- doveritelnoe-upravlenie
+position_type: interpretation
+thesis: Риск гибели обезличенного доверенного имущества лежит на собственнике пропорционально доле
+position: Для обезличенного имущества, которое фактически может храниться вместе с однородным имуществом
+  управляющего, авторы полагают, что отдельный учет управляющим не определяющ, и собственник несет риск
+  случайной гибели пропорционально своей доле. Если имущество хранилось отдельно, риск полностью на собственнике,
+  если иное не предусмотрено.
+quote:
+  text: собственник несет риск случайной гибели пропорционально его доле в однородном имуществе
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

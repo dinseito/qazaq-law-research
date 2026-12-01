@@ -1,0 +1,37 @@
+id: gp-t1-obshchaya-spetsialnaya-norma-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 2, § 4
+  anchor: Видимо, следует считать, что, если в тексте
+norms_at_source:
+- act: zakon-too
+  article: '17'
+  point: '3'
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- tolkovanie-norm-gk
+- kollizii-norm
+position_type: interpretation
+thesis: Общей считается норма с оговоркой «если иное предусмотрено законодательными актами»
+position: 'Авторы уточняют распространенное мнение, что специальный акт имеет приоритет над общим: трудно
+  определить, какой акт общий. Они предлагают считать общей норму, содержащую оговорку о возможности иного
+  регулирования законодательными актами, а специальной норму другого акта. При отсутствии такой оговорки
+  коллизии решаются по иерархии актов и времени вступления в силу.'
+quote:
+  text: Видимо, следует считать, что, если в тексте соответствующей нормы содержится оговорка
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Пример автора: Указ о хозяйственных товариществах и Закон о ТОО конца 1990-х. Актуальность норм
+  не проверялась.'

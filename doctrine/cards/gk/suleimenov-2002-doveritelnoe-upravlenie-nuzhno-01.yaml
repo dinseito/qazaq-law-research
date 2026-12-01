@@ -1,0 +1,31 @@
+id: suleimenov-2002-doveritelnoe-upravlenie-nuzhno-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 511
+  section: Глава 52. Доверительное управление имуществом, § 1. История появления института
+  anchor: доверительное управление имуществом покрывает случаи, не
+norms_at_source: []
+concepts:
+- doveritelnoe-upravlenie
+position_type: interpretation
+thesis: Доверительное управление нужно, так как покрывает случаи вне поручения и комиссии
+position: Авторы раздела признают, что отечественная наука не ответила исчерпывающе, зачем нужен институт
+  доверительного управления, если есть свобода договора. Вместе с тем, по их мнению, бесспорно, что он
+  охватывает случаи, не покрытые договорами поручения и комиссии.
+quote:
+  text: доверительное управление имуществом покрывает случаи, не охваченные договорами поручения и комиссии
+  page: PDF 511
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Атрибуция авторов раздела: см. примечание в карточке suleimenov-2002-trast-01. Страница указана
+  по PDF-файлу; печатная нумерация учебника отличается.'

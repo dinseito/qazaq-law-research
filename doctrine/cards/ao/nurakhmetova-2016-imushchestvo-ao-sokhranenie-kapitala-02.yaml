@@ -1,0 +1,39 @@
+id: nurakhmetova-2016-imushchestvo-ao-sokhranenie-kapitala-02
+source_id: nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 3
+  section: Основной текст, о принципе сохранения капитала
+  anchor: the preservation of capital resolved
+norms_at_source:
+- act: zakon-ao
+  article: '26'
+  edition: ред. 2016
+- act: zakon-ao
+  article: '28'
+  edition: ред. 2016
+concepts:
+- ustavnyy-kapital-ao
+- vykup-aktsiy
+- zashchita-kreditorov
+position_type: critique
+thesis: Сохранение капитала при залоге собственных акций урегулировано слабо
+position: Авторы отмечают, что ограничения статей 26 и 28 Закона об АО привязаны к собственному капиталу,
+  но при залоге акций самим обществом сохранение капитала решено еще слабее. Кроме того, остается открытым
+  вопрос об отражении приобретения собственных акций в балансе.
+quote:
+  text: in this paragraph the preservation of capital resolved even weaker
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья на английском языке, перевод неточный. Печатный номер страницы журнала 126. Текст опирается
+  на Закон об АО в ред. на 29.03.2016.

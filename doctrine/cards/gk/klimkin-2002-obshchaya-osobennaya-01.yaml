@@ -1,0 +1,33 @@
+id: klimkin-2002-obshchaya-osobennaya-01
+source_id: klimkin-2002-sostoyanie-gz
+evidence: secondary-quote
+reported_in:
+  source_id: greshnikov-2006-gk-obshchaya-chast
+  page: 50
+locator:
+  page: null
+  section: с. 70-71 источника (по сноске 1 на с. 50 сборника)
+  anchor: Особенная часть ГК имеет приоритет перед Общей частью
+norms_at_source: []
+concepts:
+- sootnoshenie-obshchey-i-osobennoy-chasti-gk
+position_type: interpretation
+thesis: Общая и Особенная части ГК суть два самостоятельных закона, приоритет у Особенной
+position: По изложению Грешникова, Климкин считает Общую и Особенную части Кодекса двумя самостоятельными
+  законами, принятыми в разное время разными высшими представительными органами и имеющими самостоятельную
+  нумерацию. Из этого он выводит приоритет Особенной части как закона, введенного в действие позднее.
+quote:
+  text: Особенная часть ГК имеет приоритет перед Общей частью Кодекса как самостоятельный Закон
+  page: 50
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Первоисточник (Климкин, 2002, вып. 13, с. 70-71) не просмотрен; цитата по сноске Грешникова, который
+  эту позицию оспаривает. Сказано до 2006 г.

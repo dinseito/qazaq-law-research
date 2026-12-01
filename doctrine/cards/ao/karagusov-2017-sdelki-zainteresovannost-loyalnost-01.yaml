@@ -1,0 +1,42 @@
+id: karagusov-2017-sdelki-zainteresovannost-loyalnost-01
+source_id: karagusov-2017-sdelki-zainteresovannost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 8 (вывод о субъектах обязанности лояльности)
+  anchor: наиболее обоснованным распространение обязанности лояльного поведения
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '63'
+  edition: ред. 2017
+concepts:
+- sdelki-s-zainteresovannostyu
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnoe-upravlenie
+position_type: interpretation
+thesis: Обязанность лояльности обеспечивается ответственностью только для директоров и менеджеров
+position: 'Карагусов считает наиболее обоснованным возлагать обязанность лояльного поведения перед АО,
+  обеспеченную юридической ответственностью, только на тех, кто отвечает за управление обществом: директоров
+  и менеджеров. Лояльность акционеров имеет иную природу: она уместна лишь когда решение по управлению
+  поднято на уровень общего собрания, и должна опираться на предположение разумного отношения к своим
+  инвестициям, а не на ожидание добросовестности.'
+quote:
+  text: применительно только к тем субъектам, которые ответственны за его надлежащее управление и ведение
+    его дел
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья написана до изменений Закона об АО 2018-2019 гг. (в частности, п. 4 ст. 73 исключен Законом
+  от 02.07.2018 № 166-VI).

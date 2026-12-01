@@ -1,0 +1,42 @@
+id: didenko-nd-vyzovy-gruppa-solidarnost-02
+source_id: didenko-nd-vyzovy-nedeystvitelnye-sdelki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Вызовы времени: теория недействительных сделок и ее отражение в современной правовой действительности
+    (А. Диденко)'
+  anchor: Можно по аналогии с простым товариществом установить как солидарную ответственность
+norms_at_source:
+- act: gk-op
+  article: '228'
+  point: '3'
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+concepts:
+- nedeystvitelnost-sdelki
+- posledstviya-nedeystvitelnosti
+- solidarnaya-otvetstvennost-gruppy-lits
+- dogovor-sovmestnoy-deyatelnosti
+position_type: de-lege-ferenda
+thesis: Распространить последствия недействительности сделки на всех участников группы лиц
+position: 'Диденко полагает, что в гражданском законодательстве можно предусмотреть исключение: распространить
+  последствия признания сделки недействительной в отношении одного участника группы лиц на всех участников,
+  если он действовал в интересах группы. Основание он видит в аналогии с простым товариществом, где обязательства
+  перед третьими лицами солидарны. Суд мог бы взыскивать убытки с группы лиц солидарно в сфере предпринимательских
+  отношений; автор признает, что это потребует пересмотра структуры главы 4 раздела 1 ГК о сделках.'
+quote:
+  text: Можно по аналогии с простым товариществом установить как солидарную ответственность группы лиц
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья начинается в порции u53 (А. Диденко, «Вызовы времени...»); здесь разобран ее конец (раздел
+  2 о группе лиц). Год в тексте не указан. Предложение сформулировано как норма de lege ferenda; автор
+  оговаривает, что оно зависит от поддержки обоснования.

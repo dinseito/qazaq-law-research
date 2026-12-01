@@ -1,0 +1,41 @@
+id: sholimova-2012-korp-spory-chistyy-dokhod-ustavnyy-kapital-03
+source_id: sholimova-2012-korporativnye-spory-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О судебной практике корпоративных споров, чистый доход и уставный капитал
+  anchor: Представляется, что судами были приняты правильные решения по защите прав акционеров
+norms_at_source:
+- act: zakon-ao
+  article: '22'
+  point: '1'
+  edition: ред. 2012
+- act: zakon-ao
+  article: '11'
+  point: '1'
+  edition: ред. 2012
+concepts:
+- dividendy
+- aktsionernoe-obshchestvo
+- prava-aktsionerov
+position_type: practice-review
+thesis: Направить чистый доход в капитал, минуя дивиденды, нельзя без согласия акционеров
+position: Шолимова одобряет решения судов, признавших незаконными решения общих собраний о направлении
+  чистого дохода на увеличение уставного капитала. Для выплаты дивидендов объявленными акциями требуется
+  письменное согласие акционера, а уставный капитал формируется оплатой акций, поэтому направить чистый
+  доход в оплату капитала минуя дивиденды закон не позволяет.
+quote:
+  text: Представляется, что судами были приняты правильные решения по защите прав акционеров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

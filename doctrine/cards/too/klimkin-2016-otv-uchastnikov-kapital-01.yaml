@@ -1,0 +1,44 @@
+id: klimkin-2016-otv-uchastnikov-kapital-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Ответственность участников товарищества с ограниченной ответственностью, п. 6
+    (п. 3 ст. 25 Закона)'
+  anchor: С такой конструкцией нельзя согласиться
+norms_at_source:
+- act: zakon-too
+  article: '25'
+  point: '3'
+  edition: ред. 1998
+- act: zakon-too
+  article: '24'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- subsidiarnaya-otvetstvennost
+- ustavnyy-kapital-too
+- otvetstvennost-uchastnikov-too
+position_type: critique
+thesis: П. 3 ст. 25 путает виды капитала и режимы ответственности
+position: 'Климкин считает небрежной редакцию п. 3 ст. 25 Закона: «заявленный», «фактический» и «собственный»
+  капитал использованы как разные термины, хотя «фактический» и «собственный» синонимы. Формулу «субсидиарно
+  несут солидарную ответственность» он называет недопустимой, так как режим перед третьими лицами (солидарный)
+  и ответственность по долгам товарищества (субсидиарная) надо различать. По его прочтению, смысл нормы
+  в том, что при банкротстве участники солидарно субсидиарно отвечают в той мере, в какой чистые активы
+  меньше заявленного капитала.'
+quote:
+  text: С такой конструкцией нельзя согласиться
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Редакция п. 3 ст. 25 на 2016 г. не сверялась. Сходная критика позднее: klimkin-2019-subsidiarnaya-01.'

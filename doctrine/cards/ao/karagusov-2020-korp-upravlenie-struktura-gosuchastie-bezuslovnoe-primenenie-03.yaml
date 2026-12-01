@@ -1,0 +1,34 @@
+id: karagusov-2020-korp-upravlenie-struktura-gosuchastie-bezuslovnoe-primenenie-03
+source_id: karagusov-2020-korp-upravlenie-struktura
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 11. Особенности для компаний с госучастием
+  anchor: установить правило о безусловной применимости законодательства о компаниях
+norms_at_source: []
+concepts:
+- ao-s-goskapitalom
+- korporativnoe-upravlenie
+position_type: de-lege-ferenda
+thesis: Закон о компаниях должен безусловно применяться к любым АО и ТОО
+position: Автор считает нецелесообразным то, что для АО и ТОО с участием государства, а для группы Фонда
+  национального благосостояния корпоративное законодательство применяется лишь субсидиарно, установлены
+  особенности. Он предлагает закрепить безусловную применимость законодательства о компаниях к любым АО
+  и ТОО, допуская лишь исключения общих норм о корпоративных группах, независимо от членства в группе
+  ФНБ.
+quote:
+  text: установить правило о безусловной применимости законодательства о компаниях
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Закон о государственном имуществе и акты о ФНБ в norms_at_source не включены. Для публично-правовых
+  юрлиц автор допускает особенности только по учреждению, правоспособности, контролю целей и прекращению.

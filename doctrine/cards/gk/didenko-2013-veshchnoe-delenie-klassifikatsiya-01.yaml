@@ -1,0 +1,33 @@
+id: didenko-2013-veshchnoe-delenie-klassifikatsiya-01
+source_id: didenko-2013-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. II. К вопросу о понятии вещного права'
+  anchor: достаточно будет операции деления
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: critique
+thesis: Для прав с вещным элементом достаточно деления, классификация преждевременна
+position: Диденко различает деление и классификацию и считает, что деление прав на обязательственные и
+  права с вещным элементом есть неполное деление, при котором вторая группа ошибочно рассматривается как
+  нечто единое. Научную ценность классификаций вещных прав он оценивает как ограниченную и видит в них
+  опасность чрезмерных обобщений. Для анализа этих прав на нынешней стадии, по его мнению, достаточно
+  операции деления.
+quote:
+  text: для их анализа достаточно будет операции деления
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,34 @@
+id: karagusov-2004-nerazmeshchennye-aktsii-moment-aktsionera-02
+source_id: karagusov-2004-nerazmeshchennye-aktsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: II. Понятие неразмещенных акций; момент появления акций как имущества
+  anchor: момент зачисления акций на лицевой счет
+norms_at_source: []
+concepts:
+- aktsii
+- prava-aktsionerov
+position_type: interpretation
+thesis: Инвестор становится акционером с зачисления акций на лицевой счет
+position: Автор считает наиболее корректным с формальной точки зрения признавать инвестора акционером
+  с момента зачисления акций на его лицевой счет, а не с момента оплаты. С полной оплаты у инвестора возникает
+  лишь притязание к эмитенту передать акции приказом регистратору. Это притязание, по его мнению, сохраняется
+  и после передачи приказа, а эмитент отвечает перед инвестором за выбранного им регистратора.
+quote:
+  text: Наиболее корректным с формальной точки зрения представляется таковым считать момент зачисления
+    акций на лицевой счет
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор опирается на нормы Закона о рынке ценных бумаг 2003 г. (ст. 36, 39 и п. 6 ст. 22), которые
+  в norms_at_source не включены, так как относятся к другому акту.

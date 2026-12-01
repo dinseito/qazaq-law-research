@@ -1,0 +1,38 @@
+id: komm-gk-op-prevyshenie-polnomochiy-organa-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 44 ГК (Общая часть)
+  anchor: об ответственности юридического лица перед третьими лицами по обязательствам
+norms_at_source:
+- act: gk-op
+  article: '44'
+  edition: ред. 1998
+concepts:
+- organy-yuridicheskogo-lica
+- otvetstvennost-yuridicheskogo-lica
+position_type: interpretation
+thesis: Норма об ответственности юрлица за превышение полномочий органа действует при уставных границах
+position: 'Авторы считают новую норму целесообразной из-за сложности выяснения пределов полномочий органа
+  третьими лицами, поскольку пределы нередко устанавливаются уставом или собранием без информирования
+  третьих лиц. Но правило не должно механически распространяться на случаи, когда пределы компетенции
+  органа определены непосредственно законодательством: там речь идет о сделках, нарушающих закон.'
+quote:
+  text: Ответственность юридического лица за действия его органа, превысившего полномочия, установлена
+    комментируемой статьей
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

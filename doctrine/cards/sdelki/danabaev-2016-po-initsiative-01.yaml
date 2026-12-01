@@ -1,0 +1,40 @@
+id: danabaev-2016-po-initsiative-01
+source_id: danabaev-2016-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: о последнем абзаце пункта 1 НП ВС № 6'
+  anchor: не по своей собственной инициативе
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: 3-9
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- posledstviya-nedeystvitelnosti
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: critique
+thesis: Суд применяет последствия по своей инициативе лишь для «ничтожных» сделок
+position: Данабаев считает более корректным разрешить судам применять последствия недействительности по
+  своей инициативе только к сделкам, отнесенным в НП ВС к «ничтожным», и желательно с полным перечнем
+  таких сделок из ГК. Для «оспоримых» сделок вопрос о последствиях должен решаться в пределах заявленных
+  истцом требований.
+quote:
+  text: должен решаться судами не по своей собственной инициативе, а в пределах заявленных истцом требований
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор опирается на ч. 2 ст. 225 ГПК (нормы ГПК в norms_at_source не включены). Позиция к ГК и НП
+  ВС в редакции 2016 г.

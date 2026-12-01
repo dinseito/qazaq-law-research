@@ -1,0 +1,38 @@
+id: rashidova-2006-pritvornaya-doverennost-01
+source_id: rashidova-2006-predstavitelstvo
+evidence: primary
+reported_in: null
+locator:
+  page: 246
+  section: Понятие и субъекты представительства (признаки представительства)
+  anchor: выдача доверенности есть «притворная» сделка
+norms_at_source:
+- act: gk-op
+  article: '163'
+  point: '3'
+  edition: ред. 2006
+concepts:
+- predstavitelstvo
+- doverennost
+position_type: interpretation
+thesis: Доверенность на продажу автомобиля представителю может быть притворной сделкой
+position: Рашидова считает, что запрет п. 3 ст. 163 ГК на сделки представителя с самим собой нарушается
+  на практике, когда регистрация автомобиля оформляется на представителя по доверенности на управление
+  и продажу. По ее оценке, в таком случае представляемый фактически продает автомобиль «представителю»
+  за деньги, поэтому доверенность является притворной сделкой, а на самом деле совершена купля-продажа.
+  Аналогично она читает запрет в отношении отчуждения имущества родителями несовершеннолетним детям.
+quote:
+  text: выдача доверенности есть «притворная» сделка
+  page: 246
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья опирается на ГК и законы на период написания (до 2003 г.); Закон о браке и семье и Закон
+  о нотариате вне списка кодов актов.

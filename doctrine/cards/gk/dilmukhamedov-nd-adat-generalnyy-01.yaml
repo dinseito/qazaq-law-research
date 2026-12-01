@@ -1,0 +1,33 @@
+id: dilmukhamedov-nd-adat-generalnyy-01
+source_id: dilmukhamedov-nd-vyp57-nepoimenovannye
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Историко-правовые аспекты развития концепции непоименованных договоров в гражданском праве
+    Казахстана, Латвии и Германии (С. Дильмухамедов), раздел «Непоименованные договоры в Казахстане и
+    Латвии в дореволюционный период»
+  anchor: следует считать, что в этот период действовал принцип генерального договора
+norms_at_source: []
+concepts:
+- svoboda-dogovora
+- nepoimenovannyy-dogovor
+position_type: legislative-history
+thesis: В кочевом обществе казахов до Уложения Касым-хана действовал принцип генерального договора
+position: Дильмухамедов считает, что до появления писаного Уложения Касым-хана неписаные обычаи казахов
+  признавали любые виды договоров, отвечающие справедливости, честности и разумности, а неисполнение карало
+  суды биев. Отсюда он делает вывод, что в тот период все договоры считались непоименованными.
+quote:
+  text: в этот период действовал принцип генерального договора, то есть все договоры считались непоименованными
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

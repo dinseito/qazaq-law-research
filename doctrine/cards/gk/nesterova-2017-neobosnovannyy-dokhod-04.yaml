@@ -1,0 +1,47 @@
+id: nesterova-2017-neobosnovannyy-dokhod-04
+source_id: nesterova-2017-dogovornaya-otvetstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Е. Нестерова. Совершенствование норм о договорной ответственности на основе положений английского
+    права и Модельных правил европейского частного права
+  anchor: установить в ГК РК норму, согласно которой
+norms_at_source:
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2017
+- act: gk-op
+  article: '350'
+  point: '4'
+  edition: ред. 2017
+- act: gk-osch
+  article: '477'
+  point: null
+  edition: ред. 2017
+concepts:
+- vozmeshchenie-ubytkov
+- grazhdansko-pravovaya-otvetstvennost
+position_type: de-lege-ferenda
+thesis: Закрепить упущенную выгоду в размере не меньше доходов нарушителя
+position: Автор предлагает по аналогии с Модельным ГК СНГ и ст. 15 ГК РФ установить в ГК РК, что при получении
+  нарушителем доходов от нарушения потерпевший вправе требовать упущенную выгоду в размере не меньшем
+  таких доходов. По ее мнению, это смягчит бремя доказывания упущенной выгоды, которую по действующим
+  п. 4 ст. 9 и п. 4 ст. 350 покупатель обычно доказать не может.
+quote:
+  text: Предлагаемый способ расчета упущенной выгоды позволит усилить ответственность за нарушение договорных
+    обязательств
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В качестве аналога автор приводит п. 2 ст. 63 Закона об АО (акт вне перечня кодов), но предложение
+  имеет общий характер.

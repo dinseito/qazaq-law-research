@@ -1,0 +1,32 @@
+id: didenko-2006-zaem-darenie-01
+source_id: didenko-2006-obeshchanie
+evidence: primary
+reported_in: null
+locator:
+  page: 71
+  section: Обещание и преддоговорная стадия (обещание займа и дара)
+  anchor: обещание дарения допустимо закрепить в законодательстве
+norms_at_source: []
+concepts:
+- obeshchanie-dareniya
+- realnyy-i-konsensualnyy-dogovor
+position_type: de-lege-ferenda
+thesis: Обещание дара можно сделать консенсуальным договором, заем остается реальным
+position: Диденко сравнивает обещание дара и обещание займа. Первое является решением дарителя, и потому
+  допустимо закрепить его в законе как консенсуальный договор, а второе есть лишь приближение к решению,
+  поэтому займодавцу разумно оставить возможность отказаться, и заем в принципе должен быть реальным договором.
+quote:
+  text: договор займа в принципе должен относиться к разряду реальных договоров
+  page: 71
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы автором здесь не названы; ст. 506 ГК с консенсуальной конструкцией дарения обсуждается на
+  с. 76.

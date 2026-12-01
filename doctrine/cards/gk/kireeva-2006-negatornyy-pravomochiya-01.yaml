@@ -1,0 +1,35 @@
+id: kireeva-2006-negatornyy-pravomochiya-01
+source_id: kireeva-2006-negatornyy-isk
+evidence: primary
+reported_in: null
+locator:
+  page: 298
+  section: Негаторный иск
+  anchor: более точным является понимание негаторного
+norms_at_source:
+- act: gk-op
+  article: '264'
+  edition: ред. 2006
+concepts:
+- negatornyy-isk
+position_type: interpretation
+thesis: Негаторный иск защищает не только пользование, но и распоряжение
+position: 'Авторы критикуют определение негаторного иска, включающее правомочие владения (Сергеев), как
+  не соответствующее закону, и отвергают ограничение иска защитой лишь права пользования. Они полагают
+  более точным понимание Иоффе: иск защищает от нарушений, не связанных с лишением владения, а не только
+  пользование, и ссылаются на практику защиты правомочия распоряжения (исключение имущества из описи).'
+quote:
+  text: более точным является понимание негаторного иска, представленное позицией О. С. Иоффе
+  page: 298
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы разделяют подход российского автора (Иоффе) и применяют его к ст. 264 ГК РК; критика Сергеева,
+  Толстого и др. (российские авторы) отдельной карточкой не оформлена. Статья написана до 2003 г.

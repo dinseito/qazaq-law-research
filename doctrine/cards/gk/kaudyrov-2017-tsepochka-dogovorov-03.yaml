@@ -1,0 +1,33 @@
+id: kaudyrov-2017-tsepochka-dogovorov-03
+source_id: kaudyrov-2017-intellektualnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Т. Каудыров. Правовая охрана интеллектуальной собственности в Казахстане - четверть века развития
+  anchor: требуют раскрыть всю цепочку лицензионных/авторских договоров
+norms_at_source: []
+concepts:
+- intellektualnaya-sobstvennost
+- litsenzionnyy-dogovor
+position_type: practice-review
+thesis: Требование раскрыть всю цепочку договоров до авторов необоснованно
+position: Каудыров критикует судебную практику, в которой суды для подтверждения исключительного права
+  лицензиата требуют раскрыть всю цепочку договоров вплоть до первичных правообладателей. По его мнению,
+  конечному лицензиату важна законность правообладания его лицензиара, а суды должны учитывать презумпцию
+  авторства. Он считает, что по публичным судебным решениям такие требования приобретают системный характер.
+quote:
+  text: Помимо того, что такое требование заведомо неисполнимо и совершенно необоснованно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается на судебные решения по искам телерадиовещателей, без реквизитов актов; их содержание
+  не проверялось.

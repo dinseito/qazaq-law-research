@@ -1,0 +1,44 @@
+id: basin-2006-vina-povedencheskaya-01
+source_id: basin-2006-vina
+evidence: primary
+reported_in: null
+locator:
+  page: 319
+  section: Понятие вины в гражданском праве
+  anchor: критерий установления вины явно сместился
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '1'
+  edition: ред. 2006
+- act: gk-op
+  article: '362'
+  edition: ред. 2006
+- act: gk-op
+  article: '364'
+  edition: ред. 2006
+concepts:
+- vina-kak-uslovie-otvetstvennosti
+position_type: interpretation
+thesis: Вина по ГК РК раскрывается через поведение, а не психику
+position: 'Басин считает, что с Основами 1991 г. и ГК РК изменилось понятие вины: вместо психологических
+  категорий (умысел, неосторожность) вина раскрывается через непринятие должником всех зависящих от него
+  мер. Умысел и неосторожность не потеряли значения, но критерий установления вины сместился к оценке
+  использования возможности предотвратить нарушение и ограничить его объем. Вина юридического лица понимается
+  как вина его работников при служебной деятельности (ст. 362 ГК).'
+quote:
+  text: критерий установления вины явно сместился к оценке использования должником возможности предотвращения
+    нарушения
+  page: 319
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор в тексте ссылается на ст. 259 ГК РК там, где по контексту имеется в виду ст. 359 (опечатка
+  автора). Статья написана до 2003 г.

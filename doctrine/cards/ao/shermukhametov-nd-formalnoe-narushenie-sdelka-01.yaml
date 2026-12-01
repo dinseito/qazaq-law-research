@@ -1,0 +1,40 @@
+id: shermukhametov-nd-formalnoe-narushenie-sdelka-01
+source_id: shermukhametov-nd-priznanie-sdelki-nedeystvitelnoy
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2017-sdelki-zainteresovannost
+  section: п. 15, подпункт (8)
+  anchor: как справедливо отметил судья Специализированного финансового суда
+locator:
+  page: null
+  section: п. 15, подпункт (8) (изложение у Карагусова)
+  anchor: формальное несоблюдение правил, предъявляемых к заключению (совершению) сделки
+norms_at_source:
+- act: zakon-ao
+  article: '74'
+  point: '1'
+  edition: ред. 2017
+concepts:
+- sdelki-s-zainteresovannostyu
+- nedeystvitelnost-sdelki
+position_type: de-lege-ferenda
+thesis: Формальное несоблюдение правил не должно влечь недействительность сделки АО
+position: Шермухаметов (судья Специализированного финансового суда г. Алматы), по изложению Карагусова,
+  указывает, что суды исходят из достаточности простого нарушения процедуры для признания сделки недействительной.
+  Он предлагает допускать недействительность только если заинтересованное лицо докажет причинение вреда
+  своим правам, свободам и интересам.
+quote:
+  text: не должно быть основанием для признания ее недействительной
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция приведена по Карагусову; первоисточник (zakon.kz, статья «Признание сделки недействительной»)
+  в порцию не входил, год публикации в сноске не указан (дата обращения 24.02.2017).

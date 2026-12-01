@@ -1,0 +1,33 @@
+id: karagusov-2012-korporatsii-formy-01
+source_id: karagusov-2012-pravovoe-polozhenie
+evidence: secondary-paraphrase
+reported_in:
+  source_id: begazova-2024-kaz-model-korp-upravleniya
+  page: PDF 3
+locator:
+  page: '50'
+  section: 'Основная часть (по ссылке Карагусов 2012: 50)'
+  anchor: корпорациялардың нысандары болып табылады
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+position_type: interpretation
+thesis: Большинство юридических лиц по закону РК есть формы корпораций
+position: Карагусов, как его излагают авторы, считает, что в законодательстве РК понятие «корпорация»
+  не определено, а подавляющее большинство предусмотренных законом юридических лиц является формами корпораций.
+quote:
+  text: Қолданыстағы заңнамада көзделген заңды тұлғалардың басым көпшілігі корпорациялардың нысандары
+    болып табылады
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: kk
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Вторичный пересказ со ссылкой «Карагусов, 2012: 50»; в статье PDF 3 (печатная с. 74). Оригинал
+  не проверялся; источник уже есть в реестре (karagusov-2012-pravovoe-polozhenie).'

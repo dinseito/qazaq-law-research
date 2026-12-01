@@ -1,0 +1,38 @@
+id: shiktybaev-2016-nedeystvitelnost-01
+source_id: shiktybaev-2016-semantika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Семантика и правовая природа оспоримой сделки
+  anchor: Сделка либо есть, либо ее нет
+norms_at_source:
+- act: gk-op
+  article: '147'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '157'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nedeystvitelnost-sdelki
+- nichtozhnaya-sdelka
+position_type: interpretation
+thesis: Сделка либо существует, либо недействительна; ничтожная сделка совпадает с недействительной
+position: 'Шиктыбаев исходит из того, что действие, не отвечающее требованиям закона к сделке, сделкой
+  считаться не может: третьего не дано. Ничтожная сделка, по его мнению, по сути совпадает с недействительной
+  и противопоставляется действительной (законной) сделке.'
+quote:
+  text: Сделка либо есть, либо ее нет (является недействительной)
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья 2016 г., написана к ГК до 10.03.2017 (прежняя ст. 157 ГК, без деления на ничтожные и оспоримые).
+  Автор строит вывод на семантике терминов, а не на анализе судебной практики.

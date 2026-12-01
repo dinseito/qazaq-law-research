@@ -1,0 +1,35 @@
+id: komm-gk-osch-predislovie-perechen-dogovorov-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предисловие
+  anchor: решительно отрицает саму возможность установления подобного перечня
+norms_at_source:
+- act: gk-op
+  article: '7'
+  point: null
+  edition: ред. 2001
+concepts:
+- svoboda-dogovora
+- spetsialnye-dogovornye-konstruktsii
+position_type: interpretation
+thesis: ГК не содержит закрытого перечня договоров
+position: Особенная часть не ставила задачи исчерпывающе перечислить допустимые договоры, а ГК отрицает
+  возможность такого перечня. Допустима любая договоренность, не противоречащая законодательным запретам,
+  в том числе смешанные договоры.
+quote:
+  text: решительно отрицает саму возможность установления подобного перечня
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

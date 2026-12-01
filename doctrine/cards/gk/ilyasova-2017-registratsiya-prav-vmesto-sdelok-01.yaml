@@ -1,0 +1,63 @@
+id: ilyasova-2017-registratsiya-prav-vmesto-sdelok-01
+source_id: ilyasova-2017-obekty-registratsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Объекты государственной регистрации в правовом кадастре (К. Ильясова)
+  anchor: из норм ГК РК, о форме договоров
+norms_at_source:
+- act: gk-op
+  article: '118'
+  point: '1'
+  edition: ред. 2017
+- act: gk-osch
+  article: '494'
+  edition: ред. 2017
+- act: gk-osch
+  article: '508'
+  point: '3'
+  edition: ред. 2017
+- act: gk-osch
+  article: '518'
+  edition: ред. 2017
+- act: gk-osch
+  article: '543'
+  point: '2'
+  edition: ред. 2017
+- act: gk-osch
+  article: '575'
+  edition: ред. 2017
+- act: gk-osch
+  article: '601'
+  point: '2'
+  edition: ред. 2017
+- act: gk-osch
+  article: '887'
+  point: '2'
+  edition: ред. 2017
+concepts:
+- gosudarstvennaya-registratsiya-nedvizhimosti
+- ponyatie-sdelki
+position_type: critique
+thesis: Отказ от регистрации сделок с недвижимостью в пользу регистрации прав обоснован
+position: Ильясова считает обоснованным переход от регистрации прав и сделок к регистрации только прав
+  на недвижимость, включая исключение из ГК требований о регистрации договоров. Он соответствует подходу,
+  различающему системы регистрации прав и документов, а прежний подход не отвечал и понятию регистрации
+  сделки в самом законе. Сделка остается самостоятельным объектом регистрации лишь тогда, когда не порождает
+  права или обременения.
+quote:
+  text: исключение из норм ГК РК, о форме договоров, требований об их регистрации, является обоснованным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана после изменений ГК и Закона о регистрации прав от 25.03.2011. Закон РК от 24.06.2007
+  «О государственной регистрации прав на недвижимое имущество» в список актов не входит.

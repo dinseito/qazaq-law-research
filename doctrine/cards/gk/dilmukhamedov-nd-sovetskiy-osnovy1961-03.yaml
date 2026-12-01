@@ -1,0 +1,34 @@
+id: dilmukhamedov-nd-sovetskiy-osnovy1961-03
+source_id: dilmukhamedov-nd-vyp57-nepoimenovannye
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Историко-правовые аспекты развития концепции непоименованных договоров в гражданском праве
+    Казахстана, Латвии и Германии (С. Дильмухамедов), раздел «Непоименованные договоры в Казахстане и
+    Латвии в советский период»
+  anchor: непоименованные договоры на законодательном уровне получили правовую защиту
+norms_at_source: []
+concepts:
+- nepoimenovannyy-dogovor
+- svoboda-dogovora
+position_type: legislative-history
+thesis: Законодательное признание непоименованных договоров в Казахстане началось с Основ 1961 года
+position: Дильмухамедов показывает, что ГК РСФСР 1922 года, действовавший в Казахстане, прямо не допускал
+  непоименованных договоров, а практика и литература по этому вопросу расходились. По его выводу, вопрос
+  был решен в их пользу Основами гражданского законодательства 1961 года и принятым на их основе ГК Казахской
+  ССР 1963 года (ст. 4).
+quote:
+  text: непоименованные договоры на законодательном уровне получили правовую защиту
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы Основ 1961 г., ГК РСФСР 1922 г. и ГК Казахской ССР 1963 г. не входят в список актов для norms_at_source.

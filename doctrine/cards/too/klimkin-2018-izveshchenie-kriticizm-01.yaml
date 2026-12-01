@@ -1,0 +1,37 @@
+id: klimkin-2018-izveshchenie-kriticizm-01
+source_id: klimkin-2018-too-menshe-khuzhe
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел 4: сравнение п. 2-1 ст. 29 Закона о ТОО со ст. 25 Закона об АО'
+  anchor: бездумно и небрежно вырванный из Закона об АО
+norms_at_source:
+- act: zakon-too
+  article: '29'
+  point: 2-1
+  edition: ред. 2018
+concepts:
+- izveshchenie-o-priobretenii-kontrolnoy-doli
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Норма об извещении в ТОО механически перенесена из Закона об АО
+position: 'Климкин считает, что для акционерных обществ смысл уведомления о намерении приобрести акции
+  понятен (защита миноритариев, прозрачность скупки, предусмотрены порядок и последствия нарушения), а
+  в Законе о ТОО перенесен лишь небрежно вырванный фрагмент текста. Он также ставит вопросы к самой норме:
+  о цене в части третьей, о сроке ответа, об определении аффилиированности.'
+quote:
+  text: бездумно и небрежно вырванный из Закона об АО «кусок» текста
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон об АО и постановление Правления НБ РК № 29 упомянуты автором, в norms_at_source не включены.
+  Позиция высказана о норме, введенной Законом от 29.03.2016 № 479-V.

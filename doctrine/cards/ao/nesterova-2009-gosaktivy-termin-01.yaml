@@ -1,0 +1,33 @@
+id: nesterova-2009-gosaktivy-termin-01
+source_id: nesterova-2009-gosudarstvennye-aktivy
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовой режим государственных активов, проект закона
+  anchor: термин «государственные активы» представляется удачным
+norms_at_source: []
+concepts:
+- gosudarstvennye-aktivy
+- aktsionernoe-obshchestvo
+position_type: definition
+thesis: 'Государственные активы: государственное имущество, включая акции и доли'
+position: Нестерова считает термин «государственные активы» удачным, так как он позволяет урегулировать
+  и вещные отношения государства-собственника, и обязательственные отношения государства как участника
+  частных юридических лиц. Под ними она предлагает понимать государственное имущество, включая государственную
+  и местную казну, имущество государственных юридических лиц, акции и ценные бумаги государства и доли
+  в хозяйственных товариществах.
+quote:
+  text: термин «государственные активы» представляется удачным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция 2009 г.; закона «О государственных активах» на момент статьи не было.

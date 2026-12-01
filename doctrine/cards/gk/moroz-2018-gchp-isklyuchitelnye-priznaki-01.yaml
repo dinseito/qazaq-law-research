@@ -1,0 +1,32 @@
+id: moroz-2018-gchp-isklyuchitelnye-priznaki-01
+source_id: moroz-2018-dogovor-gchp
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Договор государственно-частного партнерства в системе инвестиционных договоров (С. Мороз)
+  anchor: законодатель определяет их как «исключительные»
+norms_at_source: []
+concepts:
+- dogovor-gchp
+position_type: critique
+thesis: Признаки ГЧП как «исключительные» нарушают равенство публичных и частных начал
+position: 'Мороз критикует то, что Закон о ГЧП определяет признаки государственно-частного партнерства
+  как «исключительные», то есть обязательные только в полной совокупности. Такой подход, по ее мнению,
+  вряд ли оправдан: он не способствует надлежащему применению и придает «публичность» отношениям, которые
+  должны быть равными, поскольку речь идет о партнерстве.'
+quote:
+  text: нарушается равенство публично-правовых и частно-правовых отношений в данной сфере
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон РК «О государственно-частном партнерстве» от 31.10.2015 № 379-V (ст. 4, п. 6 ст. 1) в norms_at_source
+  не включен. Позиция высказана по тексту закона на 2018 г.

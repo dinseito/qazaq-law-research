@@ -1,0 +1,36 @@
+id: komm-gk-osch-neosnovatelnoe-obogashchenie-osnovaniya-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 48 ГК (неосновательное обогащение)
+  anchor: Но поскольку основания приобретения имущественных прав могут быть установлены
+norms_at_source:
+- act: gk-osch
+  article: '953'
+  point: null
+  edition: ред. 2001
+concepts:
+- neosnovatelnoe-obogashchenie
+position_type: interpretation
+thesis: Формулировку «без оснований» в ст. 953 надо толковать расширительно
+position: Ст. 953 говорит о приобретении без оснований, установленных законодательством или сделкой. Комментарий
+  указывает, что основания приобретения имущественных прав могут быть установлены и административными
+  актами, поэтому формулировку следует трактовать расширительно.
+quote:
+  text: данную формулировку следует трактовать расширительно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

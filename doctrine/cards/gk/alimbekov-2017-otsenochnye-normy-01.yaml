@@ -1,0 +1,36 @@
+id: alimbekov-2017-otsenochnye-normy-01
+source_id: alimbekov-2017-predely-konkretizatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Алимбеков М. Пределы конкретизации норм законодательства в нормативных постановлениях Верховного
+    Суда Республики Казахстан, А.2. Теоретические проблемы конкретизации закона судебными органами
+  anchor: конкретизирует оценочные нормы и тем самым обеспечивает единый порядок
+norms_at_source: []
+concepts:
+- tolkovanie-vs
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Конкретизация оценочных норм в НП ВС выходит за пределы толкования
+position: Алимбеков отмечает, что в законодательстве РК есть оценочные нормы, требующие определенности,
+  и на основе обобщения практики Верховный Суд конкретизирует их в нормативных постановлениях. Это, по
+  его мнению, явно выходит за пределы толкования, то есть является конкретизацией, и он возражает Сулейменову,
+  видящему в таких постановлениях лишь акт толкования.
+quote:
+  text: Это явно выходит за пределы толкования
+  page: null
+relations:
+  disputes:
+  - suleimenov-2016-tolkovanie-vs-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Спор с Сулейменовым выражен прямо («По сути, здесь академик М.К. Сулейменов видит ... лишь акт
+  толкования»); сноска 11 ведет к работе «Инвестиционные споры», а возражение в разделе С.5 ссылается
+  на статью «Есть ли пределы толкования...» (suleimenov-2016-tolkovanie-vs-01).

@@ -1,0 +1,46 @@
+id: suleimenov-2021-davnost-rastorzhenie-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 228
+  section: 35.5. Миф четвертый. Начало течения срока исковой давности по обязательствам
+  anchor: срок исковой давности по всем убыткам
+norms_at_source:
+- act: gk-op
+  article: '180'
+  point: '3'
+  edition: ред. 2021
+- act: gk-op
+  article: '403'
+  point: '1'
+  edition: ред. 2021
+- act: gk-op
+  article: '403'
+  point: '5'
+  edition: ред. 2021
+concepts:
+- iskovaya-davnost
+- rastorzhenie-dogovora
+position_type: interpretation
+thesis: После расторжения договора давность по убыткам течет с предъявления требования
+position: 'Автор предлагает свое толкование: при расторжении договора основное обязательство прекращается
+  и возникает новое обязательство по возмещению убытков, вызванных существенным нарушением (п. 5 ст. 403
+  ГК РК). Это обязательство без срока исполнения, поэтому давность начинает течь с момента предъявления
+  кредитором требования о возмещении убытков (п. 3 ст. 180 ГК РК), в том числе по убыткам, возникшим до
+  расторжения. Он оговаривает, что не претендует на истину в последней инстанции.'
+quote:
+  text: а с момента предъявления кредитором требования о возмещении убытков
+  page: 228
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция названа автором собственным толкованием (с. 226). Для неустойки при расторжении автор отмечает,
+  что она прекращается и не взыскивается (с. 229).

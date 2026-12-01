@@ -1,0 +1,37 @@
+id: abzhanov-2018-bank-ogranicheniya-ogovorki-01
+source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: законодателю следовало бы предпринять меры по ограничению
+norms_at_source:
+- act: gk-op
+  article: '359'
+  edition: ред. 2018
+concepts:
+- dogovor-prisoedineniya
+- bezvinovnaya-otvetstvennost
+- svoboda-dogovora
+position_type: critique
+thesis: Условия карточных договоров банков, снимающие ответственность, неприемлемы
+position: Абжанов критикует типовые договоры банков о платежных карточках, где банки исключают ответственность
+  за действия третьих лиц и ограничивают её реальным ущербом. Это он считает попыткой уйти от ответственности
+  предпринимателя, а предлагает законодателю ограничить свободу определения условий таких договоров в
+  защиту клиентов.
+quote:
+  text: законодателю следовало бы предпринять меры по ограничению свободы определения условий договора
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Анализ форм договоров «некоторых казахстанских банков» без указания конкретных банков. Год выпуска
+  55 в тексте не указан; 2018 выведен по фразе статьи о 35-летии книги 1983 г. Страниц нет (HTML).

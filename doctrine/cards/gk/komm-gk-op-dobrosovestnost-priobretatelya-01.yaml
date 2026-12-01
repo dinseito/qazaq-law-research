@@ -1,0 +1,36 @@
+id: komm-gk-op-dobrosovestnost-priobretatelya-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 261 ГК (Общая часть)
+  anchor: Для признания приобретателя недобросовестным недостаточно простой
+norms_at_source:
+- act: gk-op
+  article: '261'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- vindikatsiya-i-veshchnye-iski
+- dobrosovestnost
+position_type: interpretation
+thesis: Недобросовестность приобретателя требует умысла или грубой неосторожности
+position: Комментарий определяет добросовестного приобретателя как не знавшего и не обязанного знать об
+  отсутствии у отчуждателя права на отчуждение. Простой неосмотрительности для недобросовестности недостаточно.
+quote:
+  text: Для признания приобретателя недобросовестным недостаточно простой неосмотрительности, а требуется
+    умысел или грубая неосторожность
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

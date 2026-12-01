@@ -1,0 +1,33 @@
+id: suleimenov-basin-2002-zaym-dengi-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 282
+  section: Глава 45. Договор займа
+  anchor: что определяет, по нашему мнению, деньги
+norms_at_source: []
+concepts:
+- dogovor-zayma
+- dengi-kak-obekt-prav
+position_type: interpretation
+thesis: Деньги относятся к потребляемым вещам
+position: Авторы учебника считают, что существо денег как абстрактного орудия обмена и средства платежа,
+  предполагающее передачу третьим лицам в обмен на иное имущество, определяет деньги как потребляемые
+  вещи. Признак потребляемости они называют довольно условным и зависящим от назначения имущества в сделке.
+quote:
+  text: что определяет, по нашему мнению, деньги в качестве потребляемых вещей
+  page: PDF 282
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Глава 45 выходит за перечень глав задания, но
+  попадает в диапазон страниц 1–300. Страница указана по PDF-файлу; печатная нумерация учебника может
+  отличаться.

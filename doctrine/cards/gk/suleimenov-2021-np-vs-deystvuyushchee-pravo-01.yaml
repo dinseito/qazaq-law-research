@@ -1,0 +1,35 @@
+id: suleimenov-2021-np-vs-deystvuyushchee-pravo-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 86
+  section: 29.4-29.5. Концепция «Үлгі»; перспективы внедрения прецедента (гл. 29)
+  anchor: относятся к действующему праву
+norms_at_source:
+- act: gk-op
+  article: '6'
+  point: '2'
+  edition: ред. 2021
+concepts:
+- tolkovanie-vs
+position_type: interpretation
+thesis: Нормативные постановления ВС входят в действующее право, а не в судебную практику
+position: Возражая против предложения дополнить п. 2 ст. 6 ГК ссылкой на нормативные постановления Верховного
+  Суда как на судебную практику, Сулейменов указывает, что по ст. 4 Конституции РК они относятся к действующему
+  праву, а судебная практика есть решения судов по конкретным делам.
+quote:
+  text: они, согласно статье 4 Конституции РК, относятся к действующему праву, а не к судебной практике
+  page: 86
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение о дополнении ст. 6 ГК принадлежит А.Г. Диденко и изложено автором на с. 86. Ср. карточку
+  suleimenov-2021-np-vs-interpretatsionnye-01.

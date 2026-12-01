@@ -1,0 +1,39 @@
+id: gp-t1-odnolichnoe-yul-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 7, § 1
+  anchor: организационное единство не всегда можно сводить
+norms_at_source:
+- act: gk-op
+  article: '40'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '58'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- too-edinstvennyy-uchastnik
+- ponyatie-yuridicheskogo-litsa
+position_type: legislative-history
+thesis: Организационное единство не требует нескольких участников
+position: Авторы считают, что признак организационного единства юридического лица нельзя сводить к наличию
+  множества лиц. Прежнее законодательство не допускало юридическое лицо с одним участником, а действующий
+  ГК допускает его образование (ст. 40, 58), что соответствует зарубежной тенденции.
+quote:
+  text: организационное единство не всегда можно сводить к обязательному наличию множества лиц
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

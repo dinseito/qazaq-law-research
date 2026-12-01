@@ -1,0 +1,36 @@
+id: komm-gk-osch-delikt-natura-vozmeshcheniya-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 47 ГК (обязательства вследствие причинения вреда), §1
+  anchor: суды, видимо, должны в первую очередь
+norms_at_source:
+- act: gk-osch
+  article: '934'
+  point: null
+  edition: ред. 2001
+concepts:
+- deliktnoe-obyazatelstvo
+position_type: interpretation
+thesis: Суды должны в первую очередь рассматривать возмещение в натуре
+position: 'Ст. 934 оставляет выбор способа возмещения суду. Комментарий полагает, что суды должны прежде
+  всего рассматривать натуральное возмещение, так как оно выгоднее потерпевшему: полная стоимость вещи
+  не избавляет его от усилий по приобретению такой же.'
+quote:
+  text: суды, видимо, должны в первую очередь рассматривать возможность применения именно этого способа
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

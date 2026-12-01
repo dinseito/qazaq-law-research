@@ -1,0 +1,39 @@
+id: komm-gk-op-predstavitelstvo-ne-svoim-imenem-18
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 163 ГК (Общая часть)
+  anchor: не является представительством любая деятельность лиц
+norms_at_source:
+- act: gk-op
+  article: '163'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- predstavitelstvo
+- doveritelnoe-upravlenie
+- dogovor-komissii
+position_type: interpretation
+thesis: Действия в чужом интересе от своего имени не являются представительством
+position: 'Комментарий исключает из представительства деятельность в чужом интересе от собственного имени:
+  доверительных управляющих и комиссионера, а также посредников, содействующих заключению сделок, и лиц,
+  ведущих переговоры. Критерий: совершение сделок от имени представляемого с прямым созданием для него
+  последствий.'
+quote:
+  text: Не будет поэтому представительством деятельность, например, доверительных управляющих
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

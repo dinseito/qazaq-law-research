@@ -1,0 +1,43 @@
+id: komm-gk-op-neustoyka-vidy-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 351 ГК (Общая часть)
+  anchor: Комментируемая статья предусматривает четыре вида неустойки
+norms_at_source:
+- act: gk-op
+  article: '351'
+  point: null
+  edition: ред. 1998
+- act: gk-op
+  article: '350'
+  point: null
+  edition: ред. 1998
+concepts:
+- neustoyka
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Неустойка по умолчанию зачетная; по ст. 351 различаются четыре вида
+position: 'Комментарий отграничивает неустойку как частную форму ответственности от убытков как общей:
+  размер неустойки определяется заранее и не зависит от ущерба, поэтому кредитору достаточно доказать
+  факт нарушения. Ст. 351 выделяет зачетную, исключительную, штрафную и альтернативную неустойку; зачетная
+  применяется всегда, если закон или договор не предусматривают иное. Альтернативная неустойка, по оценке
+  комментария, почти не встречается на практике.'
+quote:
+  text: Для взыскания неустойки кредитор должен доказать только факт нарушения обязательства.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Деление на виды названо в комментарии принятым в юридической литературе.

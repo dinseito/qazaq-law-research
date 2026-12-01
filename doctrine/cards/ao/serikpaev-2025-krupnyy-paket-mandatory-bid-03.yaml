@@ -1,0 +1,38 @@
+id: serikpaev-2025-krupnyy-paket-mandatory-bid-03
+source_id: serikpaev-2025-isklyucheniya-krupnyy-paket
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Зачем было устанавливать такое ограничение?
+  anchor: отражают так называемую концепцию Mandatory Bid Rules
+norms_at_source:
+- act: zakon-ao
+  article: '25'
+  edition: ред. 2025
+- act: zakon-ao
+  article: 25-1
+  edition: ред. 2025
+concepts:
+- zashchita-minoritariev
+- vykup-aktsiy
+- krupnyy-aktsioner
+position_type: interpretation
+thesis: Статьи 25 и 25-1 отражают концепцию Mandatory Bid Rules
+position: 'По мнению автора, нормы ст. 25 и 25-1 Закона об АО воспроизводят концепцию обязательного предложения
+  (Mandatory Bid Rules или Tender Offer). Цель – защитить миноритариев и сформировать рынок ценных бумаг:
+  они вправе выйти из общества по справедливой цене при появлении нового мажоритария.'
+quote:
+  text: отражают так называемую концепцию Mandatory Bid Rules или Tender Offer
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

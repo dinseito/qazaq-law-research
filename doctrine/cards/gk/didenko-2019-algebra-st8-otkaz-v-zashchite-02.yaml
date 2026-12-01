@@ -1,0 +1,41 @@
+id: didenko-2019-algebra-st8-otkaz-v-zashchite-02
+source_id: didenko-2019-algebra-grazhdanskogo-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Об алгебре гражданского права (А. Диденко), III. О справедливости в частном праве
+  anchor: законодатель принял реакционное решение, установив одно последствие
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 2019
+- act: gk-op
+  article: '9'
+  edition: ред. 2019
+concepts:
+- dobrosovestnost
+- printsipy-grazhdanskogo-prava
+position_type: de-lege-ferenda
+thesis: Отказ в защите права как единственное последствие по ст. 8 ГК неоправдан
+position: Диденко считает неудачным решение законодателя, который установил единственным последствием
+  нарушения требований справедливости, добросовестности и разумности возможность отказа в защите права.
+  Нарушение этих требований, по его мнению, должно влечь по просьбе заинтересованных лиц, а не по усмотрению
+  суда, уменьшение притязаний правообладателя, приостановление его действий и иные меры. Автор предлагает
+  перенести норму в ст. 9 ГК и допускать отказ в защите лишь при существенном искажении содержания и назначения
+  права по заявлению заинтересованных лиц.
+quote:
+  text: законодатель принял реакционное решение, установив одно последствие нарушения всех этих требований
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор сам называет свои рекомендации предложениями de lege ferenda. Позиция высказана о ст. 8 ГК
+  в редакции, действовавшей в 2019 г.

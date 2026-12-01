@@ -1,0 +1,41 @@
+id: klimkin-2016-otv-osnovnoy-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 2 Закона о ТОО, п. 5 комментария
+  anchor: Считаем, что нет, поскольку
+norms_at_source:
+- act: zakon-too
+  article: '2'
+  edition: ред. 2016
+- act: gk-op
+  article: '94'
+  point: '2'
+  edition: ред. 2016
+concepts:
+- otvetstvennost-osnovnoy-organizatsii
+- subsidiarnaya-otvetstvennost
+position_type: interpretation
+thesis: Контрольное участие без права на обязательные указания ответственности не влечет
+position: 'Климкин считает, что сама схема «дочернее – основное» не основание для субсидиарной ответственности
+  основной организации по ст. 94 ГК. Ответственность возможна лишь по сделкам, заключенным во исполнение
+  указаний, которые основная организация вправе давать. Фактическое подчинение директора «дочки» руководителю
+  контролирующей организации такого права не создает: контрольное участие лишь позволяет определять решения
+  высшего органа.'
+quote:
+  text: у основной организации нет права давать дочерней обязательные для нее указания
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Та же позиция высказана в статье «Ответственность участников ТОО» (1998) из этой же книги и в других
+  работах автора; здесь взята формулировка комментария 2016 г.

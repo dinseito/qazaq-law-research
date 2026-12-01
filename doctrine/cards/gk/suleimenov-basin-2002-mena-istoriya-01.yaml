@@ -1,0 +1,32 @@
+id: suleimenov-basin-2002-mena-istoriya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 93
+  section: Глава 34. Договор мены (историческая справка)
+  anchor: причина здесь кроется в том, что
+norms_at_source: []
+concepts:
+- dogovor-meny
+- dogovor-kupli-prodazhi
+position_type: legislative-history
+thesis: Мена позже купли-продажи попала в закон из-за сходства договоров
+position: 'Авторы учебника объясняют, почему мена исторически предшествовала купле-продаже, но получила
+  закрепление в законодательстве гораздо позже: оба договора схожи по существу и служат цели экономического
+  обмена, а с появлением денег купля-продажа вытеснила мену.'
+quote:
+  text: договор мены и договор купли-продажи очень схожи по существу (по содержанию)
+  page: PDF 93
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

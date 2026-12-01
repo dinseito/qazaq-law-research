@@ -1,0 +1,36 @@
+id: valiev-2002-nedostoynye-01
+source_id: valiev-2002-nasledovanie-po-zakonu
+evidence: secondary-paraphrase
+reported_in:
+  source_id: zhanabilova-2013-subekty-nasledovaniya
+  section: Субъекты наследования по закону и недостойные наследники
+  anchor: К первой категории граждан, по мнению Т.М. Валиева
+locator:
+  page: null
+  section: null
+  anchor: К первой категории граждан, по мнению Т.М. Валиева
+norms_at_source:
+- act: gk-osch
+  article: '1045'
+  edition: ред. 2013
+concepts:
+- nedostoynyy-naslednik
+- nasledovanie
+position_type: interpretation
+thesis: Недостойные наследники делятся на лишенных права наследовать полностью и только по закону
+position: 'Валиев, как его излагает Жанабилова, делит недостойных наследников на две категории: не имеющих
+  права наследовать ни по завещанию, ни по закону (лица по п. 1 и 2 ст. 1045 ГК) и не имеющих права наследовать
+  только по закону (родители, лишенные родительских прав, и граждане, злостно уклонявшиеся от обязанностей).'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страницы первоисточника: 123-125 (диапазон из сноски 2: Валиев Т.М. Наследование по закону //
+  Закон и время. 2002. № 4), точная страница позиции неизвестна.'

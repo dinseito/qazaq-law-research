@@ -1,0 +1,33 @@
+id: karagusov-2011-korp-pravo-i-zakonodatelstvo-03
+source_id: karagusov-2011-ponyatie-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии корпоративного права
+  anchor: полагаем возможным их отождествление друг с другом
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- kodifikatsiya-i-rol-gk
+position_type: interpretation
+thesis: Корпоративное право и корпоративное законодательство можно отождествлять
+position: Карагусов считает возможным отождествлять корпоративное право и корпоративное законодательство,
+  поскольку право сложилось как совокупность норм, направленных на содействие крупному предпринимательству
+  при безопасности инвестиций. Он опирается на концепцию Сулейменова о соотношении права и законодательства
+  как содержания и формы.
+quote:
+  text: полагаем возможным их отождествление друг с другом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Корпоративное законодательство как отрасль законодательства автор отличает от права в смысле системы
+  норм.

@@ -1,0 +1,38 @@
+id: didenko-nd-nacfond-01
+source_id: didenko-kenzhebaeva-nd-pravovoy-rezhim-nacfonda
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 158
+locator:
+  page: 158
+  section: 33.4. Вещные и обязательственные права в гражданском законодательстве РК (цитата Диденко и
+    Кенжебаевой)
+  anchor: остается собственником переданного в доверительное управление имущества
+norms_at_source:
+- act: gk-osch
+  article: '883'
+  edition: ред. 2021
+concepts:
+- pravovoy-rezhim-natsionalnogo-fonda
+- doverit-upravlenie-imushchestvom
+position_type: interpretation
+thesis: Государство остается собственником переданных Нацбанку активов Нацфонда
+position: По изложению Сулейменова, Диденко и Кенжебаева со ссылкой на ст. 883 ГК утверждают, что казахстанское
+  право не знает траста, поэтому государство, заключив договор доверительного управления с Нацбанком,
+  остается собственником имущества Национального фонда.
+quote:
+  text: государство, заключив договор о доверительном управлении с Нацбанком РК, остается собственником
+  page: 158
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Карточка по цитате в книге Сулейменова, оригинал не проверялся. Сулейменов спорит с этим выводом
+  применительно к финансовым активам (с. 166, 168). Год статьи в сноске не указан.

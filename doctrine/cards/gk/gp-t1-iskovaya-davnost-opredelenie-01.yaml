@@ -1,0 +1,41 @@
+id: gp-t1-iskovaya-davnost-opredelenie-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 14, § 2. Исковая давность
+  anchor: Истечение срока исковой давности погашает право
+norms_at_source:
+- act: gk-op
+  article: '177'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+- act: gk-op
+  article: '179'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- iskovaya-davnost
+position_type: interpretation
+thesis: Давность погашает право на удовлетворение иска, не на предъявление
+position: Авторы сравнивают определение ст. 177 ГК с ГК КазССР и ст. 195 ГК РФ и делают вывод, что в казахстанском
+  определении давность не подчеркнута как срок защиты нарушенного права и связана с нарушением не только
+  права, но и охраняемого законом интереса. По их оценке, истечение давности погашает право не на предъявление
+  иска, а на его удовлетворение, и при недостаточной обоснованности иск может быть отклонен и до истечения
+  срока.
+quote:
+  text: Истечение срока исковой давности погашает право не на предъявление, а на удовлетворение иска.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья 179 ГК названа в тексте источника со ссылкой на заявление «истца»; эта формулировка перенесена
+  без проверки.

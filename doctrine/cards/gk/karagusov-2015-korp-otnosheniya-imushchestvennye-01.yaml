@@ -1,0 +1,34 @@
+id: karagusov-2015-korp-otnosheniya-imushchestvennye-01
+source_id: karagusov-2015-sovershenstvovanie-korp-zakonodatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вводная часть (до перечня направлений реформы)
+  anchor: корпоративные отношения по своей природе остаются гражданско-правовыми
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпоративные отношения гражданско-правовые, и именно имущественные
+position: 'Карагусов считает, что корпоративные отношения остаются гражданско-правовыми и притом имущественными:
+  они складываются по поводу создания и деятельности частноправовых корпораций, учреждаемых на основе
+  объединения вкладов. Попытки выделять в них организационные и иные неимущественные отношения он не считает
+  особо перспективными.'
+quote:
+  text: корпоративные отношения по своей природе остаются гражданско-правовыми, а именно – имущественными
+    отношениями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Расходится с позицией Сулейменова (корпоративные отношения могут быть и имущественными, и неимущественными,
+  и организационными), но автор в этом тексте с ним не спорит и его не называет. Дата 16.02.2015 есть
+  дата публикации копии на prg.kz.

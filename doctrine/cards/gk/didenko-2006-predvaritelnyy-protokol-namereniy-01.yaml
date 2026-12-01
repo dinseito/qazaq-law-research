@@ -1,0 +1,40 @@
+id: didenko-2006-predvaritelnyy-protokol-namereniy-01
+source_id: didenko-2006-predvaritelnyy-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: 397
+  section: Предварительный договор (п. 7 ст. 390 ГК)
+  anchor: чрезмерно формалистично и исходит не из существа намерений
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '3'
+  edition: ред. 2006
+- act: gk-op
+  article: '390'
+  point: '7'
+  edition: ред. 2006
+concepts:
+- predvaritelnyy-dogovor
+position_type: critique
+thesis: П. 7 ст. 390 ГК формалистичен и противоречит его п. 3
+position: Диденко считает п. 7 ст. 390 ГК, по которому протокол о намерениях не является договором, если
+  в нем не указано намерение придать ему силу предварительного договора, самым неудачным в статье. Закон
+  исходит из наименования документа, а не из существа, что противоречит п. 3 ст. 390 (предмет и существенные
+  условия), а термин «договор о намерениях» при этом некорректен. Судебная практика исходит из существа
+  соглашения, а законодательство, по его оценке, чрезмерно формалистично.
+quote:
+  text: наше законодательство чрезмерно формалистично и исходит не из существа намерений
+  page: 397
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана до 2003 г. Автор сопоставляет со ст. 429 ГК РФ, где нормы, подобной п. 7, нет.

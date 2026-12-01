@@ -1,0 +1,37 @@
+id: komm-gk-op-sroki-preimushchestvennoy-pokupki-23
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 216 ГК (Общая часть)
+  anchor: различие в сроках, в течение которых сособственники
+norms_at_source:
+- act: gk-op
+  article: '216'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- dolya-v-too
+position_type: critique
+thesis: Разные сроки преимущественной покупки для недвижимости и движимости трудно соблюсти
+position: Комментарий замечает, что различие месячного и десятидневного сроков не всегда реально выдержать
+  на практике, поскольку участники имеют доли в праве, а не вещи в натуре. Если в общей собственности
+  и недвижимость, и движимость, следует соблюдать срок, установленный для недвижимости.
+quote:
+  text: не всегда можно реально на практике выдержать
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

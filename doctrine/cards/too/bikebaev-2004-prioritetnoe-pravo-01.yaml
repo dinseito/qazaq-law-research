@@ -1,0 +1,33 @@
+id: bikebaev-2004-prioritetnoe-pravo-01
+source_id: bikebaev-2004-spory
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t5
+  page: 253
+locator:
+  page: null
+  section: 'Статья в целом (Юрист, 2004, № 10, с. 59); в пересказе: Сулейменов, т. 5, гл. 50, п. 50.2'
+  anchor: А. Бикебаев считает, что это право аналогично
+norms_at_source: []
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- nedropolzovanie-grazhdanskoe
+position_type: interpretation
+thesis: Приоритетное право государства аналогично преимущественному праву покупки доли
+position: По изложению Сулейменова, Бикебаев считает приоритетное право государства аналогичным преимущественному
+  праву покупки доли в ТОО. На этом основании он утверждает, что при его реализации, как и при реализации
+  преимущественного права, нет принудительного изъятия имущества.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: false
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Прямой цитаты нет, позиция известна в пересказе Сулейменова (с. 253). Страница оригинала указана
+  в его сноске: Юрист, 2004, № 10, с. 59. Сулейменов с позицией не согласен. Перед использованием сверить
+  с первоисточником.'

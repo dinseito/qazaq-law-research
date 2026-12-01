@@ -1,0 +1,40 @@
+id: nurakhmetova-2014-dzholdasbekov-minoritarii-05
+source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+evidence: secondary-paraphrase
+reported_in:
+  source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+  page: PDF 6
+locator:
+  page: PDF 6
+  section: Основной текст, о крупных и заинтересованных сделках
+  anchor: интересов меньшинства (миноритарных) акционеров АО
+norms_at_source:
+- act: zakon-ao
+  article: '68'
+  edition: ред. 2014
+- act: zakon-ao
+  article: '71'
+  edition: ред. 2014
+concepts:
+- krupnye-sdelki
+- sdelki-s-zainteresovannostyu
+- zashchita-minoritariev
+position_type: interpretation
+thesis: 'Джолдасбеков: режим крупных сделок защищает интересы меньшинства акционеров'
+position: Со ссылкой на А. Джолдасбекова изложена мысль, что основное назначение особенностей совершения
+  крупных и заинтересованных сделок состоит в защите интересов миноритарных акционеров, которые могут
+  быть противопоставлены интересам лиц, влияющих на решения органов АО.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Ссылка [14]: Джолдасбеков А. Закон об акционерных обществах: проблемы и пути решения. Обзор круглого
+  стола // Рынок ценных бумаг РК, 2003, № 7, с. 5-9. Границы пересказа в тексте неочевидны: сноска стоит
+  после предложения о назначении режима. Печатная страница журнала 108.'

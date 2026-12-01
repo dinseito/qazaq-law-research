@@ -1,0 +1,41 @@
+id: kaldybaev-2020-konflikt-interesov-sdelka-zainteresovannost-02
+source_id: kaldybaev-2020-konflikt-interesov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3.1. Обязанность избегать конфликта интересов
+  anchor: Однако согласно европейскому пониманию, этот подход слишком узкий
+norms_at_source:
+- act: zakon-ao
+  article: '71'
+  point: '1'
+  edition: ред. 2020
+- act: zakon-ao
+  article: '64'
+  point: '1'
+  edition: ред. 2020
+concepts:
+- sdelki-s-zainteresovannostyu
+- affilirovannye-litsa
+position_type: de-lege-ferenda
+thesis: Сделку с заинтересованностью нельзя привязывать к кругу аффилированных лиц
+position: Автор отмечает, что по п. 1 ст. 71 Закона об АО заинтересованность возникает только в сделках
+  с аффилированными лицами, и называет такой подход слишком узким по сравнению с европейским. Он предлагает
+  изменить определение сделки с заинтересованностью так, чтобы оно не зависело от закрытого перечня субъектов,
+  и учитывать любые отношения, способные привести к фактическому конфликту интересов, если они доказаны.
+quote:
+  text: этот подход слишком узкий
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Критика европейского образца опирается на работу Шрамма, изданную Институтом законодательства РК
+  (2019), без собственной карточки.

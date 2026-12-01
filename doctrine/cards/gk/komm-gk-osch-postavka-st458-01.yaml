@@ -1,0 +1,35 @@
+id: komm-gk-osch-postavka-st458-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 3. Поставка
+  anchor: следует толковать шире
+norms_at_source:
+- act: gk-osch
+  article: '458'
+  point: null
+  edition: ред. 2001
+concepts:
+- dogovor-kupli-prodazhi
+- tolkovanie-norm-gk
+position_type: interpretation
+thesis: Ст. 458 ГК о предмете поставки следует толковать расширительно
+position: Статья 458 ограничивает предмет поставки товарами, которые поставщик производит или закупает.
+  По мнению комментаторов, этим предмет не исчерпывается, поскольку право собственности на товар может
+  быть приобретено и иными способами, например переработкой, и норму следует толковать шире.
+quote:
+  text: следует толковать шире, ибо право собственности на товары может приобретаться
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

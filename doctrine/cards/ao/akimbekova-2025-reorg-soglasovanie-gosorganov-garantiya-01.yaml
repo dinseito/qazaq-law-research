@@ -1,0 +1,37 @@
+id: akimbekova-2025-reorg-soglasovanie-gosorganov-garantiya-01
+source_id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 9
+  section: Результаты и обсуждение (правоприменительная практика)
+  anchor: при реорганизации в форме присоединения необходимо согласие
+norms_at_source:
+- act: zakon-ao
+  article: '83'
+  point: null
+  edition: ред. 2025
+concepts:
+- reorganizatsiya-ao
+- zashchita-minoritariev
+position_type: practice-review
+thesis: Согласие надзорных органов при присоединении гарантирует интересы кредиторов и акционеров
+position: На примере присоединения банков (Альянс Банк, Народный банк и Казкоммерцбанк) авторы делают
+  вывод, что согласие финансового надзорного и антимонопольного органов является гарантией соблюдения
+  интересов кредиторов и акционеров.
+quote:
+  text: при реорганизации в форме присоединения необходимо согласие с органами финансового надзора и антимонопольным
+    органом
+  page: PDF 9
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 128. Выводы сделаны на примерах банков, где действуют специальные
+  правила (п. 5-6 ст. 83).

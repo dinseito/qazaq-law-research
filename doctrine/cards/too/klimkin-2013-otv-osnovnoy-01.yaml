@@ -1,0 +1,44 @@
+id: klimkin-2013-otv-osnovnoy-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Комментарий к ст. 2 Закона о ТОО, п. 4 (iii): ответственность основной организации по ст.
+    94 ГК'
+  anchor: у основной организации нет права давать
+norms_at_source:
+- act: gk-op
+  article: '94'
+  point: '2'
+  edition: ред. 2013
+- act: zakon-too
+  article: '2'
+  point: null
+  edition: ред. 2013
+concepts:
+- otvetstvennost-osnovnoy-organizatsii
+- subsidiarnaya-otvetstvennost
+position_type: interpretation
+thesis: Контрольное участие без права давать обязательные указания не влечет ответственности
+position: Климкин толкует часть вторую п. 2 ст. 94 ГК так, что одних отношений «дочерняя – основная организация»
+  недостаточно для субсидиарной ответственности основной организации. Если руководитель контролирующей
+  организации фактически приказывает руководителю дочерней, но права давать обязательные указания у нее
+  нет, ответственности по сделкам во исполнение таких указаний, по его мнению, не возникает. Контрольное
+  участие он считает лишь основанием для определения решений высшего органа дочерней организации.
+quote:
+  text: у основной организации нет права давать дочерней обязательные для нее указания
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в комментарии 2013 г. (на странице стоит дата 27.04.2012, в заголовке (2013));
+  ссылки на законы в тексте – по состоянию на 2013 г. Сходный тезис есть в карточке klimkin-2019-otv-osnovnoy-02
+  (другой источник); эта карточка показывает позицию автора в более ранней работе.

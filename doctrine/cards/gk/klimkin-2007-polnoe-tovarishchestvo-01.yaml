@@ -1,0 +1,44 @@
+id: klimkin-2007-polnoe-tovarishchestvo-01
+source_id: klimkin-2007-spravka-khoz-tovarishchestva
+evidence: primary
+reported_in: null
+locator:
+  page: 2
+  section: Справка, п. 4
+  anchor: такое ошибочное понимание
+norms_at_source:
+- act: gk-op
+  article: '58'
+  point: '3'
+  edition: ред. 2007
+- act: gk-op
+  article: '60'
+  point: '1'
+  edition: ред. 2007
+concepts:
+- vidy-khozyaystvennykh-tovarishchestv
+position_type: interpretation
+thesis: Полное товарищество с одним участником невозможно
+position: Климкин считает, что после поправок 2007 г. (исключение из п. 1 ст. 58 ГК возможности создания
+  товарищества одним лицом и допущение этого п. 3 ст. 58 для всех товариществ, кроме полного и коммандитного)
+  неоднозначность относительно минимального числа участников полного товарищества устранена. Утверждение
+  отдельных авторов о возможности полного товарищества с одним участником он называет ошибочным и не имеющим
+  теперь законодательной основы.
+quote:
+  text: Отныне такое ошибочное понимание правового положения полного товарищества не имеет под собой даже
+    законодательного обеспечения
+  page: 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция высказана по состоянию на 01.08.2007. Номера страниц: страницы PDF (печатная с. = с. PDF
+  + 130). Автор упоминает, что такой подход есть и в Комментарии к ГК под ред. Басина и Сулейменова, без
+  сноски на издание, поэтому карточка по нему не делалась. Нормы Закона от 02.05.1995 в norms_at_source
+  не включены (п. 3 ст. 3).'

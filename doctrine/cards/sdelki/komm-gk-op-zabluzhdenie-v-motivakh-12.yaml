@@ -1,0 +1,41 @@
+id: komm-gk-op-zabluzhdenie-v-motivakh-12
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 159 ГК (Общая часть)
+  anchor: Подобное мнение является ошибочным, ибо мотив не был
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: null
+  edition: ред. 1998
+concepts:
+- zabluzhdenie
+- poroki-voli
+- uslovnaya-sdelka
+position_type: interpretation
+thesis: Заблуждение в мотивах не влечет недействительность, если мотив не стал условием
+position: Комментарий исходит из того, что заблуждение в мотивах основанием недействительности не служит,
+  кроме случая, когда мотив включен в сделку как отлагательное или отменительное условие. На примере заказа
+  проекта договора комментарий называет ошибочным мнение о недействительности заказа из-за отпавшей цели.
+  Для предпринимательских сделок это особенно важно, а охват заблуждения предпринимательским риском дополнительно
+  ограничивает ссылку на него по тексту комментария.
+quote:
+  text: Подобное мнение является ошибочным, ибо мотив не был включен в заказ в качестве его условия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пункты ст. 159 в норме не указаны, так как нумерация пунктов комментария и пунктов статьи в тексте
+  различается.

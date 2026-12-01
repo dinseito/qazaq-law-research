@@ -1,0 +1,31 @@
+id: baikenzhina-2024-adr-01
+source_id: baikenzhina-2024-adr-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 1
+  section: Introduction
+  anchor: null
+norms_at_source: []
+concepts:
+- korporativnye-spory
+position_type: practice-review
+thesis: Понятие корпоративного спора новелла, практика его применения не сложилась
+position: Авторы указывают, что нормы о корпоративных спорах появились в ГПК РК только в 2015 г., практика
+  применения после последних изменений ГПК еще не сложилась, а само понятие корпоративного спора остается
+  новеллой казахстанского законодательства.
+quote:
+  text: the concept of corporate dispute itself is also a novelty in Kazakh legislation
+  page: PDF 1
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 113. Определение корпоративного спора в ч. 1 ст. 27 ГПК РК (акт вне списка актов,
+  текст определения в извлечении не приведен). Текст статьи на английском, пересказ на русском.

@@ -1,0 +1,37 @@
+id: tusupkhanov-2006-analogiya-prinuditelnyy-vykup-05
+source_id: tusupkhanov-2006-opcion-prava-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Как на практике осуществляется «балансировка» интересов
+  anchor: возможно применение положений законодательства о товариществах
+norms_at_source:
+- act: gk-op
+  article: '5'
+  edition: ред. 2006
+concepts:
+- analogiya-zakona-i-prava
+- prinuditelnyy-vykup-doli
+- prava-aktsionerov
+position_type: interpretation
+thesis: Для вреда от акционеров допустима аналогия с Законом о ТОО
+position: Закон об АО не предусматривает возмещения акционерами вреда обществу и принудительного выкупа
+  акций. Авторы допускают применение по аналогии закона норм о ТОО (возмещение ущерба, принудительный
+  выкуп доли), оговариваясь, что результат зависит от мнения суда.
+quote:
+  text: возможно применение положений законодательства о товариществах с ограниченной и дополнительной
+    ответственностью
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: HTML-текст, страниц нет. Статья 5 ГК названа в сноске (дата ГК в сноске указана неверно, использован
+  только номер статьи).

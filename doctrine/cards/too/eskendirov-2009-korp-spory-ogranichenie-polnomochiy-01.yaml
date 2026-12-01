@@ -1,0 +1,43 @@
+id: eskendirov-2009-korp-spory-ogranichenie-polnomochiy-01
+source_id: eskendirov-2009-korporativnye-spory
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Корпоративные споры, оспаривание сделок исполнительного органа
+  anchor: Налицо противоречие в регулировании одних и тех же отношений
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '11'
+  edition: ред. 2009
+- act: zakon-too
+  article: '52'
+  point: '2'
+  edition: ред. 2009
+concepts:
+- nedeystvitelnost-sdelki
+- ispolnitelnyy-organ-too
+position_type: de-lege-ferenda
+thesis: Исключить доказывание осведомленности контрагента об ограничении полномочий
+position: 'Ескендиров видит противоречие между п. 11 ст. 159 ГК, требующим доказать осведомленность контрагента,
+  и п. 2 ст. 52 Закона о ТОО. Чтобы исключить рейдерство и злонамеренные соглашения, он предлагает, как
+  он сам оговаривает, "возможно, спорное" решение: исключить из обеих норм необходимость доказывать осведомленность
+  другой стороны, поскольку контрагент должен проявлять должную осмотрительность и знакомиться с учредительными
+  документами.'
+quote:
+  text: Налицо противоречие в регулировании одних и тех же отношений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор – председатель СМЭС Павлодарской области; ссылки на нумерацию ГК и Закона о ТОО по редакции
+  2009 г., сверять с действующими. Тема относится к ТОО, но применима к исполнительным органам корпораций
+  вообще.

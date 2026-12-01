@@ -1,0 +1,32 @@
+id: kaldybaev-2019-ao-too-minimalnyy-kapital-04
+source_id: kaldybaev-2019-ao-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'АО и ТОО: особенности деятельности и регулирования'
+  anchor: такой размер уставного капитала не обеспечивает
+norms_at_source: []
+concepts:
+- ustavnyy-kapital-too
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Минимальный уставный капитал ТОО не защищает кредиторов и не финансирует начало деятельности
+position: Автор считает, что минимальный уставный капитал в 100 МРП не обеспечивает ни защиту кредиторов,
+  ни реальное финансирование начала деятельности. Создание уставного капитала и его размер, по его мнению,
+  должны зависеть от воли участников, а не предписываться законом.
+quote:
+  text: не обеспечивает ни защиту интересов кредиторов, ни реальное финансирование начала деятельности
+    компании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья Закона о ТОО о минимальном размере капитала автором не названа, поэтому norms пусты.

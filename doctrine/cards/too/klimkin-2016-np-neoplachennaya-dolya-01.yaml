@@ -1,0 +1,39 @@
+id: klimkin-2016-np-neoplachennaya-dolya-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к Нормативному постановлению ВС РК № 2 от 10 июля 2008 г., п. 4 НП
+  anchor: считаем, что участник, не полностью внесший вклад
+norms_at_source:
+- act: zakon-too
+  article: '29'
+  point: '1'
+  edition: ред. 2009
+concepts:
+- dolya-v-too
+- vnesenie-vkladov-v-ustavnyy-kapital
+position_type: critique
+thesis: Права участника с неоплаченным вкладом должны быть пропорциональны внесенному
+position: 'Климкин указывает на противоречивость п. 4 НП: пока общее собрание не приняло решения, не внесший
+  вклад участник сохраняет все права, включая голос, и может заблокировать любое решение. Ссылаясь на
+  п. 1 ст. 29 Закона (отчуждение или залог до полной оплаты лишь в оплаченной части), он считает, что
+  такой участник вправе пользоваться правами участника лишь в объеме действительно внесенного вклада.'
+quote:
+  text: участник, не полностью внесший вклад в уставный капитал, может пользоваться правами участника
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '4'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Первая публикация: ЮРИСТ, 2009, № 7. Автор формулирует вывод от своего имени как собственное решение
+  проблемы, а не как требование изменить НП.'

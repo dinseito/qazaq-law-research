@@ -1,0 +1,36 @@
+id: komm-gk-op-sovmestnaya-deyatelnost-priroda-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 271 ГК (Общая часть)
+  anchor: из этого договора возникает, на наш
+norms_at_source:
+- act: gk-op
+  article: '271'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- dogovor-sovmestnoy-deyatelnosti
+position_type: interpretation
+thesis: Договор о совместной деятельности порождает относительное правоотношение общей собственности
+position: Комментарий (формулировка от первого лица множественного числа) полагает, что из многостороннего
+  договора о совместной деятельности возникает не обязательство, а относительное правоотношение общей
+  собственности. Поэтому нормы о нем помещены в раздел о праве собственности после общей собственности.
+quote:
+  text: из этого договора возникает, на наш взгляд, не обязательство, а относительное правоотношение общей
+    собственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка выражена как «на наш взгляд». Систематика ГК (глава 12) приведена комментарием в обоснование.
+  Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998 г.

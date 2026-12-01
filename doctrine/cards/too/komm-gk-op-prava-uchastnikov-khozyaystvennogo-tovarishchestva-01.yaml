@@ -1,0 +1,41 @@
+id: komm-gk-op-prava-uchastnikov-khozyaystvennogo-tovarishchestva-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 61 ГК (Общая часть)
+  anchor: необходимым минимумом, гарантирующим защиту интересов участника
+norms_at_source:
+- act: gk-op
+  article: '61'
+  edition: ред. 1998
+concepts:
+- pravo-na-dolyu-v-imushchestve
+- otchuzhdenie-doli-tretim-litsam
+position_type: interpretation
+thesis: 'Права участника образуют минимум: расширять можно, сужать нельзя'
+position: 'Авторы делят права участника на личные (управление, информация) и имущественные (прибыль, часть
+  имущества при ликвидации или выходе) и называют их необходимым минимумом защиты участника любого товарищества:
+  учредительные документы могут перечень расширять, но не сужать, кроме случаев, установленных законом
+  (акционер АО не получает часть имущества при выходе). Отмечается также, что из п. 1 исключено право
+  свободного выхода с получением стоимости доли.'
+quote:
+  text: Данные права являются необходимым минимумом, гарантирующим защиту интересов участника любого вида
+    товарищества.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'В п. 3 комментария сказано, что выходящий участник «не вправе передать ее или продать другому
+  лицу»; это расходится с комментарием к ст. 59 (п. 2: право закладывать и продавать долю). Проверить
+  по тексту перед цитированием.'

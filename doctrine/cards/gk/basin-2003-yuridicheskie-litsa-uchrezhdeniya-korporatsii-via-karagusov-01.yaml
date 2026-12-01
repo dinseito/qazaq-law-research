@@ -1,0 +1,36 @@
+id: basin-2003-yuridicheskie-litsa-uchrezhdeniya-korporatsii-via-karagusov-01
+source_id: basin-2003-yuridicheskie-litsa-ponyatie
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2012-osobennosti-korp-prava
+  section: 4. О содержании понятия «корпорация»
+  anchor: учреждаемые и самоучреждающиеся
+locator:
+  page: null
+  section: 4. О содержании понятия «корпорация»
+  anchor: учреждения и корпорации
+norms_at_source: []
+concepts:
+- korporatsiya
+position_type: definition
+thesis: Юридические лица делятся на учреждаемые и самоучреждающиеся
+position: 'Карагусов, ссылаясь на Басина, сообщает, что тот делил юридические лица на два вида: учреждаемые
+  и самоучреждающиеся. В первых учредитель остается собственником имущества и управляет им средствами
+  внешнего управления, а корпорации создаются участниками, получающими права членства и управляющими корпорацией
+  средствами внутреннего управления.'
+quote:
+  text: за рубежом можно встретить деление на учреждения и корпорации
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Цитата дана Карагусовым со ссылкой на Басин Ю.Г. (Избранные труды по гражданскому праву, Алматы,
+  2003, с. 107-108); сама работа Басина не читалась. Прямая цитата в тексте относится к наблюдению Басина
+  о зарубежном делении.

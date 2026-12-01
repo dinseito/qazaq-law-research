@@ -1,0 +1,32 @@
+id: karagusov-2016-company-law-institutsionalizatsiya-01
+source_id: karagusov-2016-development-company-law
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 9. Conclusions
+  anchor: does not have its institutionalisation in accordance with the best patterns of developed jurisdictions
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: critique
+thesis: Корпоративное право РК не институционализировано, понятия корпорации в законе нет
+position: Карагусов утверждает, что в праве Казахстана нет законодательных определений корпорации, корпоративного
+  права и корпоративных отношений, а место корпоративного права в правовой системе не определено. Концепция
+  развития корпоративного законодательства 2011 г. определить корпоративное право не смогла. Из этого
+  он делает вывод о необходимости развития корпоративного права по образцам развитых юрисдикций.
+quote:
+  text: does not have its institutionalisation in accordance with the best patterns of developed jurisdictions
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Статья на английском языке, опубликована также в Juridica International 24/2016. Позиция высказана
+  до реформ корпоративного законодательства после 2016 г.

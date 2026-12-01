@@ -1,0 +1,38 @@
+id: basin-2000-uchrezhdaemye-01
+source_id: basin-2000-yur-litsa
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t5
+  page: 123
+locator:
+  page: 26
+  section: 45.6. Корпоративные отношения (цитата, с. 123)
+  anchor: могут быть разделены на учреждаемые и самоучреждающиеся
+norms_at_source:
+- act: gk-op
+  article: '36'
+  edition: ред. 2000
+concepts:
+- klassifikatsiya-yuridicheskikh-lits
+position_type: definition
+thesis: Юридические лица делятся на учреждаемые и самоучреждающиеся
+position: Басин, как его цитирует Сулейменов, делит юридические лица по характеру прав учредителя на имущество
+  на учреждаемые и самоучреждающиеся. В первых собственником остается учредитель и управляет средствами
+  внешнего управления, во вторых учредители становятся участниками и управляют средствами внутреннего
+  управления.
+quote:
+  text: последние могут быть разделены на учреждаемые и самоучреждающиеся
+  page: 123
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата приведена Сулейменовым с с. 26 издания 2000 г. (в тексте: «еще в 1999 г. писал»). Номер
+  статьи ГК дан как в цитате и относится к ГК в редакции того времени. Оригинал не проверялся; страница
+  locator по сноске. Сулейменов использует деление для обоснования понятия корпоративных отношений.'

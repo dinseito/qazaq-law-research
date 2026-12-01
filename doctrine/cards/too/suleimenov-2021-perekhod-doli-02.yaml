@@ -1,0 +1,30 @@
+id: suleimenov-2021-perekhod-doli-02
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 238
+  section: '36.1'
+  anchor: null
+norms_at_source: []
+concepts:
+- perekhod-doli
+position_type: practice-review
+thesis: Спорящие стороны говорят о разных состояниях права
+position: 'Сулейменов полагает, что между Диденко и Нестеровой (право возникает с договора) и Климкиным
+  (право возникает с перерегистрации) нет непреодолимых разногласий: первые говорят о «несозревших» правах,
+  второй о состоявшихся, и в какой-то мере правы обе стороны.'
+quote:
+  text: в какой-то мере правы обе стороны дискуссии
+  page: 238
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

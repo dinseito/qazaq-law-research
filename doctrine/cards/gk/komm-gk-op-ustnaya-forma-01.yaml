@@ -1,0 +1,37 @@
+id: komm-gk-op-ustnaya-forma-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 151 ГК (Общая часть)
+  anchor: 'действует общедозволительное правило: устная форма'
+norms_at_source:
+- act: gk-op
+  article: '151'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- forma-sdelki
+- ponyatie-sdelki
+position_type: interpretation
+thesis: Устная форма допустима всегда, если закон или соглашение не требуют иного
+position: 'Комментарий выводит из ст. 151 общедозволительное правило: в отличие от письменной формы, случаи
+  которой названы в законе, для устной формы определенных указаний нет, поэтому она допустима, пока не
+  противоречит норме закона или соглашению сторон. Перечень случаев, названных в статье, не исчерпывающий.'
+quote:
+  text: устная форма сделки допустима всегда
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

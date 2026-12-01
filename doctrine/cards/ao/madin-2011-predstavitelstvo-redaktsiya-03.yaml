@@ -1,0 +1,40 @@
+id: madin-2011-predstavitelstvo-redaktsiya-03
+source_id: madin-2011-predstavitelstvo-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовые проблемы представительства акционеров, заключение
+  anchor: за исключением случаев, когда данные лица могут действовать от имени акционеров по закону без
+    доверенности
+norms_at_source:
+- act: zakon-ao
+  article: '47'
+  point: '1'
+  edition: ред. 2011 (до Закона РК от 28.12.2011 № 524-IV)
+concepts:
+- predstavitelstvo
+- aktsionernoe-obshchestvo
+- sovet-direktorov
+position_type: de-lege-ferenda
+thesis: Сделать исключения из запрета, оставив его для независимых директоров
+position: Мадин предлагает изложить п. 1 ст. 47 так, чтобы запрет распространялся на членов совета директоров,
+  исполнительного органа и работников общества, но с исключением для лиц, которые вправе действовать от
+  имени акционера по закону без доверенности. В качестве альтернативы он допускает оставить запрет лишь
+  для независимых директоров. Это, по его мнению, упростит корпоративное управление.
+quote:
+  text: за исключением случаев, когда данные лица могут действовать от имени акционеров по закону без
+    доверенности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Предложение частично учтено в действующем п. 1 и п. 2 ст. 47 в редакции 2011 г. (исключение для
+  лиц, действующих без доверенности по закону): учтено ли именно предложение автора, статья не говорит.'

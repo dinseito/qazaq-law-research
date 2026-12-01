@@ -1,0 +1,35 @@
+id: karagusov-2001-imushchestvennye-prava-01
+source_id: karagusov-2001-imushchestvennye-prava
+evidence: secondary-quote
+reported_in:
+  source_id: bratus-2006-zalog-prav
+  page: 303
+locator:
+  page: 36
+  section: 1. Понятие имущественных прав (по сноске 2 на с. 303 сборника)
+  anchor: не содержит норм, которые бы составили правовую основу
+norms_at_source: []
+concepts:
+- imushchestvennye-prava
+position_type: critique
+thesis: Законодательство РК не содержит основы для обращения имущественных прав
+position: 'Братусь цитирует Карагусова: казахстанское законодательство практически не содержит норм, составляющих
+  правовую основу для обращения имущественных прав. Братусь относит этот упрек прежде всего к отсутствию
+  легального определения имущественных прав.'
+quote:
+  text: казахстанское законодательство практически не содержит норм, которые бы составили правовую основу
+    для обращения имущественных прав
+  page: 303
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страница 36 дана по сноске Братуся (Карагусов Ф.С. Имущественные права в системе объектов гражданских
+  прав // Актуальные проблемы современного гражданского права. Т. I. Алматы: КазГЮА, 2001. С. 36), по
+  тексту Карагусова не сверялась; цитата проверена по сборнику (с. 303).'

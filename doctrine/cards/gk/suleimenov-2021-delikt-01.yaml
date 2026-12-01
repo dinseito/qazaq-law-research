@@ -1,0 +1,33 @@
+id: suleimenov-2021-delikt-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 338
+  section: Глава 40. Внедоговорные обязательства, п. 40.2
+  anchor: Главное в гражданско-правовой ответственности
+norms_at_source: []
+concepts:
+- deliktnoe-obyazatelstvo
+- grazhdansko-pravovaya-otvetstvennost
+position_type: de-lege-ferenda
+thesis: Главная функция гражданской ответственности компенсационная, вину надо потеснить причинением
+position: Автор видит в деликтной ответственности криминализацию гражданского права и считает, что нельзя
+  строить ее по модели уголовной. Главная и почти единственная ее функция компенсационная, а стимулирующая
+  вторична. Он предлагает постепенно расширять принцип причинения до господствующего, оставив принцип
+  вины только для случаев, прямо указанных в законе.
+quote:
+  text: Главное в гражданско-правовой ответственности – это восстановление нарушенных прав, а не наказание
+  page: 338
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор формулирует это как осторожное предложение («стоит подумать»). Позиция развивает его более
+  ранние работы, на которые он ссылается на с. 337.

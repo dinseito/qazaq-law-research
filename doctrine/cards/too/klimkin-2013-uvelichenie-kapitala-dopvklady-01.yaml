@@ -1,0 +1,50 @@
+id: klimkin-2013-uvelichenie-kapitala-dopvklady-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 26 Закона о ТОО
+  anchor: для участников самый приемлемый способ
+norms_at_source:
+- act: zakon-too
+  article: '26'
+  point: '2'
+  edition: ред. 2013
+- act: zakon-too
+  article: '26'
+  point: '3'
+  edition: ред. 2013
+- act: zakon-too
+  article: '26'
+  point: '4'
+  edition: ред. 2013
+- act: zakon-too
+  article: '23'
+  point: '6'
+  edition: ред. 2013
+concepts:
+- ustavnyy-kapital-too
+- dolya-v-too
+position_type: critique
+thesis: Императивность правил об изменении долей при увеличении капитала ошибочна
+position: Климкин считает ошибочной императивную конструкцию п. 2-3 ст. 26 о том, что пропорциональные
+  допвклады не меняют доли, а непропорциональные требуют их пересчета. По ч. 1 п. 6 ст. 23 доля определяется
+  отношением вклада к капиталу, если иное не предусмотрено учредительным договором, то есть участники
+  вправе сами определять это соотношение; потому ч. 2 п. 4 ст. 26 и требует единогласия. «Перерасчет»
+  он предлагает понимать лишь как фиксацию долей в протоколе собрания.
+quote:
+  text: Императивная конструкция данных норм представляется ошибочной
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Тезис об отказе от увеличения капитала за счет собственного капитала из того же пункта не вынесен:
+  он уже есть в klimkin-2025-uvelichenie-uk-01.'

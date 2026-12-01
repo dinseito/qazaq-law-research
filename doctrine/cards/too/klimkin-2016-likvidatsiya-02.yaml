@@ -1,0 +1,36 @@
+id: klimkin-2016-likvidatsiya-02
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 69 Закона о ТОО, п. 3 комментария
+  anchor: Правовая природа решения общего собрания иная
+norms_at_source:
+- act: zakon-too
+  article: '69'
+  edition: ред. 2016
+concepts:
+- likvidatsiya-i-prekrashchenie-too
+position_type: critique
+thesis: Решение собрания о прекращении ТОО не есть соглашение между участниками
+position: Климкин возражает против основания прекращения «по соглашению между участниками» (п. 1 ст. 9
+  Закона о хозяйственных товариществах). Договор есть результат воли всех участников, а решение о ликвидации
+  или реорганизации принимается квалифицированным большинством и даже при единогласии остается актом иной,
+  корпоративно-правовой природы. Поэтому оно действует для всех, кто вправе был участвовать в собрании,
+  а не только для голосовавших «за».
+quote:
+  text: Правовая природа решения общего собрания иная, - корпоративно-правовая
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма, которую оспаривает автор, находится в Законе о хозяйственных товариществах (в словарь актов
+  не входит), поэтому norms_at_source ограничен ст. 69 Закона о ТОО.

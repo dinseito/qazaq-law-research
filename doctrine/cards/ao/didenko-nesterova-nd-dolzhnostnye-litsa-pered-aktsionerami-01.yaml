@@ -1,0 +1,42 @@
+id: didenko-nesterova-nd-dolzhnostnye-litsa-pered-aktsionerami-01
+source_id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Ответственность перед акционерами и перед обществом
+  anchor: Мы солидарны с таким подходом
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '1'
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+- act: gk-osch
+  article: '921'
+  point: null
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- prava-aktsionerov
+- aktsionernoe-obshchestvo
+position_type: critique
+thesis: Должностные лица АО не должны отвечать перед акционерами напрямую
+position: Авторы критикуют новеллу п. 1 ст. 63 Закона об АО об ответственности должностных лиц перед акционерами.
+  По их мнению, акционеры состоят в правоотношениях только с обществом, поэтому требовать возмещения вреда
+  они могут от общества, а не от должностных лиц. Отношение акционера и общества авторы сближают с деликтным
+  обязательством ст. 921 ГК (ответственность юрлица за работника).
+quote:
+  text: Требование о возмещении вреда может быть заявлено акционерами только в адрес общества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы поддерживают мнение Л. Чантурии (не казахстанский автор, вторичная карточка не заведена).
+  Нормы после 2007 г. менялись, см. актуальную ст. 63.

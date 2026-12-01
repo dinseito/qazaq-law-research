@@ -1,0 +1,37 @@
+id: suleimenov-2003-affil-01
+source_id: suleimenov-2003-subekty-grazhdanskogo-prava
+evidence: secondary-paraphrase
+reported_in:
+  source_id: alimov-2025-affilirovannye-litsa
+  page: PDF 7
+locator:
+  page: PDF 7
+  section: Обсуждение и результаты (изложение у Алимова и Сейткасымова)
+  anchor: М.К. Сулейменов указывает, что казахстанское гражданское
+norms_at_source:
+- act: zakon-ao
+  article: '64'
+  point: null
+  edition: ред. 2003
+concepts:
+- affilirovannye-litsa
+position_type: interpretation
+thesis: В гражданском законодательстве РК нет общего понятия аффилированного лица
+position: Сулейменов, как его излагают Алимов и Сейткасымов, указывает, что казахстанское гражданское
+  законодательство не содержит общего понятия аффилированного лица. Для отдельных видов отношений оно
+  раскрыто специальными актами, например главой 6 (ст. 64-67) Закона об акционерных обществах.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Страницы первоисточника по сноске: 196-197. Автор раздела в сборнике под ред. Сулейменова не установлен:
+  позиция приписана Сулейменову так, как ее приводят Алимов и Сейткасымов. Статьи 64-67 даны по тексту
+  статьи, номер главы автор называет как 6; в действующем Законе об АО ст. 64 – «Аффилированное лицо общества».
+  Издание 2003 г. предшествует нынешним редакциям.'

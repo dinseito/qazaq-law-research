@@ -1,0 +1,32 @@
+id: karagusov-2020-rekomendatsii-otvetstvennost-dolzhnostnykh-04
+source_id: karagusov-2020-rekomendatsii-korp-zakonodatelstvo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Регулирование компаний (10)
+  anchor: Исключение возможности применять к должностным лицам меры публично-правовой
+norms_at_source: []
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnoe-upravlenie
+position_type: de-lege-ferenda
+thesis: Не применять к должностным лицам публично-правовую ответственность за корпоративные действия
+position: Автор рекомендует исключить применение к должностным лицам мер публично-правовой ответственности
+  за действия в рамках корпоративных отношений. Решения о привлечении должностных лиц к ответственности
+  должны принимать органы компании, а нормы о производных исках следует развивать; рейдерство предлагается
+  исключить из Уголовного кодекса.
+quote:
+  text: Исключение возможности применять к должностным лицам меры публично-правовой ответственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Уголовный кодекс и административное право в norms не вынесены (вне кодов актов).

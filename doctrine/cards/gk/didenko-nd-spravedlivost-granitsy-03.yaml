@@ -1,0 +1,37 @@
+id: didenko-nd-spravedlivost-granitsy-03
+source_id: didenko-nd-spravedlivost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Категория справедливости в частном праве (А. Диденко)
+  anchor: два значения справедливости
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '4'
+  edition: ред. на момент статьи (год не указан)
+concepts:
+- predely-osushchestvleniya-prav
+- dobrosovestnost
+position_type: interpretation
+thesis: Справедливость при осуществлении права определяет границы права и отказ в защите
+position: 'Диденко различает два значения справедливости, а также разумности и добросовестности: как границы
+  осуществления права и как характеристику поведения должника. В первом случае несоблюдение справедливости
+  может повлечь отказ в защите права, решать который вправе только суд по обстоятельствам нарушения. Во
+  втором случае оно учитывается при установлении вины и ответственности наряду с другими обстоятельствами,
+  а не как самостоятельный правообразующий фактор.'
+quote:
+  text: несоблюдение принципа справедливости может повлечь отказ в защите права
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор разбирает только первое значение. Год статьи в тексте не указан.

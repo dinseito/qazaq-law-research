@@ -1,0 +1,32 @@
+id: klimkin-2012-korporatsiya-01
+source_id: klimkin-2012-korporatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Общий вывод о понятии корпорации
+  anchor: равноправными с акционерными обществами субъектами корпоративного права
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+position_type: interpretation
+thesis: ТОО равноправны с АО как субъекты корпоративного права
+position: 'Климкин считает позицию Карагусова, признающего корпорациями только акционерные общества, излишне
+  категоричной: она смешивает предмет корпоративного права с предметом акционерного. Организационная форма
+  ТОО, по его мнению, используется и для крупного предпринимательства, поэтому ТОО равноправны с АО.'
+quote:
+  text: Товарищества с ограниченной ответственностью являются равноправными с акционерными обществами
+    субъектами корпоративного права
+  page: null
+relations:
+  disputes:
+  - karagusov-2011-korporatsiya-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

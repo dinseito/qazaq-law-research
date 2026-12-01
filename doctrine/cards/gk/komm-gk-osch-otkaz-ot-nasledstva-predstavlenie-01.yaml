@@ -1,0 +1,39 @@
+id: komm-gk-osch-otkaz-ot-nasledstva-predstavlenie-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу VI ГК (наследственное право), 4.1. Принятие наследства
+  anchor: нам представляется, что в указанных случаях следует допустить отказ
+norms_at_source:
+- act: gk-osch
+  article: '1074'
+  point: '5'
+  edition: ред. 2001
+concepts:
+- nasledovanie
+- otkaz-ot-nasledstva
+position_type: interpretation
+thesis: Отказ допустим в пользу лиц, наследующих по праву представления
+position: Комментарий не согласен с позицией литературы и постановления Пленума ВС СССР 1966 г., не допускающей
+  отказ в пользу внуков и правнуков при живых родителях-наследниках. Авторы считают такой отказ допустимым,
+  поскольку они входят в круг наследников по закону, а п. 5 ст. 1074 допускает отказ даже в пользу родственников
+  шестой степени.
+quote:
+  text: следует допустить отказ в пользу лиц, наследующих по праву представления
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оппонент (М.Ю. Барщевский) и акт СССР упомянуты, но это не казахстанские источники; вторичная карточка
+  не создана.

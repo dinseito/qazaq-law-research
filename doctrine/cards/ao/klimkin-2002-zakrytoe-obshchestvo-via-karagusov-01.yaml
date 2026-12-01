@@ -1,0 +1,36 @@
+id: klimkin-2002-zakrytoe-obshchestvo-via-karagusov-01
+source_id: klimkin-2002-hoz-tovarishchestva
+evidence: secondary-quote
+reported_in:
+  source_id: karagusov-2011-ponyatie-korp-prava
+  section: О понятии корпоративного права
+  anchor: закрытое общество вряд ли вообще имеет право
+locator:
+  page: 5
+  section: О понятии корпоративного права
+  anchor: закрытое общество вряд ли вообще имеет право
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- publichnaya-kompaniya
+position_type: interpretation
+thesis: Закрытое общество противоречит идее акционерного общества (Климкин)
+position: Карагусов цитирует Климкина, по мнению которого закрытое общество вряд ли вообще вправе существовать,
+  поскольку противоречит самой идее акционерного общества. Карагусов поддерживает отказ казахстанского
+  закона от деления АО на открытые и закрытые.
+quote:
+  text: закрытое общество вряд ли вообще имеет право на существование как противоречащее самой идее акционерного
+    общества
+  page: 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Прямая цитата со сноской [31]: Климкин С.И. Хозяйственные товарищества по законодательству Республики
+  Казахстан, с. 5 (Алматы: Жеті Жарғы, 2002). Само пособие не проверялось.'

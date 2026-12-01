@@ -1,0 +1,34 @@
+id: akhmetov-2024-korporativnye-otnosheniya-organ-sobranie-01
+source_id: akhmetov-2024-pravovoe-regulirovanie-yuridicheskikh-lits
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 9
+  section: Результаты и обсуждение (заключительная часть)
+  anchor: отсутствием статуса органа у общего собрания учредителей
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- organy-yuridicheskogo-lica
+- obshchee-sobranie-aktsionerov
+position_type: interpretation
+thesis: Корпоративные отношения часть внутриорганизационных, статуса органа у собрания нет
+position: Автор относит корпоративные отношения к внутриорганизационным и связывает это с тем, что общее
+  собрание учредителей не имеет статуса органа. Ранее в статье (PDF 6) тот же тезис дан со ссылкой на
+  российский учебник, а внутриорганизационные отношения описаны как трудовые и внутриуправленческие.
+quote:
+  text: что подтверждается отсутствием статуса органа у общего собрания учредителей
+  page: PDF 9
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Печатный номер страницы журнала 23. Тезис опирается на российскую литературу [3] (Гущин и др.);
+  в статье он сформулирован не вполне последовательно: в одном месте внутриорганизационные отношения регулируются
+  трудовым правом и локальными актами, в выводе гражданским правом.'

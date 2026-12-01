@@ -1,0 +1,38 @@
+id: komm-gk-op-sdelki-protiv-osnov-pravoporyadka-08
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 158 ГК (Общая часть)
+  anchor: Данная норма призвана восполнить возможную неполноту закона
+norms_at_source:
+- act: gk-op
+  article: '158'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- nedeystvitelnost-sdelki
+- dobrosovestnost
+position_type: interpretation
+thesis: Недействительность по основам правопорядка требует особой осторожности и доказанного умысла
+position: Комментарий видит в норме о сделках, заведомо противных основам правопорядка и нравственности,
+  средство восполнить неполноту закона. Поскольку ссылка на конкретный закон может отсутствовать, она
+  применяется с особой осторожностью и при доказанности, что стороны понимали противозаконную направленность.
+  Норму комментарий считает целесообразной, пока правовая система не достигла нужной полноты и стабильности.
+quote:
+  text: требует особой осторожности признания недействительности сделки по данным основаниям
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

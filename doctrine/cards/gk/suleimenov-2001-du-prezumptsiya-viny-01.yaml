@@ -1,0 +1,33 @@
+id: suleimenov-2001-du-prezumptsiya-viny-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 44. Доверительное управление имуществом
+  anchor: Широкие права доверительного управляющего уравновешиваются презумпцией
+norms_at_source: []
+concepts:
+- doveritelnoe-upravlenie
+- prezumptsiya-vinovnosti
+position_type: interpretation
+thesis: Права управляющего уравновешены презумпцией его виновности
+position: 'Авторы связывают широкие права доверительного управляющего с презумпцией его виновности в ненадлежащем
+  управлении: он считается виновным, если не докажет, что принял все зависящие меры. Иск о прекращении
+  управления вправе подать учредитель и выгодоприобретатель, а управляющий обязан возместить убытки от
+  преждевременного прекращения.'
+quote:
+  text: Широкие права доверительного управляющего уравновешиваются презумпцией его виновности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

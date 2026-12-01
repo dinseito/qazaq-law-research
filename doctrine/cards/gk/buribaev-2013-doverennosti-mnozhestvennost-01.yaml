@@ -1,0 +1,42 @@
+id: buribaev-2013-doverennosti-mnozhestvennost-01
+source_id: buribaev-2013-doverennosti
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые аспекты нотариального удостоверения доверенностей
+  anchor: рекомендации не допускать в нотариальной практике удостоверения доверенностей
+norms_at_source:
+- act: gk-op
+  article: '167'
+  point: '1'
+  edition: ред. 2013
+- act: gk-op
+  article: '3'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- doverennost
+- predstavitelstvo
+position_type: interpretation
+thesis: Доверенность от нескольких лиц или нескольким лицам противоречит её природе
+position: Бурибаев считает, что ГК не предполагает множественности доверителей и поверенных, так как исходит
+  из личных доверительных отношений и природы доверенности как односторонней сделки. Закон о нотариате
+  допускает такую доверенность, но при коллизии по п. 2 ст. 3 ГК применяется ГК. Совокупность практических
+  трудностей он считает достаточной для рекомендации не допускать в нотариальной практике удостоверения
+  таких доверенностей.
+quote:
+  text: Гражданский кодекс не предполагает множественности субъектов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор признает, что процессуальное законодательство (ст. 50, 61, 62 ГПК) создает основания для
+  доверенностей с множественностью лиц, поэтому вопрос он называет неоднозначным при формальном подходе.

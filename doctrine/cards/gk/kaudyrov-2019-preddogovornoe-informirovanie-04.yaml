@@ -1,0 +1,32 @@
+id: kaudyrov-2019-preddogovornoe-informirovanie-04
+source_id: kaudyrov-2019-prozrachnost-bankovskikh-zaymov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Гражданско-правовые способы обеспечения прозрачности банковских займов (Т. Каудыров), Заключение
+  anchor: должна ясно и подробно регулироваться стадия
+norms_at_source: []
+concepts:
+- preddogovornye-peregovory
+- bankovskiy-zaym
+position_type: de-lege-ferenda
+thesis: Преддоговорное информирование заемщика должно быть подробно урегулировано в будущих актах
+position: Каудыров считает, что в будущих нормативных актах должна ясно и подробно регулироваться стадия
+  преддоговорного информирования заемщика. Потенциальные клиенты, по его мнению, должны получать полную
+  и достоверную информацию о видах кредитов от разных банков в одинаковой форме, чтобы сравнивать предложения;
+  автор опирается на зарубежный опыт и на понятное и четкое оформление договора.
+quote:
+  text: должна ясно и подробно регулироваться стадия преддоговорного информирования заёмщика
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,38 @@
+id: basin-2006-sobstvennost-01
+source_id: basin-2006-printsipy
+evidence: primary
+reported_in: null
+locator:
+  page: 85
+  section: Принципы гражданского законодательства (неприкосновенность собственности)
+  anchor: принудительное прекращение собственности допустимо лишь
+norms_at_source:
+- act: gk-op
+  article: '249'
+  edition: ред. 2006
+- act: gk-op
+  article: '188'
+  edition: ред. 2006
+concepts:
+- neprikosnovennost-sobstvennosti
+position_type: interpretation
+thesis: Принудительное прекращение собственности требует точного законного основания, а не только решения
+  суда
+position: Басин понимает неприкосновенность собственности как недопустимость принудительного прекращения
+  права независимо от компенсации, кроме случаев, прямо предусмотренных законом (например, ст. 249 ГК).
+  Одной ссылки на решение суда недостаточно, само решение должно опираться на точное основание закона.
+quote:
+  text: Недостаточно поэтому ссылаться на то, что прекращение права собственности допустимо лишь по решению
+    суда
+  page: 85
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

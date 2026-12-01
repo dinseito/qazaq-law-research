@@ -1,0 +1,41 @@
+id: bratus-2006-pensionnye-nakopleniya-03
+source_id: bratus-2006-zalog-prav
+evidence: primary
+reported_in: null
+locator:
+  page: 315
+  section: 3. Залог обязательственных прав (пенсионные накопления)
+  anchor: залог прав на пенсионные накопления в обеспечение
+norms_at_source:
+- act: gk-op
+  article: '301'
+  point: '1'
+  edition: ред. 2006
+- act: gk-op
+  article: '116'
+  point: '4'
+  edition: ред. 2006
+concepts:
+- zalog-imushchestvennykh-prav
+position_type: de-lege-ferenda
+thesis: Нужно разрешить залог прав на пенсионные накопления под жилищный кредит
+position: 'Братусь указывает, что ГК неточен в вопросе залогоспособности требований, неразрывно связанных
+  с личностью: права на пенсионные накопления не являются личными неимущественными, так как опираются
+  на денежные обязательства фонда. Он предлагает в Законе о пенсионном обеспечении или иных актах допустить
+  залог прав на пенсионные накопления в обеспечение кредитов на покупку жилья, называя нынешнюю ситуацию
+  несправедливым парадоксом.'
+quote:
+  text: залог прав на пенсионные накопления в обеспечение кредитов под покупку жилья
+  page: 315
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о пенсионном обеспечении от 20.06.1997 вне списка кодов актов; предложение сделано до 2003
+  г., позднейшие изменения пенсионного законодательства не учтены.

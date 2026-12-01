@@ -1,0 +1,36 @@
+id: komm-gk-osch-zaveshchanie-izmenenie-ili-otmena-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу VI ГК (наследственное право), 2. Наследование по завещанию (глава 58)
+  anchor: При отмене завещания полностью без составления нового завещания
+norms_at_source:
+- act: gk-osch
+  article: '1053'
+  point: null
+  edition: ред. 2001
+concepts:
+- zaveshchanie
+position_type: interpretation
+thesis: Новое завещание при том же круге наследников – изменение, не отмена
+position: 'Комментарий проводит границу между изменением и отменой завещания: если новое завещание меняет
+  размер долей или состав имущества при том же круге наследников, это изменение, а отмена имеет место
+  при изменении круга наследников или лишении наследства ранее назначенных.'
+quote:
+  text: вновь составленное завещание должно рассматриваться как изменение завещания, но не его отмену
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

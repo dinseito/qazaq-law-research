@@ -1,0 +1,39 @@
+id: nurakhmetova-2014-imushchestvo-ao-vklad-is-03
+source_id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Основной текст, о вкладе исключительных прав
+  anchor: null
+norms_at_source:
+- act: zakon-ao
+  article: '21'
+  point: '1'
+  edition: ред. 2014
+concepts:
+- ustavnyy-kapital-ao
+- aktsii
+- intellektualnaya-sobstvennost
+position_type: critique
+thesis: Формулировка Закона об АО о вкладе исключительных прав неудачна
+position: По мнению авторов, в оплату акций может быть внесено только передаваемое исключительное имущественное
+  право либо право использования, но не сам объект интеллектуальной собственности или ноу-хау. Формулировку
+  Закона об АО о вкладах исключительными правами они признают неудачной, потому что она вводит пользователей
+  акта в заблуждение.
+quote:
+  text: мы признаем формулировку Закона об АО в части вкладов исключительными правами неудачной
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 106. Ссылаются на ст. 21 Закона об АО (в ред. 2014 г.); в действующей
+  ст. 21 п. 1 говорится об имущественных правах, в том числе правах на объекты интеллектуальной собственности.
+  Сверить, менялась ли формулировка.

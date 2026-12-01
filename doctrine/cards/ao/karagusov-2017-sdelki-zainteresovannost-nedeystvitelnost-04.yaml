@@ -1,0 +1,51 @@
+id: karagusov-2017-sdelki-zainteresovannost-nedeystvitelnost-04
+source_id: karagusov-2017-sdelki-zainteresovannost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 15, подпункт (8)
+  anchor: Особенно важно не допустить признания в этом случае таких сделок ничтожными
+norms_at_source:
+- act: zakon-ao
+  article: '66'
+  point: '2'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '66'
+  point: '3'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '74'
+  point: '1'
+  edition: ред. 2017
+concepts:
+- sdelki-s-zainteresovannostyu
+- nedeystvitelnost-sdelki
+- otvetstvennost-dolzhnostnykh-lits
+position_type: de-lege-ferenda
+thesis: Нарушение порядка сделки с заинтересованностью не должно влечь недействительность
+position: Карагусов считает, что недействительность сделки с заинтересованностью из-за нарушения порядка
+  ее заключения угрожает добросовестному обороту и выходит за рамки концепции управления под ответственность
+  должностных лиц. Закон следует усовершенствовать с учетом Модельного закона СНГ, не допуская признания
+  таких сделок ничтожными, а защиту строить на возмещении убытков обществу самим виновным должностным
+  лицом.
+quote:
+  text: не должно быть аннулирования сделки при нарушении каких-либо иных прав и интересов
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - shermukhametov-nd-formalnoe-narushenie-sdelka-01
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор поддерживает Шермухаметова в части отказа от формальных оснований недействительности, но
+  возражает против предложения допускать иск при доказанном вреде правам и свободам заинтересованного
+  лица. На п. 1 НП ВС 2016 № 6 ссылается в связи с концепцией ничтожных сделок.

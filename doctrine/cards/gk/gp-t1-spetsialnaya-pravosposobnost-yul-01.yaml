@@ -1,0 +1,37 @@
+id: gp-t1-spetsialnaya-pravosposobnost-yul-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 7, § 2
+  anchor: говорить об общей или универсальной правоспособности применительно
+norms_at_source:
+- act: gk-op
+  article: '35'
+  point: '1'
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- pravosposobnost-yuridicheskogo-lica
+position_type: interpretation
+thesis: Правоспособность юридического лица всегда специальная
+position: Авторы считают, что правоспособность юридических лиц в объективном смысле нельзя назвать универсальной,
+  так как лицо создается для определенных целей. У коммерческих организаций она максимально приближена
+  к универсальной (принцип «разрешено все, кроме запрещенного»), у государственных предприятий и некоммерческих
+  организаций уже. Исключение из ГК нормы о праве учреждений распоряжаться доходами от предпринимательства,
+  по их мнению, еще более сузило правоспособность учреждений.
+quote:
+  text: говорить об общей или универсальной правоспособности применительно к юридическим лицам в объективном
+    смысле нельзя
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка дана после исключения из ГК нормы абзаца 2 п. 1 ст. 206 (редакция 1994).

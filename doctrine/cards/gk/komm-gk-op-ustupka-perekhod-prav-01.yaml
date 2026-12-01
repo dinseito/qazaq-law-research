@@ -1,0 +1,40 @@
+id: komm-gk-op-ustupka-perekhod-prav-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 339 ГК (Общая часть)
+  anchor: Из п. 3 комментируемой статьи не совсем ясно
+norms_at_source:
+- act: gk-op
+  article: '339'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- pravo-trebovaniya
+position_type: critique
+thesis: Переход прав кредитора шире уступки; обязанность уведомить лежит на цессионарии
+position: 'Комментарий оценивает формулировки ст. 339 критически: прежние акты (ГК КазССР, Основы) говорили
+  только об уступке требования, что неточно, поскольку переход прав кредитора шире и включает переход
+  по закону. Из п. 3 не ясно, кто уведомляет должника, и комментарий предлагает возложить это на цессионария,
+  который несет риск неуведомления. Неуведомление не делает цессию недействительной, но исполнение должника
+  цеденту считается надлежащим.'
+quote:
+  text: Необходимо уточнить, что неуведомление должника не влечет недействительность уступки требования
+    (цессии).
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Вывод об уведомлении дан как толкование («следует считать»), а не как прямая норма. Предлагаемый
+  код понятия: ustupka-trebovaniya (см. _concepts_proposed.yaml); в этой карточке использован pravo-trebovaniya.'

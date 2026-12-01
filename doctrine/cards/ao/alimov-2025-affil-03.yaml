@@ -1,0 +1,33 @@
+id: alimov-2025-affil-03
+source_id: alimov-2025-affilirovannye-litsa
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 7
+  section: Обсуждение и результаты
+  anchor: null
+norms_at_source: []
+concepts:
+- affilirovannye-litsa
+position_type: legislative-history
+thesis: Последующие акты постепенно формируют более целостное регулирование аффилированности
+position: Авторы считают, что подзаконный акт 1993 г. не смог предотвратить вывод активов, а последующее
+  закрепление понятия в Законе о рынке ценных бумаг (1997), Законе об АО (1998) и постановлении Нацкомиссии
+  по ценным бумагам свидетельствует о постепенном формировании более проработанной системы регулирования.
+  В аннотации они при этом отмечают, что фрагментарность регулирования сохранилась.
+quote:
+  text: свидетельствуют о постепенном формировании более целостной и проработанной системы регулирования
+  page: PDF 7
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Печатная страница 445. Речь о Законе об АО от 10.07.1998 № 281 (zakon-ao-1998, статьи авторы не
+  называют). Двухколоночный PDF: фраза идет по правой колонке с переносом через сноски. Оценка в аннотации
+  (PDF 1) о сохранении фрагментарности нюансирует вывод.'

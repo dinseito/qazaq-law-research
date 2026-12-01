@@ -1,0 +1,49 @@
+id: komm-gk-osch-is-sdacha-tvorchestva-art-967-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу V ГК (право интеллектуальной собственности), глава 49 (общие положения)
+  anchor: Понятно стремление законодателя не допустить случаев
+norms_at_source:
+- act: gk-osch
+  article: '967'
+  point: '2'
+  edition: ред. 2001
+- act: gk-osch
+  article: '967'
+  point: '3'
+  edition: ред. 2001
+- act: gk-op
+  article: '18'
+  point: null
+  edition: ред. 2001
+- act: gk-op
+  article: '14'
+  point: null
+  edition: ред. 2001
+concepts:
+- intellektualnaya-sobstvennost
+- svoboda-dogovora
+position_type: critique
+thesis: Запрет «интеллектуальной кабалы» в ст. 967 избыточен при наличии ст. 18 ГК
+position: Ст. 967 запрещает условия, лишающие автора творчества вообще. Комментарий считает цель законодателя
+  понятной, но полагает, что она уже достигнута ст. 18 ГК о недопустимости ограничения правоспособности,
+  поскольку возможность иметь права на результаты творчества входит в правосубъектность (ст. 14).
+quote:
+  text: эта цель уже достигнута наличием ГК ст. 18 о недопустимости лишения и ограничения правоспособности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

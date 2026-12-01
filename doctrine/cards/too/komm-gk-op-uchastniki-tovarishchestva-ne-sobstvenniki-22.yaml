@@ -1,0 +1,42 @@
+id: komm-gk-op-uchastniki-tovarishchestva-ne-sobstvenniki-22
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 209 ГК (Общая часть)
+  anchor: На практике иногда недостаточно четко различают право общей
+norms_at_source:
+- act: gk-op
+  article: '209'
+  point: null
+  edition: ред. 1998
+- act: gk-op
+  article: '36'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- obshchaya-sobstvennost
+- too-kak-khozyaystvennoe-tovarishchestvo
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: critique
+thesis: Участники товарищества имеют обязательственные права на доли, а не общую собственность
+position: 'Комментарий отмечает распространенную, по его мнению, ошибку практики: учредителей товарищества
+  и кооператива считают общими собственниками имущества юридического лица. Он указывает, что они сохраняют
+  лишь обязательственные права на доли в имуществе, а не право общей собственности.'
+quote:
+  text: сохраняют лишь обязательственные права на доли в имуществе
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

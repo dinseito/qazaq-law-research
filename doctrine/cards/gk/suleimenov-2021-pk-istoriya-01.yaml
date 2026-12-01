@@ -1,0 +1,32 @@
+id: suleimenov-2021-pk-istoriya-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 144
+  section: 46.2. Нужен ли нам сейчас Предпринимательский кодекс?
+  anchor: применимы полностью к Казахстану
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: legislative-history
+thesis: Для дуализма частного права в Казахстане нет исторических предпосылок
+position: Сулейменов переносит на Казахстан выводы дореволюционных российских ученых об отсутствии исторических
+  условий для обособления торгового права. Он считает, что они применимы к Казахстану, во-первых, потому
+  что тот входил в Российскую империю, во-вторых, потому что при скотоводческом хозяйстве предпосылок
+  для торгового права тем более не было.
+quote:
+  text: Все эти положения применимы полностью к Казахстану
+  page: 144
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Исторические аргументы Шершеневича и Удинцева, на которые опирается автор, иностранные (российские)
+  и в карточки не вынесены.

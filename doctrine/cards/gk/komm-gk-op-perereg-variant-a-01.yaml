@@ -1,0 +1,35 @@
+id: komm-gk-op-perereg-variant-a-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к Постановлению ВС РК от 27.12.1994 о введении в действие ГК (Общая часть), п.
+    4
+  anchor: Целесообразность варианта А вообще вызывает сомнения
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: critique
+thesis: Перерегистрация юрлиц с сохраненной формой нецелесообразна
+position: 'Авторы сомневаются в целесообразности перерегистрации юридических лиц, образованных до введения
+  ГК в той организационно-правовой форме, которая ГК сохранена: она приносит больше забот и расходов,
+  чем пользы, и перегружает органы юстиции. Они отмечают, что Законом от 2 марта 1998 г. соответствующий
+  абзац п. 4 Постановления исключен.'
+quote:
+  text: Целесообразность варианта А вообще вызывает сомнения.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма Постановления ВС РК от 27.12.1994; в norms_at_source не указана, так как акт не входит в
+  список кодов.

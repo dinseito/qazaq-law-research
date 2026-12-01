@@ -1,0 +1,34 @@
+id: karagusov-2024-korp-pravo-goskapital-05
+source_id: karagusov-2024-korporativnoe-pravo-konferentsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: В. Заметки в связи с выступлением, пп. 3-4
+  anchor: некорректное (расширительное) понимание некоторыми государственными чиновниками пункта 1 ст.
+    166
+norms_at_source: []
+concepts:
+- ao-s-goskapitalom
+- korporativnoe-upravlenie
+position_type: critique
+thesis: В компаниях с госучастием управление строится по советским моделям
+position: По оценке Карагусова, в компаниях с госучастием государственный аппарат реализует правомочия
+  собственника по моделям советских госпредприятий, а типовой кодекс корпоративного управления необоснованно
+  детализирует закон и сужает его диспозитивность. Причину он видит в расширительном понимании п. 1 ст.
+  166 Закона о государственном имуществе. Управление в группе «Самрук-Казына», по его мнению, фактически
+  выведено за пределы корпоративного законодательства.
+quote:
+  text: некорректное (расширительное) понимание некоторыми государственными чиновниками пункта 1 ст. 166
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Закон о государственном имуществе в перечень кодов актов не входит; указан в position и anchor.

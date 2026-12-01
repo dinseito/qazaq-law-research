@@ -1,0 +1,40 @@
+id: smailova-nd-moralnyy-vred-kollektivnyy-dogovor-01
+source_id: smailova-nd-vred-zhizni-zdorovyu
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Применение законодательства о возмещении вреда, причиненного жизни или здоровью гражданина
+  anchor: размер компенсации морального вреда определяется по правилам ст. 952 ГК
+norms_at_source:
+- act: gk-osch
+  article: '951'
+  point: null
+  edition: ред. 2015
+- act: gk-osch
+  article: '952'
+  point: null
+  edition: ред. 2015
+concepts:
+- moralnyy-vred
+position_type: interpretation
+thesis: Размер компенсации морального вреда не зависит от условий коллективного договора
+position: Автор считает, что добровольные дополнительные выплаты по коллективному договору, в том числе
+  в счет компенсации морального вреда, не могут определять размер компенсации при причинении вреда здоровью.
+  Право на компенсацию следует из ст. 951 ГК, а размер определяется по правилам ст. 952 ГК и не ставится
+  в зависимость от условий коллективного договора.
+quote:
+  text: размер компенсации морального вреда определяется по правилам ст. 952 ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный договор и трудовые правоотношения даны в обзоре как фон; позиция сформулирована по
+  ГК.

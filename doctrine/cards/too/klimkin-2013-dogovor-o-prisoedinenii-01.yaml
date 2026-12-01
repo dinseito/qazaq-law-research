@@ -1,0 +1,46 @@
+id: klimkin-2013-dogovor-o-prisoedinenii-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 22 Закона о ТОО
+  anchor: его текст должен быть предварительно утвержден единогласным решением
+norms_at_source:
+- act: zakon-too
+  article: '22'
+  point: '1'
+  edition: ред. 2013
+- act: gk-op
+  article: '389'
+  point: '1'
+  edition: ред. 2013
+- act: zakon-too
+  article: '26'
+  point: '4'
+  edition: ред. 2013
+concepts:
+- dogovor-prisoedineniya
+- uchreditelnye-dokumenty-too
+position_type: interpretation
+thesis: Договор о присоединении к учредительному договору есть договор присоединения
+position: Разбирая п. 1 ст. 22 (учредительные документы считаются измененными по договору о присоединении),
+  Климкин делает вывод, что такой договор по правовой природе является договором присоединения по п. 1
+  ст. 389 ГК. Поскольку он затрагивает интересы прежних участников, его текст должен быть утвержден единогласно
+  и не должен менять учредительные документы, кроме размера уставного капитала и долей; то же относится
+  к вхождению нового участника через приобретение доли.
+quote:
+  text: договор о присоединении к учредительному договору по своей правовой природе должен рассматриваться
+    как договор присоединения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

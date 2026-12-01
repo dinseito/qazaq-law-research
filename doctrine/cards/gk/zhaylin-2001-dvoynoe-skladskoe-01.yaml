@@ -1,0 +1,32 @@
+id: zhaylin-2001-dvoynoe-skladskoe-01
+source_id: zhaylin-2001-grazhdanskoe-pravo-t2
+evidence: secondary-paraphrase
+reported_in:
+  source_id: sarsenov-2006-ipotechnye-svidetelstva
+  page: 232
+locator:
+  page: 314
+  section: Складское свидетельство (сноска 1 на с. 232 сборника)
+  anchor: именными, как полагают некоторые авторы
+norms_at_source: []
+concepts:
+- dvoynoe-skladskoe-svidetelstvo
+position_type: interpretation
+thesis: Двойное складское свидетельство рассматривается как именная ценная бумага
+position: Сарсенов возражает «некоторым авторам», которые считают двойное складское свидетельство и его
+  части именными, а не ордерными ценными бумагами, и в сноске называет среди них Жайлина (наряду с российскими
+  авторами Теняковым, Гудковым и Аполлоновым). Сам Сарсенов считает такие бумаги ордерными.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция Жайлина восстановлена только по пересказу и сноске Сарсенова (Жайлин Г.А. Гражданское право.
+  Учебник (Особенная часть) Т. II. Алматы, 2001. С. 314); отнесение к Жайлину именно этого тезиса основано
+  на сноске, по тексту Жайлина не сверялось. Опорная фраза взята со с. 232 сборника.

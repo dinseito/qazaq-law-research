@@ -1,0 +1,42 @@
+id: didenko-nd-zhilye-veshchnoe-poruchitelstvo-04
+source_id: didenko-nd-zhilye-doma
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Индивидуальные жилые дома как предмет сделок (А. Диденко)
+  anchor: Следует различать два принципиально отличных друг от друга
+norms_at_source:
+- act: gk-op
+  article: '305'
+  point: '1'
+  edition: ред. 2013
+- act: gk-op
+  article: '332'
+  edition: ред. 2013
+- act: gk-op
+  article: '357'
+  edition: ред. 2013
+concepts:
+- veshchnoe-poruchitelstvo
+position_type: critique
+thesis: Вещный поручитель отвечает солидарно, в пределах заложенного имущества, а не субсидиарно
+position: 'Диденко различает поручительство и вещное поручительство: первое является самостоятельным способом
+  обеспечения, второе разновидностью залога. Вещный поручитель, по его мнению, отвечает солидарно с должником,
+  но в пределах заложенного имущества, поэтому приравнивание его к обычному поручителю, как это сделал
+  Верховный Суд в разобранном деле, ошибочно. Залогодержатель рассчитывает на получение долга непосредственно
+  за счет заложенного имущества, а не просто на восполнение ответственности должника.'
+quote:
+  text: Неверно также считать, что вещный поручитель отвечает за должника субсидиарно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

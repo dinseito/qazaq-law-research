@@ -1,0 +1,40 @@
+id: danabaev-2016-zainteresovannye-litsa-01
+source_id: danabaev-2016-nedeystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: об исках кредиторов'
+  anchor: относятся ли кредиторы в указанном случае
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '350'
+  point: '5'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- krug-lits-osparivanie
+- nedeystvitelnost-sdelki
+position_type: de-lege-ferenda
+thesis: ВС должен определить, являются ли кредиторы заинтересованными лицами
+position: Данабаев хочет видеть в НП ВС ответ на вопрос, являются ли кредиторы, оспаривающие отчуждение
+  имущества должниками, «заинтересованными лицами» по ст. 157 ГК, и круг таких лиц. Если ответ отрицательный,
+  он предлагает рассмотреть изменение п. 5 ст. 350 ГК, чтобы норма не воспринималась как самостоятельное
+  основание недействительности.
+quote:
+  text: относятся ли кредиторы в указанном случае к числу «заинтересованных лиц»
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение об изменении п. 5 ст. 350 ГК условное (только при отрицательном ответе на поставленный
+  вопрос). Норма п. 5 ст. 350 ГК в редакции 2016 г.

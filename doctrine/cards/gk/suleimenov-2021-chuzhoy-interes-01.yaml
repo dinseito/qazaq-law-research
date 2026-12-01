@@ -1,0 +1,39 @@
+id: suleimenov-2021-chuzhoy-interes-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 349
+  section: Глава 40. Внедоговорные обязательства, п. 40.5
+  anchor: следует признать, на мой взгляд
+norms_at_source:
+- act: gk-osch
+  article: '855'
+  edition: ред. 2021
+- act: gk-osch
+  article: '1116'
+  edition: ред. 2021
+concepts:
+- deystviya-v-chuzhom-interese
+position_type: interpretation
+thesis: Действия в чужом интересе без поручения это юридические поступки, а не сделки
+position: Автор сомневается в обычном отнесении действий в чужом интересе без поручения к односторонним
+  сделкам, в том числе в ст. 1116 ГК. Воля гестора направлена на предотвращение вреда доминусу, а не на
+  возникновение обязательства, которое возникает в силу закона. Поэтому он признает их юридическими поступками
+  и видит в основании обязательства сложный состав из трех фактов, каждый из которых также является поступком.
+quote:
+  text: следует признать, на мой взгляд, не юридическими актами
+  page: 349
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Три факта состава: действие гестора, уведомление доминуса, неодобрение доминусом (с. 349-350).
+  Автор тут же соглашается с авторами, относящими такие действия к способам самозащиты гражданских прав
+  (с. 350).'

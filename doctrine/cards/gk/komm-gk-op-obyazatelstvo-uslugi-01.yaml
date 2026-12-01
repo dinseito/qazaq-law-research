@@ -1,0 +1,36 @@
+id: komm-gk-op-obyazatelstvo-uslugi-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 268 ГК (Общая часть)
+  anchor: в первую очередь, из неназванных видов
+norms_at_source:
+- act: gk-op
+  article: '268'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- obyazatelstvo-ponyatie
+- predmet-i-obekt-dogovora
+position_type: interpretation
+thesis: Оказание услуг входит в открытый перечень действий должника
+position: Комментарий отмечает, что в перечне действий в ст. 268 нет оказания услуг, хотя оно широко распространено
+  и вводится особый договор. Поскольку перечень открыт, из неназванных видов в первую очередь подразумеваются
+  услуги.
+quote:
+  text: в первую очередь, из неназванных видов имеется в виду оказание услуг
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

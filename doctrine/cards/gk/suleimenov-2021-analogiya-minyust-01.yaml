@@ -1,0 +1,39 @@
+id: suleimenov-2021-analogiya-minyust-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 100
+  section: 30.3-30.4. Применение гражданского законодательства по аналогии (гл. 30)
+  anchor: вызывает некоторые сомнения
+norms_at_source:
+- act: gk-op
+  article: '5'
+  point: '1'
+  edition: ред. 2021
+- act: gk-op
+  article: '42'
+  edition: ред. 2021
+concepts:
+- analogiya-zakona-i-prava
+position_type: critique
+thesis: Аналогия закона по ст. 5 ГК не подходит для административных отношений регистрации
+position: 'Сулейменов сомневается в правильности ответа Минюста РК, выдавшего дубликат учредительных документов
+  по аналогии закона со ссылкой на п. 1 ст. 5 ГК: отношения по регистрации юридических лиц, по его мнению,
+  административно-правовые. Оправдать такое применение, считает автор, может лишь то, что норма о регистрации
+  содержится в ГК (ст. 42).'
+quote:
+  text: вызывает некоторые сомнения в правильности применения п. 1 ст. 5 ГК РК
+  page: 100
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Письмо Минюста РК от 02.09.2011 и Закон о государственной регистрации юридических лиц вне списка
+  кодов актов.

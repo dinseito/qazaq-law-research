@@ -1,0 +1,40 @@
+id: abdreeva-2019-tovarnyy-znak-registratsiya-licenzii-01
+source_id: abdreeva-2019-tovarnye-znaki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Новое в законодательстве о товарных знаках (Н. Абдреева), Вопросы регистрации товарных знаков
+    и лицензионных договоров
+  anchor: приоритет должен отдаваться ГК
+norms_at_source:
+- act: gk-osch
+  article: '1031'
+  point: '1'
+  edition: ред. 2019
+concepts:
+- intellektualnaya-sobstvennost
+- tovarnyy-znak
+position_type: interpretation
+thesis: Регистрации подлежит предоставление права на знак, а не сам лицензионный договор
+position: 'Абдреева указывает на расхождение: по новой ст. 1031 ГК регистрируется предоставление права
+  на использование товарного знака, а по п. 4 ст. 21 Закона о товарных знаках сам лицензионный договор.
+  По правилу иерархии актов приоритет должен отдаваться ГК, поэтому, по ее мнению, есть основания говорить,
+  что договор на регистрацию представлять не нужно, достаточно заявления сторон. Она отмечает, что на
+  практике пока применяется подход Закона о товарных знаках.'
+quote:
+  text: Если следовать правилу об иерархии нормативных правовых актов, то приоритет должен отдаваться
+    ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о товарных знаках в norms_at_source не включен. Позиция высказана к редакции после Закона
+  РК от 20 июня 2018 г.

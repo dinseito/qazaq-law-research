@@ -1,0 +1,33 @@
+id: begazova-2024-korp-upravlenie-ne-upravlenie-korp-02
+source_id: begazova-2024-kaz-model-korp-upravleniya
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Аннотация (русская версия)
+  anchor: тесно связанная с организацией власти
+norms_at_source: []
+concepts:
+- korporativnoe-upravlenie
+position_type: definition
+thesis: Корпоративное управление нельзя путать с управлением корпорациями
+position: Авторы определяют корпоративное управление как деятельность, тесно связанную с организацией
+  власти в организации, и предостерегают от смешения его с управлением корпорациями. По их мнению, вопрос
+  управления корпорациями шире, а корпоративное управление касается власти в организации любой правовой
+  формы. Эта мысль повторена в заключении (PDF 8).
+quote:
+  text: деятельность, тесно связанная с организацией власти в организации, которую нельзя путать с управлением
+    корпорациями
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 72 + (N-1), т.е. PDF 3 = с. 74. Повтор на казахском:
+  PDF 8, печатная с. 79 («корпоративтік ұжымдық басқаруды корпорацияларды басқарумен шатастыруға болмайды»).'

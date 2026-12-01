@@ -1,0 +1,36 @@
+id: ikhsanov-2000-yurlitso-moralnyy-vred-01
+source_id: ikhsanov-2000-kommentariy-gl47
+evidence: secondary-quote
+reported_in:
+  source_id: bazarbaev-2006-moralnyy-vred
+  page: 109
+locator:
+  page: null
+  section: с. 585 источника (по сноске 1 на с. 109 сборника)
+  anchor: не может быть причинен юридическим лицам
+norms_at_source:
+- act: gk-osch
+  article: '951'
+  edition: ред. 2006
+concepts:
+- moralnyy-vred
+- yuridicheskoe-litso-nematerialnye-blaga
+position_type: interpretation
+thesis: По буквальному толкованию моральный вред не может быть причинен юридическим лицам
+position: По изложению Базарбаева, Ихсанов делает из буквального толкования понятия морального вреда вывод,
+  что такой вред не может быть причинен юридическим лицам, поскольку они не способны испытывать страдания.
+quote:
+  text: он не может быть причинен юридическим лицам
+  page: 109
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Первоисточник не просмотрен; цитата по сноске Базарбаева. Позиция разделена также Раимбай Б.Т.
+  по тексту Базарбаева.

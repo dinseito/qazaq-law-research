@@ -1,0 +1,38 @@
+id: institut-zakonodatelstva-2018-monitoring-yurlits-interes-obshchestva-via-kaldybaev-01
+source_id: institut-zakonodatelstva-2018-monitoring-yurlits
+evidence: secondary-paraphrase
+reported_in:
+  source_id: kaldybaev-2020-konflikt-interesov
+  section: 3.1. Обязанность избегать конфликта интересов
+  anchor: исследования Институтом законодательства РК обоснованно отмечено
+locator:
+  page: 101
+  section: отчет о НИР «Мониторинг законодательства о юридических лицах», по сноске 13 у Калдыбаева
+  anchor: директора своими действиями должны представлять только компанию
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: '1'
+  edition: ред. 2018
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnoe-upravlenie
+position_type: interpretation
+thesis: 'Директора представляют только общество: интересы акционеров могут быть иными'
+position: По изложению Калдыбаева, в исследовании Института законодательства РК обоснованно отмечено,
+  что директора должны своими действиями представлять только компанию, потому что интересы акционеров
+  могут быть противоположны интересам компании. В этом контексте приводятся примеры АО «БТА Банк» и АО
+  «Альянс Банк», где директора действовали в интересах акционеров во вред обществу.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Страница 101 взята из сноски 13 у Калдыбаева, оригинал отчета не проверялся. Отчет коллективный,
+  авторы в сноске не названы.

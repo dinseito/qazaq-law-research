@@ -1,0 +1,36 @@
+id: komm-gk-osch-kupli-prodazhi-dom-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 1. Общие положения о купле-продаже
+  anchor: будет носить признаки предварительного договора
+norms_at_source:
+- act: gk-osch
+  article: '407'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- dogovor-kupli-prodazhi
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: Продажа строящегося дома до регистрации похожа на предварительный договор
+position: Комментарий считает, что договор купли-продажи не может быть заключен в отношении дома, которого
+  еще нет, и до регистрации дома на продавца он носит признаки предварительного договора. Если дом изначально
+  предназначен покупателю, нормы о купле-продаже неприменимы, а применяются нормы о подряде или возмездном
+  оказании услуг.
+quote:
+  text: договор купли-продажи будет носить признаки предварительного договора
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

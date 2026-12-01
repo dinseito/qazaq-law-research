@@ -1,0 +1,35 @@
+id: zhanaydarov-2000-ao-tovarishchestvo-01
+source_id: zhanaydarov-2000-gp-t1
+evidence: secondary-quote
+reported_in:
+  source_id: klimkin-2012-korporatsii
+  section: История вопроса
+  anchor: И.У. Жанайдаров указывал
+locator:
+  page: 131-132
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+- too-kak-khozyaystvennoe-tovarishchestvo
+position_type: critique
+thesis: Выведение АО из хозтовариществ нелогично
+position: По Жанайдарову (в изложении Климкина), хозяйственные товарищества и акционерные общества имеют
+  больше общего, чем различного, а выведение АО из понятия хозяйственного товарищества он оценивает как
+  нелогичное копирование не лучшей части зарубежного законодательства.
+quote:
+  text: является нелогичным, неразумным и недальновидным копированием не лучшей части зарубежного законодательства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор фрагмента указан Климкиным как И.У. Жанайдаров со ссылкой [3, 131-132] на учебник 2000 г.
+  под ред. Сулейменова и Басина; в самом учебнике авторство главы не проверено.

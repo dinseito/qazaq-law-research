@@ -1,0 +1,44 @@
+id: komm-gk-osch-zaveshchanie-usloviya-st-1047-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу VI ГК (наследственное право), 2. Наследование по завещанию (глава 58)
+  anchor: Статьей 1047 устанавливается новая норма, в соответствии с которой
+norms_at_source:
+- act: gk-osch
+  article: '1047'
+  point: '1'
+  edition: ред. 2001
+- act: gk-osch
+  article: '1046'
+  point: '7'
+  edition: ред. 2001
+- act: gk-op
+  article: '18'
+  point: null
+  edition: ред. 2001
+concepts:
+- zaveshchanie
+position_type: interpretation
+thesis: Условия завещания не могут ограничивать правоспособность наследника
+position: 'Комментарий соотносит п. 1 ст. 1047 со ст. 18 ГК: условия о характере поведения наследника
+  допустимы, но условия о браке, профессии, рождении ребенка, месте проживания входят в содержание правоспособности
+  и дееспособности и не могут ограничиваться завещанием, иначе завещание в этой части недействительно.'
+quote:
+  text: входят в содержание правоспособности и дееспособности и не могут быть ограничены в завещании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

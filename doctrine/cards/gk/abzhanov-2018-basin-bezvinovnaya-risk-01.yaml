@@ -1,0 +1,37 @@
+id: abzhanov-2018-basin-bezvinovnaya-risk-01
+source_id: basin-2006-kurs-lektsiy-obshchaya-chast
+evidence: secondary-quote
+reported_in:
+  source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: безвиновная ответственность опирается на риск, свойственный предпринимательству
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: безвиновная ответственность опирается на риск, свойственный предпринимательству
+norms_at_source:
+- act: gk-op
+  article: '359'
+  edition: ред. 2018
+concepts:
+- bezvinovnaya-otvetstvennost
+position_type: interpretation
+thesis: Безвиновная ответственность основана на предпринимательском риске
+position: 'Абжанов приводит слова Басина: предприниматель, вступая в обязательство, сознательно принимает
+  на себя риск неисполнения и не вправе переложить убытки на партнёра или потребителя, ссылаясь на свою
+  безвиновность. Автор использует это против банковских оговорок.'
+quote:
+  text: безвиновная ответственность опирается на риск, свойственный предпринимательству
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата по тексту Абжанова; в сноске указан Басин Ю.Г. в кн.: Гражданское право. Общая часть. Курс
+  лекций под ред. Диденко А.Г., Алматы, 2006, с. 644.'

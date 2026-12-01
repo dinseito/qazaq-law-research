@@ -1,0 +1,36 @@
+id: komm-gk-op-vindikatsiya-dengi-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 262 ГК (Общая часть)
+  anchor: возмездность или безвозмездность приобретения значения не
+norms_at_source:
+- act: gk-op
+  article: '262'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- vindikatsiya-i-veshchnye-iski
+- dengi-kak-obekt-prav
+position_type: interpretation
+thesis: Виндикация денег и бумаг на предъявителя исключена ради устойчивости оборота
+position: 'Комментарий объясняет ст. 262 оборотоспособностью денег и ценных бумаг на предъявителя: чтобы
+  поддержать доверие к ним, закон не допускает их истребования у добросовестного приобретателя независимо
+  от способа выбытия и возмездности приобретения.'
+quote:
+  text: возмездность или безвозмездность приобретения значения не имеют и их виндикация исключается
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

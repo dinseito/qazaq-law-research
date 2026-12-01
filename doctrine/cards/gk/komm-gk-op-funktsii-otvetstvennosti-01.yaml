@@ -1,0 +1,39 @@
+id: komm-gk-op-funktsii-otvetstvennosti-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 349 ГК (Общая часть)
+  anchor: Основная функция гражданско-правовой ответственности компенсационная
+norms_at_source:
+- act: gk-op
+  article: '349'
+  point: null
+  edition: ред. 1998
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+position_type: definition
+thesis: Ответственность прежде всего компенсационна, но не сводится к принудительному исполнению
+position: 'Комментарий определяет ответственность как предусмотренное законом или договором имущественное
+  взыскание, компенсирующее потери кредитора. Основная функция компенсационная, однако ответственность
+  должна быть дополнительным имущественным обременением должника, иначе она не стимулирует надлежащее
+  поведение и не может служить наказательной мерой. Перечислены пять свойств: стимулирование, наказание,
+  побуждение кредитора вступать в обязательство, возмещение потерь, подтверждение недисциплинированности
+  должника.'
+quote:
+  text: Основная функция гражданско-правовой ответственности компенсационная
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

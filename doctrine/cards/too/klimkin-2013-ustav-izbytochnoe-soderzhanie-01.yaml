@@ -1,0 +1,44 @@
+id: klimkin-2013-ustav-izbytochnoe-soderzhanie-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 17 Закона о ТОО
+  anchor: с целесообразностью отражения в уставе отдельных положений
+norms_at_source:
+- act: zakon-too
+  article: '17'
+  point: '2'
+  edition: ред. 2013
+- act: zakon-too
+  article: '17'
+  point: '5'
+  edition: ред. 2013
+- act: gk-op
+  article: '41'
+  point: '5'
+  edition: ред. 2013
+concepts:
+- uchreditelnye-dokumenty-too
+position_type: critique
+thesis: Избыточные требования к содержанию устава ТОО ведут к переписыванию закона
+position: Климкин не соглашается с целесообразностью расширения перечня обязательного содержания устава
+  по сравнению с п. 5 ст. 41 ГК. Глава VI Закона почти не отсылает к уставу, и требование подп. 5) п.
+  5 ст. 17 на практике приводит к переносу текста закона в устав, его перегруженности и лишним платежам.
+  При буквальном толковании регистрирующий орган мог бы отказать, если в уставе лишь ссылка на Закон.
+quote:
+  text: буквальное «перекачивание» текста Главы VI Закона в устав товарищества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Довод о нотариальных платежах написан для прежнего порядка: в том же комментарии автор отмечает,
+  что Закон от 24.12.2012 № 60-V отменил нотариальное удостоверение устава.'

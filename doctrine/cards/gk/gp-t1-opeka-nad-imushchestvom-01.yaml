@@ -1,0 +1,32 @@
+id: gp-t1-opeka-nad-imushchestvom-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 6, § 3
+  anchor: учреждение опеки над имуществом безвестно отсутствующего означает
+norms_at_source: []
+concepts:
+- bezvestnoe-otsutstvie
+- doveritelnoe-upravlenie
+position_type: interpretation
+thesis: Опека над имуществом безвестно отсутствующего по существу есть доверительное управление
+position: Автор отмечает, что опека над имуществом безвестно отсутствующего отличается от опеки над недееспособными,
+  и характеризует ее как управление имуществом в интересах отсутствующего с ограниченными возможностями
+  опекуна. По существу, по его оценке, это передача имущества в доверительное управление опекуна, к которому
+  применяются положения Особенной части ГК о доверительном управляющем.
+quote:
+  text: означает передачу имущества в доверительное управление опекуна
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

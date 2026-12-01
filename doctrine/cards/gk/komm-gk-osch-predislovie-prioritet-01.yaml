@@ -1,0 +1,29 @@
+id: komm-gk-osch-predislovie-prioritet-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предисловие
+  anchor: с учетом приоритета Особенной части ГК
+norms_at_source: []
+concepts:
+- sootnoshenie-obshchey-i-osobennoy-chasti-gk
+position_type: interpretation
+thesis: Противоречия Общей и Особенной частей решаются в пользу Особенной
+position: Разработчики указывают, что выявленные противоречия между Общей и Особенной частями ГК должны
+  разрешаться с приоритетом Особенной части по принципам соотношения общего и специального законов.
+quote:
+  text: должны разрешаться с учетом приоритета Особенной части ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

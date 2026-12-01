@@ -1,0 +1,36 @@
+id: moroz-2019-reforma-angliyskoe-pravo-ostorozhno-04
+source_id: moroz-2019-reformirovanie-angliyskoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Реформирование гражданского законодательства Республики Казахстан с учетом имплементации положений
+    английского права (С. Мороз)
+  anchor: к имплементации норм и институтов английского права
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+- kodifikatsiya-gk-rk
+position_type: interpretation
+thesis: Имплементацию английского права в романо-германскую систему следует проводить осторожно
+position: 'Мороз указывает, что проект Концепции совершенствования гражданского законодательства не учитывал
+  различий английского и казахстанского права: в Англии нет деления на частное и публичное право, нет
+  понятия юридического лица, право относится к системе common law. Поэтому, по ее мнению, к имплементации
+  норм и институтов английского права в рамках романо-германской правовой системы следует подходить весьма
+  осторожно. Она отмечает, что разработчики Концепции впоследствии учли эти факторы, дополнив название
+  европейским правом.'
+quote:
+  text: имплементации норм и институтов английского права в рамках романо-германской правовой системы
+    следует подходить весьма осторожно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

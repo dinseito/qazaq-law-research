@@ -1,0 +1,52 @@
+id: suleimenov-2021-obshchie-dogovory-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 301
+  section: Глава 38. Специальные договорные конструкции (общие договоры) и их место в системе права, 38.7.
+    Выводы
+  anchor: не что иное как виды договоров
+norms_at_source:
+- act: gk-op
+  article: '387'
+  point: null
+  edition: ред. 2021
+- act: gk-op
+  article: '389'
+  point: null
+  edition: ред. 2021
+- act: gk-op
+  article: '390'
+  point: null
+  edition: ред. 2021
+- act: gk-op
+  article: '391'
+  point: null
+  edition: ред. 2021
+concepts:
+- spetsialnye-dogovornye-konstruktsii
+- predvaritelnyy-dogovor
+position_type: de-lege-ferenda
+thesis: 'Специальные договорные конструкции есть «общие договоры»: два вида, в другой плоскости'
+position: Автор считает «специальные договорные конструкции» не конструкциями, а видами договоров, расположенными
+  в иной плоскости, чем основные договоры. Он предлагает называть их «общими договорами» (они закреплены
+  в общей части обязательственного права) и делить на организационно-предварительные (предварительный,
+  рамочный, опцион на заключение договора) и договоры с дополнительным обременением (публичный, присоединения,
+  в пользу третьего лица, опционный, абонентский). Для ГК РК в этом перечне действуют публичный, присоединения,
+  предварительный договоры и договор в пользу третьего лица.
+quote:
+  text: не что иное как виды договоров, только расположенных в иной плоскости
+  page: 301
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Рамочный, опционный и абонентский договоры, опцион на заключение договора в ГК РК, по тексту автора,
+  названы по ГК РФ (ст. 429.1-429.4). Подробное обоснование на с. 288-295.

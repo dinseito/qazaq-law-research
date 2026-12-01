@@ -1,0 +1,37 @@
+id: amangeldy-2025-podotrasl-01
+source_id: amangeldy-2025-ip-private-law
+evidence: primary
+reported_in: null
+locator:
+  page: 3
+  section: Discussion
+  anchor: Intellectual property law, being a sub-branch of civil law
+norms_at_source:
+- act: gk-op
+  article: '14'
+  edition: ред. 2025
+concepts:
+- intellektualnaya-sobstvennost
+position_type: definition
+thesis: Право интеллектуальной собственности есть подотрасль гражданского права
+position: 'Автор определяет право интеллектуальной собственности как подотрасль гражданского права: оно
+  регулирует имущественные и личные неимущественные отношения по поводу результатов творческой интеллектуальной
+  деятельности и средств индивидуализации. Исключительное право как субъективное право, по ее изложению,
+  само относится к объектам гражданских прав, поэтому подотрасль взаимодействует со всеми подотраслями
+  гражданского права. В заключении автор называет частноправовую природу права интеллектуальной деятельности
+  однозначной.'
+quote:
+  text: Intellectual property law, being a sub-branch of civil law
+  page: 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Текст статьи на английском (аннотации на ru и kk). Номера страниц: страницы PDF (печатная с. =
+  с. PDF + 115). Автор ссылается на ст. 14 ГК как на содержание правоспособности гражданина.'

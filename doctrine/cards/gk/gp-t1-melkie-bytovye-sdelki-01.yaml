@@ -1,0 +1,34 @@
+id: gp-t1-melkie-bytovye-sdelki-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 6, § 1
+  anchor: должны одновременно отвечать следующим трем условиям
+norms_at_source:
+- act: gk-op
+  article: '23'
+  point: '2'
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- pravosubektnost-fizicheskikh-lits
+position_type: interpretation
+thesis: Мелкая бытовая сделка малолетнего требует трех кумулятивных условий
+position: 'Автор выводит из п. 2 ст. 23 ГК три одновременных условия: сделка мелкая по стоимости, соответствует
+  возрасту ребенка и исполняется при совершении. Критерии мелкости и соответствия возрасту оценочные:
+  оценку первоначально дает контрагент, а при споре решает суд.'
+quote:
+  text: должны одновременно отвечать следующим трем условиям
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

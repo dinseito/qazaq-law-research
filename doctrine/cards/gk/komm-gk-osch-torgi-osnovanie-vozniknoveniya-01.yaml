@@ -1,0 +1,44 @@
+id: komm-gk-osch-torgi-osnovanie-vozniknoveniya-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 46 ГК (конкурсные обязательства)
+  anchor: Торги, по смыслу главы 46 ГК
+norms_at_source:
+- act: gk-osch
+  article: '910'
+  point: null
+  edition: ред. 2001
+- act: gk-osch
+  article: '915'
+  point: null
+  edition: ред. 2001
+- act: gk-osch
+  article: '916'
+  point: null
+  edition: ред. 2001
+concepts:
+- konkursnye-obyazatelstva
+position_type: interpretation
+thesis: Торги по главе 46 – способ возникновения обязательства, а не заключения договора
+position: Комментарий понимает торги как специфический способ возникновения конкурсных обязательств (тендера
+  и аукциона), в которых конкурсанты соревнуются за право стать стороной обязательства заключить договор.
+  Он отмечает, что ГК РФ, напротив, рассматривает торги как способ заключения договора.
+quote:
+  text: это специфический способ возникновения конкурсных обязательств тендера и аукциона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

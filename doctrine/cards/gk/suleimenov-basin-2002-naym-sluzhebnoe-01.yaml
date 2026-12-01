@@ -1,0 +1,31 @@
+id: suleimenov-basin-2002-naym-sluzhebnoe-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 173
+  section: Глава 39, § 3. Правовой режим служебных жилых помещений
+  anchor: квартира до ее приватизации должна быть выведена
+norms_at_source: []
+concepts:
+- naym-zhilogo-pomeshcheniya
+position_type: interpretation
+thesis: Служебную квартиру до приватизации выводят из служебного фонда
+position: Авторы учебника полагают, что с учетом строго целевого назначения служебного жилища квартира
+  до приватизации должна быть выведена из категории служебных жилых помещений, и отмечают, что такова
+  же судебная практика.
+quote:
+  text: квартира до ее приватизации должна быть выведена из категории служебных жилых помещений
+  page: PDF 173
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Судебная практика авторами не раскрыта. Страница
+  указана по PDF-файлу; печатная нумерация учебника может отличаться.

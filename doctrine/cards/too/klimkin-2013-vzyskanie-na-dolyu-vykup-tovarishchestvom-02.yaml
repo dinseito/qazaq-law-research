@@ -1,0 +1,35 @@
+id: klimkin-2013-vzyskanie-na-dolyu-vykup-tovarishchestvom-02
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 37 Закона о ТОО
+  anchor: Также противоречит здравому смыслу идея, заложенная
+norms_at_source:
+- act: zakon-too
+  article: '37'
+  point: '3'
+  edition: ред. 2013
+concepts:
+- obrashchenie-vzyskaniya-na-dolyu
+- prinuditelnyy-vykup-doli
+position_type: de-lege-ferenda
+thesis: Без других покупателей долю должника обязано выкупить само товарищество
+position: 'Климкин считает, что идея п. 3 ст. 37 противоречит здравому смыслу, поскольку при принудительном
+  выкупе согласие участника-должника не требуется. Он предлагает процедуру: если остальные участники отказываются
+  от покупки и третьих покупателей нет, долю (ее часть) выкупает само товарищество.'
+quote:
+  text: Смысл принудительного выкупа заключается в том, что согласия участника-должника не требуется
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Содержание п. 3 ст. 37 в тексте комментария не пересказано, оценка автора приведена как есть.

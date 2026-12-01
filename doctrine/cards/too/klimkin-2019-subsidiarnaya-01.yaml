@@ -1,0 +1,35 @@
+id: klimkin-2019-subsidiarnaya-01
+source_id: klimkin-2019-vestnik-izpi
+evidence: primary
+reported_in: null
+locator:
+  page: 113
+  section: null
+  anchor: null
+norms_at_source:
+- act: zakon-too
+  article: '25'
+  point: '3'
+  edition: ред. 2019
+concepts:
+- subsidiarnaya-otvetstvennost
+- otvetstvennost-uchastnikov-too
+position_type: critique
+thesis: П. 3 ст. 25 смешивает режимы ответственности
+position: 'Климкин критикует п. 3 ст. 25 Закона о ТОО: норма смешивает режимы ответственности и путает
+  виды капитала. По его мнению, надо различать ответственность участников перед кредиторами (субсидиарную)
+  и между собой (солидарную) и закрепить определения заявленного, фактического и собственного капитала.'
+quote:
+  text: Действующая же редакция не выдерживает критики
+  page: 113
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

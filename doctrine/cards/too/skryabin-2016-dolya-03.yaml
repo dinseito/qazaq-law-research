@@ -1,0 +1,30 @@
+id: skryabin-2016-dolya-03
+source_id: skryabin-2016-dolya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: заключение
+  anchor: Из сказанного выше можно сделать вывод
+norms_at_source: []
+concepts:
+- dolya-v-too
+position_type: de-lege-ferenda
+thesis: Нужны общие правила о доле в ГК
+position: Скрябин предлагает закрепить в ГК общие правила о доле в уставном капитале ТОО как особой разновидности
+  имущества; общая конструкция права на долю, по его мнению, это имущественное обязательственное субъективное
+  право с особенностями правового режима.
+quote:
+  text: необходимости формулирования общих правил в ГК РК о долях в уставном капитале ТОО
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

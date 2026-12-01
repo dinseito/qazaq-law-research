@@ -1,0 +1,36 @@
+id: komm-gk-osch-is-opredelenie-ob-ekta-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу V ГК (право интеллектуальной собственности), глава 49 (общие положения)
+  anchor: нет нормы, содержащей определение объекта интеллектуальной собственности
+norms_at_source:
+- act: gk-osch
+  article: '961'
+  point: null
+  edition: ред. 2001
+concepts:
+- intellektualnaya-sobstvennost
+position_type: interpretation
+thesis: Отсутствие определения объекта ИС объяснено традицией и малой практической ценностью
+position: Комментарий объясняет отсутствие в разделе определения объекта или права интеллектуальной собственности
+  следованием традициям западного законодательства и конвенций; любое определение условно, а практическая
+  польза его невелика. Понятие выясняется из перечня объектов в ст. 961.
+quote:
+  text: Это, как мы полагаем, дань традициям законодательства стран Запада и международным конвенциям
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

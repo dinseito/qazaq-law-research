@@ -1,0 +1,39 @@
+id: bazarbaev-2006-yurlitso-moralnyy-vred-01
+source_id: bazarbaev-2006-moralnyy-vred
+evidence: primary
+reported_in: null
+locator:
+  page: 108
+  section: О понятии морального вреда (юридические лица)
+  anchor: категория морального вреда, как нам кажется, не присуща
+norms_at_source:
+- act: gk-op
+  article: '142'
+  edition: ред. 2006
+- act: gk-osch
+  article: '951'
+  edition: ред. 2006
+concepts:
+- moralnyy-vred
+- yuridicheskoe-litso-nematerialnye-blaga
+position_type: de-lege-ferenda
+thesis: Юридическое лицо не может претерпевать моральный вред
+position: Базарбаев считает, что моральный вред связан с психофизическим состоянием человека и потому
+  причиняется только физическому лицу. Нарушение неимущественных прав юридического лица влечет убытки,
+  возмещаемые на общих основаниях. Для ясности он предлагает исключить из ст. 142 и 951 ГК упоминания
+  о юридических лицах как о лицах, претерпевающих моральный вред.
+quote:
+  text: категория морального вреда, как нам кажется, не присуща юридическому лицу
+  page: 108
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение сформулировано на с. 109-110. В тексте нумерация ст. 142 и 143 ГК приводится непоследовательно,
+  нормы даны как у автора.

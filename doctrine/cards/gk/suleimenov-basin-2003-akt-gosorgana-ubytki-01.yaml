@@ -1,0 +1,35 @@
+id: suleimenov-basin-2003-akt-gosorgana-ubytki-01
+source_id: suleimenov-basin-komm-gk-op-2003-kn2
+evidence: secondary-quote
+reported_in:
+  source_id: abzhanov-2017-otvetstvennost-banka-zaimodatelya
+  section: Д. Абжанов. Об ответственности банка - заимодателя по договору банковского займа
+  anchor: актами, изданными правомерно
+locator:
+  page: 389
+  section: null
+  anchor: актами, изданными правомерно
+norms_at_source: []
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+- vozmeshchenie-ubytkov
+position_type: interpretation
+thesis: Убытки от правомерных актов госоргана не возмещаются
+position: В комментарии под редакцией Сулейменова и Басина (в изложении Абжанова Д.) указано, что убытки,
+  причиненные правомерно изданными в пределах компетенции актами государственного органа, не возмещаются.
+quote:
+  text: убытки, причиненные актами, изданными правомерно, в пределах компетенции государственного органа,
+    не возмещаются
+  page: 389
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата взята из статьи Абжанова Д. (сноска 6, Кн. 2, с. 389); автор конкретного комментария и статья
+  ГК в источнике не названы. Первоисточник не просматривался.

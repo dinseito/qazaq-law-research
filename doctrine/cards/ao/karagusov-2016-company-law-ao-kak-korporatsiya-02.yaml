@@ -1,0 +1,35 @@
+id: karagusov-2016-company-law-ao-kak-korporatsiya-02
+source_id: karagusov-2016-development-company-law
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 5. Regardless of no legal term 'corporation' existing, recognition of the existence of corporate
+    relations
+  anchor: Kazakhstan's legislation certainly considers JSCs to be corporations
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- korporativnoe-upravlenie
+position_type: interpretation
+thesis: Законодательство РК признает корпорациями акционерные общества
+position: Карагусов показывает, что корпоративный язык в казахстанском праве (корпоративный кодекс, веб-сайт,
+  секретарь, корпоративные события и споры) связан главным образом с акционерными обществами. Нормы о
+  корпоративном управлении, принятые за 15 лет, в основном рассчитаны на АО. Отсюда он заключает, что
+  законодатель считает АО корпорациями и что нормы корпоративного права в системе права существуют, хотя
+  и недостаточно развиты.
+quote:
+  text: Kazakhstan's legislation certainly considers JSCs to be corporations
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор ссылается на Закон об АО 2003 г. без указания статей; нормы в norms_at_source не включены.
+  Он же отмечает, что корпорациями являются и иные организации на членстве, кроме госпредприятия.

@@ -1,0 +1,37 @@
+id: komm-gk-op-too-revizionnaya-komissiya-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 79 ГК (Общая часть)
+  anchor: нельзя рассматривать как обязательство товарищества по
+norms_at_source:
+- act: gk-op
+  article: '79'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- korporativnaya-struktura-too
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: Ревизионная комиссия в ТОО не является обязательным органом
+position: Комментаторы толкуют норму о ревизионной комиссии ТОО как право участников образовать орган
+  внутреннего аудита, а не как обязанность товарищества. Участники могут вместо этого предусмотреть в
+  уставе внешний аудит.
+quote:
+  text: нельзя рассматривать как обязательство товарищества по формированию этого органа
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ссылки автора на Закон о ТОО (ст. 58, 59 в тогдашней редакции).
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

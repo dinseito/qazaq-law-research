@@ -1,0 +1,43 @@
+id: komm-gk-op-predvaritelnyy-ponuzhdenie-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 390 ГК (Общая часть)
+  anchor: права на понуждение к заключению договора у сторон нет
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '5'
+  edition: ред. 1998
+- act: gk-op
+  article: '390'
+  point: '6'
+  edition: ред. 1998
+concepts:
+- predvaritelnyy-dogovor
+- preddogovornye-peregovory
+position_type: interpretation
+thesis: Предварительный договор не дает понуждения к основному; протокол о намерениях не договор
+position: Комментарий отмечает, что ст. 390 в отличие от ГК РФ и Основ гражданского законодательства не
+  дает права требовать понуждения к заключению основного договора, а только возмещения убытков, и полностью
+  исключить убытки договором нельзя (со ссылкой на п. 2 ст. 350). Протокол о намерениях по ст. 390 не
+  является гражданско-правовым договором, если иное не предусмотрено в нем специально; отказ от продолжения
+  отношений влияет лишь на деловую репутацию.
+quote:
+  text: протокол о намерениях вообще не может рассматриваться как гражданско-правовой договор
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сопоставление с ГК РФ дано авторами комментария.

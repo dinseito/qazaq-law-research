@@ -1,0 +1,40 @@
+id: komm-gk-op-too-kompetentsiya-sobraniya-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 79 ГК (Общая часть)
+  anchor: затруднит деятельность исполнительных органов
+norms_at_source:
+- act: gk-op
+  article: '79'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- korporativnaya-struktura-too
+- organy-yuridicheskogo-lica
+- ispolnitelnyy-organ-too
+position_type: interpretation
+thesis: Перечень исключительной компетенции собрания не исчерпывающ, но его расширение ограничено пользой
+  дела
+position: Комментаторы признают, что перечень вопросов исключительной компетенции общего собрания ТОО
+  не исчерпывающий и устав может его расширить. Вместе с тем чрезмерное расширение, по их оценке, затруднит
+  работу исполнительных органов и оперативность решений.
+quote:
+  text: затруднит деятельность исполнительных органов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий учитывает изменения ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах
+  и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

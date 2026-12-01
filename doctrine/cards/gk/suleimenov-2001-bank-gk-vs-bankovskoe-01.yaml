@@ -1,0 +1,37 @@
+id: suleimenov-2001-bank-gk-vs-bankovskoe-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 38. Банковское обслуживание
+  anchor: Вряд ли такое положение можно признать правильным
+norms_at_source:
+- act: gk-op
+  article: '3'
+  point: '3'
+  edition: ред. 1999 (первоначальная)
+concepts:
+- bankovskoe-obsluzhivanie
+- kodifikatsiya-i-rol-gk
+position_type: critique
+thesis: ГК должен главенствовать над банковским законодательством, а не наоборот
+position: 'Авторы критикуют выведение банковского законодательства из-под действия ГК: п.3 ст.3 ГК применяет
+  ГК к банковским отношениям лишь в части, не противоречащей банковским законам, и главным источником
+  становятся акты Нацбанка. Они считают такое положение неправильным, так как банковское законодательство
+  всегда было частью гражданского и должно уступать ГК.'
+quote:
+  text: не банковское законодательство должно главенствовать над ГК, а ГК - над банковским законодательством
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

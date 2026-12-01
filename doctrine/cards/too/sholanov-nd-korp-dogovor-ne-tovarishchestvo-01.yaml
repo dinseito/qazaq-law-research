@@ -1,0 +1,33 @@
+id: sholanov-nd-korp-dogovor-ne-tovarishchestvo-01
+source_id: sholanov-nd-korporativnyy-dogovor-ch2
+evidence: primary
+reported_in: null
+locator:
+  page: 1
+  section: Потенциальная казахстанская модель (сноска 1)
+  anchor: Данное утверждение
+norms_at_source: []
+concepts:
+- korporativnyy-dogovor
+position_type: interpretation
+thesis: Корпоративный договор не относится к договору простого товарищества
+position: 'Автор считает сомнительным указанное в Досье на проект закона утверждение, что корпоративный
+  договор по содержанию относится к договору простого товарищества: у него нет ключевых признаков простого
+  товарищества, а именно взносов или трудовых вкладов и образования общей долевой собственности на вклады
+  и результаты совместной деятельности.'
+quote:
+  text: Данное утверждение видится сомнительным, поскольку нет таких ключевых признаков договора простого
+    товарищества
+  page: 1
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья комментирует проект ст. 41-1 ГК о корпоративном договоре; статус и редакция нормы по состоянию
+  на сегодня не проверялись. Год публикации в тексте не указан (текст не ранее 27.02.2017). '

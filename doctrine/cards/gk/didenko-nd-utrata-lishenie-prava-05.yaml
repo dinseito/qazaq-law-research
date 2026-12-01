@@ -1,0 +1,33 @@
+id: didenko-nd-utrata-lishenie-prava-05
+source_id: didenko-nd-utrata-prav
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии «утрата гражданских прав»
+  anchor: Лишить права может не только суд.
+norms_at_source: []
+concepts:
+- utrata-grazhdanskikh-prav
+position_type: de-lege-ferenda
+thesis: Лишение права допустимо только судом, если закон не передал это иному органу
+position: Диденко указывает, что в гражданском законодательстве нет общего правила о судебном порядке
+  лишения права, и считает важность такого правила бесспорной. Лишить права может не только суд, но иной
+  орган (общее собрание ТОО или АО, орган опеки), если об этом прямо сказано в законе. Утрату права как
+  последствие другого акта (отказ от договора, реорганизация, банкротство, выкуп доли в ТОО) он не считает
+  лишением права.
+quote:
+  text: Лишить права может не только суд.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Проект ст. 7-1 содержит ту же формулу. Недостойные наследники (ст. 1045 ГК) названы автором как
+  пример недопущения наделения правом, а не лишения; в карточку не включено.

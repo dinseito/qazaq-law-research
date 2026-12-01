@@ -1,0 +1,31 @@
+id: suleimenov-2002-gos-zaem-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 301
+  section: Глава 45. Договор займа (государственный заем)
+  anchor: государство несет субсидиарную ответственность имуществом республиканской
+norms_at_source: []
+concepts:
+- dogovor-zaima
+position_type: interpretation
+thesis: По госзайму Нацбанка государство несет субсидиарную ответственность
+position: Авторы учебника выводят из закона о Национальном банке, что по договору государственного займа,
+  привлеченному Национальным банком, ответственность несет имущество республиканской казны. Государство
+  отвечает субсидиарно средствами республиканского бюджета.
+quote:
+  text: государство несет субсидиарную ответственность имуществом республиканской казны
+  page: PDF 301
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Рассуждение начинается на предыдущей странице (до с. 301). Закон о Национальном банке в norms_at_source
+  не включен. Авторство главы не указано. Страница указана по PDF-файлу; печатная нумерация учебника отличается.

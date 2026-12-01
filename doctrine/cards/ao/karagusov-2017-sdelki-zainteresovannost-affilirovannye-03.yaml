@@ -1,0 +1,40 @@
+id: karagusov-2017-sdelki-zainteresovannost-affilirovannye-03
+source_id: karagusov-2017-sdelki-zainteresovannost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 15, подпункты (1) и (2)
+  anchor: особенностью казахстанского закона, заметно отличающего его от общепринятых стандартов
+norms_at_source:
+- act: zakon-ao
+  article: '64'
+  edition: ред. 2017
+- act: zakon-ao
+  article: '71'
+  point: '1'
+  edition: ред. 2017
+concepts:
+- sdelki-s-zainteresovannostyu
+- affilirovannye-litsa
+position_type: critique
+thesis: Круг заинтересованных лиц в Законе об АО шире общепринятых стандартов
+position: По мнению Карагусова, Закон об АО признает заинтересованными в сделке любых аффилированных лиц
+  общества. Этот круг выходит далеко за пределы крупных акционеров и должностных лиц и отличает казахстанский
+  закон от общепринятых стандартов регулирования сделок с конфликтом интересов. Автор называет это особенностью
+  закона, не одобряя ее.
+quote:
+  text: Это является особенностью казахстанского закона, заметно отличающего его от общепринятых стандартов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Оценка автора выражена сдержанно ("заметно отличающего"); прямого предложения сузить круг в тексте
+  нет.

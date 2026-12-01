@@ -1,0 +1,37 @@
+id: zabikh-2020-zaveshchanie-01
+source_id: zabikh-2020-dosmukhamedov-civilist
+evidence: primary
+reported_in: null
+locator:
+  page: 7
+  section: Main part
+  anchor: ideas about the need for registration of written wills
+norms_at_source:
+- act: gk-osch
+  article: '1046'
+  edition: ред. 2020
+concepts:
+- nasledovanie
+position_type: legislative-history
+thesis: Идеи Досмухамедова о завещании отражены в наследственном праве ГК РК
+position: Автор утверждает, что идеи Досмухамедова о необходимости оформления письменных завещаний и соблюдения
+  законного порядка наследования отражены в современном ГК РК, в разделе «Наследственное право». В обоснование
+  она приводит мысль о том, что казахи по обычаю делали устные распоряжения перед смертью, а Досмухамедов
+  хотел перевести эти традиции в письменную правовую плоскость.
+quote:
+  text: are reflected in the modern Civil code of the Republic of Kazakhstan
+  page: 7
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Историографическое утверждение: доказательств влияния взглядов Досмухамедова на текст ГК автор
+  не приводит. Остальные части статьи (биография, политико-правовые взгляды, роль договора как элемента
+  правового государства) позиций о действующем праве РК не содержат. Номера страниц: страницы PDF (печатная
+  с. = с. PDF + 20).'

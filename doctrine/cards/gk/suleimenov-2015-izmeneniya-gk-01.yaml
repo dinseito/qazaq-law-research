@@ -1,0 +1,31 @@
+id: suleimenov-2015-izmeneniya-gk-01
+source_id: suleimenov-2015-gk-proshloe-nastoyashchee-budushchee
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Прошлое
+  anchor: основные - и внутренние, и внешние - противоречия ГК
+norms_at_source: []
+concepts:
+- kodifikatsiya-i-rol-gk
+position_type: critique
+thesis: Противоречия ГК вызваны ведомственными правками его текста
+position: Сулейменов считает, что основные внутренние и внешние противоречия ГК РК вызваны изменениями
+  его текста по инициативе и по формулировкам государственных органов, прежде всего Министерства финансов
+  и Национального банка. Как пример он приводит приоритет банковского законодательства, введенный Указом
+  от 31 августа 1995 г., и подмену понятий гарантии и поручительства.
+quote:
+  text: вызваны бесцеремонными, иногда даже необъяснимыми изменениями его текста
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья 2015 г.; позиция о ГК в целом, без привязки к конкретной статье, кроме названных примеров.

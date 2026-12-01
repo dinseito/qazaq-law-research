@@ -1,0 +1,36 @@
+id: sagimbekova-nd-preduprezhdenie-kulturnye-tsennosti-01
+source_id: sagimbekova-nd-prekrashchenie-prava-zhilishche
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Споры о прекращении права собственности на жилище
+  anchor: правило о необходимости первоначального предупреждения
+norms_at_source:
+- act: gk-op
+  article: '256'
+  point: null
+  edition: ред. 2015
+concepts:
+- prekrashchenie-prava-sobstvennosti
+- neprikosnovennost-sobstvennosti
+position_type: de-lege-ferenda
+thesis: Предлагается вернуть предупреждение собственника до выкупа бесхозяйственно содержимых ценностей
+position: Автор сопоставляет ст. 256 ГК с ГК 1964 г., где перед изъятием культурных ценностей собственника
+  предупреждали, и считает, что сохранение правила о предупреждении с узкой возможностью неотложного изъятия
+  лучше охраняло бы интересы собственника и уменьшало бы произвол заинтересованных лиц, тем более что
+  ныне допускается и продажа с публичных торгов.
+quote:
+  text: отвечало бы охране интересов собственника и уменьшало бы возможность произвола
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Формулировка осторожная («представляется»); о нормативном закреплении автор не говорит прямо.

@@ -1,0 +1,35 @@
+id: komm-gk-op-samovolnaya-postroyka-priznanie-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 244 ГК (Общая часть)
+  anchor: может быть признано судом за лицом,
+norms_at_source:
+- act: gk-op
+  article: '244'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- samovolnaya-postroyka
+position_type: interpretation
+thesis: Признание права на самовольную постройку допускается лишь в порядке исключения
+position: Суд может признать право за застройщиком лишь как исключение при условиях п. 3. Чтобы не поощрять
+  самовольное строительство и сохранить затраты, постройка может быть передана собственнику земельного
+  участка, а в исключительных случаях в коммунальную собственность.
+quote:
+  text: может быть признано судом за лицом, осуществившим постройку, лишь в порядке исключения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

@@ -1,0 +1,33 @@
+id: didenko-2006-svoboda-dogovora-01
+source_id: didenko-2006-kategoriya-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: 369
+  section: Категория договора, ее место и значение в постсоветском праве
+  anchor: принципа свободы договора означает отказ от плановой системы
+norms_at_source: []
+concepts:
+- svoboda-dogovora
+position_type: interpretation
+thesis: Закрепление свободы договора означает отказ от плана, а не переход к капитализму
+position: Диденко считает, что одна законодательная фраза о принципе свободы договора подрубила корень
+  планово-административной системы и ознаменовала переход к иному обществу. При этом он полагает, что
+  закрепление принципа означает отказ от плановой системы, но не переход к капиталистическим отношениям.
+  Ядром договора он называет свободу воли участников.
+quote:
+  text: закрепление принципа свободы договора означает отказ от плановой системы, но не переход к капиталистическим
+    отношениям
+  page: 369
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Рассуждение носит теоретико-социальный характер; нормы ГК автор не называет. Статья написана до
+  2003 г.

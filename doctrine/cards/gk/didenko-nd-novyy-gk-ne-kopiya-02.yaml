@@ -1,0 +1,34 @@
+id: didenko-nd-novyy-gk-ne-kopiya-02
+source_id: didenko-nd-pravovaya-deystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Гражданское право как источник формирования правовой действительности (А. Диденко)
+  anchor: Такой подход неприемлем
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+- kodifikatsiya-gk-rk
+position_type: de-lege-ferenda
+thesis: Новый ГК нельзя готовить узким кругом цивилистов по образцу ГК РФ
+position: 'Диденко предостерегает: если Казахстан возьмется за новый вариант ГК, небольшая рабочая группа,
+  имея образец российского кодекса, может дать лишь копию его текста, и такой подход он считает неприемлемым.
+  По его мнению, разработку законопроекта нужно соединять с формированием правосознания, то есть знания
+  закона и позитивного отношения к нему у судов, прокуратуры и других органов. Закон, в создании которого
+  они не участвовали, заранее теряет преобразующее воздействие.'
+quote:
+  text: Сделать судам, прокуратуре и множеству других органов подарок в виде закона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предостережение носит условный характер («если Казахстан пойдет по пути России»). Год статьи в
+  тексте не указан.

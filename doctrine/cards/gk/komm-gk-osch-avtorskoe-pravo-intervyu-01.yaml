@@ -1,0 +1,33 @@
+id: komm-gk-osch-avtorskoe-pravo-intervyu-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 50 ГК (авторское право)
+  anchor: Предлагалась взаимоотношения, складывающиеся между лицом, давшим интервью
+norms_at_source: []
+concepts:
+- avtorskoe-pravo
+position_type: de-lege-ferenda
+thesis: 'Интервью как соавторство: жаль, что статья исключена из проекта'
+position: Комментарий поддерживает исключенное из проекта ГК предложение признавать интервью плодом соавторства
+  с презумпцией согласия интервьюируемого на обнародование. Достаточными основаниями для запрета обнародования
+  авторы считают незаконность или неэтичность действий интервьюера, и допускают рассуждать так в споре
+  и без нормы.
+quote:
+  text: Жаль, что предложенная статья исключена из проекта
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы ГК в тексте не названы.

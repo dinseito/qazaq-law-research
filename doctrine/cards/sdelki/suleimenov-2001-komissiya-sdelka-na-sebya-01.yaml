@@ -1,0 +1,37 @@
+id: suleimenov-2001-komissiya-sdelka-na-sebya-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 43. Комиссия
+  anchor: Представляется, что такая сделка на себя может иметь место
+norms_at_source:
+- act: gk-osch
+  article: '874'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-komissii
+- nedeystvitelnost-sdelki
+position_type: interpretation
+thesis: Сделка комиссионера на себя допустима при намерении, возникшем после заключения договора
+position: Авторы полагают, что сделка комиссионера на себя возможна по его волеизъявлению после заключения
+  договора комиссии. Если намерение вступить в сделку с комитентом возникло до или в момент заключения
+  договора, он явно невыгоден комитенту, и совпадение этих моментов может быть основанием признать договор
+  комиссии мнимой сделкой.
+quote:
+  text: может служить основанием для признания договора комиссии мнимой сделкой
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

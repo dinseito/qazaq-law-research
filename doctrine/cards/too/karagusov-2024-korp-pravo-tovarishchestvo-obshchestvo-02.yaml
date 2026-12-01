@@ -1,0 +1,33 @@
+id: karagusov-2024-korp-pravo-tovarishchestvo-obshchestvo-02
+source_id: karagusov-2024-korporativnoe-pravo-konferentsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: А. Текст выступления, п. 5
+  anchor: непоследовательно разделяются хозяйственные общества (компании) и товарищества
+norms_at_source: []
+concepts:
+- too-kak-khozyaystvennoe-tovarishchestvo
+- vidy-khozyaystvennykh-tovarishchestv
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: ТОО по существу хозяйственное общество, а не товарищество; закон непоследователен
+position: Карагусов видит структурный недостаток законодательства в непоследовательном разделении хозяйственных
+  обществ и товариществ. По его оценке, ТОО и ТДО, как и АО, являются хозяйственными обществами, основанными
+  на ограниченной ответственности и отделении участия от управления, а подлинными товариществами остаются
+  только полное и коммандитное.
+quote:
+  text: ТОО (как и ТДО) - это все-таки, как и АО, хозяйственное общество (компания)
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,38 @@
+id: komm-gk-op-denezhnoe-obyazatelstvo-ochered-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 282 ГК (Общая часть)
+  anchor: Если же исходить из точного текста
+norms_at_source:
+- act: gk-op
+  article: '282'
+  point: '6'
+  edition: ред. 1998
+concepts:
+- denezhnoe-obyazatelstvo
+- neustoyka
+position_type: critique
+thesis: Буквальный порядок погашения долга расходится с практикой банков
+position: Комментарий указывает, что по тексту ст. 282 основной долг погашается в последнюю очередь, после
+  издержек, неустойки и вознаграждения. Он противопоставляет этому позицию Пленума ВАС и практику банков,
+  включающих проценты в сумму основного долга.
+quote:
+  text: Если же исходить из точного текста статьи, порядок погашения обязательств должника перед кредитором
+    будет следующим
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Текст учитывает изменения ГК по 1998 г.; ссылка на постановление Пленума ВАС РК от 8.02.1995 №
+  4 дана в комментарии. Авторы отдельных статей коллективного комментария не указаны; текст учитывает
+  изменения ГК по 1998 г.

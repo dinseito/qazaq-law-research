@@ -1,0 +1,46 @@
+id: suleimenov-2021-pravo-trebovaniya-du-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 169
+  section: 33.6. Право собственности и право требования в отношениях по доверительному управлению имуществом
+  anchor: никто не может иметь в собственности право требования
+norms_at_source:
+- act: gk-op
+  article: '115'
+  edition: ред. 2021
+- act: gk-osch
+  article: '883'
+  edition: ред. 2021
+- act: gk-osch
+  article: '885'
+  point: '1'
+  edition: ред. 2021
+concepts:
+- pravo-trebovaniya
+- doverit-upravlenie-imushchestvom
+position_type: interpretation
+thesis: При передаче права требования в доверительное управление учредитель его утрачивает
+position: Сулейменов считает, что имущество, не являющееся вещью, не может быть объектом права собственности.
+  При передаче в доверительное управление права требования оно переходит к управляющему, а учредитель
+  приобретает взамен иные права требования, в частности к самому управляющему. Нормы ст. 883 и 886 ГК
+  о сохранении права собственности у учредителя рассчитаны на передачу вещей, поэтому в договоре с Нацбанком
+  управление финансовыми активами носит обязательственный, а не вещный характер.
+quote:
+  text: никто не может иметь в собственности право требования
+  page: 169
+relations:
+  disputes:
+  - didenko-nd-nacfond-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Аналогию с факторингом автор приводит на той же странице. Автор спорит с утверждением Диденко и
+  Кенжебаевой о том, что государство остается собственником переданного в управление имущества Нацфонда
+  (с. 166).

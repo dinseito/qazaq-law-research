@@ -1,0 +1,36 @@
+id: komm-gk-osch-kupli-prodazhi-imush-prava-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 25, § 1. Общие положения о купле-продаже
+  anchor: должно производиться по аналогии
+norms_at_source:
+- act: gk-osch
+  article: '406'
+  point: '3'
+  edition: ред. 2001
+concepts:
+- dogovor-kupli-prodazhi
+- analogiya-zakona-i-prava
+- imushchestvennye-prava
+position_type: interpretation
+thesis: Нормы о купле-продаже применяются к уступке имущественных прав по аналогии
+position: 'Поскольку имущественные права не вещи, комментарий считает применение к их возмездной уступке
+  норм о купле-продаже применением по аналогии. Оно возможно не во всех случаях: чаще к правам интеллектуальной
+  собственности, но не к уступке обязательственных прав по договорам работ и услуг.'
+quote:
+  text: должно производиться по аналогии, в связи с отсутствием специальных норм
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

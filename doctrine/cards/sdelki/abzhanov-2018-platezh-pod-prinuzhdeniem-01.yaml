@@ -1,0 +1,35 @@
+id: abzhanov-2018-platezh-pod-prinuzhdeniem-01
+source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: конструкция порока воли, которую использует гражданское законодательство
+norms_at_source: []
+concepts:
+- poroki-voli
+- nasilie
+- ponyatie-sdelki
+position_type: interpretation
+thesis: Порок воли неприменим к платежам по карточке, операция под принуждением санкционирована
+position: По мнению Абжанова, расчётные и переводные операции не являются сделками, поэтому конструкция
+  порока воли к ним неприменима. Операция по карточке, совершённая самим клиентом под принуждением, считается
+  санкционированной, и банк не обязан возмещать деньги, так как банк проверяет лишь внешние признаки санкции
+  клиента, но не его свободную волю.
+quote:
+  text: конструкция порока воли, которую использует гражданское законодательство
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор сам отмечает противоположное мнение (Ефимова Л.Г., «расчётная сделка», российский автор).
+  Статьи ГК о пороках воли автор не называет. Год выпуска 55 в тексте не указан; 2018 выведен по фразе
+  статьи о 35-летии книги 1983 г. Страниц нет (HTML).

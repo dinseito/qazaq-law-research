@@ -1,0 +1,41 @@
+id: didenko-nd-zhilye-ogovorit-nedostatki-05
+source_id: didenko-nd-zhilye-doma
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Индивидуальные жилые дома как предмет сделок (А. Диденко)
+  anchor: в правовом смысле «оговорить недостатки» означает
+norms_at_source:
+- act: gk-osch
+  article: '422'
+  point: '1'
+  edition: ред. 2013
+- act: gk-osch
+  article: '428'
+  edition: ред. 2013
+concepts:
+- dogovor-kupli-prodazhi
+- tolkovanie-norm-gk
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: «Оговорить недостатки» продавцом означает любой способ получения покупателем информации о них
+position: 'Диденко считает, что термин «оговорить» в ст. 428 ГК нельзя сводить к прямому заявлению продавца
+  о недостатках дома: буквальное значение допускает разные прочтения, поэтому нужны иные способы толкования.
+  Он полагает, что в правовом смысле оговорить недостатки значит любой способ получения информации о них,
+  и ссылается на то, что такое широкое понимание высказывалось еще в советский период. Автор также называет
+  решение Венской конвенции 1980 г. более ясным.'
+quote:
+  text: в правовом смысле «оговорить недостатки» означает любой способ получения информации о них
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Ссылка автора на собственную работу: Диденко А.Г. Право на жилище. Алма-Ата, 1989, с. 115.'

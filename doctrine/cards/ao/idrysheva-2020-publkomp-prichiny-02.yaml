@@ -1,0 +1,37 @@
+id: idrysheva-2020-publkomp-prichiny-02
+source_id: idrysheva-2020-publichnye-kompanii
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 5
+  section: Выводы
+  anchor: вследствие непредъявления требований уполномоченным государственным органом
+norms_at_source:
+- act: zakon-ao
+  article: 4-1
+  edition: ред. до 02.07.2018 (статья исключена)
+concepts:
+- publichnaya-kompaniya
+position_type: practice-review
+thesis: Институт не заработал из-за бездействия Нацбанка и слабого менеджмента АО
+position: По мнению авторов, институт публичных компаний не был реализован в основном потому, что уполномоченный
+  государственный орган не предъявлял требований к АО, прямо подпадающим под признаки публичной компании.
+  Практически все АО с участием государства подпадали под признаки, но меры Нацбанка к ним не принимались.
+  Кроме того, сами общества из-за слабого менеджмента не достигли уровня для размещения акций на бирже
+  по листинговым требованиям KASE.
+quote:
+  text: вследствие непредъявления требований уполномоченным государственным органом
+  page: PDF 5
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 73 + (N-1), т.е. PDF 5 = с. 77. Статья исключена
+  в 2018 г.; о ней см. карточку idrysheva-2020-publkomp-vosstanovlenie-01. Сведение о том, что за 10 лет
+  ни одно АО не обратилось за статусом, приведено во введении и разделе «Методы и материалы» (PDF 1, 3).'

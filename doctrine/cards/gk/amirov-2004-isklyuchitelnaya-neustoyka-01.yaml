@@ -1,0 +1,35 @@
+id: amirov-2004-isklyuchitelnaya-neustoyka-01
+source_id: amirov-2004-vozmeshchenie-ubytkov
+evidence: secondary-paraphrase
+reported_in:
+  source_id: nesterova-2017-dogovornaya-otvetstvennost
+  section: Е. Нестерова. Совершенствование норм о договорной ответственности на основе положений английского
+    права и Модельных правил европейского частного права
+  anchor: по-иному толкуют данную норму
+locator:
+  page: null
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '351'
+  point: '1'
+  edition: ред. 2017
+concepts:
+- neustoyka
+position_type: interpretation
+thesis: Допустимо соглашение об исключительной неустойке в договоре
+position: По изложению Нестеровой, отдельные исследователи, в частности Амиров Ф., толкуют п. 1 ст. 351
+  ГК РК иначе и склоняются к выводу о возможности включения в договор соглашения об исключительной неустойке.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Изложено по сноске 11 статьи Нестеровой Е.; страница в журнале не указана, первоисточник не просматривался.

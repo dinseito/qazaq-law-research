@@ -1,0 +1,35 @@
+id: idrysheva-2020-publkomp-kriterii-korporatsii-05
+source_id: idrysheva-2020-publichnye-kompanii
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Обзор литературы
+  anchor: Главными критериями отнесения юридических лиц к корпорациям
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+- korporativnye-otnosheniya
+position_type: definition
+thesis: Корпорацию определяют членство и право участников формировать органы
+position: Авторы считают, что главными критериями отнесения юридических лиц к корпорациям являются членство
+  (право участия) в корпорации и право участников формировать (избирать) органы управления. К корпорациям
+  они относят не только акционерные общества, но и хозяйственные товарищества, производственные кооперативы
+  и ряд некоммерческих саморегулируемых организаций.
+quote:
+  text: признаки наличия членства (права участия) в корпорации и право участников формировать (избирать)
+    органы управления
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 73 + (N-1), т.е. PDF 5 = с. 77. Печатная с. 74.
+  Позиция, возможно, пересекается с позициями Климкина и Сулейменова о корпоративных отношениях (существующие
+  карточки), прямой связи автор не указывает.'

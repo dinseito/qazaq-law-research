@@ -1,0 +1,32 @@
+id: didenko-2016-sovetskoe-chastnopravovaya-priroda-05
+source_id: didenko-2016-sovetskoe-nasledie
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О советском гражданско-правовом наследии (А. Диденко)
+  anchor: Гражданское право в социалистический период сохраняло имманентно присущую
+norms_at_source: []
+concepts:
+- sovetskoe-nasledie-v-grazhdanskom-prave
+position_type: interpretation
+thesis: Рецепция советского права возможна, так как гражданское право сохраняло частно-правовую природу
+position: Диденко объясняет возможность рецепции отдельных положений советского гражданского права тем,
+  что гражданское право и в социалистический период сохраняло частно-правовую природу, несмотря на публично-правовое
+  и идеологическое давление. Советская цивилистика сберегла и в отдельных вопросах приумножила частно-правовые
+  ценности, в частности права оперативного управления и границы предмета частного права.
+quote:
+  text: Гражданское право в социалистический период сохраняло имманентно присущую ему частно-правовую
+    природу
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,35 @@
+id: didenko-nd-dolya-01
+source_id: didenko-via-skryabin
+evidence: secondary-quote
+reported_in:
+  source_id: skryabin-2016-dolya
+  section: Общие положения о долях
+  anchor: Интересные, но не совсем последовательные суждения
+locator:
+  page: null
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- dolya-v-too
+- pravo-na-dolyu-v-imushchestve
+position_type: interpretation
+thesis: Обязательственное право с вещными элементами
+position: 'Диденко относит право участника на долю к обязательственным правам, но видит в нем вещно-правовые
+  элементы: правомочие распоряжения, сходное с собственническим, и право на участие в делах товарищества.
+  Скрябин называет эти суждения не совсем последовательными.'
+quote:
+  text: несмотря на обязательственный характер, отчетливо прослеживаются вещно-правовые элементы
+  page: null
+relations:
+  disputes:
+  - skryabin-2016-dolya-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Год и название работы Диденко не установлены (сноска 16 у Скрябина не раскрыта на prg.kz).

@@ -1,0 +1,38 @@
+id: komm-gk-op-registratsiya-sistema-otvetstvennost-05
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 155 ГК (Общая часть)
+  anchor: Для полной реализации ст. 155 ГК необходимо скорейшее
+norms_at_source:
+- act: gk-op
+  article: '155'
+  point: null
+  edition: ред. 1998
+concepts:
+- registratsiya-sdelok-i-prav
+- grazhdansko-pravovaya-otvetstvennost
+position_type: de-lege-ferenda
+thesis: Для реализации ст. 155 нужна независимая система регистрации и ответственность
+position: Комментарий указывает, что для полной реализации нормы о регистрации необходима полная, не зависящая
+  от ведомственных интересов система регистрации, быстро и недорого дающая информацию. Недостоверность
+  нотариального удостоверения и ошибки регистрации, по оценке авторов, причиняют большой ущерб, а выход
+  видится в установлении ответственности нотариусов и регистрирующих органов (или государства).
+quote:
+  text: Проблема решается только одним путем
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка дана на состояние практики 1998 г., не на действующую систему регистрации.

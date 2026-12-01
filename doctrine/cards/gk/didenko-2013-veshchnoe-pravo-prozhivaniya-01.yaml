@@ -1,0 +1,38 @@
+id: didenko-2013-veshchnoe-pravo-prozhivaniya-01
+source_id: didenko-2013-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. II. К вопросу о понятии вещного права'
+  anchor: Вещное право может не сопровождаться правом следования
+norms_at_source:
+- act: gk-osch
+  article: '1057'
+  point: '4'
+  edition: ред. 2013
+concepts:
+- veshchnye-prava
+- nasledovanie
+position_type: interpretation
+thesis: Право следования не обязательный признак вещного права
+position: 'Диденко утверждает, что вещное право может не сопровождаться правом следования, и показывает
+  это на динамике ст. 292 ГК РФ о праве проживания члена семьи собственника. На примере вещно-обязательственного
+  права проживания по ст. 1057 ГК РК он отмечает, что объем правомочий у одного и того же права может
+  быть разным: право пожизненного пользования легатария сохраняет силу при смене собственника, но распоряжаться
+  им легатарий не вправе.'
+quote:
+  text: Вещное право может не сопровождаться правом следования
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Пример с изменением ст. 292 ГК РФ относится к российскому праву; к праву РК автор применяет ст.
+  1057 ГК РК.

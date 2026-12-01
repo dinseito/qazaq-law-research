@@ -1,0 +1,40 @@
+id: didenko-2018-predvaritelnyy-nesushchestvennye-peregovory-01
+source_id: didenko-2018-usloviya-predvaritelnogo-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Условия предварительного договора и их значение (А. Диденко), Общая характеристика условий
+    предварительного договора
+  anchor: нельзя согласиться с позицией
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '3'
+  edition: ред. 2018
+concepts:
+- predvaritelnyy-dogovor
+- preddogovornye-peregovory
+position_type: interpretation
+thesis: Переговоры о несущественных условиях не лишают договор статуса предварительного
+position: 'Диденко не соглашается с позицией, что договор нельзя считать предварительным только потому,
+  что какие-то несущественные условия не согласованы и по ним стороны должны вести переговоры. По его
+  мнению, важно, что является предметом последующих переговоров: существенные условия основного договора
+  или любые иные. Переговоры о несущественных условиях, как он полагает, подтверждают, что стороны исполняют
+  обязанность заключить основной договор на уже согласованных существенных условиях.'
+quote:
+  text: Важен не сам факт ведения сторонами последующих переговоров после заключения предварительного
+    договора
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор не называет, с чьей позицией спорит. Ссылка на п. 3 ст. 390 ГК дана по содержанию его рассуждения
+  о существенных условиях.

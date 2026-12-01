@@ -1,0 +1,34 @@
+id: abzhanov-2018-risk-neavtorizovannogo-platezha-01
+source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: соответствующие риски не должны возлагаться на клиента
+norms_at_source: []
+concepts:
+- bezvinovnaya-otvetstvennost
+- bankovskoe-obsluzhivanie
+position_type: interpretation
+thesis: Риск несанкционированного платежа не на клиенте, если карточка не утрачена
+position: Автор считает справедливым возложение на держателя риска утраты карточки и несвоевременного
+  уведомления банка. Но если платёж не связан с утратой или использованием самой карточки (например, хакерская
+  атака на банк), риск на клиента не возлагается, и действуют общие правила безвиновной ответственности
+  банка.
+quote:
+  text: соответствующие риски не должны возлагаться на клиента
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Анализ строится на ст. 40 Закона «О платежах и платежных системах» (вне перечня актов), ссылка
+  на ст. 359 ГК РК только по смыслу общей части статьи. Год выпуска 55 в тексте не указан; 2018 выведен
+  по фразе статьи о 35-летии книги 1983 г. Страниц нет (HTML).

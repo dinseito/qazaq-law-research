@@ -1,0 +1,40 @@
+id: klimkin-2013-obyazatelstva-sozdaniya-uchrediteli-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 21 Закона о ТОО
+  anchor: Наделение учредительным договором указанных лиц полномочиями
+norms_at_source:
+- act: zakon-too
+  article: '21'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '14'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- sozdanie-too
+position_type: interpretation
+thesis: Наделение полномочиями по учредительному договору позволяет привлечь любого учредителя к солидарной
+  ответственности
+position: 'Климкин отмечает неясность ст. 21: отвечают ли все учредители или только те, кто действовал
+  в интересах ТОО. Поскольку учредительный договор по подп. 3) п. 2 ст. 14 определяет полномочия лиц,
+  представляющих интересы создаваемого товарищества, наделение их полномочиями, по его мнению, дает основания
+  привлекать к солидарной ответственности любого учредителя.'
+quote:
+  text: дает основания к привлечению любого учредителя к солидарной ответственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор формулирует вывод осторожно («дает основания»).

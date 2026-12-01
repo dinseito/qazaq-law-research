@@ -1,0 +1,38 @@
+id: suleimenov-2021-neimushchestvennye-prava-termin-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 203
+  section: 34.9. Выводы
+  anchor: необходимо использовать термин «неимущественные права»
+norms_at_source:
+- act: gk-op
+  article: '115'
+  point: '3'
+  edition: ред. 2021
+concepts:
+- neimushchestvennye-prava
+- delovaya-reputatsiya
+position_type: critique
+thesis: Вместо «личные неимущественные права» нужен термин «неимущественные права»
+position: 'Автор сомневается в термине «личные неимущественные права»: он возник применительно к гражданам,
+  хотя такие права есть и у юридических лиц, а связь с личностью не так неразрывна, как принято считать.
+  Личные права бывают и имущественными (например, деловая репутация коммерческой организации), поэтому
+  «личные» и «неимущественные» не синонимы. Поэтому он предлагает говорить о неимущественных правах, одинаково
+  применимых к физическим и юридическим лицам; сам термин он неправильным не называет.'
+quote:
+  text: необходимо использовать термин «неимущественные права»
+  page: 203
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается на В.А. Белова (российский автор) и соглашается с ним (с. 202-203). Предложение
+  терминологическое, нормы ГК РК не критикуются прямо.

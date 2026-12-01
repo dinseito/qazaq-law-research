@@ -1,0 +1,32 @@
+id: gp-t1-moralnyy-vred-denezhnaya-otsenka-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 10. Личные неимущественные права
+  anchor: моральный вред возмещению вообще не подлежит
+norms_at_source: []
+concepts:
+- moralnyy-vred
+- neimushchestvennye-prava
+position_type: critique
+thesis: Денежная оценка морального вреда есть оценка вреда, а не личности
+position: Авторы называют неверным прежнее социалистическое представление, что моральный вред не подлежит
+  возмещению, так как личность нельзя оценивать на деньги. По их мнению, оценивается не личность, а нанесенный
+  ей моральный вред. Денежная компенсация допускается, но она не является стоимостным эквивалентом личного
+  нематериального блага.
+quote:
+  text: речь идет не об оценке личности, а об оценке того морального вреда
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

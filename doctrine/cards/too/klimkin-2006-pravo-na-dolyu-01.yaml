@@ -1,0 +1,41 @@
+id: klimkin-2006-pravo-na-dolyu-01
+source_id: klimkin-2006-doli-uchastnikov
+evidence: primary
+reported_in: null
+locator:
+  page: 213
+  section: Доли участников в уставном капитале ТОО (сноска 2)
+  anchor: Создается впечатление, что приведенное выражение
+norms_at_source:
+- act: zakon-too
+  article: '28'
+  point: '4'
+  edition: ред. 2006
+- act: gk-op
+  article: '36'
+  edition: ред. 2006
+concepts:
+- pravo-na-dolyu-v-imushchestve
+- dolya-v-too
+position_type: critique
+thesis: П. 4 ст. 28 Закона о ТОО по форме не норма
+position: 'Климкин критикует редакцию п. 4 ст. 28 Закона (право на долю в имуществе ТОО носит не вещный,
+  а обязательственный характер): она, по его впечатлению, больше похожа на цитату лектора, чем на норму.
+  Он отмечает, что правило о сохранении учредителями обязательственных прав на имущество юридических лиц
+  содержится уже в ст. 36 ГК.'
+quote:
+  text: Создается впечатление, что приведенное выражение представляет собой не норму Закона
+  page: 213
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Речь о Законе РК от 22.04.1998 «О товариществах с ограниченной и дополнительной ответственностью»,
+  утратившем силу; в коде zakon-too указан для соответствия понятиям словаря. Автор критикует форму нормы,
+  а не само содержание.

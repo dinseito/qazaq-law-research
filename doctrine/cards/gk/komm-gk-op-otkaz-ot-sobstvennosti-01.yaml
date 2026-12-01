@@ -1,0 +1,35 @@
+id: komm-gk-op-otkaz-ot-sobstvennosti-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 250 ГК (Общая часть)
+  anchor: до приобретения права собственности на это
+norms_at_source:
+- act: gk-op
+  article: '250'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- prekrashchenie-prava-sobstvennosti
+position_type: interpretation
+thesis: Отказ от собственности не освобождает от бремени имущества до приобретения его другим
+position: 'По комментарию, пока право на вещь не приобретено другим лицом, собственник может вернуть вещь
+  в обладание и несет бремя имущества по ст. 189 ГК: налоги, ответственность за вред и т.д.'
+quote:
+  text: до приобретения права собственности на это имущество другим лицом права и обязанности собственника
+    не прекращаются
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

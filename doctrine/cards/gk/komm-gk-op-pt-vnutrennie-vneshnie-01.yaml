@@ -1,0 +1,43 @@
+id: komm-gk-op-pt-vnutrennie-vneshnie-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 65 ГК (Общая часть)
+  anchor: которые в ГК определены, как правило,
+norms_at_source:
+- act: gk-op
+  article: '65'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '63'
+  point: null
+  edition: ред. 1998
+concepts:
+- korporativnye-otnosheniya
+- vidy-khozyaystvennykh-tovarishchestv
+position_type: interpretation
+thesis: Внутренние отношения товарищества диспозитивны, внешние регулируются императивно
+position: Комментаторы замечают, что ГК прямо не разделяет отношения товарищества на внутренние и внешние,
+  и сами проводят это различие. Ведение дел, принятие решений и распределение прибыли и убытков относят
+  к внутренним и диспозитивным, а представительство и ответственность перед контрагентами к внешним, которые
+  в ГК, как правило, определены императивно.
+quote:
+  text: которые в ГК определены, как правило, императивно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий учитывает изменения ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах
+  и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

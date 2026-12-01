@@ -1,0 +1,37 @@
+id: suleimenov-basin-2002-zaym-obligatsiya-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 282
+  section: Глава 45. Договор займа (форма договора)
+  anchor: не совсем корректно упоминается об облигации
+norms_at_source:
+- act: gk-osch
+  article: '716'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- dogovor-zayma
+position_type: critique
+thesis: П. 2 ст. 716 ГК некорректно упоминает облигацию как форму займа
+position: 'Авторы учебника отмечают, что в п. 2 ст. 716 ГК не совсем корректно упомянута облигация как
+  надлежащая форма займа: облигация как ценная бумага является альтернативой договорному оформлению займа,
+  и к ее приобретению применяются нормы о купле-продаже ценных бумаг. Если по заемному договору потом
+  выдана облигация, заем прекращается новацией.'
+quote:
+  text: в п. 2 ст. 716 ГК не совсем корректно упоминается об облигации
+  page: PDF 282
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Глава 45 выходит за перечень глав задания, но
+  попадает в диапазон страниц 1–300. Страница указана по PDF-файлу; печатная нумерация учебника может
+  отличаться.

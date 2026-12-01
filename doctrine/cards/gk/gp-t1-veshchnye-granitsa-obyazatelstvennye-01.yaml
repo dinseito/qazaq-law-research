@@ -1,0 +1,32 @@
+id: gp-t1-veshchnye-granitsa-obyazatelstvennye-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 15, § 1. Понятие вещных прав
+  anchor: граница между вещными и другими имущественными
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Граница вещных и обязательственных прав подвижна, поэтому спорна природа аренды
+position: Авторы указывают, что граница между вещными и обязательственными правами временами становится
+  зыбкой, так как вещные права в основном возникают из обязательственных, а обязательственные из вещных.
+  Отсюда они выводят спорность вопроса, являются ли вещными правами аренда, ипотека, доверительное управление.
+quote:
+  text: граница между вещными и другими имущественными, в частности, обязательственными правами временами
+    становится зыбкой и подвижной
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

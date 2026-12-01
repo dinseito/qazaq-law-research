@@ -1,0 +1,38 @@
+id: abzhanov-2019-basin-razumnost-01
+source_id: basin-2003-komm-gk-obshchaya-chast
+evidence: secondary-quote
+reported_in:
+  source_id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: По мнению Ю.Г. Басина
+locator:
+  page: null
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: По мнению Ю.Г. Басина
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 2019
+concepts:
+- dobrosovestnost
+- otsenochnye-ponyatiya
+position_type: definition
+thesis: Разумность означает реальную оценку обстоятельств осуществления права
+position: Басин, по цитате Абжанова, понимает под разумностью при осуществлении права реальную оценку
+  обстоятельств, в которых оно осуществляется. Абжанов приводит это при сопоставлении разумности с добросовестностью.
+quote:
+  text: под разумностью, очевидно, следует понимать реальную оценку обстоятельств, при которых осуществляется
+    право
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Передано Абжановым со ссылкой на Гражданский кодекс РК (Общая часть): Комментарий (постатейный),
+  2003, кн. 1, с. 68-69 (отв. ред. Сулейменов, Басин). Сама работа не проверялась.'

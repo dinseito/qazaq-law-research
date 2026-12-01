@@ -1,0 +1,44 @@
+id: komm-gk-op-imushchestvo-v-uzkom-smysle-20
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 188 ГК (Общая часть)
+  anchor: имущество понимается не в широком смысле как имущественные
+norms_at_source:
+- act: gk-op
+  article: '188'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '115'
+  point: null
+  edition: ред. 1998
+concepts:
+- pravo-sobstvennosti-soderzhanie
+- obekty-grazhdanskikh-prav
+- imushchestvennye-prava
+- veshchnye-prava
+position_type: interpretation
+thesis: Правила о собственности относятся к имуществу в узком смысле
+position: 'Комментарий толкует «имущество» в ст. 188 узко: вещи, наличные деньги и документарные ценные
+  бумаги. Электронные денежные средства, бездокументарные ценные бумаги, работы, услуги, результаты интеллектуальной
+  деятельности, средства индивидуализации и имущественные права правилами раздела 2 ГК, по его оценке,
+  не регулируются.'
+quote:
+  text: не регламентируются правилами раздела 2 ГК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана до появления в праве РК цифровых активов.

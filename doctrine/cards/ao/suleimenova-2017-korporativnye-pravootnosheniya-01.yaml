@@ -1,0 +1,32 @@
+id: suleimenova-2017-korporativnye-pravootnosheniya-01
+source_id: suleimenova-2017-korporativnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Корпоративное право
+  anchor: не существуют сами по себе
+norms_at_source: []
+concepts:
+- korporativnye-spory
+- korporativnye-otnosheniya
+position_type: definition
+thesis: Интересы участников корпоративного спора входят в содержание корпоративных правоотношений
+position: Автор, судья, указывает, что права и интересы участников корпоративного спора не существуют
+  сами по себе, а входят в содержание материальных правоотношений, которые называют корпоративными. Понятие
+  корпоративного спора, по ее словам, закреплено в ст. 27 ГПК РК.
+quote:
+  text: входят в содержание определенных материальных правоотношений, именуемых корпоративными правоотношениями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Остальной текст пересказывает ст. 27 и 156 ГПК РК без оценки, позиции не извлекались. Статья Ташкеевой
+  «Корпоративные споры» (28.03.2025) в той же порции повторяет перечень из ст. 27 ГПК, карточек не создано.

@@ -1,0 +1,39 @@
+id: sekerbekov-nd-samovolnaya-postroyka-nasledniki-01
+source_id: sekerbekov-nd-zhilische-sudebnaya-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права собственности на жилище в судебной практике
+  anchor: Признать право собственности наследников в силу приобретательной давности
+norms_at_source:
+- act: gk-op
+  article: '244'
+  point: '3'
+  edition: ред. 2015
+concepts:
+- samovolnaya-postroyka
+- priobretatelnaya-davnost
+- nasledovanie
+position_type: interpretation
+thesis: Наследники не вправе получить самовольную постройку по приобретательной давности
+position: 'Секербеков считает, что наследники лица, самовольно построившего жилище, могут получить у нотариуса
+  свидетельство о праве на наследство неимущественных прав умершего, то есть права обращаться в госорганы
+  по вводу строения в эксплуатацию, а затем подать иск о признании права по ст. 244 ГК. Признание их права
+  по приобретательной давности он считает невозможным: для давности не предусмотрена проверка прав на
+  участок, соответствия СНиПам и отсутствия нарушения прав других лиц, и через нее могла бы быть узаконена
+  незаконная постройка.'
+quote:
+  text: Признать право собственности наследников в силу приобретательной давности на такие строения невозможно
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

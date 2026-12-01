@@ -1,0 +1,37 @@
+id: didenko-2019-algebra-otsenochnye-granitsy-01
+source_id: didenko-2019-algebra-grazhdanskogo-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Об алгебре гражданского права (А. Диденко), Оценочные понятия
+  anchor: Примером может служить ст. 8 ГК
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 2019
+concepts:
+- otsenochnye-ponyatiya
+- printsipy-grazhdanskogo-prava
+position_type: critique
+thesis: 'Оценочные понятия имеют границы: императивное нельзя относить на усмотрение суда'
+position: 'Диденко считает, что оценочные понятия следует сохранять и допускать их более широкое применение,
+  поскольку в них ярче раскрывается дух права. Вместе с тем он указывает на границы: нельзя относить на
+  усмотрение суда то, что должно быть решено императивными нормами. В качестве примера он приводит ст.
+  8 ГК, которая оставляет на усмотрение суда вопрос об отказе в защите субъективного права.'
+quote:
+  text: нельзя относить на усмотрение суда и правоприменителей то, что должно быть решено императивными
+    нормами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Диденко отмечает также, что оценочные понятия могут способствовать коррупции, но, по его мнению,
+  при правильном применении полезны. Сборник 2019 г.; ст. 8 ГК приведена автором без указания пункта.

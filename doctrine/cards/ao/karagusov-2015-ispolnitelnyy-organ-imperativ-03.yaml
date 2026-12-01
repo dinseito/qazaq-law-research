@@ -1,0 +1,41 @@
+id: karagusov-2015-ispolnitelnyy-organ-imperativ-03
+source_id: karagusov-2015-sovershenstvovanie-korp-zakonodatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 3. Надлежащая регламентация организационной структуры (модели корпоративного управления)
+  anchor: формирует основания для круговой поруки
+norms_at_source:
+- act: zakon-ao
+  article: '33'
+  point: null
+  edition: ред. 2015
+- act: zakon-ao
+  article: '53'
+  point: null
+  edition: ред. 2015
+concepts:
+- ispolnitelnyy-organ-ao
+- sovet-direktorov
+position_type: critique
+thesis: Обязательный исполнительный орган размывает ответственность органов АО
+position: 'Карагусов критикует императивное требование иметь в АО исполнительный орган: оно ограничивает
+  полномочия совета директоров по руководству и создает основания для круговой поруки и размывания ответственности.
+  Он также считает, что статус совета директоров определен некорректно, а закон не должен допускать иных
+  органов, кроме совета директоров, так как по логике ГК других органов быть не может.'
+quote:
+  text: формирует основания для круговой поруки, обезличиванию и размыванию ответственности органов общества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ст. 53 Закона об АО автор называет как пример ограничения полномочий совета директоров. Это позиция
+  доклада 2015 г.; сравни п. 10 и заключительный абзац статьи 2011 г. (karagusov-2011-organy-reshenia-obzhalovanie-02).

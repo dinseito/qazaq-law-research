@@ -1,0 +1,36 @@
+id: didenko-2014-znal-ili-dolzhen-01
+source_id: didenko-2014-nachalo-davnosti
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 205
+locator:
+  page: 164
+  section: Диденко А.Г., Начало течения срока исковой давности
+  anchor: имеется в виду не точное знание о нарушении
+norms_at_source:
+- act: gk-op
+  article: '180'
+  point: '1'
+  edition: ред. 2021
+concepts:
+- nachalo-techeniya-iskovoy-davnosti
+position_type: interpretation
+thesis: П. 1 ст. 180 ГК требует разумного предположения о нарушении
+position: По пересказу Сулейменова, Диденко толкует «узнал или должен был узнать» в п. 1 ст. 180 ГК РК
+  как разумное предположение того, что право нарушено, а не как точное знание о нарушении. Сулейменов
+  с этим соглашается и допускает термин «обоснованное подозрение».
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страница в locator – страница статьи Диденко по сноске Сулейменова (с. 164); пересказ на с. 205
+  книги. Диденко также цитируется на с. 209-210 о справедливости срока при неизвестном нарушителе (С.
+  159-160).

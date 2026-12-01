@@ -1,0 +1,41 @@
+id: klimkin-2013-uchreditelnyy-dogovor-sovmestnaya-deyatelnost-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 15 Закона о ТОО
+  anchor: Мы не являемся сторонниками такого подхода законодателя
+norms_at_source:
+- act: zakon-too
+  article: '15'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '16'
+  point: '4'
+  edition: ред. 2013
+concepts:
+- dogovor-sovmestnoy-deyatelnosti
+- uchreditelnye-dokumenty-too
+position_type: critique
+thesis: Договор о создании ТОО по природе есть договор о совместной деятельности
+position: Климкин не согласен с подходом законодателя, по которому учредительный договор действует весь
+  срок существования ТОО (новые участники подписывают его по п. 4 ст. 16). Сущность договора в создании
+  юридического лица, и после регистрации необходимость в нем отпадает; поэтому по правовой природе он
+  договор о совместной деятельности. Такое решение нецелесообразно и при множестве участников, на что
+  указывает и ст. 16-1.
+quote:
+  text: договор о создании юридического лица должен быть признан договором о совместной деятельности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

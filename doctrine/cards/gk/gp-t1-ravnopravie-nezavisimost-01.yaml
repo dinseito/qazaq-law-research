@@ -1,0 +1,36 @@
+id: gp-t1-ravnopravie-nezavisimost-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 1, § 1
+  anchor: Более точно говорить о взаимной независимости, неподчиненности
+norms_at_source:
+- act: gk-op
+  article: '1'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- predmet-i-metod-grazhdanskogo-prava
+- printsipy-grazhdanskogo-prava
+position_type: definition
+thesis: Участники гражданских отношений независимы, а не обязательно равноправны
+position: 'Авторы называют неточным распространенный термин «равноправие» участников гражданских правоотношений:
+  права сторон различны по содержанию. Предпочтительнее говорить об их взаимной независимости (неподчиненности),
+  которая вместе с общедозволительным методом отличает гражданские отношения от публично-правовых.'
+quote:
+  text: Более точно говорить о взаимной независимости, неподчиненности участников гражданского правоотношения,
+    но не о равноправии
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

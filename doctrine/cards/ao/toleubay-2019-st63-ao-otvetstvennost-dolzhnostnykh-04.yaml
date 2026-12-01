@@ -1,0 +1,42 @@
+id: toleubay-2019-st63-ao-otvetstvennost-dolzhnostnykh-04
+source_id: toleubay-2019-sudebnaya-praktika-kommercheskie-yul
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 6
+  section: Обсуждение, Трудности управляющих
+  anchor: В ныне действующем законодательстве есть лазейка
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '3'
+  edition: ред. 2019
+- act: zakon-ao
+  article: '63'
+  point: '6'
+  edition: ред. 2019
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnye-spory
+position_type: critique
+thesis: Ст. 63 Закона об АО неясна, у должностных лиц есть лазейка
+position: На примере иска акционера к председателю правления о взыскании убытков авторы показывают, что
+  ст. 63 допускает привлечение должностного лица к ответственности за любые убытки без доказывания недобросовестности
+  или бездействия, что они считают серьезным. Вместе с тем должностное лицо может уйти от ответственности
+  через трудовое законодательство, поэтому вопрос неясен.
+quote:
+  text: В ныне действующем законодательстве есть лазейка для должностных лиц
+  page: PDF 6
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 75. Нумерация пунктов ст. 63 дана по тексту 2019 г.; в нынешней
+  редакции структура статьи иная (npa/zakon-ao.md). Раздел «Трудности управляющих» написан как пересказ
+  практики, часть оценок подана как мнение юристов; авторская оценка выражена словами «на наш взгляд».

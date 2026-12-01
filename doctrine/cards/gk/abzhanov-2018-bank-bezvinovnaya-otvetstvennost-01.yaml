@@ -1,0 +1,46 @@
+id: abzhanov-2018-bank-bezvinovnaya-otvetstvennost-01
+source_id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Абжанов Д. О гражданско-правовой ответственности банков по платежным карточкам
+  anchor: банк отвечает без наличия вины
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '2'
+  edition: ред. 2018
+- act: gk-osch
+  article: '739'
+  point: '3'
+  edition: ред. 2018
+- act: gk-osch
+  article: '750'
+  point: '1'
+  edition: ред. 2018
+concepts:
+- bezvinovnaya-otvetstvennost
+- bankovskoe-obsluzhivanie
+- dengi-na-bankovskom-schete
+position_type: interpretation
+thesis: Банк отвечает перед клиентом без вины, освобождает только форс-мажор
+position: Абжанов выводит из п. 2 ст. 359 ГК РК, что ответственность банка по договору банковского счета
+  наступает без вины, а освободить может лишь непреодолимая сила. Клиент не доказывает вину банка, это
+  банк должен доказать непреодолимую силу, поэтому вопрос вины перед судом вообще не стоит.
+quote:
+  text: банк отвечает без наличия вины
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Общий режим; для платежных карточек автор указывает смягчения по Закону о платежах и платежных
+  системах (не включён в norms_at_source). Год выпуска 55 в тексте не указан; 2018 выведен по фразе статьи
+  о 35-летии книги 1983 г. Страниц нет (HTML).

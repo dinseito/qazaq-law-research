@@ -1,0 +1,42 @@
+id: karagusov-2015-dolzhnostnye-litsa-interesy-aktsionerov-04
+source_id: karagusov-2015-sovershenstvovanie-korp-zakonodatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 4. Совершенствование регулирования ответственности директоров и менеджеров
+  anchor: представляется существенным перекосом
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: null
+  edition: ред. 2015
+- act: zakon-ao
+  article: '63'
+  point: null
+  edition: ред. 2015
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- sovet-direktorov
+position_type: critique
+thesis: Обязанность действовать в интересах акционеров искажает ответственность должностных лиц
+position: Карагусов считает перекосом то, что статьи 62 и 63 Закона об АО требуют от должностных лиц действовать
+  не только в интересах общества, но и акционеров. Интересы общества и акционеров нередко противоположны,
+  и со ссылкой на закон можно оправдать ущерб обществу действиями в интересах акционеров. В пример он
+  приводит практику последних лет, включая АО «БТА Банк» и АО «Альянс Банк».
+quote:
+  text: Такое регулирование представляется существенным перекосом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'В статье 2011 г. (karagusov-2011-otv-dolzh-lits-sistema-organov-01 и др.) он оценивал ст. 62 как
+  достаточно корректно перечисляющую обязанности: оценка ст. 62 в двух работах различается. Автор называет
+  и поправки по Закону от 10.02.2011, считая их несовершенными.'

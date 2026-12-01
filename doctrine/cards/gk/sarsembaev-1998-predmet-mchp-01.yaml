@@ -1,0 +1,30 @@
+id: sarsembaev-1998-predmet-mchp-01
+source_id: sarsembaev-1998-mchp
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t6
+  page: 27
+locator:
+  page: 27
+  section: 55.4. Международное частное право в системе права
+  anchor: включает в предмет МЧП финансово-правовые
+norms_at_source: []
+concepts:
+- mchp-ponyatie
+position_type: definition
+thesis: Предмет МЧП включает финансово-правовые отношения
+position: 'По изложению Сулейменова, М.А. Сарсембаев включает в предмет МЧП также финансово-правовые отношения.
+  Сулейменов с этим не согласен: налоговые, валютные, финансовые и таможенные отношения он относит к публичному
+  праву.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страница первоисточника по сноске Сулейменова: С. 9 (с. 27 тома).'

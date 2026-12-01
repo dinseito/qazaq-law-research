@@ -1,0 +1,35 @@
+id: kaudyrov-2001-tekhnicheskoe-reshenie-01
+source_id: kaudyrov-2001-promsobstvennost
+evidence: secondary-paraphrase
+reported_in:
+  source_id: didenko-nd-otsenochnye-izbr5
+  section: Оценочные понятия в гражданском законодательстве (А. Диденко)
+  anchor: Т.Е. Каудыров отмечает, что сторонники такого взгляда
+locator:
+  page: null
+  section: Оценочные понятия в гражданском законодательстве (А. Диденко)
+  anchor: Т.Е. Каудыров отмечает, что сторонники такого взгляда
+norms_at_source: []
+concepts:
+- intellektualnaya-sobstvennost
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Техническое решение задачи может означать сущность способа, а не область техники
+position: 'По изложению Диденко, Т.Е. Каудыров возражает сторонникам узкого понимания изобретения: выражение
+  «техническое решение задачи» может означать не область техники, а сущность способа решения практической
+  задачи, так что патент возможен, например, на способ лечения как последовательность приемов.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Пересказ Диденко со ссылкой на: Каудыров Т. Гражданско-правовая охрана объектов промышленной собственности
+  в Республике Казахстан. Алматы, Жеті Жарғы, 2001, с. 154-159, 169-171 (точная страница не указана).
+  Диденко добавляет, что ст. 991 ГК сохранила термин «техническое решение» в понятии изобретения. Первоисточник
+  не проверялся.'

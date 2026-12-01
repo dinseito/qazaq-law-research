@@ -1,0 +1,31 @@
+id: gp-t1-obekt-prava-ponyatie-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 9, § 1. Общая характеристика объектов гражданских прав
+  anchor: под объектом субъективного права следует понимать
+norms_at_source: []
+concepts:
+- obekty-grazhdanskikh-prav
+position_type: definition
+thesis: 'Объект субъективного права: то, на что субъект права может оказывать воздействие'
+position: 'Авторы называют понятие объекта прав спорным и принимают общефилософское понимание: объектом
+  субъективного права является всё то, на что субъект права оказывает или может оказывать воздействие.
+  Воздействие права специфично: оно не меняет естественные свойства объекта, а затрагивает лишь его юридические
+  свойства и состояния в рамках закона.'
+quote:
+  text: все то, на что субъект права оказывает или может оказывать воздействие
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Подробное понятие объекта отнесено авторами к главе 5 учебника, в этом фрагменте её нет.

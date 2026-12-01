@@ -1,0 +1,35 @@
+id: bazarbaev-2006-opredelenie-st951-01
+source_id: bazarbaev-2006-moralnyy-vred
+evidence: primary
+reported_in: null
+locator:
+  page: 106
+  section: О понятии морального вреда
+  anchor: нарушение логической взаимосвязи между правонарушением и его последствием
+norms_at_source:
+- act: gk-osch
+  article: '951'
+  edition: ред. 2006
+concepts:
+- moralnyy-vred
+position_type: critique
+thesis: Определение морального вреда в ст. 951 ГК смешивает нарушение и последствие
+position: 'Базарбаев критикует определение ст. 951 ГК, где моральный вред состоит в нарушении, умалении
+  или лишении личных неимущественных благ и прав: оно отождествляет последствие с самим правонарушением.
+  Он поддерживает мнение Ихсанова о необходимости совершенствования понятия, а также отмечает, что моральный
+  вред возможен и при нарушении имущественных прав (п. 4 ст. 951).'
+quote:
+  text: нелогично отождествлять моральный вред (следствие, результат) с самим нарушением субъективных
+    прав и благ
+  page: 106
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2006 г. по ГК в ред. 2006 г.

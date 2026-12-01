@@ -1,0 +1,34 @@
+id: shchennikova-2017-obshchie-pravila-ob-otvetstvennosti-01
+source_id: shchennikova-2017-otvetstvennost-notariusa
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Об институте гражданско-правовой ответственности нотариуса в системе нотариата латинского типа
+    (Л. Щенникова)
+  anchor: обобщающие правила об ответственности в кодифицированном гражданском законодательстве
+norms_at_source: []
+concepts:
+- grazhdansko-pravovaya-otvetstvennost
+- kodifikatsiya-gk-rk
+position_type: de-lege-ferenda
+thesis: Законодателю России и Казахстана нужны общие правила об ответственности в кодексе
+position: Щенникова полагает, что главная задача законодателя России и Казахстана состоит в создании обобщающих
+  правил об ответственности в кодифицированном гражданском законодательстве. Сейчас ответственность остается
+  лишь институтом общей части обязательственного права, а у нее есть перспективы как у объекта законодательной
+  регламентации и практики.
+quote:
+  text: обобщающие правила об ответственности в кодифицированном гражданском законодательстве
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор российский; суждение относится к законодательству двух стран одновременно. Взято как высказанное
+  автором и в отношении РК.

@@ -1,0 +1,36 @@
+id: klimkin-2013-vzyskanie-na-dolyu-sud-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 37 Закона о ТОО
+  anchor: требование о выкупе доли участника - должника
+norms_at_source:
+- act: zakon-too
+  article: '37'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- obrashchenie-vzyskaniya-na-dolyu
+position_type: de-lege-ferenda
+thesis: Выкуп доли должника должен осуществляться по решению суда, а не по договору
+position: 'Климкин называет концептуально порочной конструкцию п. 2 ст. 37, при которой выкуп доли участника-должника
+  оформляется договором с его согласием. Он предлагает реализовывать требование о выкупе по решению суда
+  по правилам о заключении обязательного договора: обязанными являются товарищество-покупатель и участник-продавец,
+  условия при несогласии кредитора определяет суд, а выручка идет кредиторам. До поправок или нормативного
+  постановления ВС он считает целесообразным применять этот механизм.'
+quote:
+  text: является концептуально порочной в юридическом плане
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

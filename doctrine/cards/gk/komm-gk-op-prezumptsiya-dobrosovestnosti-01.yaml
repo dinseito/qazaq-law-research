@@ -1,0 +1,38 @@
+id: komm-gk-op-prezumptsiya-dobrosovestnosti-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 8 ГК (Общая часть)
+  anchor: Справедливость и добросовестность действий участника гражданских правоотношений предполагаются
+norms_at_source:
+- act: gk-op
+  article: '8'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- dobrosovestnost
+- otsenochnye-ponyatiya
+position_type: interpretation
+thesis: Добросовестность, справедливость и разумность предполагаются
+position: Авторы толкуют ст. 8 так, что добросовестность и справедливость презюмируются, а бремя доказывания
+  конкретных недобросовестных действий лежит на обвиняющем. Разумность осуществления права понимается
+  как реальная оценка обстоятельств и тоже предполагается, опровергаясь убедительными доказательствами
+  противной стороны.
+quote:
+  text: Справедливость и добросовестность действий участника гражданских правоотношений предполагаются
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

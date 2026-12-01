@@ -1,0 +1,34 @@
+id: didenko-nd-veshchnoe-pravo-opredelenie-01
+source_id: didenko-nd-ponyatie-veshchnogo-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: К вопросу о понятии вещного права (А. Диденко)
+  anchor: полагаю, что сегодня невозможно предложить общее научное определение вещных прав
+norms_at_source: []
+concepts:
+- veshchnye-prava
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: definition
+thesis: 'Общего научного определения вещных прав дать нельзя: это не родовое понятие'
+position: 'Диденко считает невозможным сегодня общее научное определение вещных прав. Деление прав на
+  обязательственные и «вещные» содержит логическую ошибку неполного деления: вторая группа включает как
+  чисто вещные, так и смешанные вещно-обязательственные права. Поэтому, по его выводу, правильнее говорить
+  об отдельных вещных правах, а не о разновидностях вещного права, и «вещные права» остаются словесным
+  обозначением, а не научным понятием.'
+quote:
+  text: сегодня невозможно предложить общее научное определение вещных прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Год в тексте не указан. Автор рассуждает о категории вещного права в целом; нормы ГК РК прямо не
+  называет.

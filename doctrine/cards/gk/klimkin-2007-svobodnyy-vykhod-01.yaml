@@ -1,0 +1,32 @@
+id: klimkin-2007-svobodnyy-vykhod-01
+source_id: klimkin-2007-spravka-khoz-tovarishchestva
+evidence: primary
+reported_in: null
+locator:
+  page: 2
+  section: Справка, п. 5
+  anchor: Недопустимо наделение участников товарищества правом на свободный выход
+norms_at_source: []
+concepts:
+- vidy-khozyaystvennykh-tovarishchestv
+position_type: critique
+thesis: Свободный выход участников из товарищества недопустим
+position: Климкин считает недопустимым наделение участников товарищества правом на свободный выход, поскольку
+  это односторонняя сделка, порождающая негативные последствия для остальных участников и особенно для
+  кредиторов. Он отмечает, что критиковал это положение сразу после введения ГК и Указа 1995 г., и удовлетворен
+  тем, что Закон от 22.04.1998 лишил такого права участников ТОО и ТДО.
+quote:
+  text: Недопустимо наделение участников товарищества правом на свободный выход
+  page: 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция высказана по состоянию на 01.08.2007. Номера страниц: страницы PDF (печатная с. = с. PDF
+  + 130). Автор оценивает ст. 16, 17, 31 Закона от 02.05.1995 (в norms_at_source не включены).'

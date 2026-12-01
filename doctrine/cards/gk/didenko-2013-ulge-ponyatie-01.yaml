@@ -1,0 +1,31 @@
+id: didenko-2013-ulge-ponyatie-01
+source_id: didenko-2013-ulge
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. I. Ульге - один из путей укрепления судебной власти'
+  anchor: Ульге будет представлять собой акт судебного органа
+norms_at_source: []
+concepts:
+- sudebnyy-pretsedent
+position_type: de-lege-ferenda
+thesis: Предложено ввести ульге как образцовый судебный акт, утвержденный Верховным Судом
+position: 'Диденко предлагает укоренить в судебной деятельности понятие «ульге» (образец): это акт любого
+  судебного органа, выбранный и утвержденный Верховным Судом РК. Участники процесса могут ссылаться на
+  ульге как на довод, и суд должен дать ему оценку. Верховный Суд мог бы ежегодно утверждать и издавать
+  сборник ульге, а со временем систематизировать его по институтам гражданского права.'
+quote:
+  text: Ульге будет представлять собой акт судебного органа, утвержденный Верховным Судом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение de lege ferenda; сам автор оговаривает, что идея нуждается в широком обсуждении.

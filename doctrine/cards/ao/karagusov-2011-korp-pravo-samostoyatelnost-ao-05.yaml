@@ -1,0 +1,32 @@
+id: karagusov-2011-korp-pravo-samostoyatelnost-ao-05
+source_id: karagusov-2011-ponyatie-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии корпоративного права
+  anchor: в пользу самостоятельности формы акционерных обществ
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+position_type: interpretation
+thesis: Форма АО самостоятельна и отлична от хозяйственных товариществ
+position: 'Автор поддерживает самостоятельность АО как формы и приводит аргументы на основе позиции Сулейменова:
+  в товариществах значим личный элемент, а в АО состав акционеров не имеет значения. Товарищества служат
+  малому и среднему бизнесу, а корпоративная форма – крупному предпринимательству.'
+quote:
+  text: в пользу самостоятельности формы акционерных обществ и ее отделения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор прямо указывает, что аргументы выдвигаются им на основе позиции Сулейменова; признание самостоятельности
+  формы с 1998 г. автор называет небесспорным.

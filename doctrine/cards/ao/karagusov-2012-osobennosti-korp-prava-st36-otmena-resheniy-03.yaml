@@ -1,0 +1,44 @@
+id: karagusov-2012-osobennosti-korp-prava-st36-otmena-resheniy-03
+source_id: karagusov-2012-osobennosti-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 5.3. Регламентация организационной структуры хозяйственных обществ
+  anchor: разрешает общему собранию акционеров отменить любое решение
+norms_at_source:
+- act: zakon-ao
+  article: '36'
+  point: null
+  edition: ред. 2012
+- act: gk-op
+  article: '37'
+  point: null
+  edition: ред. 2012
+concepts:
+- obshchee-sobranie-aktsionerov
+- sovet-direktorov
+- korporativnoe-upravlenie
+position_type: critique
+thesis: Право собрания отменять решения иных органов допустимо в товариществах, не в обществах
+position: Автор называет необоснованным признание общего собрания (пусть и высшим) органом хозяйственного
+  общества, особенно когда ст. 36 Закона об АО разрешает собранию отменять любое решение иных органов
+  по вопросам внутренней деятельности. Такое допустимо в товариществах, где участники сами управляют,
+  но не в обществах, где участие отделено от управления. В разделе об ответственности он добавляет, что
+  собранию не следует давать право отменять решения совета директоров.
+quote:
+  text: ст. 36 Закона об АО разрешает общему собранию акционеров отменить любое решение иных органов общества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Мысль об условности статуса общего собрания как органа сформулирована у автора и в докладе 2014
+  г. (см. карточку karagusov-2014-organy-ao-osa-ne-organ-02); здесь выделен аспект ст. 36 и предложение
+  не давать собранию право отменять решения совета.

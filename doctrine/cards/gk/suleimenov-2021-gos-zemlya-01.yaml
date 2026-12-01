@@ -1,0 +1,43 @@
+id: suleimenov-2021-gos-zemlya-01
+source_id: suleimenov-2021-t6
+evidence: primary
+reported_in: null
+locator:
+  page: 55
+  section: 56.2. Иностранное государство как субъект гражданско-правовых отношений в Казахстане
+  anchor: юридических препятствий вообще нет
+norms_at_source:
+- act: gk-osch
+  article: '1102'
+  edition: ред. 2021
+- act: gk-op
+  article: '114'
+  edition: ред. 2021
+- act: gk-op
+  article: '191'
+  edition: ред. 2021
+concepts:
+- gosudarstvo-kak-subekt-mchp
+position_type: interpretation
+thesis: Иностранное государство может быть собственником земли в РК
+position: Автор полагает, что иностранное государство, приобретая имущество в РК, выступает как обычный
+  участник оборота, а не как суверен, и к нему применяются нормы о юридических лицах (ст. 114 ГК) и ст.
+  1102 ГК. Государственная территория (пространственный предел суверенитета) и право собственности на
+  землю, по его мнению, разные категории, так что передача земли в собственность иностранному государству
+  не нарушает территориальную целостность. Пределы такой передачи он считает вопросом политической воли
+  законодателя.
+quote:
+  text: это вопрос не юридический (юридических препятствий вообще нет), а политический
+  page: 55
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция развернута на с. 51-55. Ссылки на Конституцию РК (п. 2 ст. 2, п. 3 ст. 6) и Земельный кодекс
+  в norms_at_source не включены.

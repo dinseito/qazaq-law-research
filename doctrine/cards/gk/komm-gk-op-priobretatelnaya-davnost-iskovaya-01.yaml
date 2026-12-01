@@ -1,0 +1,36 @@
+id: komm-gk-op-priobretatelnaya-davnost-iskovaya-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 240 ГК (Общая часть)
+  anchor: Течение срока приобретательной давности не может
+norms_at_source:
+- act: gk-op
+  article: '240'
+  point: '9'
+  edition: ред. 1998
+concepts:
+- priobretatelnaya-davnost
+- iskovaya-davnost
+position_type: interpretation
+thesis: Приобретательная давность начинается только после истечения исковой давности
+position: По комментарию, пока исковая давность не истекла, собственник может истребовать имущество, поэтому
+  срок приобретательной давности не течет. После истечения исковой давности владение следует признавать
+  добросовестным и защищаемым по правилам п. 2 статьи.
+quote:
+  text: Течение срока приобретательной давности не может начаться ранее истечения срока исковой давности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

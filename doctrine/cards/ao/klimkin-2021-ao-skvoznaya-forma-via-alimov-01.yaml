@@ -1,0 +1,34 @@
+id: klimkin-2021-ao-skvoznaya-forma-via-alimov-01
+source_id: klimkin-2021-osobennosti-nao
+evidence: secondary-paraphrase
+reported_in:
+  source_id: alimov-2025-kommercheskie-nao
+  section: Введение
+  anchor: единственной, «сквозной» организационно-правовой формой юридического лица
+locator:
+  page: null
+  section: Введение
+  anchor: является единственной, «сквозной» организационно-правовой формой юридического лица
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+position_type: definition
+thesis: АО как «сквозная» форма, возможная и для коммерческих, и для некоммерческих (Климкин)
+position: 'Алимов со ссылкой на Климкина указывает, что акционерное общество есть единственная «сквозная»
+  организационно-правовая форма: созданное в этой форме юридическое лицо может быть как коммерческим,
+  так и некоммерческим.'
+quote:
+  text: единственной, «сквозной» организационно-правовой формой юридического лица
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Пересказ Алимова, ссылка [2]: Климкин С.И. «Особенности правового положения некоммерческих акционерных
+  обществ», 2021 (издание и страницы не указаны).'

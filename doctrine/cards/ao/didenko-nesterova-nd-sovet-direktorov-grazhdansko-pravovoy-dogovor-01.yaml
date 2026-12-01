@@ -1,0 +1,40 @@
+id: didenko-nesterova-nd-sovet-direktorov-grazhdansko-pravovoy-dogovor-01
+source_id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовая природа отношений АО и должностных лиц
+  anchor: заключение трудовых договоров с членами совета директоров
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: '2'
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+- act: zakon-ao
+  article: '36'
+  point: '1'
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+concepts:
+- sovet-direktorov
+- otvetstvennost-dolzhnostnykh-lits
+position_type: interpretation
+thesis: С членами совета директоров уместны гражданско-правовые, а не трудовые договоры
+position: 'Авторы считают обоснованным исключение из закона (2012 г.) указания на трудовой договор с членами
+  совета директоров. Довод: вознаграждение членам совета определяет общее собрание, что соответствует
+  договору возмездного оказания услуг, закон не называет их работниками, а практика оформляет гражданско-правовые
+  соглашения. При этом отмена нормы не запрещает трудовые договоры по усмотрению корпорации.'
+quote:
+  text: заключение трудовых договоров с членами совета директоров не отвечает внутрикорпоративной природе
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка дана применительно к исключению нормы Законом от 01.02.2012 № 551-IV.

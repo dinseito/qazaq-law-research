@@ -1,0 +1,32 @@
+id: baikenzhina-2025-sravnenie-04
+source_id: baikenzhina-2025-korporativnye-spory-sravnenie
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 8
+  section: Table 1 and Conclusion
+  anchor: develop model arbitration clauses before applying to court
+norms_at_source: []
+concepts:
+- korporativnye-spory
+position_type: de-lege-ferenda
+thesis: Типовые арбитражные оговорки и Arb-Med-Arb для корпоративных споров ТОО и АО
+position: Среди институтов для адаптации авторы называют Arb-Med-Arb как стандартную оговорку в уставах
+  ТОО и АО и в выводах предлагают разработать типовые арбитражные оговорки до обращения в суд и обучать
+  судей и арбитров международной корпоративной практике.
+quote:
+  text: develop model arbitration clauses before applying to court
+  page: PDF 8
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Печатная страница 112. Предложение об «Arb-Med-Arb» из таблицы 1 пересказано; фраза о закреплении
+  в законодательстве «exclusively after Arb-Med-Arb» в тексте двусмысленна и в пересказ не включена. Нормы
+  Закона об АО о содержании устава авторы не называют.

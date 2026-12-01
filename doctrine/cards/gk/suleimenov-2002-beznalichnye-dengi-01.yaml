@@ -1,0 +1,33 @@
+id: suleimenov-2002-beznalichnye-dengi-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 337
+  section: Глава 47. Банковское обслуживание, § 2. Договор банковского счета
+  anchor: право собственности возможно только на наличные
+norms_at_source: []
+concepts:
+- dengi-na-bankovskom-schete
+position_type: interpretation
+thesis: Собственность возможна только на наличные деньги, не на безналичные
+position: Авторы учебника разграничивают права на наличные и безналичные деньги. Право собственности возможно
+  только на наличные деньги, а безналичные деньги есть способ фиксации прав требования клиента к банку
+  и относятся к бестелесному имуществу, на которое права собственности быть не может.
+quote:
+  text: право собственности возможно только на наличные деньги
+  page: PDF 337
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Рядом (с. 334 PDF) авторы возражают казахстанским исследователям (сноска 88: Ф.С. Карагусов, О
+  правовой природе банковского счета, 2001, с. 74), что вклад предполагает банковский счет; отдельная
+  карточка не делалась из-за лимита на главу. Страница указана по PDF-файлу; печатная нумерация учебника
+  отличается.'

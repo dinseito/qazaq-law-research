@@ -1,0 +1,32 @@
+id: suleimenov-2021-perekhod-doli-03
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 251
+  section: '36.3'
+  anchor: null
+norms_at_source: []
+concepts:
+- perekhod-doli
+position_type: practice-review
+thesis: Спор снят новой редакцией п. 6 НП ВС
+position: 'По оценке Сулейменова, спор о моменте возникновения права на долю потерял смысл после того,
+  как 29.06.2018 ВС изложил п. 6 нормативного постановления № 2 в новой редакции: право приобретателя
+  на долю переходит с момента перерегистрации товарищества или записи в реестр участников.'
+quote:
+  text: эта дискуссия потеряла всякий смысл
+  page: 251
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '6'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

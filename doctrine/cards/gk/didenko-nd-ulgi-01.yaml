@@ -1,0 +1,32 @@
+id: didenko-nd-ulgi-01
+source_id: didenko-nd-ulgi
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 85
+locator:
+  page: 85
+  section: 29.4-29.5. Концепция «Үлгі»; перспективы внедрения прецедента (гл. 29)
+  anchor: внедрение Үлгі – это самобытный
+norms_at_source: []
+concepts:
+- sudebnyy-pretsedent
+position_type: de-lege-ferenda
+thesis: Үлгі есть самобытный казахстанский путь, отличный от прецедента и практики
+position: По изложению Сулейменова, А.Г. Диденко рассматривает внедрение Үлгі как самобытный казахстанский
+  путь, отличающийся и от использования судебной практики, и от судебного прецедента. Поэтому в Үлгі он
+  включает в основном решения местных судов вплоть до районного.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция Диденко передана по критике Сулейменова. Источник заведен по сноске 2 на с. 84 (год в сноске
+  не указан). Предложение Диденко дополнить п. 2 ст. 6 ГК изложено на с. 86 без точной библиографической
+  ссылки, отдельно не оформлялось.

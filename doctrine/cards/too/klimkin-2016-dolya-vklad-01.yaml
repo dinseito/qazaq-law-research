@@ -1,0 +1,36 @@
+id: klimkin-2016-dolya-vklad-01
+source_id: klimkin-2016-kommentariy-too
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: Верховный Суд допустил смешение понятий
+locator:
+  page: 96-97
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- dolya-v-too
+- ustavnyy-kapital-too
+position_type: critique
+thesis: Верховный Суд смешал доли и вклад в уставный капитал
+position: Климкин считает, что по первым двум целям доли, названным в п. 3 НП ВС № 2 (материальная база
+  ТОО и обеспечение обязательств перед кредиторами), Верховный Суд смешал доли в уставном капитале и вклад
+  в него. Доля, по его мнению, условное понятие, как правило, процентное соотношение взносов к уставному
+  капиталу, от которого зависят голоса, часть дохода и ликвидационная квота.
+quote:
+  text: доля - это условное понятие, представляющее собой, как правило, процентное соотношение взносов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '3'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Страницы указаны диапазоном (С. 96-97) как в подборке; точная страница фрагмента не установлена.

@@ -1,0 +1,45 @@
+id: komm-gk-op-zadatok-dokazatelstvo-dogovora-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 337 ГК (Общая часть)
+  anchor: задаток, являясь способом обеспечения исполнения обязательств, одновременно выполняет роль
+norms_at_source:
+- act: gk-op
+  article: '337'
+  point: '1'
+  edition: ред. 1998
+- act: gk-op
+  article: '338'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- zadatok
+- neustoyka
+position_type: interpretation
+thesis: Задаток одновременно обеспечение, платеж, доказательство договора и мера ответственности
+position: 'Комментарий выделяет четыре черты задатка: он обеспечивает только договорные денежные обязательства,
+  является частичным платежом, служит доказательством заключения договора и действует как мера ответственности.
+  Из доказательственной роли авторы выводят, что при условии о задатке договор считается заключенным после
+  его уплаты. В ст. 338 задаток, как и неустойка, рассматривается как мера ответственности: у виновного
+  получателя он удваивается.'
+quote:
+  text: задаток, являясь способом обеспечения исполнения обязательств, одновременно выполняет роль доказательства
+    заключения договора
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Вывод о моменте заключения договора сформулирован в комментарии категорично; новый код zadatok
+  см. _concepts_proposed.yaml.

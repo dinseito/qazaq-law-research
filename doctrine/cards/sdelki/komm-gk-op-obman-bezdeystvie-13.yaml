@@ -1,0 +1,37 @@
+id: komm-gk-op-obman-bezdeystvie-13
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 159 ГК (Общая часть)
+  anchor: Обман может заключаться в совершении активных действий
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: null
+  edition: ред. 1998
+concepts:
+- obman
+- poroki-voli
+position_type: interpretation
+thesis: Обман возможен и путем сознательного бездействия
+position: Комментарий отличает обман от заблуждения тем, что обман всегда есть акт сознательного создания
+  неправильного представления. Обман может выражаться в активных действиях либо в сознательном бездействии,
+  когда участник, видя ошибку другого, использует ее в своих интересах.
+quote:
+  text: либо в сознательном бездействии, когда один участник сделки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

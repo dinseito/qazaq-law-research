@@ -1,0 +1,31 @@
+id: karagusov-2011-korp-pravo-nao-kritika-04
+source_id: karagusov-2011-ponyatie-korp-prava
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О понятии корпоративного права
+  anchor: критически отнестись к допущению использования формы акционерных обществ
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Допущение формы АО для некоммерческих организаций следует оценивать критически
+position: Автор отмечает, что Шершеневич отделял акционерные товарищества, ведущие торговый промысел,
+  от обществ с научными, художественными и благотворительными целями. Это, по его мнению, дает основание
+  критически отнестись к допущению в казахстанском законе формы АО для некоммерческих организаций.
+quote:
+  text: критически отнестись к допущению использования формы акционерных обществ для некоммерческих организаций
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2011 г.; тот же вопрос см. карточку karagusov-2020-nao-otkaz-via-alimov-01.

@@ -1,0 +1,42 @@
+id: komm-gk-op-too-kompaniya-odnogo-litsa-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 77 ГК (Общая часть)
+  anchor: предотвратить исключение ответственности его учредителя
+norms_at_source:
+- act: gk-op
+  article: '77'
+  point: '2'
+  edition: ред. 1998
+- act: gk-op
+  article: '44'
+  point: '3'
+  edition: ред. 1998
+concepts:
+- too-edinstvennyy-uchastnik
+- ogranichennaya-otvetstvennost-uchastnikov
+position_type: interpretation
+thesis: Запрет цепочки компаний одного лица защищает от ухода от ответственности
+position: Комментаторы считают допущение ТОО из одного лица соответствующим природе товарищества. Запрет
+  на единоличное участие в таком ТОО другой компании одного лица они объясняют целью не допустить исключения
+  ответственности учредителя, что противоречило бы пункту 3 статьи 44 ГК.
+quote:
+  text: предотвратить исключение ответственности его учредителя
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий учитывает изменения ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах
+  и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

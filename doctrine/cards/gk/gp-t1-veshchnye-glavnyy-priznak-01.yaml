@@ -1,0 +1,32 @@
+id: gp-t1-veshchnye-glavnyy-priznak-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 15, § 1. Понятие вещных прав
+  anchor: общую методологическую ошибку большинства исследователей
+norms_at_source: []
+concepts:
+- veshchnye-prava
+position_type: critique
+thesis: Признаки вещных прав нельзя выводить только из права собственности
+position: 'Авторы видят методологическую ошибку большинства исследователей в том, что признаки вещного
+  права выводят из права собственности и других ярких вещных прав, хотя в ипотеке или сервитуте многие
+  из них почти исчезают. По их мнению, вещные права объединяет один главный признак: объектом является
+  индивидуально-определенная вещь. Наибольшее практическое значение имеет абсолютная защита вещно-правовыми
+  исками.'
+quote:
+  text: одну общую методологическую ошибку большинства исследователей
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

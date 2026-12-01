@@ -1,0 +1,43 @@
+id: suleimenov-2021-preddogovor-03
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 268
+  section: Глава 37. Преддоговорные отношения, 37.2. Соглашение о намерениях
+  anchor: если в документе присутствует слово «намерения»
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '7'
+  edition: ред. 2021
+- act: gk-op
+  article: '390'
+  point: '1'
+  edition: ред. 2021
+concepts:
+- preddogovornye-peregovory
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: Документ о намерениях не договор; отличает его название, а не содержание
+position: 'Как автор п. 7 ст. 390 ГК, он поясняет, что норма появилась, чтобы отграничить протоколы о
+  намерениях от предварительного договора, и такие отношения признаны неправовыми. Единственный критерий
+  отличия, по его мнению, название: если в документе есть слово «намерения», это не договор, и юридических
+  последствий нет, если стороны прямо не придали ему силу предварительного договора. Утверждение А.Г.
+  Диденко, что значение имеет содержание, а не название, автор считает противоречащим закону.'
+quote:
+  text: Единственное отличие – это название.
+  page: 268
+relations:
+  disputes:
+  - didenko-2018-protokol-namereniy-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Указание на авторство ст. 390 и обстоятельства подготовки нормы взято из текста (с. 268). Вывод
+  повторен на с. 277 (37.4, п. 5).

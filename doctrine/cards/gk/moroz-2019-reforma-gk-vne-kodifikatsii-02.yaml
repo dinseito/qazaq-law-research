@@ -1,0 +1,33 @@
+id: moroz-2019-reforma-gk-vne-kodifikatsii-02
+source_id: moroz-2019-reformirovanie-angliyskoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Реформирование гражданского законодательства Республики Казахстан с учетом имплементации положений
+    английского права (С. Мороз)
+  anchor: Гражданский кодекс РК остался вне поля зрения законодателя
+norms_at_source: []
+concepts:
+- kodifikatsiya-i-rol-gk
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: interpretation
+thesis: 'ГК РК остался вне новой кодификации не случайно: объективные и субъективные причины'
+position: Мороз отмечает, что из кодифицированных актов недавнего времени не затронут только ГК РК, и
+  считает это неслучайным. К объективным причинам она относит то, что объем предполагаемых новелл не достиг
+  критической массы, к субъективным осторожную позицию казахстанских цивилистов к совершенствованию гражданского
+  законодательства.
+quote:
+  text: это не случайно, в основе этого лежат как объективные, так и субъективные предпосылки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

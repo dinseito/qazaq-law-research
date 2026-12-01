@@ -1,0 +1,33 @@
+id: nurakhmetova-2014-nazhitoe-01
+source_id: nurakhmetova-2014-sovmestnaya-sobstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: 4
+  section: Основная часть (толкование ст. 33 Кодекса о браке и семье)
+  anchor: понятие «имущество, нажитое супругами» не идентично понятию
+norms_at_source: []
+concepts:
+- sovmestnaya-sobstvennost-suprugov
+position_type: interpretation
+thesis: Нажитое супругами имущество не тождественно приобретенному по любым основаниям
+position: Анализируя ст. 33 Кодекса о браке и семье, автор приходит к выводу, что «имущество, нажитое
+  супругами» означает заработанные доходы и имущество, приобретенное за счет общих доходов. Слова «независимо
+  от того, на имя кого приобретено» она относит ко всему перечисленному имуществу, включая недвижимое,
+  а указание на приобретение за счет общих доходов понимает как признак возмездного характера сделок.
+quote:
+  text: понятие «имущество, нажитое супругами» не идентично понятию «приобретенное по любым основаниям»
+  page: 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Предмет толкования Кодекс РК о браке и семье (вне перечня актов, в norms_at_source не включен).
+  В текстовом слое PDF разрывы внутри слов, местами возможны разрывы внутри слов. Номера страниц: страницы
+  PDF (печатная с. = с. PDF + 117). '

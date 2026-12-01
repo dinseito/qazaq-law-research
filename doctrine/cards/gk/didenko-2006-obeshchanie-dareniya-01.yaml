@@ -1,0 +1,40 @@
+id: didenko-2006-obeshchanie-dareniya-01
+source_id: didenko-2006-obeshchanie
+evidence: primary
+reported_in: null
+locator:
+  page: 76
+  section: Обещание дарения
+  anchor: лишает такое обещание, как мы полагаем,
+norms_at_source:
+- act: gk-osch
+  article: '506'
+  point: '2'
+  edition: ред. 2006
+- act: gk-osch
+  article: '508'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- obeshchanie-dareniya
+- obeshchanie-v-grazhdanskom-prave
+position_type: interpretation
+thesis: Без условий п. 2 ст. 506 ГК обещание дара не имеет значения
+position: Диденко отмечает, что обещание дарения по ст. 506 ГК, будучи внешне односторонней сделкой, законодательно
+  признается договором при форме и ясном намерении, названных в п. 2 ст. 506 ГК. Отсутствие этих условий,
+  по его мнению, лишает обещание какого бы то ни было правового значения, а само дарение перемещено из
+  нравственной плоскости в правовую.
+quote:
+  text: лишает такое обещание, как мы полагаем, какого бы то ни было правового значения
+  page: 76
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

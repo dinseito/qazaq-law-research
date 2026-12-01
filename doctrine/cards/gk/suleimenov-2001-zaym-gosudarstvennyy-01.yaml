@@ -1,0 +1,41 @@
+id: suleimenov-2001-zaym-gosudarstvennyy-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 36. Заем
+  anchor: К сожалению, в ГК не нашло своего отображения положение
+norms_at_source:
+- act: gk-osch
+  article: '726'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-op
+  article: '401'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-zaima
+- gosudarstvo-kak-subekt-mchp
+position_type: critique
+thesis: ГК не запретил одностороннюю конверсию государственного займа
+position: Авторы с сожалением отмечают, что ГК не закрепил недопустимость одностороннего изменения государством
+  условий выпущенного займа (конверсии). Тем не менее, по их мнению, из общего принципа гражданского права
+  договор государственного займа нельзя изменить или расторгнуть по инициативе государства, хотя государство
+  может заложить такую возможность в условия размещения, рискуя тем, что заем не будет размещен.
+quote:
+  text: К сожалению, в ГК не нашло своего отображения положение о недопустимости изменения
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

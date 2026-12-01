@@ -1,0 +1,32 @@
+id: suleimenov-2021-pk-teoriya-01
+source_id: suleimenov-2021-t5
+evidence: primary
+reported_in: null
+locator:
+  page: 137
+  section: 46.2. Нужен ли нам сейчас Предпринимательский кодекс?
+  anchor: может регулировать только однородные отношения
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: critique
+thesis: Теория комплексных отраслей отвергает необходимость Предпринимательского кодекса
+position: Сулейменов утверждает, что теория комплексных отраслей сама отрицает целесообразность хозяйственного
+  или предпринимательского кодекса наряду с гражданским. Кодекс, по его мнению, регулирует однородные
+  отношения и предполагает общую и особенную части, а общая часть такого кодекса дублировала бы положения
+  ГК.
+quote:
+  text: Кодекс, на наш взгляд, может регулировать только однородные отношения
+  page: 137
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Высказано в 2011–2012 гг. о проекте Предпринимательского кодекса; ПК принят 29.10.2015 (с. 175).
+  Нормы ПК не входят в перечень актов.

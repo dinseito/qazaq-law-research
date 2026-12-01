@@ -1,0 +1,33 @@
+id: mukaldieva-2020-zakonodatelnoe-zakreplenie-04
+source_id: mukaldieva-2020-sravnitelnyy-analiz-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 6
+  section: Conclusion
+  anchor: null
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+- korporativnye-spory
+position_type: de-lege-ferenda
+thesis: Нужно законодательно закрепить понятия корпорации и корпоративных отношений
+position: Авторы приходят к выводу, что в Казахстане становится все актуальнее законодательное закрепление
+  понятий «корпорация» и «корпоративные отношения». Создание стройной и внутренне согласованной системы
+  корпоративного законодательства, по их мнению, приведет к росту предпринимательства, сокращению числа
+  корпоративных споров и привлечению инвестиций.
+quote:
+  text: legislative consolidation of such concepts as “corporation” and “corporate relations” becomes
+    more and more urgent
+  page: PDF 6
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 77 + (N-1), т.е. PDF 4 = с. 80. Печатная с. 82.'

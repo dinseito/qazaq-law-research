@@ -1,0 +1,38 @@
+id: idrysheva-2020-st157-delenie-sdelok-01
+source_id: idrysheva-2020-reformirovanie-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Сделки (п. 2, ст. 157 ГК РК)
+  anchor: Первый – исключить деление сделок на ничтожные и оспоримые
+norms_at_source:
+- act: gk-op
+  article: '157'
+  edition: ред. 2020
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+- nedeystvitelnost-sdelki
+position_type: de-lege-ferenda
+thesis: Деление сделок на ничтожные и оспоримые оправдано лишь при запрете обжалования реституции
+position: 'Автор отмечает, что и оспоримые, и ничтожные сделки на практике латентны, пока заинтересованная
+  сторона не обратится в суд, а суды иногда признают ничтожные сделки действительными; закрепление ничтожности
+  не сократило число таких сделок. Она ставит вопрос о практической значимости деления и видит два пути:
+  вернуть прежнюю редакцию ст. 157 без этого деления либо запретить обжалование решений суда первой инстанции
+  о применении последствий недействительности ничтожных сделок.'
+quote:
+  text: Тогда в чем же практическая значимость введения деления сделок на оспоримые и ничтожные?
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2020 г. о ст. 157 в редакции Закона РК от 27.02.2017 № 49-VI (см. history понятия
+  nichtozhnaya-sdelka). Ссылка на Басина Ю.Г. (Сделки, 1996) дана автором без отдельной карточки.

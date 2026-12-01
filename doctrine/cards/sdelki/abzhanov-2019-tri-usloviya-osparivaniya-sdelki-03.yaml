@@ -1,0 +1,34 @@
+id: abzhanov-2019-tri-usloviya-osparivaniya-sdelki-03
+source_id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: В законодательстве следует отразить правило
+norms_at_source: []
+concepts:
+- resheniya-sobraniy
+- nedeystvitelnost-sdelki
+position_type: de-lege-ferenda
+thesis: Оспаривание сделки за процедурные нарушения допустимо лишь при трех условиях
+position: 'Абжанов предлагает закрепить в законодательстве правило: акционер или участник может оспаривать
+  сделку по мотиву процедурных нарушений лишь при наличии трех условий. Это убытки, знание другой стороны
+  о нарушениях или обязанность знать о них, и отсутствие у нее разумной осмотрительности. Как удачный
+  образец он называет постановление Высшего Арбитражного Суда РФ от 16 мая 2014 г. № 28.'
+quote:
+  text: оспаривание сделок акционером (участником) по мотиву нарушений процедурного характера допустимо
+    лишь при следующих условиях
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В тексте автора правило сформулировано для участников и акционеров; оно относится и к ТОО. Акт
+  ВАС РФ в norms_at_source не включен.

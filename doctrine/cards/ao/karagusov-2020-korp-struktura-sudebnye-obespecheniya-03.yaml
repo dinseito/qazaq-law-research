@@ -1,0 +1,37 @@
+id: karagusov-2020-korp-struktura-sudebnye-obespecheniya-03
+source_id: karagusov-2020-modernizatsiya-korp-struktury
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: п. 9-10
+  anchor: Пока лицо обладает правами членства в корпорации, осуществление этих прав не может быть ограничено
+norms_at_source: []
+concepts:
+- prava-aktsionerov
+- korporativnye-spory
+- obshchee-sobranie-aktsionerov
+position_type: practice-review
+thesis: Арест акций не ограничивает права членства, запрет собраний необоснован
+position: 'Карагусов критикует определения Специализированного межрайонного экономического суда г. Алматы
+  2017 г., запретившие заседания совета директоров и участие акционера в общих собраниях в порядке обеспечения
+  иска. Арест акций как оборотоспособного имущества он считает правомерным, но запрет осуществлять права
+  членства и проводить собрания необоснованным: он оставляет АО без управления. Пока лицо обладает правами
+  членства, их осуществление ограничивать нельзя, а оспаривать решения можно в установленном порядке.'
+quote:
+  text: Пока лицо обладает правами членства в корпорации, осуществление этих прав не может быть ограничено
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2009-8
+  point: '4'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор ссылается на п. 4 НП ВС о применении законодательства об АО (28.12.2009) как на подтверждение
+  права акционера не участвовать в собрании. Определения по делам № 7527-17-3-1/3406 и № 7727-17-00-2/9910.

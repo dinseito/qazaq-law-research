@@ -1,0 +1,34 @@
+id: madin-2011-predstavitelstvo-chleny-sobraniya-04
+source_id: madin-2011-predstavitelstvo-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовые проблемы представительства акционеров, термин
+  anchor: такого понятия не должно существовать
+norms_at_source:
+- act: zakon-ao
+  article: '47'
+  point: '1'
+  edition: ред. 2011 (до Закона РК от 28.12.2011 № 524-IV)
+concepts:
+- obshchee-sobranie-aktsionerov
+- aktsionernoe-obshchestvo
+position_type: critique
+thesis: Понятие «члены общего собрания акционеров» в законе некорректно
+position: 'Автор считает необоснованным использование в п. 1 ст. 47 понятия «члены общего собрания акционеров»:
+  собрание не имеет членов по смыслу самого понятия, а точного толкования термина в законе нет.'
+quote:
+  text: такого понятия не должно существовать
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позже формулировка п. 1 ст. 47 изменена.

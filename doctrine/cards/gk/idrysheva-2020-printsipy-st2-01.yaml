@@ -1,0 +1,34 @@
+id: idrysheva-2020-printsipy-st2-01
+source_id: idrysheva-2020-reformirovanie-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Основные начала гражданского законодательства
+  anchor: Нами предлагалось дополнить ст.2 ГК РК также и принципами
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 2020
+concepts:
+- dobrosovestnost
+position_type: de-lege-ferenda
+thesis: Основные начала ГК следует дополнить добросовестностью, разумностью и справедливостью
+position: 'Автор поддерживает дополнение основных начал гражданского законодательства принципом добросовестности
+  и сообщает, что ею предлагалось дополнить ст. 2 ГК РК также принципами разумности и справедливости,
+  применимыми и при исполнении обязанностей. Она предпочитает конструкцию ГК Беларуси: система принципов
+  с названиями, раскрытием содержания и неисчерпывающим перечнем.'
+quote:
+  text: Нами предлагалось дополнить ст.2 ГК РК также и принципами разумности и справедливости
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор не упоминает действующие нормы о добросовестности в иных статьях ГК (ст. 8).

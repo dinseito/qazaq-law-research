@@ -1,0 +1,33 @@
+id: karagusov-2020-rekomendatsii-akts-soglashenie-01
+source_id: karagusov-2020-rekomendatsii-korp-zakonodatelstvo
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Регулирование компаний (4)
+  anchor: Нецелесообразность легальной дефиниции акционерного соглашения
+norms_at_source: []
+concepts:
+- korporativnyy-dogovor
+- aktsionernoe-obshchestvo
+position_type: de-lege-ferenda
+thesis: Легальная дефиниция акционерного соглашения нецелесообразна
+position: Карагусов считает нецелесообразными легальное определение акционерного соглашения и императивную
+  регламентацию его содержания. Закон должен закрепить, что такие соглашения не являются учредительным
+  договором и не могут противоречить императивным нормам права, по которому создана компания.
+quote:
+  text: Нецелесообразность легальной дефиниции акционерного соглашения / договора между участниками компании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Источник: слайды презентации (20.11.2020) к Рекомендациям, подготовленным ТОО «Рид Смит» совместно
+  с Карагусовым. Слайд о том, что устав единственный документ, регулирующий деятельность компании, в карточку
+  не вынесен.'

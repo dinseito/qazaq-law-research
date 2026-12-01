@@ -1,0 +1,33 @@
+id: suleimenov-basin-2002-uslugi-nedochet-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 227
+  section: Глава 42. Возмездное оказание услуг
+  anchor: Это некоторая неточность законодателя
+norms_at_source: []
+concepts:
+- dogovor-okazaniya-uslug
+- dogovor-podryada
+position_type: critique
+thesis: Исключение подряда из перечня в главе об услугах неточно
+position: Авторы учебника называют некоторой неточностью законодателя то, что подряд выпал из списка договоров,
+  к которым не применяются правила об услугах, хотя договором услуг он не является. Объяснение они видят
+  в сходстве подряда и услуг в широком смысле слова.
+quote:
+  text: Это некоторая неточность законодателя
+  page: PDF 227
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Номера статей и глав ГК в тексте на этой странице
+  искажены (глава об услугах названа «33»), поэтому norms_at_source пуст; в тексте названы ст. 616-639,
+  640-650, 683-687 ГК. Страница указана по PDF-файлу; печатная нумерация учебника может отличаться.

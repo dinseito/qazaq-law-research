@@ -1,0 +1,34 @@
+id: didenko-nd-veroyatnost-otsenochnaya-mera-04
+source_id: didenko-nd-veroyatnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Феномен вероятности в гражданском праве (А. Диденко), IV. Вероятность и причинная связь
+  anchor: Поиски меры основываются на опыте
+norms_at_source: []
+concepts:
+- otsenochnye-ponyatiya
+- prichinnaya-svyaz
+position_type: interpretation
+thesis: Меру между малой и высокой вероятностью определяют оценочные понятия и опыт
+position: Диденко пишет, что для психических процессов вероятность нельзя выразить цифрами, поэтому в
+  каждом случае нужно искать меру, отделяющую малую вероятность от высокой. Эта мера может быть определенной
+  или неопределенной, как в случае понятий «грубость», «злостность», «крупный». Поиски меры опираются
+  на опыт, заложенный в оценочных понятиях, и по мере развития теории, практики и заимствования опыта
+  развитых стран оценочные категории, по его мнению, станут определеннее и менее зависимыми от произвола
+  правоприменителя.
+quote:
+  text: Поиски меры основываются на опыте, заложенном в содержании оценочных понятий.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Утверждение о будущей определенности оценочных категорий высказано как ожидание автора.

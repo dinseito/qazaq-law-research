@@ -1,0 +1,42 @@
+id: suleimenov-2024-ugroza-pravomernaya-01
+source_id: suleimenov-2024-poroki-voli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: об угрозе правомерными действиями'
+  anchor: бесспорным является факт того
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '9'
+  edition: ред. 2024
+- act: gk-op
+  article: '147'
+  edition: ред. 2024
+concepts:
+- ugroza
+- poroki-voli
+- nedeystvitelnost-sdelki
+position_type: interpretation
+thesis: Угроза правомерными действиями может порочить сделку
+position: Сулейменов полагает, что п. 9 ст. 159 ГК не раскрывает понятие угрозы и не ограничивает ее неправомерными
+  действиями, поэтому сделка, заключенная под угрозой даже правомерных действий (например, сообщить в
+  налоговый орган), может быть признана недействительной, если угроза повлияла на волю. Суд должен установить
+  субъективный и объективный критерии реальности угрозы.
+quote:
+  text: сделки, заключенные под угрозой совершения хотя и правомерных действий, могут быть признаны судом
+    недействительной
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья от 22.06.2024; нумерация п. 8, 9 ст. 159 ГК дана автором по действующей на тот момент редакции.
+  Сам автор отмечает, что в казахстанской доктрине и практике по этому вопросу нет специальных исследований.

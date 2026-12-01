@@ -1,0 +1,33 @@
+id: didenko-nd-otsenochnye-sokhranit-03
+source_id: didenko-nd-otsenochnye-izbr5
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Оценочные понятия в гражданском законодательстве (А. Диденко)
+  anchor: Оценочные понятия должны сохраняться и в ГК
+norms_at_source: []
+concepts:
+- otsenochnye-ponyatiya
+position_type: de-lege-ferenda
+thesis: Оценочные понятия следует сохранить в ГК и расширить сферу применения
+position: 'Диденко полагает, что оценочные понятия следует сохранить в ГК и другом законодательстве, а
+  диапазон их применения можно расширить: в них, по его мнению, ярче выражается дух права, чем в формально
+  определенных нормах. Пользу он видит в заполнении пробелов с меньшим простором для произвольного толкования,
+  чем при аналогии, и в стимуле к обобщению судебной практики. Одновременно он признает риск коррупции
+  и судейского произвола при их применении.'
+quote:
+  text: Оценочные понятия должны сохраняться и в ГК и ином законодательстве
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Выводы в конце статьи; метод правового регулирования из того же вывода уже есть в didenko-2006-otsenochnye-metod-01.
+  Год редакции в тексте не указан.

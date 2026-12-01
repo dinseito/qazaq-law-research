@@ -1,0 +1,36 @@
+id: komm-gk-osch-mena-dengi-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 26. Мена (мена денег)
+  anchor: Будет правильным считать его не договором купли-продажи
+norms_at_source:
+- act: gk-osch
+  article: '500'
+  point: null
+  edition: ред. 2001
+concepts:
+- dogovor-meny
+- dengi-kak-obekt-prav
+position_type: interpretation
+thesis: Обмен денег на деньги есть мена, а не купля-продажа
+position: Операции в обменных пунктах, где обе стороны передают деньги, комментарий квалифицирует как
+  мену, а не куплю-продажу, исходя из того, что деньги самостоятельный объект гражданских прав. Далее
+  уточняется, что правильнее говорить о договоре обмена валюты.
+quote:
+  text: Будет правильным считать его не договором купли-продажи, а договором обмена денег
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья ГК в тексте не названа, поэтому norms_at_source пуст. Автор сам колеблется между «обменом
+  денег» и «обменом валюты».

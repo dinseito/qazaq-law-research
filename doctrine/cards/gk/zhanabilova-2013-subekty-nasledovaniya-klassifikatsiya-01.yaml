@@ -1,0 +1,47 @@
+id: zhanabilova-2013-subekty-nasledovaniya-klassifikatsiya-01
+source_id: zhanabilova-2013-subekty-nasledovaniya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Субъекты наследования по закону и недостойные наследники
+  anchor: классификация недостойных наследников, предложенная Т.М. Валиевым
+norms_at_source:
+- act: gk-osch
+  article: '1045'
+  point: '1'
+  edition: ред. 2013
+- act: gk-osch
+  article: '1045'
+  point: '2'
+  edition: ред. 2013
+- act: gk-osch
+  article: '1045'
+  point: '3'
+  edition: ред. 2013
+concepts:
+- nedostoynyy-naslednik
+- nasledovanie
+position_type: interpretation
+thesis: Классификация недостойных наследников Валиева соответствует смыслу ст. 1045 ГК
+position: 'Жанабилова считает, что ст. 1045 ГК соответствует классификация Валиева: одни лица не вправе
+  наследовать ни по закону, ни по завещанию, другие (родители, лишенные родительских прав, и злостно уклонявшиеся
+  от обязанностей) лишены права наследовать только по закону. Классификацию Бабыковой она отвергает, так
+  как из нее вытекает полное отстранение родителей, лишенных родительских прав, от наследования.'
+quote:
+  text: классификация недостойных наследников, предложенная Т.М. Валиевым, полностью соответствует смыслу
+    ст. 1045 ГК РК
+  page: null
+relations:
+  disputes:
+  - babykova-2003-nedostoynye-01
+  agrees_with:
+  - valiev-2002-nedostoynye-01
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиции по ст. 1044 и 1045 ГК даны по тексту 2013 г.

@@ -1,0 +1,35 @@
+id: didenko-2013-ulge-st6-gk-01
+source_id: didenko-2013-ulge
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Теория гражданского права: вызовы времени. I. Ульге - один из путей укрепления судебной власти'
+  anchor: Ульге развивает и конкретизирует данное положение закона
+norms_at_source:
+- act: gk-op
+  article: '6'
+  edition: ред. 2013
+concepts:
+- tolkovanie-norm-gk
+- sudebnyy-pretsedent
+position_type: interpretation
+thesis: Ульге развивает ст. 6 ГК и отличается от судебной практики и прецедента
+position: По Диденко, ст. 6 ГК говорит о сложившейся линии судебной практики и указаниях нормативных постановлений
+  Верховного Суда, а ульге развивает и конкретизирует это положение, намечая ориентиры для будущей практики.
+  В отличие от прецедента, уровень суда, вынесшего решение, для ульге не важен, а обязывающего значения
+  оно на начальных стадиях иметь не будет.
+quote:
+  text: ульге отражает не только сложившуюся практику, но и намечает ориентиры
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

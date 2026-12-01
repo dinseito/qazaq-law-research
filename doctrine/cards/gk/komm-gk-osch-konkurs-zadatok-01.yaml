@@ -1,0 +1,40 @@
+id: komm-gk-osch-konkurs-zadatok-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 46 ГК (конкурсные обязательства)
+  anchor: Законодательство Казахстана о конкурсных обязательствах норм о задатке не содержит
+norms_at_source:
+- act: gk-osch
+  article: '915'
+  point: '6'
+  edition: ред. 2001
+- act: gk-osch
+  article: '916'
+  point: '6'
+  edition: ред. 2001
+concepts:
+- konkursnye-obyazatelstva
+position_type: interpretation
+thesis: Отсутствие норм о задатке не мешает включить его в условия торгов
+position: Гарантийный взнос по ГК РК обеспечивает интересы только инициатора, тогда как в российском праве
+  вносится задаток. Комментарий считает, что отсутствие казахстанских норм о задатке не препятствует включить
+  условие о задатке в условия торгов или использовать иные формы обеспечения.
+quote:
+  text: Но это не означает, что условие о задатке не может включаться в условия конкурсных торгов.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

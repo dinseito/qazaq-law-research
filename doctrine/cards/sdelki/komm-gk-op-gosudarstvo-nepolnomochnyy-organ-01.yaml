@@ -1,0 +1,38 @@
+id: komm-gk-op-gosudarstvo-nepolnomochnyy-organ-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 111 ГК (Общая часть)
+  anchor: является недействительной и не влечет имущественных
+norms_at_source:
+- act: gk-op
+  article: '111'
+  point: '4'
+  edition: ред. 1998
+concepts:
+- gosudarstvo-kak-subekt-mchp
+- nedeystvitelnost-sdelki
+position_type: interpretation
+thesis: Сделка неуполномоченного органа от имени государства недействительна и не обязывает государство
+position: Комментаторы считают, что от имени государства могут действовать только прямо уполномоченные
+  органы, чья правоспособность специальная. Сделка, совершённая неуполномоченным органом, по их мнению,
+  недействительна и не влечёт имущественных обязательств для Республики Казахстан.
+quote:
+  text: является недействительной и не влечет имущественных обязательств для РК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Комментарий учитывает изменения ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах
+  и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

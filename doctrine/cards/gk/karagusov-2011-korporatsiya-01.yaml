@@ -1,0 +1,37 @@
+id: karagusov-2011-korporatsiya-01
+source_id: karagusov-2011-osnovy-korp-prava
+evidence: secondary-quote
+reported_in:
+  source_id: klimkin-2012-korporatsii
+  section: Постановка вопроса
+  anchor: позиция Ф.С. Карагусова сформулирована предельно ясно
+locator:
+  page: 27-28
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- too-i-ao-sootnoshenie
+position_type: definition
+thesis: Корпорациями следует признавать только акционерные общества
+position: По Карагусову (в изложении Климкина), корпорациями в контексте собственного корпоративного права
+  целесообразно признавать только акционерные общества. Корпоративное законодательство должно регулировать
+  создание и деятельность АО и оставлять за пределами регулирования хозяйственные товарищества, включая
+  ТОО.
+quote:
+  text: Корпорациями в контексте их регулирования нормами собственного корпоративного права целесообразно
+    признавать только акционерные общества
+  page: 27
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата приведена Климкиным со ссылкой [1, 27-28] на монографию Карагусова 2011 г.; страница одной
+  ссылкой охватывает 27-28, в locator указан диапазон. В карточке quote.page 27 условно: цитата начинается
+  на с. 27 по ссылке, проверить по книге.'

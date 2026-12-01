@@ -1,0 +1,45 @@
+id: klimkin-2013-nasledstvo-vstuplenie-02
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 35 Закона о ТОО
+  anchor: Такой подход следует считать исключением из правила
+norms_at_source:
+- act: zakon-too
+  article: '35'
+  point: null
+  edition: ред. 2013
+- act: gk-op
+  article: '42'
+  point: '6'
+  edition: ред. 2013
+- act: gk-op
+  article: '49'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- perekhod-doli
+- nasledovanie
+position_type: interpretation
+thesis: Принятие наследства означает вступление наследника в ТОО
+position: Климкин полагает, что принятие наследником наследства должно означать его вступление в ТОО,
+  что он считает исключением из правила подп. 3) п. 6 ст. 42 ГК (перерегистрация при смене состава участников).
+  Подход сохраняет дееспособность товарищества, например если умерший был единственным участником и исполнительным
+  органом, и соответствует, по его мнению, смыслу подп. 3) п. 2 ст. 49 ГК. Распоряжаться долей наследники
+  смогут после перерегистрации или внесения изменений в реестр.
+quote:
+  text: Принятие наследником наследства должно означать вступление
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'В цитате обрыв: в оригинале далее стоит «его товарищество» (опечатка источника).'

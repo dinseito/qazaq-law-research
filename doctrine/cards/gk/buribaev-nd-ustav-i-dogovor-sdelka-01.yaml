@@ -1,0 +1,33 @@
+id: buribaev-nd-ustav-i-dogovor-sdelka-01
+source_id: buribaev-nd-uchreditelnye-dokumenty
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Удостоверение нотариусом учредительных документов хозяйственных товариществ (Е. Бурибаев)
+  anchor: содержание устава и учредительного договора
+norms_at_source: []
+concepts:
+- uchreditelnye-dokumenty-too
+- vidy-khozyaystvennykh-tovarishchestv
+position_type: interpretation
+thesis: Устав и учредительный договор товарищества оба являются результатом сделки
+position: 'Бурибаев полагает, что содержание и устава, и учредительного договора хозяйственного товарищества
+  есть результат правовой сделки и выражение согласованной воли учредителей. Различие он проводит так:
+  договор порождает обязательственные правоотношения, а устав имеет преимущественно нормативный характер,
+  что отражается на нотариальной форме каждого документа.'
+quote:
+  text: содержание устава и учредительного договора - результат правовой сделки
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана в 2013 г., до принятия действующего Закона о ТОО; автор обсуждает Закон «О товариществах
+  с ограниченной и дополнительной ответственностью» 1998 г.

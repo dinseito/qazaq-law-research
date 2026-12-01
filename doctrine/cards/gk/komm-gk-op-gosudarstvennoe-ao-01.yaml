@@ -1,0 +1,38 @@
+id: komm-gk-op-gosudarstvennoe-ao-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 36 ГК (Общая часть)
+  anchor: Но, говоря языком юридическим, это - неправильно.
+norms_at_source:
+- act: gk-op
+  article: '36'
+  edition: ред. 1998
+concepts:
+- gosudarstvennaya-sobstvennost
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: critique
+thesis: Называть АО с государственными акциями государственным юридически неверно
+position: Авторы считают неправильным распространенное мнение, что преобразованное в АО госпредприятие
+  продолжает принадлежать государству. Собственником имущества становится само АО, а государство лишь
+  собственник акций. Экономически это не ослабляет контроль государства, но юридически он осуществляется
+  через решения органов АО, а не административные решения ведомств; так же устроено управление имуществом
+  дочернего лица.
+quote:
+  text: Но, говоря языком юридическим, это - неправильно.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

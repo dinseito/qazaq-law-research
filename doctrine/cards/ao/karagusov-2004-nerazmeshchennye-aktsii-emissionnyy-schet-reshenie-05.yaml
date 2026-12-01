@@ -1,0 +1,31 @@
+id: karagusov-2004-nerazmeshchennye-aktsii-emissionnyy-schet-reshenie-05
+source_id: karagusov-2004-nerazmeshchennye-aktsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: V. Эмиссионные и ре-эмиссионные счета
+  anchor: возможны два варианта решения проблемы
+norms_at_source: []
+concepts:
+- aktsii
+position_type: de-lege-ferenda
+thesis: Понятие эмиссионного счета нужно либо легализовать, либо запретить
+position: 'Чтобы привести практику в соответствие с законом и теорией, Карагусов видит два варианта. Первый:
+  закрепить понятие эмиссионного (ре-эмиссионного) счета в законодательстве, согласовав его с законодательством
+  о рынке ценных бумаг и о бухгалтерском учете. Второй: на уровне законодательства запретить использование
+  этих понятий как не урегулированных законом. Предпочтения между вариантами автор прямо не высказывает.'
+quote:
+  text: «легализовать» понятие эмиссионного (ре-эмиссионного) счета на уровне законодательства
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Предпочтение варианта в тексте не названо.

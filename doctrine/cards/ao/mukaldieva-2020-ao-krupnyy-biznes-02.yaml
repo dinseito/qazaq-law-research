@@ -1,0 +1,42 @@
+id: mukaldieva-2020-ao-krupnyy-biznes-02
+source_id: mukaldieva-2020-sravnitelnyy-analiz-ao
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Main part
+  anchor: null
+norms_at_source:
+- act: zakon-ao
+  article: '10'
+  edition: ред. 2020
+- act: gk-op
+  article: '85'
+  edition: ред. 2020
+concepts:
+- too-i-ao-sootnoshenie
+- aktsionernoe-obshchestvo
+position_type: interpretation
+thesis: Законодатель предназначает форму АО для крупного бизнеса
+position: Авторы сравнивают требования к минимальному уставному капиталу АО (50 000 МРП) и ТОО (100 МРП)
+  и заключают, что различие объемов показывает намерение законодателя использовать акционерную форму для
+  крупного бизнеса. Закон не запрещает форму АО для малого и среднего бизнеса, но требования к капитализации,
+  учету и корпоративному управлению, по их мнению, обычно не позволяют малому и среднему бизнесу развиваться
+  в этой форме.
+quote:
+  text: show the intention that legislator wants to use the joint stock form large businesses
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 77 + (N-1), т.е. PDF 4 = с. 80. Печатная с. 80;
+  сравнение размеров капитала на PDF 3 (с. 79). Размер капитала ТОО (100 МРП) в тексте дан неясно; цифры
+  по Закону об АО приведены в редакции на 2020 г. и в действующей ст. 10 могут отличаться. Англоязычный
+  текст неточен.'

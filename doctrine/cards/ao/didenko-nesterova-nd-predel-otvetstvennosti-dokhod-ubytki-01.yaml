@@ -1,0 +1,41 @@
+id: didenko-nesterova-nd-predel-otvetstvennosti-dokhod-ubytki-01
+source_id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Условия ответственности: убытки'
+  anchor: предельный размер ответственности должностного лица АО
+norms_at_source:
+- act: zakon-ao
+  article: '63'
+  point: '2'
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+- act: gk-osch
+  article: '917'
+  point: '1'
+  edition: ред. с изм. от 04.07.2014 № 233-V (год работы не указан)
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- vozmeshchenie-ubytkov
+- affilirovannye-litsa
+position_type: de-lege-ferenda
+thesis: 'Предел ответственности должностного лица АО: доказанные убытки общества'
+position: Авторы отмечают, что закон не определяет соотношение возмещения убытков и возврата обществу
+  дохода должностного лица или его аффилированных лиц. Допускаемый ч. 2 п. 1 ст. 917 ГК повышенный размер
+  возмещения они для должностных лиц АО считают необоснованным. Убытки должны взыскиваться лишь в части,
+  не покрытой истребованным доходом.
+quote:
+  text: предельный размер ответственности должностного лица АО не должен превышать доказанные убытки общества
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

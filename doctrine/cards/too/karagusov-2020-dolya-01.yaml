@@ -1,0 +1,34 @@
+id: karagusov-2020-dolya-01
+source_id: karagusov-2020-osnovy
+evidence: author-compilation
+reported_in:
+  source_id: karagusov-klimkin-2020-citaty
+  anchor: В хозяйственных обществах доля участия
+locator:
+  page: 47, 45
+  section: null
+  anchor: null
+norms_at_source: []
+concepts:
+- dolya-v-too
+- pravo-na-dolyu-v-imushchestve
+position_type: definition
+thesis: Доля дает право на доход, а не на имущество
+position: 'Карагусов считает, что доля участия в уставном капитале хозяйственного общества (как и акция
+  АО) дает право на долю в распределяемом чистом доходе общества, а не в его имуществе: имущество принадлежит
+  самому обществу, право на распределяемое имущество возникает только при ликвидации.'
+quote:
+  text: право на долю в распределяемом чистом доходе хозяйственного общества, но не в его имуществе
+  page: 47, 45
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Цитата взята из подборки, составленной самими авторами; страницы 47, 45 указаны в подборке перед
+  выдержкой. Исправлено в 0.3: в 0.1 выдержка ошибочно отнесена к монографии 2012 г.'

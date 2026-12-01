@@ -1,0 +1,42 @@
+id: komm-gk-op-dogovor-v-polzu-tretego-kritika-ukaza-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 391 ГК (Общая часть)
+  anchor: Вряд ли данное положение правильно.
+norms_at_source:
+- act: gk-op
+  article: '391'
+  point: '2'
+  edition: ред. 1998
+- act: gk-op
+  article: '3'
+  point: null
+  edition: ред. 1998
+concepts:
+- dogovor-v-polzu-tretego-litsa
+position_type: critique
+thesis: Указ о страховании не может противоречить нормам ГК о третьем лице
+position: 'Комментарий критикует норму п. 9 ст. 12 Указа о страховании, распространяющую на страхование
+  в пользу третьего лица гражданское законодательство лишь в части, не противоречащей Указу. По мнению
+  авторов, это неправильно: нормы о договоре в пользу третьего лица содержатся в ГК, и иные законодательные
+  акты не могут им противоречить. Обязательным признаком такого договора названо право третьего лица требовать
+  исполнения в свою пользу.'
+quote:
+  text: Вряд ли данное положение правильно.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Указ о страховании в norms_at_source не включен; ссылка на ст. 3 ГК дана в комментарии.

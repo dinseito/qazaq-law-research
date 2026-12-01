@@ -1,0 +1,33 @@
+id: komm-gk-osch-nasledovanie-data-vvedeniya-registratsii-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу VI ГК (наследственное право), 4.2. Оформление прав наследников
+  anchor: возникла необходимость дачи официального толкования норм о дате введения
+norms_at_source: []
+concepts:
+- nasledovanie
+- tolkovanie-norm-gk
+position_type: interpretation
+thesis: Датой введения регистрации прав на недвижимость считать дату создания регистрирующих органов
+position: Комментарий указывает на необходимость официального толкования о дате введения обязательной
+  регистрации прав на недвижимость и предлагает считать такой датой создание регистрирующих органов. Права,
+  возникшие до этой даты, считаются возникшими без регистрации, после нее с момента регистрации.
+quote:
+  text: датой введения системы регистрации следует признать дату создания регистрирующих органов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы ГК в этом фрагменте названы только в отношении Указа о регистрации (не включен).

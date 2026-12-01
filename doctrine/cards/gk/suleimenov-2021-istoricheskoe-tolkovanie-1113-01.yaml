@@ -1,0 +1,41 @@
+id: suleimenov-2021-istoricheskoe-tolkovanie-1113-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 115
+  section: 31.3. Толкование норм гражданского законодательства Республики Казахстан, п. 4
+  anchor: ст. 1113 ГК РК существовал как часть
+norms_at_source:
+- act: gk-osch
+  article: '1113'
+  point: '2'
+  edition: ред. 2021
+- act: gk-op
+  article: '6'
+  point: '2'
+  edition: ред. 2021
+concepts:
+- tolkovanie-norm-gk
+position_type: interpretation
+thesis: П. 2 ст. 1113 ГК РК допускает выбор сторонами иного права
+position: Сулейменов анализирует спор о том, императивен ли п. 2 ст. 1113 ГК РК о праве, применимом к
+  договорам с недвижимостью. Учитывая принцип свободы договора и историю нормы (изначально она была частью
+  п. 3 со словами «при отсутствии соглашения сторон»), он делает вывод, что стороны могли выбрать иное
+  право. Он отмечает, что Минюст РК толкует норму иначе, как императивную.
+quote:
+  text: не имелось в виду вывести ее за пределы содержания ст. 1113
+  page: 115
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Позиция Минюста РК изложена автором по письму Минюста (ноябрь 2009 г.) и отдельной карточкой не
+  оформлена: источник не раскрыт. Автор формулирует вывод как «можно совершенно определенно утверждать».
+  Норма п. 3 ст. 1104 ГК РК упомянута автором, в norms_at_source не вынесена.'

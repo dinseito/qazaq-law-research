@@ -1,0 +1,43 @@
+id: ebenbaeva-nd-neustoyka-razumnye-ramki-01
+source_id: ebenbaeva-nd-dogovornye-obyazatelstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Судебная практика по спорам об ответственности за нарушение договорных обязательств с участием
+    граждан
+  anchor: неустойка не может выходить за разумные рамки
+norms_at_source:
+- act: gk-op
+  article: '293'
+  point: null
+  edition: ред. 2015
+- act: gk-op
+  article: '295'
+  point: null
+  edition: ред. 2015
+concepts:
+- neustoyka
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Неустойка не должна выходить за разумные рамки и быть средством злоупотребления правом
+position: 'Автор подчеркивает, что размер как договорной, так и законной неустойки зависит от воли сторон
+  и объективных причин, но в любом случае не может выходить за разумные рамки и служить средством злоупотребления
+  правом. Она также указывает, что отсутствие соглашения о неустойке или его недействительность из-за
+  несоблюдения письменной формы не освобождает недобросовестного контрагента от ответственности: возможны
+  проценты или законная неустойка.'
+quote:
+  text: неустойка не может выходить за разумные рамки и выступать в качестве средства злоупотребления
+    правом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Текст статьи обрывается в конце этого раздела (пример с банковским займом без вывода).

@@ -1,0 +1,37 @@
+id: suleimenov-2002-franchayzing-antimonopolnye-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 540
+  section: Глава 53. Комплексная предпринимательская лицензия (франчайзинг), § 2. Содержание договора
+    комплексной предпринимательской лицензии
+  anchor: То есть такие условия договора являются
+norms_at_source:
+- act: gk-osch
+  article: '900'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- kompleksnaya-predprinimatelskaya-litsenziya
+- osporimaya-sdelka
+position_type: interpretation
+thesis: Ограничения франчайзинга, нарушающие антимонопольный закон, оспоримы
+position: Авторы учебника отмечают, что франчайзинговые сети создают опасность монополизма, а большинство
+  ограничительных условий не неправомерны в основе. Условия, не соответствующие антимонопольному законодательству,
+  по их мнению, оспоримы и могут быть признаны недействительными по иску антимонопольного органа или заинтересованного
+  лица; два условия из п. 2 ст. 900 ГК недействительны всегда.
+quote:
+  text: То есть такие условия договора являются оспоримыми.
+  page: PDF 540
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторство не указано. Страница указана по PDF-файлу; печатная нумерация учебника отличается.

@@ -1,0 +1,35 @@
+id: karpushina-2006-bezvestnoe-otsutstvie-01
+source_id: karpushina-2006-bezvestnoe-otsutstvie
+evidence: primary
+reported_in: null
+locator:
+  page: 203
+  section: Признание гражданина безвестно отсутствующим
+  anchor: Признавая гражданина безвестно отсутствующим, что лежит в основе решения
+norms_at_source:
+- act: gk-op
+  article: '28'
+  point: '1'
+  edition: ред. 2006
+concepts:
+- bezvestnoe-otsutstvie
+position_type: interpretation
+thesis: Решение о безвестном отсутствии не основано на презумпции жизни или смерти
+position: 'Карпушина излагает три взгляда на основание признания безвестного отсутствия (презумпция смерти,
+  презумпция жизни, отсутствие какого-либо предположения) и соглашается с третьим: суд лишь констатирует
+  факт отсутствия гражданина и сведений о нем в течение года.'
+quote:
+  text: Суд лишь констатирует факт отсутствия лица
+  page: 203
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В итоговой таблице на с. 212 решение, напротив, названо основанным «на предположении, что гражданин
+  жив»; позиция автора внутренне не вполне последовательна.

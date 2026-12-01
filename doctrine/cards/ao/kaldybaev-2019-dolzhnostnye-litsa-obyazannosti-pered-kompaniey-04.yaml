@@ -1,0 +1,32 @@
+id: kaldybaev-2019-dolzhnostnye-litsa-obyazannosti-pered-kompaniey-04
+source_id: kaldybaev-asainova-2019-obyazannosti-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: V. Предложения по формулированию обязанностей директоров
+  anchor: Директора имеют обязанности перед компанией
+norms_at_source: []
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- prava-aktsionerov
+position_type: de-lege-ferenda
+thesis: Обязанности директоров существуют перед компанией, но не перед акционерами и кредиторами
+position: Предлагая общую формулу обязанностей директоров, авторы выдвигают положение, что директора обязаны
+  перед компанией, но не перед акционерами (участниками) и не напрямую перед кредиторами. Указания акционеров
+  исполняются, если не противоречат интересам компании.
+quote:
+  text: Директора имеют обязанности перед компанией, но ни перед акционерами (участниками), ни напрямую
+    перед кредиторами компании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Предложение сформулировано авторами для законов об АО, о ТОО и о государственном имуществе.

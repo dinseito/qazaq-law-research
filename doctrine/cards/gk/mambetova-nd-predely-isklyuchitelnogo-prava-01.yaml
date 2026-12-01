@@ -1,0 +1,41 @@
+id: mambetova-nd-predely-isklyuchitelnogo-prava-01
+source_id: mambetova-nd-tovarnye-znaki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Товарные знаки как объекты права интеллектуальной собственности
+  anchor: правообладатель товарного знака может контролировать не любое использование
+norms_at_source:
+- act: gk-osch
+  article: '1025'
+  point: null
+  edition: ред. 2015
+- act: gk-osch
+  article: '1032'
+  point: null
+  edition: ред. 2015
+concepts:
+- intellektualnaya-sobstvennost
+- imushchestvennye-prava
+position_type: interpretation
+thesis: Правообладатель контролирует лишь использование знака в обороте в отношении однородных товаров
+position: Автор выводит из национального и международного законодательства, что владелец товарного знака
+  может контролировать не любое использование знака, а лишь его использование в гражданском обороте в
+  отношении однородных товаров и услуг. Не подлежат контролю упоминание знака в нерекламных целях, использование
+  на товарах, уже введенных в оборот правообладателем или с его согласия, личное использование.
+quote:
+  text: правообладатель товарного знака может контролировать не любое использование своего товарного знака
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Вывод сделан автором после обсуждения дополнения п. 7 ст. 19 Закона о товарных знаках (исчерпание
+  прав); сам Закон в кодах актов отсутствует.

@@ -1,0 +1,38 @@
+id: klimkin-2016-kodifikatsiya-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 1 Закона о ТОО, п. 1 комментария
+  anchor: вряд ли соответствует его пониманию
+norms_at_source:
+- act: zakon-too
+  article: '1'
+  edition: ред. 2016
+- act: gk-op
+  article: 77-83
+  edition: ред. 2016
+concepts:
+- kodifikatsiya-i-rol-gk
+position_type: critique
+thesis: Семь статей ГК о ТОО при развернутом спецзаконе не отвечают идее кодификации
+position: Климкин обращает внимание, что ГК посвятил ТОО лишь семь статей (77–83) и оставил детальное
+  регулирование специальному закону. Из этого он выводит, что Кодекс выглядит отсылочным актом, а это
+  вряд ли соответствует понятию кодекса в Законе о правовых актах 2016 г. По его оценке, такое соотношение
+  ГК и Закона о ТОО не отвечает самой идее кодификации.
+quote:
+  text: не соответствует самой идеи кодификации
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка дана по Закону РК от 6 апреля 2016 г. № 480-V «О правовых актах», нормы которого в norms_at_source
+  не включены.

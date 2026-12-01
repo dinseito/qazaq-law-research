@@ -1,0 +1,40 @@
+id: suleimenov-basin-2002-arenda-zdaniy-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 139
+  section: Глава 37, § 5. Договор аренды зданий и сооружений
+  anchor: различие между понятиями "здание" и "сооружение"
+norms_at_source:
+- act: gk-osch
+  article: '581'
+  point: '1'
+  edition: ред. 2001
+- act: gk-op
+  article: '117'
+  edition: ред. 2001
+concepts:
+- dogovor-imushchestvennogo-nayma
+- obekty-grazhdanskikh-prav
+position_type: interpretation
+thesis: Различие здания и сооружения юридического значения не имеет
+position: 'Авторы учебника считают, что попытки различать здание и сооружение не носят юридического характера
+  и не влияют на применимый правовой режим. Важнее отграничить их от киосков, ларьков и палаток: здания
+  и сооружения относятся к недвижимости, прочно связанной с землей (ст. 117 ГК).'
+quote:
+  text: различие между понятиями "здание" и "сооружение" юридического значения не имеет
+  page: PDF 139
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Позиция изложена со ссылкой на В.В. Витрянского
+  (сноска 32), на которого опираются авторы. Страница указана по PDF-файлу; печатная нумерация учебника
+  может отличаться.

@@ -1,0 +1,36 @@
+id: galinskaya-2017-finansovaya-garantiya-01
+source_id: galinskaya-2017-obespechenie-chehiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Ю. Галинская. Способы обеспечения исполнения обязательства в Гражданском кодексе Чешской Республики
+  anchor: введение норм о финансовой гарантии в ГК РК
+norms_at_source:
+- act: gk-op
+  article: '331'
+  point: '4'
+  edition: ред. 2017
+concepts:
+- sposoby-obespecheniya-obyazatelstv
+position_type: de-lege-ferenda
+thesis: Ввести в ГК РК финансовую гарантию как способ обеспечения исполнения
+position: Сопоставляя ГК РК, где предусмотрена лишь банковская гарантия банка второго уровня (п. 4 ст.
+  331), и чешскую финансовую гарантию, которую может выдать любой субъект, автор считает, что введение
+  норм о финансовой гарантии в ГК РК было бы позитивным шагом для финансирования бизнеса, в том числе
+  малого и среднего.
+quote:
+  text: было бы позитивным шагом для финансирования различных форм бизнеса, в том числе, малого и среднего
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение сделано на основе сравнения с ГК Чешской Республики 2012 г. (вступил в силу 1 января
+  2014 г.).

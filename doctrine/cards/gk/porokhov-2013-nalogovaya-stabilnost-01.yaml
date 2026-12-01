@@ -1,0 +1,38 @@
+id: porokhov-2013-nalogovaya-stabilnost-01
+source_id: porokhov-2013-nravstvennye-postulaty
+evidence: secondary-quote
+reported_in:
+  source_id: didenko-nd-vyzovy-vremeni-yuridicheskie-fakty
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: Е. Порохов полагает, что
+locator:
+  page: null
+  section: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  anchor: Е. Порохов полагает, что
+norms_at_source: []
+concepts:
+- stabilizatsiya-zakonodatelstva
+- nedropolzovanie-grazhdanskoe
+position_type: de-lege-ferenda
+thesis: Налоги недропользователей по контракту меняются только в договорном порядке
+position: По изложению Диденко, Порохов видит в гарантиях стабильности налогового и правового режима публично-правовые
+  блага в обмен на инвестиции. Налоги, установленные договорным порядком, должны, по его мнению, изменяться
+  и отменяться в том же договорном порядке. Если государство хочет отказаться от такого порядка, оно должно
+  сначала законом отменить саму возможность, а затем изменять действующие контракты по согласованию с
+  недропользователями.
+quote:
+  text: налоги должны изменяться и (или) отменяться в том же порядке, в каком они устанавливались
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитаты Порохова даны Диденко со ссылкой на «Нравственные и правовые постулаты Евгения Порохова»
+  // Юрист. 2013. № 2, без страниц; первоисточник не проверялся. Диденко оспаривает эту позицию (didenko-nd-stabilnost-nalogovogo-rezhima-01).

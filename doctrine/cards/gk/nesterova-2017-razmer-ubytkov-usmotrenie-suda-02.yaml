@@ -1,0 +1,43 @@
+id: nesterova-2017-razmer-ubytkov-usmotrenie-suda-02
+source_id: nesterova-2017-dogovornaya-otvetstvennost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Е. Нестерова. Совершенствование норм о договорной ответственности на основе положений английского
+    права и Модельных правил европейского частного права
+  anchor: Внедрение изложенного правила в отечественное гражданское законодательство
+norms_at_source:
+- act: gk-op
+  article: '9'
+  point: '4'
+  edition: ред. 2017
+- act: gk-op
+  article: '350'
+  point: '4'
+  edition: ред. 2017
+concepts:
+- vozmeshchenie-ubytkov
+- grazhdansko-pravovaya-otvetstvennost
+position_type: de-lege-ferenda
+thesis: Размер доказанных убытков при невозможности точного расчета определять по усмотрению суда
+position: Автор отмечает, что суды взыскивают лишь доказанные убытки, а расчет упущенной выгоды вызывает
+  наибольшие трудности. Она предлагает по образцу английского права и Принципов УНИДРУА закрепить правило,
+  по которому при доказанном факте убытков и невозможности установить их точный размер размер определяется
+  по усмотрению суда, что упростило бы бремя доказывания.
+quote:
+  text: существенно упростило бы бремя доказывания таких убытков, отдав соответствующий вопрос на усмотрение
+    суда
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Начало рассуждения в конце порции u45, продолжение в u46. Нормы п. 4 ст. 9 и п. 4 ст. 350 названы
+  в предшествующем абзаце.

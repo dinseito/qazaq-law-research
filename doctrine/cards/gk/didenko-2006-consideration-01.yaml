@@ -1,0 +1,36 @@
+id: didenko-2006-consideration-01
+source_id: didenko-2006-poznanie
+evidence: primary
+reported_in: null
+locator:
+  page: 20
+  section: О познании правовой действительности (сравнительный анализ)
+  anchor: ошибочности отождествления consideration с возмездностью
+norms_at_source:
+- act: gk-op
+  article: '384'
+  edition: ред. 2006
+concepts:
+- vozmezdnost-dogovora
+position_type: critique
+thesis: Consideration не равно возмездности и чуждо праву РК
+position: Диденко критикует комментаторов ст. 384 ГК, которые используют англо-американское понятие consideration
+  для выражения возмездной сущности договора. Он считает, что понятия не тождественны, а введение consideration
+  в право континентального типа нарушило бы действующие нормы. По праву РК возмездность предполагается,
+  а встречное удовлетворение нужно доказывать.
+quote:
+  text: Возмездность сделки по законодательству РК предполагается, наличие же встречного удовлетворения
+    нужно доказывать
+  page: 20
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критикуется Комментарий к ГК РК (Общая часть) под ред. Сулейменова и Басина, 1998, кн. 2, с. 315-316
+  (сноска 2 на с. 19). Положение высказано до новой редакции ст. 384 ГК.

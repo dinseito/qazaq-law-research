@@ -1,0 +1,34 @@
+id: abdreeva-2019-tovarnyy-znak-parallelnyy-import-02
+source_id: abdreeva-2019-tovarnye-znaki
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Новое в законодательстве о товарных знаках (Н. Абдреева), Вопросы защиты прав на товарные знаки
+  anchor: нововведения снижают уровень защиты
+norms_at_source: []
+concepts:
+- intellektualnaya-sobstvennost
+- tovarnyy-znak
+position_type: critique
+thesis: Новая редакция о контрафакте снижает защиту владельца знака от параллельного импорта
+position: Абдреева опасается, что нормы об изъятии и уничтожении только контрафактных товаров будут истолкованы
+  как исключающие изъятие оригинальных товаров, ввезенных без согласия правообладателя. Параллельный импорт,
+  по ее оценке, остается нарушением исключительного права, но судебное решение о его запрете может оказаться
+  нереализуемым без изъятия товаров. Она заключает, что новации снижают уровень защиты по сравнению с
+  прежним регулированием.
+quote:
+  text: нововведения снижают уровень защиты, на который может рассчитывать владелец товарного знака
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Опасение автора относится к будущей практике толкования; нормы Закона о товарных знаках в norms_at_source
+  не включены.

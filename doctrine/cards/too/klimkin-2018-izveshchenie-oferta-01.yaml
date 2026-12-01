@@ -1,0 +1,41 @@
+id: klimkin-2018-izveshchenie-oferta-01
+source_id: klimkin-2018-too-menshe-khuzhe
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел 3: извещение о намерении приобрести 50 и более процентов долей (п. 2-1 ст. 29 Закона
+    о ТОО)'
+  anchor: иных участников это извещение не обладает юридической силой
+norms_at_source:
+- act: zakon-too
+  article: '29'
+  point: 2-1
+  edition: ред. 2018
+- act: gk-op
+  article: '395'
+  point: '1'
+  edition: ред. 2018
+concepts:
+- izveshchenie-o-priobretenii-kontrolnoy-doli
+position_type: interpretation
+thesis: Извещение о покупке 50% долей действует только для держателя такой доли
+position: Климкин рассматривает извещение по п. 2-1 ст. 29 Закона о ТОО через понятие оферты (п. 1 ст.
+  395 ГК). Он приходит к выводу, что предмет сделки определен лишь при обращении к участнику, владеющему
+  50 и более процентами долей (либо к двум участникам с долями по 50 процентов), а в отношении остальных
+  участников извещение юридической силы не имеет.
+quote:
+  text: В отношении иных участников это извещение не обладает юридической силой
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана о норме, введенной Законом от 29.03.2016 № 479-V; к более поздним редакциям ст.
+  29 не обязательно применима.

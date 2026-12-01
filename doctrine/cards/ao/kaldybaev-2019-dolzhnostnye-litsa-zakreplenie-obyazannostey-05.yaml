@@ -1,0 +1,33 @@
+id: kaldybaev-2019-dolzhnostnye-litsa-zakreplenie-obyazannostey-05
+source_id: kaldybaev-asainova-2019-obyazannosti-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: V. Предложения по формулированию обязанностей директоров (завершение раздела)
+  anchor: Предлагаем отразить вышеуказанные группы обязанностей с раскрытием
+norms_at_source: []
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- korporativnoe-upravlenie
+position_type: de-lege-ferenda
+thesis: Общие обязанности директоров следует раскрыть в отдельных статьях законов
+position: Авторы предлагают закрепить три предложенные группы общих обязанностей (действовать в интересах
+  компании, осуществлять независимое суждение, избегать конфликта интересов) в отдельных статьях законов
+  об АО, о ТОО и о государственном имуществе. Компаниям они рекомендуют включить эти обязанности и во
+  внутренние документы и договоры с директорами.
+quote:
+  text: Предлагаем отразить вышеуказанные группы обязанностей с раскрытием содержания каждой из них
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Предложение опирается на сравнение с правом Германии и Великобритании; иностранное право в карточки
+  не включалось.

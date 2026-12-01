@@ -1,0 +1,39 @@
+id: komm-gk-op-kommercheskie-nekommercheskie-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 34 ГК (Общая часть)
+  anchor: самым надежным критерием разграничения
+norms_at_source:
+- act: gk-op
+  article: '34'
+  edition: ред. 1998
+concepts:
+- klassifikatsiya-yuridicheskikh-lits
+- raspredelenie-chistogo-dokhoda
+position_type: interpretation
+thesis: Критерий коммерческой организации – юридическая возможность распределять чистый доход
+position: Авторы признают, что разграничение коммерческих и некоммерческих организаций на практике затруднено,
+  и считают самым надежным критерием юридическую возможность или невозможность распределения чистого дохода
+  между участниками. Организация, вправе распределять доход, признается коммерческой независимо от фактических
+  выплат. Казахстанское законодательство, по их оценке, проводит это разграничение последовательно, в
+  отличие от ГК РФ.
+quote:
+  text: самым надежным критерием разграничения служит юридическая возможность или невозможность распределения
+    чистого дохода
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сопоставление с ст. 116 ГК РФ дано авторами как иллюстрация; позиции иностранных авторов не излагаются.

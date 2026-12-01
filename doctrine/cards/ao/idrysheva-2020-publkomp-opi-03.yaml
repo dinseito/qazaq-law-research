@@ -1,0 +1,34 @@
+id: idrysheva-2020-publkomp-opi-03
+source_id: idrysheva-2020-publichnye-kompanii
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 4
+  section: Обсуждение
+  anchor: организации публичного интереса не являются аналогами публичных компаний
+norms_at_source: []
+concepts:
+- publichnaya-kompaniya
+- korporativnoe-upravlenie
+position_type: interpretation
+thesis: Организации публичного интереса не аналог публичных компаний
+position: Авторы возражают сторонникам исключения публичных компаний, ссылавшимся на институт организаций
+  публичного интереса. По их анализу, основной критерий организаций публичного интереса в Казахстане –
+  открытость и соответствие международным стандартам только финансовой отчетности, тогда как в принципах
+  ОЭСР это лишь один из критериев прозрачности. Поэтому организации публичного интереса не равнозначны
+  публичным компаниям с точки зрения полного соответствия принципам ОЭСР.
+quote:
+  text: организации публичного интереса не являются аналогами публичных компаний
+  page: PDF 4
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 73 + (N-1), т.е. PDF 5 = с. 77. Печатная с. 76.
+  Авторы ссылаются на пп. 7 ст. 1 Закона о бухгалтерском учете и финансовой отчетности (в norms не включен).'

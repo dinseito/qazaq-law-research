@@ -1,0 +1,42 @@
+id: komm-gk-osch-is-isklyuchitelnoe-pravo-imushchestvennoe-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к разделу V ГК (право интеллектуальной собственности), глава 49 (общие положения)
+  anchor: Следует обратить особое внимание на своеобразие трактовки исключительного права
+norms_at_source:
+- act: gk-osch
+  article: '964'
+  point: '1'
+  edition: ред. 2001
+- act: gk-op
+  article: '115'
+  point: null
+  edition: ред. 2001
+concepts:
+- intellektualnaya-sobstvennost
+- imushchestvennye-prava
+position_type: interpretation
+thesis: Исключительное право по ГК РК – имущественное право, российский подход неверен
+position: Комментарий подчеркивает, что ст. 964 понимает исключительное право как имущественное право
+  обладателя, в отличие от российского и модельного подходов, где исключительным считается любое право.
+  Такое понимание, по мнению авторов, правильнее и соответствует ст. 115 ГК, а возможный упрек (игнорируется
+  исключительность личных неимущественных прав) снимается условностью терминов.
+quote:
+  text: Мы полагаем, что такой подход неверен по ряду соображений.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Критикуется подход ГК РФ и модельного ГК СНГ (часть третья) в редакции на дату текста.

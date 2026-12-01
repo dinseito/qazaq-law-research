@@ -1,0 +1,46 @@
+id: klimkin-2016-np-vklady-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к Нормативному постановлению ВС РК № 2 от 10 июля 2008 г., п. 2 НП
+  anchor: лишено всякого смысла
+norms_at_source:
+- act: zakon-too
+  article: '24'
+  point: '3'
+  edition: ред. 2009
+- act: gk-op
+  article: '268'
+  edition: ред. 2009
+- act: gk-op
+  article: '371'
+  edition: ред. 2009
+concepts:
+- ustavnyy-kapital-too
+- vnesenie-vkladov-v-ustavnyy-kapital
+position_type: critique
+thesis: Обязанность ТОО внести за должника невнесенную долю лишена смысла
+position: 'Климкин критикует п. 2 НП и п. 3 ст. 24 Закона: при неисполнении участником обязанности внести
+  вклад товарищество должно внести его за счет собственного капитала. Участник здесь должник, а ТОО кредитор,
+  и возложение обязанности на кредитора приводит к прекращению обязательства совпадением должника и кредитора
+  (ст. 371 ГК). Он также отмечает, что ВС не взял на себя смелости дать конкретные разъяснения и не устранил
+  ошибки Закона.'
+quote:
+  text: с точки зрения сущности гражданско-правового обязательства лишено всякого смысла
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '2'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Первая публикация: ЮРИСТ, 2009, № 7. Замечания к п. 3 НП (доля и вклад) выделены в другой карточке
+  по этой же книге (klimkin-2016-dolya-vklad-01) и здесь не повторяются.'

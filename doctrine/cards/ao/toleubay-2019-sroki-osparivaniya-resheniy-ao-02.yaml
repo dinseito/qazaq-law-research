@@ -1,0 +1,35 @@
+id: toleubay-2019-sroki-osparivaniya-resheniy-ao-02
+source_id: toleubay-2019-sudebnaya-praktika-kommercheskie-yul
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Результаты, п. 7
+  anchor: подлежат применению общие сроки исковой
+norms_at_source: []
+concepts:
+- korporativnye-spory
+- iskovaya-davnost
+- obshchee-sobranie-aktsionerov
+position_type: interpretation
+thesis: Для оспаривания решений органов АО действует общая исковая давность
+position: Поскольку Закон об АО не определяет сроки оспаривания решений органов АО, авторы полагают, что
+  применяются общие сроки исковой давности. Трехмесячный срок п. 7 НП ВС № 8 они называют источником коллизии
+  и процессуальных рисков для истца.
+quote:
+  text: полагаем, подлежат применению общие сроки исковой давности
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2009-8
+  point: '7'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 71. Позиция высказана применительно к редакции НП ВС № 8 со сроком
+  в три месяца; в нынешнем тексте п. 7 такого срока нет (npa/np-vs-2009-8.md).

@@ -1,0 +1,36 @@
+id: suleimenov-basin-2002-renta-nasledovaniye-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 117
+  section: Глава 36, § 3. Пожизненная рента
+  anchor: Поэтому нельзя согласиться с мнением
+norms_at_source:
+- act: gk-osch
+  article: '530'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- dogovor-renty
+position_type: interpretation
+thesis: Переход права на ренту не есть наследование
+position: Авторы учебника не согласны с мнением, что в договоре пожизненной ренты сохраняется наследование
+  прав получателя ренты. Нормы ст. 530 ГК диспозитивны, а правопреемство при смерти одного из получателей
+  носит специальный характер и не связано с наследственным правом.
+quote:
+  text: Поэтому нельзя согласиться с мнением, что в договоре пожизненной ренты сохраняется наследование
+    прав
+  page: PDF 117
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором. Оспариваемое мнение приведено со ссылкой на российских
+  авторов (Брагинский, Витрянский). Страница указана по PDF-файлу; печатная нумерация учебника может отличаться.

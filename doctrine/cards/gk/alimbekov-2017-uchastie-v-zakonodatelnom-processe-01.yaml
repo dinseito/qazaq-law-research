@@ -1,0 +1,35 @@
+id: alimbekov-2017-uchastie-v-zakonodatelnom-processe-01
+source_id: alimbekov-2017-predely-konkretizatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Алимбеков М. Пределы конкретизации норм законодательства в нормативных постановлениях Верховного
+    Суда Республики Казахстан, С. Пределы конкретизации закона, 5. Конституционные и отраслевые принципы
+    законодательства
+  anchor: Верховный Суд активно участвует в законодательном процессе
+norms_at_source: []
+concepts:
+- tolkovanie-vs
+position_type: critique
+thesis: ВС, не подменяя законодателя, через правовые позиции формирует позитивное право
+position: По мнению Алимбекова, конкретизация законов невозможна без формулирования новых положений, поэтому
+  Верховный Суд через свои правовые позиции участвует в законодательном процессе и формирует позитивное
+  право, не подменяя законодателя. Он прямо не соглашается с мнением, что нормативное постановление есть
+  лишь акт толкования закона, не вправе устанавливать новые нормы.
+quote:
+  text: Верховный Суд активно участвует в законодательном процессе
+  page: null
+relations:
+  disputes:
+  - suleimenov-2016-tolkovanie-vs-01
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в 2017 г., после спора 2016 г. о НП ВС № 6 (суть спора в suleimenov-2016-tolkovanie-vs-01
+  и tumabekov-2016-np-vs-01).

@@ -1,0 +1,34 @@
+id: ubigaliev-2018-podsudnost-spor-akcii-supruga-02
+source_id: ubigaliev-2018-podsudnost-korporativnykh-sporov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: о спорах об оспаривании сделок с акциями без согласия супруга
+  anchor: если истец ограничивается требованием о признании сделки купли-продажи акций недействительной
+norms_at_source: []
+concepts:
+- korporativnye-spory
+- soglasie-suprugi-na-otchuzhdenie-doli
+- aktsii
+position_type: practice-review
+thesis: Спор об акциях без согласия супруга корпоративный, пока не заявлен раздел имущества
+position: Убигалиев полагает, что спор об оспаривании продажи акций без согласия супруга остается корпоративным
+  и подсуден экономическому суду, если истец просит только признать сделку недействительной и вернуть
+  акции продавцу. Если же он дополнительно просит признать право собственности на половину акций, то есть
+  выделить долю в совместной собственности, иск логично считать подведомственным суду общей юрисдикции.
+quote:
+  text: то экономический суд примет исковое заявление к производству
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Позиция процессуального характера (подведомственность), высказана как вывод анализа, без ссылки
+  на норму кроме ст. 27 ГПК.

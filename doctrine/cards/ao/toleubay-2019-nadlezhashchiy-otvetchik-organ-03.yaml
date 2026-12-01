@@ -1,0 +1,36 @@
+id: toleubay-2019-nadlezhashchiy-otvetchik-organ-03
+source_id: toleubay-2019-sudebnaya-praktika-kommercheskie-yul
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 3
+  section: Обсуждение, Стороны и предмет иска
+  anchor: правильно при оспаривании решений органов управления
+norms_at_source:
+- act: gk-op
+  article: '37'
+  edition: ред. 2019
+concepts:
+- korporativnye-spory
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: 'Ответчик по иску о решении органа: само юридическое лицо'
+position: 'Авторы считают неверным указывать ответчиком акционеров, инициировавших собрание, или орган
+  (общее собрание, совет директоров): органы не являются субъектами гражданского оборота. Надлежащий ответчик
+  при оспаривании решений органов управления: само юридическое лицо, участников можно привлечь третьими
+  лицами лишь по ходатайству.'
+quote:
+  text: правильно при оспаривании решений органов управления привлекать в качестве надлежащего ответчика
+    само юридическое лицо
+  page: PDF 3
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Печатный номер страницы журнала 72. Авторы сознательно не вдаются в теорию и мнения ученых.

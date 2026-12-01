@@ -1,0 +1,31 @@
+id: nusipzhanov-2024-uchet-blokcheyn-01
+source_id: nusipzhanov-2024-tokenized-shares
+evidence: primary
+reported_in: null
+locator:
+  page: 6
+  section: Обсуждение (возможность применения системы Stock Treasury в Казахстане)
+  anchor: вполне возможно и в Казахстане
+norms_at_source: []
+concepts:
+- tsifrovye-aktivy
+position_type: de-lege-ferenda
+thesis: Блокчейн-учет акций вроде Stock Treasury возможен в Казахстане
+position: Авторы считают, что применение в Казахстане системы учета акций на блокчейне, подобной Stock
+  Treasury (штат Делавэр), вполне возможно, но потребует значительных инвестиций и регулятивных изменений,
+  убеждения компаний и инвесторов и подготовки специалистов. Преимущества они видят в прозрачности учета,
+  упрощении проверки собственности и снижении операционных затрат.
+quote:
+  text: Применение такой системы учета акций, как Stock Treasury, вполне возможно и в Казахстане.
+  page: 6
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норм РК авторы не называют; регулятивные изменения не конкретизированы.

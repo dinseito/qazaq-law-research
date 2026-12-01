@@ -1,0 +1,43 @@
+id: amangeldy-2025-nasledovanie-01
+source_id: amangeldy-2025-ip-private-law
+evidence: primary
+reported_in: null
+locator:
+  page: 7
+  section: Discussion (inheritance law)
+  anchor: exclusive rights act as the subject of inheritance
+norms_at_source:
+- act: gk-osch
+  article: '1040'
+  point: '2'
+  edition: ред. 2025
+- act: gk-osch
+  article: '965'
+  point: '1'
+  edition: ред. 2025
+- act: gk-op
+  article: '115'
+  edition: ред. 2025
+concepts:
+- intellektualnaya-sobstvennost
+- nasledovanie
+position_type: interpretation
+thesis: Исключительные права наследуются, личные неимущественные права автора нет
+position: Автор выводит из п. 2 ст. 1040 ГК, что исключительные права могут быть предметом наследования,
+  относя их к имущественным правам со ссылкой на ст. 115 ГК. Личные неимущественные права автора она,
+  напротив, считает не входящими в наследственную массу, поскольку они неотчуждаемы и непередаваемы.
+quote:
+  text: exclusive rights act as the subject of inheritance and inheritance law
+  page: 7
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы специальных законов (об авторском праве, Патентный закон и др.), которые автор приводит,
+  в norms_at_source не включены.

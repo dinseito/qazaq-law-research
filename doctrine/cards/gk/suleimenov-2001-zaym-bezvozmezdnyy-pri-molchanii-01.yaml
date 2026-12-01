@@ -1,0 +1,37 @@
+id: suleimenov-2001-zaym-bezvozmezdnyy-pri-molchanii-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 36. Заем
+  anchor: отсутствие упоминания о нем в договоре означает
+norms_at_source:
+- act: gk-osch
+  article: '718'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-zaima
+- vozmezdnost-dogovora
+position_type: interpretation
+thesis: Денежный заем без условия о вознаграждении считается безвозмездным
+position: Авторы указывают, что ст.718 ГК не отвечает на вопрос о последствиях молчания договора денежного
+  займа о вознаграждении, и объясняют пробел историей подготовки проекта, где норму о ставке рефинансирования
+  исключили. Отвечая по существу, они полагают, что отсутствие упоминания означает безвозмездность денежного
+  займа. Начисление вознаграждения на вознаграждение как императивное правило они отвергают, допуская
+  его по договору.
+quote:
+  text: означает, что денежный заем был предоставлен на безвозмездной основе
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Дано к редакции ГК 1999 года; сопоставлять с позднейшими редакциями ст.718 нужно отдельно.

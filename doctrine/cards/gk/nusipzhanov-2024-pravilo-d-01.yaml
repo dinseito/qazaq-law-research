@@ -1,0 +1,33 @@
+id: nusipzhanov-2024-pravilo-d-01
+source_id: nusipzhanov-2024-tokenized-shares
+evidence: primary
+reported_in: null
+locator:
+  page: 6
+  section: Обсуждение (правило D Закона США о ценных бумагах 1933 г.)
+  anchor: Принципы, заложенные в правиле D, могут служить
+norms_at_source: []
+concepts:
+- tsifrovye-aktivy
+position_type: de-lege-ferenda
+thesis: Принципы правила D могут стать основой регулирования токенизации акций в РК
+position: 'Авторы полагают, что принципы освобождения от регистрации по правилу D США могут служить основой
+  регуляторного фреймворка для токенизации акций в Казахстане. Аналогичный механизм, по их мнению, мог
+  бы упростить привлечение инвестиций, но требует аккуратного подхода регуляторов: нужно сбалансировать
+  поддержку инноваций и защиту инвесторов.'
+quote:
+  text: Принципы, заложенные в правиле D, могут служить основой для создания регуляторного фреймворка
+  page: 6
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Заимствование иностранной модели; норм РК авторы не называют. Закон США о ценных бумагах 1933
+  г. и правило D в norms_at_source не включены. Номера страниц в карточке: страницы PDF (печатная с. =
+  с. PDF + 64).'

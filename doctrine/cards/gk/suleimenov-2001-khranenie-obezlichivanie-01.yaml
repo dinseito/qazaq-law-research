@@ -1,0 +1,37 @@
+id: suleimenov-2001-khranenie-obezlichivanie-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 39. Хранение, §1. Общие положения о хранении
+  anchor: право собственности каждого из них трансформируется
+norms_at_source:
+- act: gk-osch
+  article: '771'
+  point: '1'
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dogovor-khraneniya
+- veshchnye-prava
+- pravo-sobstvennosti-soderzhanie
+position_type: interpretation
+thesis: При хранении с обезличиванием возникает общая долевая собственность
+position: Авторы считают, что при смешении сданных на хранение вещей одного рода и качества право собственности
+  каждого поклажедателя трансформируется в общую долевую собственность, так как собственности на часть
+  однородной массы быть не может. Право собственности поклажедателя восстанавливается с выделением доли
+  в натуре, и по правилам общей долевой собственности следует решать вопрос о риске случайной гибели.
+quote:
+  text: право собственности каждого из них трансформируется в право общей долевой собственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы сопоставляют с ранее действовавшей ст.430 ГК КазССР (переход вещей в собственность хранителя).

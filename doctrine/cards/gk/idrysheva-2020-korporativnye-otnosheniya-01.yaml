@@ -1,0 +1,31 @@
+id: idrysheva-2020-korporativnye-otnosheniya-01
+source_id: idrysheva-2020-reformirovanie-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Предмет гражданско-правового регулирования
+  anchor: включении корпоративных отношений в предмет правового регулирования ГК РК
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: de-lege-ferenda
+thesis: Корпоративные отношения следует включить в предмет регулирования ГК РК
+position: 'Автор предлагает включить корпоративные отношения в предмет регулирования ГК РК и закрепить
+  нормы о корпорациях: с 2008 г. в процессуальном законодательстве есть институт корпоративных споров,
+  тогда как в материальном праве не определены ни понятие корпораций, ни их субъекты, ни виды корпоративных
+  отношений. Она ссылается на опыт России и признает, что среди ученых есть и противоположные позиции.'
+quote:
+  text: не регламентированы ни понятие корпораций, ни их субъекты, ни виды корпоративных отношений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сноски автора на литературу в тексте нумеруются иначе, чем список, поэтому ее источники не карточены.

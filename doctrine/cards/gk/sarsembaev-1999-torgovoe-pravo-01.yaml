@@ -1,0 +1,32 @@
+id: sarsembaev-1999-torgovoe-pravo-01
+source_id: sarsembaev-1999-mtp
+evidence: secondary-paraphrase
+reported_in:
+  source_id: suleimenov-2021-t6
+  page: 18
+locator:
+  page: 18
+  section: '55.2. Предмет международного частного права: основные признаки'
+  anchor: М.А. Сарсембаев под международным торговым правом понимает
+norms_at_source: []
+concepts:
+- mchp-ponyatie
+position_type: definition
+thesis: Международное торговое право есть симбиоз публичного и частного международного права
+position: По изложению Сулейменова, М.А. Сарсембаев определяет международное торговое право как совокупность
+  конвенциальных и обычных норм, регулирующих международные торговые отношения, и считает его симбиозом
+  элементов международного публичного и международного частного права. Сулейменов добавляет, что в этом
+  подходе явно просматриваются признаки теории lex mercatoria, хотя сам автор ее не упоминает.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страницы первоисточника по сноске Сулейменова: С. 6-7 (с. 18 тома). Оценка Сулейменова о lex mercatoria
+  добавлена им, не Сарсембаевым.'

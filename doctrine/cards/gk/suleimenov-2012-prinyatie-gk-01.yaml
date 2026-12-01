@@ -1,0 +1,31 @@
+id: suleimenov-2012-prinyatie-gk-01
+source_id: suleimenov-2012-kak-sozdavalsya-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Как принимали Гражданский кодекс, и его значение
+  anchor: Я считаю своевременным и правильным
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: legislative-history
+thesis: Принятие ГК частями и в спешке было своевременным и правильным
+position: Сулейменов считает своевременным и правильным, что ГК был принят быстро и частями (Общая часть
+  27.12.1994), хотя из-за спешки были допущены ошибки, которые выявляются и исправляются позднее. Принятие
+  кодекса тогда он называет необходимым для успеха правовой реформы.
+quote:
+  text: Я считаю своевременным и правильным, что мы поторопились с принятием этого кодекса.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Мемуарно-публицистический текст 2012 г.; позиция оценочная, одного из руководителей разработки
+  ГК.

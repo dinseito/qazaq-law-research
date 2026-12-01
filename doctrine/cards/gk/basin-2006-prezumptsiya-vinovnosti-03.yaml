@@ -1,0 +1,37 @@
+id: basin-2006-prezumptsiya-vinovnosti-03
+source_id: basin-2006-vina
+evidence: primary
+reported_in: null
+locator:
+  page: 322
+  section: Понятие вины в гражданском праве
+  anchor: презумпция виновности нарушителя
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '1'
+  edition: ред. 2006
+concepts:
+- prezumptsiya-vinovnosti
+position_type: interpretation
+thesis: В гражданских обязательствах действует презумпция виновности нарушителя
+position: Басин, противопоставляя уголовному праву, утверждает, что при нарушении гражданского обязательства
+  нарушитель предполагается виновным в силу самого факта нарушения, пока не докажет, что принял все зависящие
+  меры. Кредитору достаточно доказать нарушение и убытки; вина кредитором доказывается лишь в исключительных
+  случаях. Он различает факт нарушения и вину в нарушении и подчеркивает, что степень вины служит основанием,
+  но не мерилом объема ответственности.
+quote:
+  text: в сфере гражданских обязательств действует презумпция виновности нарушителя
+  page: 322
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор в тексте ссылается на ст. 259 ГК РК там, где по контексту имеется в виду ст. 359 (опечатка
+  автора). Статья написана до 2003 г.

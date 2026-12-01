@@ -1,0 +1,4085 @@
+# Реестр источников. На каждый источник ссылаются карточки через source_id.
+# access: open | free-view | captcha | closed | not-checked
+# host:   publisher | author | university | aggregator | unknown
+
+- id: suleimenov-2021-t4
+  type: monograph
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданское право Республики Казахстан: опыт теоретического исследования. Монография в 6 томах. Том 4'
+  publisher: 'Алматы: Казахстанский Международный Арбитраж'
+  year: 2021
+  pages: 352 с.
+  isbn: 978-601-275-634-0
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2021 г.
+  page_numbering: номера страниц в карточках совпадают с печатными номерами книги
+  urls:
+  - url: https://grant.cu.edu.kz/grant/wp-content/uploads/2015/06/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-8_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%9C._%D0%93%D0%9F-%D1%82%D0%BE%D0%BC-4.pdf
+    host: university
+    access: open
+    checked_at: 2026-11-29
+
+- id: suleimenov-2016-predely
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: Есть ли пределы толкования Верховным Судом норм Гражданского кодекса?
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2016-09-22
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК в редакции до Закона РК от 27.02.2017 № 49-VI
+  page_numbering: 'страниц нет; адрес в карточках: номер раздела статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=37435595
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: klimkin-2019-vestnik-izpi
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Вновь к вопросу об ответственности участников товарищества с ограниченной ответственностью
+  container: Вестник Института законодательства и правовой информации Республики Казахстан
+  year: 2019
+  issue: 3 (57)
+  pages: 109–116
+  language: ru
+  license: CC BY
+  written_to_edition: законодательство на 2019 г.
+  page_numbering: печатные номера страниц журнала
+  urls:
+  - url: https://cyberleninka.ru/article/n/vnov-k-voprosu-ob-otvetstvennosti-uchastnikov-tovarischestva-s-ogranichennoy-otvetstvennostyu
+    host: aggregator
+    access: open
+    checked_at: 2026-11-29
+
+- id: skryabin-2016-dolya
+  type: article
+  authors:
+  - Скрябин С.В.
+  title: 'Доля в уставном капитале товарищества с ограниченной ответственностью как имущество: некоторые вопросы теории и практики по законодательству Республики Казахстан'
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2016-05-25
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2016 г.
+  page_numbering: 'страниц нет; адрес: раздел статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=37720627
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: karagusov-klimkin-2020-citaty
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  - Климкин С.И.
+  title: 'Уставный капитал ТОО и доли в нем: «цитаты самих себя»'
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2020-05-11
+  language: ru
+  license: все права защищены
+  note: Подборка выдержек из ранее опубликованных работ самих авторов, с указанием источника и страницы после каждой выдержки. Карточки ссылаются на исходную работу, а эту статью указывают в reported_in.
+  urls:
+  - url: https://prg.kz/Document/?doc_id=35633101
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: karagusov-2012-pravovoe-polozhenie
+  type: monograph
+  authors:
+  - Карагусов Ф.С.
+  title: Правовое положение коммерческих организаций по законодательству Республики Казахстан
+  publisher: Алматы
+  year: 2012
+  pages: 333 с.
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2012 г.
+  urls:
+  - url: https://prg.kz/Document/?doc_id=37317517
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+    note: Текст открывается частями; место со с. 79 в онлайн-версии не найдено, страница взята из подборки karagusov-klimkin-2020-citaty.
+
+- id: klimkin-2019-zigzagi
+  type: commentary
+  authors:
+  - Климкин С.И.
+  title: Комментарий к нормативному постановлению Верховного Суда Республики Казахстан № 2 от 10 июля 2008 г. «О некоторых вопросах применения законодательства о товариществах с ограниченной и дополнительной ответственностью»
+  container: 'Гражданское право Республики Казахстан: Зигзаги нормотворчества. Алматы: Жеті Жарғы, 2019. 252 с.'
+  year: 2019
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Открытый текст не найден; выдержка известна по подборке karagusov-klimkin-2020-citaty.
+
+- id: klimkin-2016-kommentariy-too
+  type: commentary
+  authors:
+  - Климкин С.И.
+  title: 'Товарищество с ограниченной ответственностью: Комментарий к Закону Республики Казахстан от 22 апреля 1998 года. 2-е изд.'
+  publisher: 'Алматы: Юрист'
+  year: 2016
+  language: ru
+  license: все права защищены
+  urls:
+  - url: https://prg.kz/document/?doc_id=38470572
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+    note: 'Онлайн-версия без печатных страниц. Книга состоит из частей: комментарий к Закону, комментарий к НП ВС № 2, статьи автора; часть выбирается по оглавлению (#sub_id).'
+  note: Библиографические данные по сноске в suleimenov-2021-t4, с. 238.
+
+- id: didenko-nesterova-2003-vybytie
+  type: article
+  authors:
+  - Диденко А.Г.
+  - Нестерова Е.В.
+  title: Порядок и последствия выбытия участника из хозяйственного товарищества
+  container: 'Гражданское законодательство: Статьи. Комментарии. Практика. Вып. 18. Алматы, 2003. С. 66–89'
+  year: 2003
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t4, с. 238.
+
+- id: didenko-nesterova-2004-kogda
+  type: article
+  authors:
+  - Диденко А.Г.
+  - Нестерова Е.В.
+  title: Когда же все-таки возникает право на долю в хозяйственном товариществе у ее приобретателя?
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Вып. 20. Алматы, 2004. С. 260–268
+  year: 2004
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t4, с. 238.
+
+- id: didenko-2016-nichtozhnye
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: О понятии ничтожных и оспоримых сделок
+  container: 'Гражданское законодательство. Статьи. Комментарии. Практика. Вып. 45 / Под ред. К.А. Мами, А.Г. Диденко. Алматы: Раритет, 2016. С. 15–16'
+  year: 2016
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 1 в suleimenov-2016-predely.
+
+- id: tumabekov-2016-np-vs
+  type: article
+  authors:
+  - Тумабеков Д.А.
+  title: Нормативное постановление Верховного Суда Республики Казахстан как уникальный механизм судебной практики и совершенствовании закона
+  container: zakon.kz
+  year: 2016
+  language: ru
+  license: все права защищены
+  urls:
+  - url: https://www.zakon.kz/4817215-normativnoe-postanovlenie-verkhovnogo.html
+    host: aggregator
+    access: closed
+    checked_at: 2026-11-29
+    note: Страница возвращает 404. В сносках давать ссылку на источник цитирования (suleimenov-2016-predely).
+  note: Ссылка приведена в suleimenov-2016-predely.
+
+- id: didenko-via-skryabin
+  type: unknown
+  authors:
+  - Диденко А.Г.
+  title: '[работа А.Г. Диденко о правовой природе доли в ТОО; библиографические данные в сноске 16 статьи skryabin-2016-dolya, на prg.kz сноска не раскрыта]'
+  language: ru
+  license: все права защищены
+  urls: []
+
+- id: karagusov-2020-osnovy
+  type: textbook
+  authors:
+  - Карагусов Ф.С.
+  title: Основы корпоративного (акционерного) законодательства Республики Казахстан. Учебное пособие. 3-е изд., доп.
+  publisher: 'Алматы: Каспийский общественный университет'
+  year: 2020
+  pages: 205 с.
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Открытый текст не найден; выдержка известна по подборке karagusov-klimkin-2020-citaty.
+
+- id: pokrovskiy-2000-obekty-prav
+  type: textbook-chapter
+  authors:
+  - Покровский Б.В.
+  title: Объекты гражданских прав (глава)
+  container: 'Гражданское право: Учеб. (акад. курс) / Отв. ред. М.К. Сулейменов, Ю.Г. Басин. Алматы, 2000. С. 228'
+  year: 2000
+  pages: '228'
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК (Общая часть) в редакции 2000 г.
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t4, с. 181-182.
+
+- id: didenko-2014-nachalo-davnosti
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Начало течения срока исковой давности
+  container: 'Гражданское законодательство. Статьи. Комментарии. Практика. Вып. 43. Алматы: Раритет, Институт правовых исследований и анализа, 2014. С. 164'
+  year: 2014
+  pages: 159-160, 164
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК в редакции 2014 г.
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t4, с. 205, 209.
+
+- id: bazarbaev-2007-komm-gk-180
+  type: commentary
+  authors:
+  - Базарбаев Б.Б.
+  title: Комментарий к статье 180 ГК РК
+  container: 'Гражданский кодекс Республики Казахстан (Общая часть): Комментарий (постатейный). В 2 кн. 3-е изд. / Отв. ред. М.К. Сулейменов. Алматы, 2007. Кн. 1. С. 568-569'
+  year: 2007
+  pages: 568-569
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК в редакции 2007 г.
+  urls: []
+  note: Авторство комментария к гл. 7 указано в suleimenov-2021-t4, с. 219; библиография по сноске там же.
+
+- id: skryabin-2016-vindikatsiya-restitutsiya
+  type: article
+  authors:
+  - Скрябин С.В.
+  title: Соотношение виндикации и реституции в гражданском праве Казахстана
+  container: 'Рольф Книппер и частное право постсоветских стран. Рольфу Книперу Liber amicorum. Алматы: Дәуір кітап, 2016'
+  year: 2016
+  pages: с. 266 (цитируемая страница)
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2016 г.
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t4, с. 342.
+
+- id: shiktybaev-2001-deliktnye-obyazatelstva
+  type: textbook
+  authors:
+  - Шиктыбаев Т.Т.
+  title: 'Деликтные обязательства: Учебное пособие. В 2 частях. Часть 1'
+  publisher: 'Алматы: ТОО Изд. Норма К'
+  year: 2001
+  pages: цитируемые страницы 145-146
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2001 г.
+  urls: []
+  note: Библиографические данные по сноскам в suleimenov-2021-t4, с. 334 и 338.
+
+- id: suleimenov-2021-t5
+  type: monograph
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданское право Республики Казахстан: опыт теоретического исследования. Монография в 6 томах. Том 5'
+  publisher: 'Алматы: Казахстанский Международный Арбитраж'
+  year: 2021
+  pages: 384 с.
+  isbn: 978-601-275-634-0
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2021 г.
+  page_numbering: номера страниц в карточках совпадают с печатными номерами книги
+  urls:
+  - url: https://grant.cu.edu.kz/grant/wp-content/uploads/2015/06/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-9_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2_%D0%93%D0%9F-%D0%A2%D0%BE%D0%BC5.pdf
+    host: university
+    access: open
+    checked_at: 2026-11-29
+  note: На с. 2 указано 384 с. и ISBN 978-601-275-634-0 (ISBN серии), также строка «Т. 5-2021-392 с.» и ISBN 978-601-80855-1-2 (вероятно ISBN тома); расхождение в объеме в самом издании, проверить по печатному экземпляру.
+
+- id: shiktybaev-2016-semantika
+  type: article
+  authors:
+  - Шиктыбаев Т.Т.
+  title: О правовой природе и семантике недействительной и оспоримой сделок
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2016-06-02
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК в редакции до 10.03.2017 (прежняя ст. 157 ГК)
+  page_numbering: 'страниц нет; адрес в карточках: раздел статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=33879536
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: danabaev-2016-nedeystvitelnost
+  type: article
+  authors:
+  - Данабаев Т.
+  title: К вопросу о недействительности сделок и применении судами последствий их недействительности
+  container: ИС «Параграф» (prg.kz), авторская статья (юридический блог @KazYurist)
+  date: 2016-09-06
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК в редакции до 10.03.2017 (прежняя ст. 157 ГК); НП ВС от 07.07.2016 № 6 в первоначальной редакции
+  page_numbering: 'страниц нет; заголовков нет; адрес в карточках: часть статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=38204667
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: suleimenov-2024-poroki-voli
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: Основание недействительности сделки, связанные с пороками воли при ее заключении
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2024-06-22
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2024 г. (п. 8, 9 ст. 159 ГК в нумерации автора)
+  page_numbering: 'страниц нет; заголовков нет; адрес в карточках: часть статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=39642015
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: suleimenov-2008-dogovor
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: 'Договор в гражданском праве: проблемы теории и практики'
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2008-07-19
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2008 г.
+  page_numbering: 'страниц нет; адрес в карточках: подзаголовок статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=30194135
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: basin-1996-sdelki
+  type: book
+  authors:
+  - Басин Ю.Г.
+  title: 'Сделки: Учебное пособие'
+  publisher: Алматы
+  year: 1996
+  pages: С. 24-25 (по сноске)
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 3 в shiktybaev-2016-semantika; издательство в сноске не указано. Книга написана к ГК 1994 г.
+
+- id: nesterova-nd-normativnoe-zakreplenie
+  type: article
+  authors:
+  - Нестерова Е.В.
+  title: Проблемы нормативного закрепления ничтожных и оспоримых сделок в законодательстве Республики Казахстан
+  container: ИС «Параграф» / zakon.kz
+  year: null
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноскам 2 и 5 в danabaev-2016-nedeystvitelnost; год в сноске не указан.
+
+- id: karagusov-nd-zapiska-np-vs
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: Записка о нормативных постановлениях Верховного Суда Республики Казахстан
+  container: ИС «Параграф» / zakon.kz
+  year: null
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 7 в danabaev-2016-nedeystvitelnost; год в сноске не указан.
+
+- id: karagusov-2011-osnovy-korp-prava
+  type: monograph
+  authors:
+  - Карагусов Ф.С.
+  title: Основы корпоративного права и корпоративное законодательство Республики Казахстан. Издание второе, дополненное
+  publisher: 'Алматы: Бастау'
+  year: 2011
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2011 г.
+  urls: []
+  note: Библиография по сноске 1 статьи Климкина «Корпорации и корпоративное право в Казахстане» (ЮРИСТ, 2011, № 7), перепечатанной в klimkin-2016-kommentariy-too. Оригинал не проверялся.
+
+- id: didenko-2004-raspredelenie-dokhoda
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Распределение чистого дохода между участниками хозяйственного товарищества
+  container: 'Гражданское законодательство. Статьи. Комментарии. Практика. Вып. 19 / Отв. ред. А.Г. Диденко. Алматы: ЮРИСТ'
+  year: 2004
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2004 г.
+  urls: []
+  note: Библиография по сноске 2 статьи Климкина «О распределении чистого дохода между участниками ТОО» (ЮРИСТ, 2004, № 5), перепечатанной в klimkin-2016-kommentariy-too. Оригинал не проверялся.
+
+- id: didenko-2018-usloviya-predvaritelnogo-dogovora
+  type: chapter
+  authors:
+  - Диденко А.Г.
+  title: Условия предварительного договора и их значение
+  container: 'Гражданское законодательство: Статьи. Комментарии. Практика. Алматы: Каспийский университет, 2018'
+  year: 2018
+  pages: 26-27
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК, редакция на 2018 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=35300911
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: basin-2003-izbrannye-trudy
+  type: collection-chapter
+  authors:
+  - Басин Ю.Г.
+  title: 'Избранные труды по гражданскому праву (по сноске Сулейменова: Избранные произведения по гражданскому праву)'
+  publisher: 'Алматы: АЮ-ВШП Әділет, НИИ частного права КазГЮУ'
+  year: 2003
+  pages: 551-553 (по сноске Сулейменова); раздел 528-570
+  language: ru
+  license: все права защищены
+  written_to_edition: жилищные правоотношения (изложено в 1963 г.)
+  urls: []
+
+- id: didenko-nd-ulgi
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Ульге – один из путей укрепления судебной власти
+  container: ИС «Параграф» (online.zakon.kz), электронная публикация
+  year: null
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 2 на с. 84 в suleimenov-2021-t4; год и выпуск в сноске не указаны.
+
+- id: basin-2000-yur-litsa
+  type: textbook
+  authors:
+  - Басин Ю.Г.
+  title: 'Юридические лица по гражданскому законодательству Республики Казахстан: Учебное пособие. Издание 2-е'
+  publisher: 'Алматы: ВШП «Әділет»'
+  year: 2000
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК в редакции на 2000 г.
+  urls: []
+  note: Библиография по сноске в suleimenov-2021-t5, с. 124 (С. 26). Открытый текст не проверялся.
+
+- id: didenko-nesterova-2007-pravovaya-priroda
+  type: article
+  authors:
+  - Диденко А.Г.
+  - Нестерова Е.В.
+  title: Правовая природа контрактов на недропользование и инвестиционных контрактов
+  container: 'Гражданское законодательство. Статьи. Комментарии. Практика. Вып. 29 / Под ред. Диденко А.Г. Алматы: Раритет, Институт правовых исследований и анализа, 2007. С. 186–217'
+  year: 2007
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t5, с. 194.
+
+- id: bikebaev-2004-spory
+  type: article
+  authors:
+  - Бикебаев А.
+  title: О спорах представителей публичного и частного права
+  container: Юрист. 2004. № 10. С. 59
+  year: 2004
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске в suleimenov-2021-t5, с. 253.
+
+- id: suleimenov-2021-t6
+  type: monograph
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданское право Республики Казахстан: опыт теоретического исследования. Монография в 6 томах. Том 6. Часть третья. Практическая. Раздел 6. Международное частное право и процессуальное право'
+  publisher: 'Алматы: Казахстанский Международный Арбитраж'
+  year: 2021
+  pages: 312 с.
+  isbn: 978-601-80855-2-9 (т. 6); 978-601-275-634-0 (общ.)
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2021 г.
+  page_numbering: номера страниц в карточках совпадают с печатными номерами книги
+  urls:
+  - url: https://grant.cu.edu.kz/grant/wp-content/uploads/2015/06/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-10_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2_%D0%93%D0%9F-%D0%A2%D0%BE%D0%BC-6.pdf
+    host: university
+    access: open
+    checked_at: 2026-11-29
+
+- id: sarsembaev-1999-mtp
+  type: textbook
+  authors:
+  - Сарсембаев М.А.
+  title: 'Международное торговое право: Учебное пособие'
+  publisher: 'Алматы: Ғылым'
+  year: 1999
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  page_numbering: 'страницы по сноске Сулейменова М.К. (т. 6, с. 18): С. 6-7; сам источник не просматривался'
+  urls: []
+
+- id: sarsembaev-1998-mchp
+  type: textbook
+  authors:
+  - Сарсембаев М.А.
+  title: 'Международное частное право: Учебное пособие. 2-е изд.'
+  publisher: Алматы
+  year: 1998
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  page_numbering: 'страницы по сноске Сулейменова М.К. (т. 6, с. 27): С. 9; сам источник не просматривался'
+  urls: []
+
+- id: suleimenov-2015-gk-proshloe-nastoyashchee-budushchee
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданский кодекс Республики Казахстан: прошлое, настоящее, будущее'
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2015-10-15
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2015 г.
+  page_numbering: 'страниц нет; адрес: раздел статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=35197760
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: karagusov-2022-modernizatsiya
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: 'Модернизация корпоративного законодательства Республики Казахстан: законодательные основы для корпоративной структуры товарищества с ограниченной ответственностью и соглашений участников (значимость правовой определенности)'
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2022-03-04
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2022 г.
+  page_numbering: 'страниц нет; адрес: раздел статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=38712358
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: klimkin-2012-korporatsii
+  type: article
+  authors:
+  - Климкин С.И.
+  title: 'Корпорации и корпоративное право в Казахстане: Что включают в себя эти понятия'
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: 2012-01-05
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2012 г.
+  page_numbering: 'страниц нет; адрес: раздел статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=31101609
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: klimkin-2010-yurist-too
+  type: article
+  authors:
+  - Климкин С.И.
+  title: И за державу обидно, и за ТОО
+  container: ЮРИСТ, 2010, № 3
+  year: 2010
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2010 г.
+  urls: []
+  note: 'Библиография по подборке karagusov-klimkin-2020-citaty. Внутри статьи воспроизведен материал автора 1997 г. «Упрощение регистрации малого предпринимательства: слишком хорошо - тоже плохо» (не публиковался ранее). Страницы журнала неизвестны.'
+
+- id: zhanaydarov-2000-gp-t1
+  type: textbook
+  authors:
+  - Жанайдаров И.У.
+  title: Гражданское право. Том 1. Учебник для вузов (академический курс) / Отв. ред. М.К. Сулейменов, Ю.Г. Басин
+  publisher: 'Алматы: КазГЮА'
+  year: 2000
+  pages: 704 с.
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2000 г.
+  urls: []
+  note: Авторство фрагмента (с. 131-132) указано Климкиным в klimkin-2012-korporatsii, ссылка [3]; сам учебник не проверялся.
+
+- id: basin-kolupaev-2004-too
+  type: textbook-chapter
+  authors:
+  - Басин Ю.Г.
+  - Колупаев И.А.
+  title: Глава 4. § 3 «Товарищество с ограниченной ответственностью»
+  container: Субъекты гражданского права / Отв. ред. М.К. Сулейменов. Алматы, 2004
+  year: 2004
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2004 г.
+  urls: []
+  note: Библиография по списку литературы в skryabin-2016-dolya; текст сносок в HTML-версии не сохранился, страница неизвестна.
+
+- id: klimkin-2013-komm-zakon-too
+  type: commentary
+  authors:
+  - Климкин С.И.
+  title: Комментарий к Закону Республики Казахстан от 22 апреля 1998 года № 220-I «О товариществах с ограниченной и дополнительной ответственностью» (2013)
+  container: PRG. (Параграф), онлайн-публикация; в выборке просмотрены комментарии к статьям 1–5 Закона
+  date: '2012-04-27'
+  year: 2013
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон о ТОО по состоянию на 2013 г. (в заголовке указано «(2013)», на странице стоит дата 27.04.2012)
+  page_numbering: печатных страниц нет; указывать статью комментария, пункт и опорную фразу
+  urls:
+  - url: https://prg.kz/Document/?doc_id=31162727
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: klimkin-2018-too-menshe-khuzhe
+  type: article
+  authors:
+  - Климкин С.И.
+  title: 'Товарищество с ограниченной ответственностью: чем дальше, тем меньше и хуже'
+  container: PRG. (Параграф), онлайн-публикация (место первой публикации в тексте не указано)
+  date: '2018-02-28'
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон о ТОО по состоянию на февраль 2018 г. (изменен 28 законами, в том числе Законом от 29.03.2016 № 479-V)
+  page_numbering: печатных страниц нет; указывать раздел (нумерация 1–6 в тексте) и опорную фразу
+  urls:
+  - url: https://prg.kz/Document/?doc_id=34511353
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: klimkin-2025-38-zakon-too
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Тридцать восьмым законом поправлен Закон о ТОО
+  container: PRG. (Параграф), онлайн-публикация
+  date: '2025-01-17'
+  year: 2025
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон о ТОО в редакции после Закона от 05.07.2024 № 115-VIII (38-й изменяющий закон)
+  page_numbering: печатных страниц нет; указывать раздел (нумерация 1–4 в тексте) и опорную фразу
+  urls:
+  - url: https://prg.kz/Document/?doc_id=38267803
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+
+- id: sholanov-2016-korp-otnosheniya-ch2
+  type: article
+  authors:
+  - Шоланов Н.
+  title: О некоторых вопросах корпоративных отношений (часть 2)
+  container: Эксперт Казахстан
+  date: '2016-04-29'
+  year: 2016
+  issue: '7'
+  pages: 26–27
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на апрель 2016 г.
+  page_numbering: онлайн-копия на PRG без печатных страниц; печатные страницы журнала (26–27) на копии не размечены
+  urls:
+  - url: https://prg.kz/Document/?doc_id=37645209
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+  note: 'Автор: Нурлан Шоланов, партнер юридической фирмы AEQUITAS. Первая часть опубликована в февральском номере (в выборку не входила).'
+
+- id: lobkov-2006-ustavnyy-kapital-doli
+  type: article
+  authors:
+  - Лобков А.
+  title: 'Уставный капитал и доли участников ТОО: формирование и использование'
+  container: Деловой еженедельник «Бизнес Путеводитель» (по тексту источника), онлайн-копия на PRG. (Параграф)
+  date: '2006-12-25'
+  year: 2006
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на конец 2006 г. (МРП 1030 тенге, до изменений Закона о ТОО Законом о нулевом уставном капитале)
+  page_numbering: печатных страниц нет; указывать раздел и опорную фразу
+  urls:
+  - url: https://prg.kz/Document/?doc_id=30081773
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+  note: 'Автор: Анатолий Лобков, юрист-аудитор, эксперт по бизнесу (практик, не академический автор).'
+
+- id: didenko-2020-o-tolkovanii-sdelok
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: О толковании сделок
+  container: 'Гражданское законодательство: Статьи. Комментарии. Практика. Вып. 59. Алматы: Адвокатская контора MC Green & partners'
+  year: 2020
+  pages: с. 55-56
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  notes: Библиография по сноске 2 на с. 146 книги suleimenov-2021-t4; оригинал не проверялся.
+
+- id: karagusov-nd-pravovoy-rezhim-deneg
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О правовом режиме денег в качестве одного из основных видов объектов гражданских прав, создании национальной платежной системы и контроле рынка криптовалют
+  container: zakon.kz (электронная публикация)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  notes: Библиография по сноске 1 на с. 162 книги suleimenov-2021-t4 (только название и URL https://www.zakon.kz/5016187-o-pravovom-rezhime-deneg-v-kachestve.html, год в сноске не указан); оригинал не проверялся.
+
+- id: didenko-kenzhebaeva-nd-pravovoy-rezhim-nacfonda
+  type: article
+  authors:
+  - Диденко А.Г.
+  - Кенжебаева А.Т.
+  title: Правовой режим Национального фонда Республики Казахстан
+  container: online.zakon.kz (электронная публикация)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  notes: Библиография по сноске 2 на с. 158 книги suleimenov-2021-t4 (название и URL https://online.zakon.kz/Document/?doc_id=30076980, год в сноске не указан); оригинал не проверялся.
+
+- id: didenko-2006-poznanie
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: О познании правовой действительности
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 7–20
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: didenko-2006-otsenochnye
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Оценочные понятия в гражданском законодательстве
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 21–44
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: greshnikov-2006-gk-obshchaya-chast
+  type: article
+  authors:
+  - Грешников И.П.
+  title: Гражданский кодекс Республики Казахстан (значение, характеристика Общей части)
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 45–64
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: didenko-2006-obeshchanie
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Понятие «обещание» в гражданском праве
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 65–81
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: basin-2006-printsipy
+  type: article
+  authors:
+  - Басин Ю.Г.
+  title: Принципы гражданского законодательства
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 82–91
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: basin-2006-operativnye-sanktsii
+  type: article
+  authors:
+  - Басин Ю.Г.
+  - Диденко А.Г.
+  title: Оперативные санкции как средство защиты гражданских прав
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 92–99
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: bazarbaev-2006-moralnyy-vred
+  type: article
+  authors:
+  - Базарбаев Б.Б.
+  title: Возмещение морального вреда по законодательству Республики Казахстан
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 100–118
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: karpushina-2006-bezvestnoe-otsutstvie
+  type: article
+  authors:
+  - Карпушина Т.
+  title: Признание гражданина безвестно отсутствующим. Объявление гражданина умершим
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 200–212
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: klimkin-2006-doli-uchastnikov
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Доли участников в уставном капитале товарищества с ограниченной ответственностью
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 213–219 (обработаны с. 213–216)
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006
+  page_numbering: печатные номера страниц сборника (совпадают с номерами страниц PDF); ISBN 9965-620-13-X (с. 2)
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: klimkin-2002-sostoyanie-gz
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Некоторые вопросы состояния гражданского законодательства Республики Казахстан на современном этапе
+  container: Гражданское законодательство Республики Казахстан. Статьи. Комментарии. Практика. Вып. 13
+  publisher: Алматы
+  year: 2002
+  pages: 70–71 (по сноске на с. 50 сборника 2006 г.)
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске 1 на с. 50 в greshnikov-2006-gk-obshchaya-chast; сам текст не просмотрен.
+
+- id: ikhsanov-2000-kommentariy-gl47
+  type: commentary
+  authors:
+  - Ихсанов У.К.
+  title: Комментарий к главе 47 ГК РК «Обязательства, возникающие вследствие причинения вреда»
+  container: 'Гражданский кодекс Республики Казахстан. Особенная часть. Комментарий. Алматы: Жеті-Жарғы'
+  year: 2000
+  pages: 585 (по сноске 1 на с. 109 сборника 2006 г.)
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске на с. 109 в bazarbaev-2006-moralnyy-vred (в сноске на с. 100 та же глава дана с датой 2001 и страницами 561–585); сам текст не просмотрен.
+
+- id: sarsenov-2006-ipotechnye-svidetelstva
+  type: article
+  authors:
+  - Сарсенов Н.Г.
+  title: Ипотечные и складские свидетельства как ценные бумаги
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 220–238
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: klimkin-2006-otgranichenie-sdelok
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Отграничение сделок от действий неюридического характера
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 239–244
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: rashidova-2006-predstavitelstvo
+  type: article
+  authors:
+  - Рашидова З.Ш.
+  title: Понятие и субъекты представительства
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 245–258
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: skryabin-2006-veshchnoe-pravo
+  type: article
+  authors:
+  - Скрябин С.В.
+  title: Понятие и система вещного права
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 259–277
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: nesterova-2006-gossobstvennost
+  type: article
+  authors:
+  - Нестерова Е.В.
+  title: Правовой режим государственной собственности
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 278–295
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: kireeva-2006-negatornyy-isk
+  type: article
+  authors:
+  - Киреева Т.Т.
+  - Климкин С.И.
+  title: Негаторный иск
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 296–302
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: bratus-2006-zalog-prav
+  type: article
+  authors:
+  - Братусь Д.А.
+  title: Залог имущественных прав
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 303–317
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: basin-2006-vina
+  type: article
+  authors:
+  - Басин Ю.Г.
+  title: Вина как условие ответственности за нарушение обязательства
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 318–328
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: didenko-2006-kategoriya-dogovora
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Категория договора, ее место и значение в постсоветском праве
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 367–381
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: didenko-2006-eskro
+  type: article
+  authors:
+  - Диденко А.Г.
+  - Хёрши Дж.
+  title: Договор escrow (эскро)
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 382–393
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: didenko-2006-predvaritelnyy-dogovor
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Предварительный договор
+  container: 'Гражданское право. Сборник статей. Общая часть. Учебное пособие / Гл. ред. А.Г. Диденко. Алматы: Нур-пресс, 2006'
+  year: 2006
+  pages: 394–400
+  isbn: 9965-620-13-X
+  language: ru
+  license: все права защищены
+  written_to_edition: позиция написана к редакции 2006 г. (текст статьи, по внутренним признакам, написан до 2003 г.)
+  page_numbering: номера страниц в карточках совпадают с печатными номерами сборника
+  urls:
+  - url: https://emedia.enu.kz/sites/default/files/index_31.pdf
+    host: university
+    access: open
+    checked_at: '2026-11-29'
+
+- id: karagusov-2000-dolgovye-bumagi
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: Негосударственные долговые ценные бумаги в Республике Казахстан
+  container: Алматы, 2000
+  year: 2000
+  pages: С. 30
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске 1 на с. 220 сборника; издательство в сноске не указано.
+
+- id: zhaylin-2001-grazhdanskoe-pravo-t2
+  type: article
+  authors:
+  - Жайлин Г.А.
+  title: Гражданское право. Учебник (часть Особенная). Т. II
+  container: Алматы, 2001
+  year: 2001
+  pages: С. 314
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске 1 на с. 232 сборника; издательство не указано.
+
+- id: basin-2002-kontseptualnye-izmeneniya-gk
+  type: article
+  authors:
+  - Басин Ю.Г.
+  title: О необходимости концептуальных изменений ГК РК
+  container: 'Гражданское законодательство Республики Казахстан. Выпуск 14 / Под ред. А.Г. Диденко. Астана: ЗАО «Институт законодательства Республики Казахстан»'
+  year: 2002
+  pages: С. 37–38
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноскам 2 (с. 239) и 1 (с. 240) сборника.
+
+- id: didenko-1999-poznanie-pravovoy-deystvitelnosti
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: О познании правовой действительности
+  container: 'Гражданское право: Учеб. пособие / Под ред. А.Г. Диденко. Алматы: КазГЮУ'
+  year: 1999
+  pages: С. 19–20
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске 1 на с. 241 сборника; статья переиздана в этом же сборнике (с. 7).
+
+- id: karagusov-2001-imushchestvennye-prava
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: Имущественные права в системе объектов гражданских прав
+  container: 'Актуальные проблемы современного гражданского права. Том I. Материалы Международной научно-теоретической конференции аспирантов и соискателей, Алматы, 20–21.02.2001 / Отв. ред. М.К. Сулейменов. Алматы: КазГЮА'
+  year: 2001
+  pages: С. 36
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске 2 на с. 303 сборника.
+
+- id: basin-kirilovskaya-2001-bank-zalog
+  type: article
+  authors:
+  - Басин Ю.Г.
+  - Кириловская Е.И.
+  title: Банк – субъект залогового правоотношения
+  container: 'Субъекты гражданского права. Т. 1. Материалы междунар. научно-практич. конф., Алматы, 18–19.06.2001 / Отв. ред. М.К. Сулейменов. Алматы: КазГЮА'
+  year: 2001
+  pages: С. 322–338
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиография по сноске 2 на с. 316 сборника.
+
+- id: suleimenov-2021-yuridicheskie-fakty
+  type: chapter
+  authors:
+  - Сулейменов М.К.
+  title: Эволюция доктрины юридических фактов в постсоветском правовом пространстве (на примере России и Казахстана) (§ 2.2 гл. 2)
+  container: 'Юридические факты и их влияние на отраслевые институты права: проблемы и направления развития: монография / под общ. ред. В.Н. Синюкова, М.А. Егоровой; МГЮА им. О.Е. Кутафина'
+  publisher: 'Москва: Проспект'
+  year: 2021
+  pages: с. 111–140 (по колонтитулам искаженного текста, границы приблизительны); книга 536 с.
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2021 г.; законодательство в книге приведено по состоянию на март 2021 г.
+  page_numbering: номера страниц в карточках – номера страниц PDF-файла выдержки (одна страница PDF = разворот из двух страниц книги); текст PDF искажен шрифтовой кодировкой
+  urls:
+  - url: https://grant.cu.edu.kz/grant/wp-content/uploads/2015/06/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-11_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%9C.%D0%9A.-%D0%AE%D1%80%D0%B8%D0%B4%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B8%D0%B5-%D1%84%D0%B0%D0%BA%D1%82%D1%8B.pdf
+    host: university
+    access: open
+    checked_at: 2026-11-29
+
+- id: suleimenov-2021-transformaciya
+  type: chapter
+  authors:
+  - Сулейменов М.К.
+  title: Трансформация гражданского законодательства России и Казахстана в эпоху цифровизации (§ 3.8 гл. 3)
+  container: 'Трансформация моделей правового регулирования объектов инновационной инфраструктуры в современном праве: российский и зарубежный опыт: монография / под общ. ред. В.В. Блажеева, М.А. Егоровой; МГЮА им. О.Е. Кутафина'
+  publisher: 'Москва: Проспект'
+  year: 2021
+  pages: с. 359–389 (по колонтитулам искаженного текста, границы приблизительны); книга 592 с.
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК с изменениями Закона РК от 25.06.2020 о регулировании цифровых технологий; ГК РФ с изменениями Закона РФ от 18.03.2019
+  page_numbering: номера страниц в карточках – номера страниц PDF-файла выдержки (одна страница PDF = разворот из двух страниц книги); текст PDF искажен шрифтовой кодировкой
+  urls:
+  - url: https://grant.cu.edu.kz/grant/wp-content/uploads/2015/06/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-12_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%9C.%D0%9A.-%D0%A2%D1%80%D0%B0%D0%BD%D1%81%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8F-1.pdf
+    host: university
+    access: open
+    checked_at: 2026-11-29
+
+- id: suleimenov-2020-cifrovizaciya
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: Цифровизация и совершенствование гражданского законодательства (статья вторая, исправленная и откорректированная)
+  container: 'Рекодифікація (оновлення) цивільного законодавства України: концепція, напрями, перспективи: збірник статей і тез Х Міжнародного цивілістичного форуму'
+  publisher: Київ
+  year: 2020
+  pages: с. 15–32 (по оглавлению сборника)
+  language: ru
+  license: все права защищены
+  written_to_edition: проекты закона РК о цифровых технологиях (проект от 28.12.2019); ГК РК до принятия закона 2020 г.
+  page_numbering: номера страниц в карточках – номера страниц PDF-файла выдержки (одна страница PDF = разворот из двух страниц книги); текст PDF искажен шрифтовой кодировкой
+  urls:
+  - url: https://grant.cu.edu.kz/grant/wp-content/uploads/2015/06/%D0%9F%D1%83%D0%B1%D0%BB%D0%B8%D0%BA%D0%B0%D1%86%D0%B8%D1%8F-15_%D0%A1%D1%83%D0%BB%D0%B5%D0%B9%D0%BC%D0%B5%D0%BD%D0%BE%D0%B2-%D0%9C.%D0%9A._%D0%A6%D0%B8%D1%84%D1%80%D0%BE%D0%B2%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D1%8F-1.pdf
+    host: university
+    access: open
+    checked_at: 2026-11-29
+
+- id: basin-mukasheva-2013-uchebnik-t1
+  type: textbook
+  authors:
+  - Басин Ю.Г.
+  - Мукашева К.В.
+  title: 'Гражданское право: учебник для вузов (академический курс). Т. 1'
+  container: отв. ред. М.К. Сулейменов
+  publisher: Алматы
+  year: 2013
+  pages: т. 1, с. 133 (по сноске Сулейменова М.К.)
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  page_numbering: 'источник вторичный: авторство определения (Басин, Мукашева) указано Сулейменовым М.К.; сам учебник не просматривался'
+  urls: []
+
+- id: nusipzhanov-2024-tokenized-shares
+  type: article
+  authors:
+  - Нусипжанов Н.Н.
+  - Кошкинбаева А.С.
+  - Сарина С.А.
+  - Кусаинов Д.О.
+  - Атаханова С.К.
+  title: 'Цифровые (токенизированные) акции: этапы совершенствования гражданского законодательства'
+  container: Вестник КазНУ. Серия юридическая (Journal of Actual Problems of Jurisprudence), Казахский национальный университет им. аль-Фараби, ISSN 1563-0366
+  year: 2024
+  issue: 1 (109)
+  pages: 65–73
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2024 г.
+  page_numbering: 'страницы PDF: с. 1 = печатная с. 65 (печатный номер = номер PDF + 64); в карточках указаны номера PDF'
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/en/article/download/3053/2423/6142
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+  doi: 10.26577/JAPJ202410917
+
+- id: amangeldy-2025-ip-private-law
+  type: article
+  authors:
+  - Амангельды А. (Amangeldy A.)
+  title: Взаимодействие права интеллектуальной собственности с отраслями частного права (Interaction of intellectual property law with branches of private law)
+  container: Вестник КазНУ. Серия юридическая (Journal of Actual Problems of Jurisprudence), Казахский национальный университет им. аль-Фараби, ISSN 1563-0366
+  year: 2025
+  issue: 2 (114)
+  pages: 116–135
+  language: en
+  license: все права защищены
+  written_to_edition: законодательство РК на 2025 г.
+  page_numbering: 'страницы PDF: с. 1 = печатная с. 116 (печатный номер = номер PDF + 115); в карточках указаны номера PDF; основной текст на английском, аннотации на ru и kk'
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/en/article/download/3334/2514/6869
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+  doi: 10.26577/JAPJ2025114211
+
+- id: zabikh-2020-dosmukhamedov-civilist
+  type: article
+  authors:
+  - Забих Ш.А. (Zabikh Sh.A.)
+  title: Жаханша Досмухамедов – основоположник цивилистики в Казахском крае (Zhakhansha Dosmukhamedov was the founder of civil law in the Kazakh region)
+  container: Вестник КазНУ. Серия юридическая (Journal of Actual Problems of Jurisprudence), Казахский национальный университет им. аль-Фараби, ISSN 1563-0366
+  year: 2020
+  issue: 1 (93)
+  pages: 21–31
+  language: en
+  license: все права защищены
+  written_to_edition: история права; ГК РК по ссылке автора с изм. на 28.10.2019
+  page_numbering: 'страницы PDF: с. 1 = печатная с. 21 (печатный номер = номер PDF + 20); в карточках указаны номера PDF; основной текст на английском'
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/en/article/download/2259/2140/4600
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+  doi: 10.26577/JAPJ.2020.v93.i1.03
+
+- id: ibraeva-2018-razvitie-yurnauki
+  type: article
+  authors:
+  - Ибраева А.С.
+  - Усеинова Г.Р.
+  - Байкенжеев А.С.
+  - Турсынкулова Д.А.
+  title: 'Развитие юридической науки Казахстана: проблемы и перспективы развития'
+  container: Вестник КазНУ. Серия юридическая (Journal of Actual Problems of Jurisprudence), Казахский национальный университет им. аль-Фараби, ISSN 1563-0366
+  year: 2018
+  issue: 2 (86)
+  pages: 4–14
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2018 г.
+  page_numbering: 'страницы PDF: с. 1 = печатная с. 4 (печатный номер = номер PDF + 3)'
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/en/article/download/1242/1204/2455
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+  note: 'Карточек нет: в статье нет позиций по гражданскому праву РК, только организация науки и образования и перечень отраслей частного права, требующих развития.'
+
+- id: nurakhmetova-2014-sovmestnaya-sobstvennost
+  type: article
+  authors:
+  - Нурахметова Г.Г.
+  title: Некоторые вопросы правового регулирования совместной собственности супругов
+  container: Вестник КазНУ. Серия юридическая (Journal of Actual Problems of Jurisprudence), Казахский национальный университет им. аль-Фараби, ISSN 1563-0366
+  year: 2014
+  issue: 4 (72)
+  pages: 118–122
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК по состоянию на 2014 г. (ГК на 10.06.2014, Кодекс о браке и семье на 15.01.2014)
+  page_numbering: 'страницы PDF: с. 1 = печатная с. 118 (печатный номер = номер PDF + 117); в текстовом слое PDF разрывы внутри слов'
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/en/article/download/616/610/1215
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+
+- id: idrysheva-2020-reformirovanie-gk
+  type: article
+  authors:
+  - Идрышева С.К.
+  title: О реформировании гражданского законодательства Республики Казахстан
+  container: Право и государство (Maqsut Narikbayev University), ISSN 2307-521X
+  year: 2020
+  issue: 88-89
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2020 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: раздел статьи и опорная фраза'
+  urls:
+  - url: https://km.mnu.kz/ru/archiv/88-89/1
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+  note: Год 2020 установлен по тексту (обсуждение проекта Концепции 23.07.2020); выход номера и страницы в тексте страницы не указаны. Нумерация сносок в тексте не совпадает со списком литературы (в тексте до 36, в списке 29).
+
+- id: klimkin-2007-spravka-khoz-tovarishchestva
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Аналитическая справка по Закону Республики Казахстан от 2 мая 1995 «О хозяйственных товариществах»
+  container: Вестник Института законодательства Республики Казахстан
+  year: 2007
+  issue: 3 (7)
+  pages: 131–133
+  language: ru
+  license: все права защищены
+  written_to_edition: анализ закона по состоянию на 01.08.2007
+  page_numbering: 'страницы PDF: с. 1 = печатная с. 131 (печатный номер = номер PDF + 130); в карточках указаны номера PDF'
+  urls:
+  - url: https://cyberleninka.ru/article/n/analiticheskaya-spravka-po-zakonu-respubliki-kazahstan-ot-2-maya-1995-o-hozyaystvennyh-tovarischestvah/pdf
+    host: aggregator
+    access: open
+    checked_at: 2026-11-29
+  note: 'Автор: ведущий научный сотрудник Института законодательства РК, к.ю.н. Анализ выполнен по заказу ТОО «Институт законодательства РК».'
+
+- id: kolupaev-2003-pravovoe-polozhenie-too
+  type: dissertation-abstract
+  authors:
+  - Колупаев И.А.
+  title: Правовое положение товарищества с ограниченной ответственностью в Республике Казахстан
+  container: автореферат диссертации на соискание ученой степени к.ю.н., Алматы
+  year: 2003
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2003 г.
+  page_numbering: вторичный источник, страниц нет
+  urls: []
+  note: Библиография по ссылке в справке Климкина (с. 132 PDF); оригинал не проверялся.
+
+- id: sholanov-nd-korporativnyy-dogovor-ch2
+  type: article
+  authors:
+  - Шоланов Н.
+  title: Корпоративный договор (часть 2)
+  container: Юридическая фирма AEQUITAS (публикация на сайте фирмы)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: проект ст. 41-1 ГК о корпоративном договоре; год не указан (текст не ранее 27.02.2017)
+  page_numbering: страницы PDF 1–3; печатных номеров нет
+  urls:
+  - url: https://api-dev.aequitas.kz/uploads/korparativnii_dogovor_2_a9c30cd9fb.pdf
+    host: publisher
+    access: open
+    checked_at: 2026-11-29
+  note: 'Автор: партнер юридической фирмы AEQUITAS. Часть 1 в выборку не входила. Не путать с «О некоторых вопросах корпоративных отношений (часть 2)» (sholanov-2016-korp-otnosheniya-ch2).'
+
+- id: suleimenov-2012-kak-sozdavalsya-gk
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: Как создавался Гражданский кодекс Республики Казахстан
+  container: ИС «Параграф» (prg.kz), авторская публикация
+  year: 2012
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК на 2012 г.
+  page_numbering: 'страниц нет; адрес в карточках: заголовок раздела и опорная фраза'
+  urls:
+  - url: https://prg.kz/Document/?doc_id=31127673
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-29
+  date: 2012-02-21
+  note: Дата на странице 21.02.2012; автор указан как «М. Сулейменов, директор НИИ частного права, председатель Казахстанского международного арбитража». Автор определен по тексту.
+
+- id: suleimenov-nd-cifrovizaciya-gk
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: Цифровизация и совершенствование гражданского законодательства (статья вторая, исправленная и откорректированная)
+  container: 'по списку литературы Идрышевой (п. 19): ИС «Параграф», online.zakon.kz, doc_id 39845707'
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: после Закона РК от 25.06.2020
+  page_numbering: вторичный источник
+  urls: []
+  note: Оригинал не проверялся; соотнесение сноски 27 в тексте Идрышевой со списком выполнено по автору и теме.
+
+- id: skryabin-nd-kodifikatsiya-veshchnogo-prava
+  type: article
+  authors:
+  - Скрябин С.В.
+  title: 'Кодификация вещного права в Казахстане: некоторые теоретические аспекты'
+  container: 'по списку литературы Идрышевой (п. 29): online.zakon.kz, doc_id 31102869'
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: не определена
+  page_numbering: вторичный источник
+  urls: []
+  note: Оригинал не проверялся; соотнесение сноски 36 с пунктом 29 списка выполнено по автору, соответствие цитаты названию работы не подтверждено.
+
+- id: suleimenov-basin-2002-gp-t2
+  type: textbook
+  authors:
+  - Сулейменов М.К. (отв. ред.)
+  - Басин Ю.Г. (отв. ред.)
+  title: Гражданское право. Том II. Учебник для вузов (академический курс)
+  publisher: 'Алматы: НИИ частного права КазГЮУ'
+  year: 2002
+  pages: 624 с.
+  isbn: 5-7667-78-34-1
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 31.12.2001
+  page_numbering: в карточках страницы PDF-файла (помечены «PDF»); печатная нумерация отличается
+  urls:
+  - url: https://dot.qpa.edu.kz/bible/files/41806030.pdf
+    host: unknown
+    access: open
+    checked_at: 2026-11-29
+    note: Файл размещен на сайте колледжа; издатель НИИ частного права КазГЮУ. Текстовый слой распознан с ошибками.
+
+- id: suleimenov-basin-komm-gk-op
+  type: commentary
+  authors:
+  - Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+  title: Комментарий к Гражданскому кодексу Республики Казахстан (Общая часть)
+  container: ИС «Параграф» (prg.kz)
+  year: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'ГК в редакции с изменениями по 1998 г. (по ссылкам на законы в тексте; год издания в тексте не указан)'
+  page_numbering: 'страниц нет; адрес в карточках: статья ГК и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=1019750
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: suleimenov-basin-komm-gk-osch-25-31
+  type: commentary
+  authors:
+  - Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+  title: Комментарий Гражданского кодекса Республики Казахстан (Особенная часть, главы 25–31)
+  container: ИС «Параграф» (prg.kz)
+  date: '2001-05-17'
+  language: ru
+  license: все права защищены
+  written_to_edition: 'ГК (Особенная часть) от 01.07.1999 № 409 в первоначальной редакции; дата документа в ИС 17.05.2001'
+  page_numbering: 'страниц нет; адрес в карточках: глава ГК, параграф и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=1024856
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: suleimenov-basin-komm-gk-osch-32-44
+  type: commentary
+  authors:
+  - Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+  title: Комментарий к Гражданскому кодексу Республики Казахстан (Особенная часть, главы 32–44)
+  container: ИС «Параграф» (prg.kz)
+  date: '2001-05-17'
+  language: ru
+  license: все права защищены
+  written_to_edition: 'ГК (Особенная часть) от 01.07.1999 № 409 в первоначальной редакции; дата документа в ИС 17.05.2001'
+  page_numbering: 'страниц нет; адрес в карточках: глава ГК, параграф и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=1010925
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: suleimenov-basin-komm-gk-osch-45-62
+  type: commentary
+  authors:
+  - Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+  title: Комментарий к Гражданскому кодексу Республики Казахстан (Особенная часть, главы 45–62)
+  container: ИС «Параграф» (prg.kz)
+  date: '2001-08-07'
+  language: ru
+  license: все права защищены
+  written_to_edition: 'ГК (Особенная часть) от 01.07.1999 № 409 в первоначальной редакции; дата документа в ИС 07.08.2001'
+  page_numbering: 'страниц нет; адрес в карточках: глава ГК, параграф и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=1024873
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: suleimenov-basin-gp-t1
+  type: textbook
+  authors:
+  - Сулейменов М.К. (отв. ред.)
+  - Басин Ю.Г. (отв. ред.)
+  title: Гражданское право. Том I. Учебник для вузов (академический курс), главы 1–15
+  container: ИС «Параграф» (prg.kz)
+  year: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год издания в тексте ИС не указан; сверять редакцию по нормам, на которые ссылается глава'
+  page_numbering: 'страниц нет; адрес в карточках: глава, параграф и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=30002463
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: duisenova-ilyasova-suleimenov-gp-t1-gl8
+  type: chapter
+  authors:
+  - Дуйсенова А.Е.
+  - Ильясова К.М.
+  - Сулейменов М.К.
+  title: Государство и административно-территориальная единица как субъекты гражданского права (Гражданское право. Том 1. Учебник для вузов, глава 8)
+  container: ИС «Параграф» (prg.kz)
+  year: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год издания в тексте ИС не указан'
+  page_numbering: 'страниц нет; адрес в карточках: параграф и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31721304
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+
+- id: didenko-2013-ulge
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Теория гражданского права: вызовы времени. I. Ульге - один из путей укрепления судебной власти'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-2013-veshchnoe-pravo
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Теория гражданского права: вызовы времени. II. К вопросу о понятии вещного права'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: alimbekov-tumabekov-2013-nedeystvitelnost
+  type: article
+  authors:
+  - Алимбеков М.Т.
+  - Тумабеков Д.А.
+  title: О некоторых вопросах недействительности сделок и об истребовании имущества из чужого незаконного владения
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: buribaev-2013-doverennosti
+  type: article
+  authors:
+  - Бурибаев Е.А.
+  title: Некоторые аспекты нотариального удостоверения доверенностей
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ilyasova-kazieva-2013-dolevoe-uchastie
+  type: article
+  authors:
+  - Ильясова К.М.
+  - Казиева Г.Т.
+  title: Правовая природа и сфера применения договора долевого участия в жилищном строительстве
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: zhanabilova-2013-subekty-nasledovaniya
+  type: article
+  authors:
+  - Жанабилова А.Б.
+  title: Субъекты наследования по закону и недостойные наследники
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: balguzhina-2013-transportnye-sredstva
+  type: article
+  authors:
+  - Балгужина М.М.
+  title: Некоторые практические вопросы совершения нотариальных сделок с транспортными средствами
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на 2013 г.
+  page_numbering: 'печатных страниц нет; адрес в карточках: название статьи и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-2006-kurs-obshchaya-chast
+  type: article
+  authors:
+  - Диденко А.Г. (под ред.)
+  title: 'Гражданское право. Т. 1: Общая часть. Курс лекций'
+  container: Алматы, 2006
+  year: 2006
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноскам 1 и 2 статьи alimbekov-tumabekov-2013-nedeystvitelnost (С. 320-321).
+  pages: С. 320-321
+- id: zhumagulov-nd-dolevoe-uchastie
+  type: article
+  authors:
+  - Жумагулов Б.Т.
+  title: Споры по вопросам долевого участия в жилищном строительстве. Особенности рассмотрения дел по спорам, связанным с долевым строительством жилых помещений
+  container: ИС Параграф (online.zakon.kz)
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 1 на с. статьи ilyasova-kazieva-2013-dolevoe-uchastie; год в сноске не указан.
+- id: tulenova-nd-dolevoe-uchastie
+  type: article
+  authors:
+  - Туленова Г.К.
+  title: Некоторые вопросы правового регулирования долевого участия в жилищном строительстве
+  container: ИС Параграф (online.zakon.kz)
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске в статье ilyasova-kazieva-2013-dolevoe-uchastie; год в сноске не указан.
+- id: babykova-2003-nasledovanie
+  type: article
+  authors:
+  - Бабыкова Э.Б.
+  title: 'Правовое регулирование наследования в Республике Казахстан: диссертация на соискание ученой степени кандидата юридических наук'
+  container: Алматы, 2003
+  year: 2003
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 1 статьи zhanabilova-2013-subekty-nasledovaniya (С. 77).
+  pages: С. 77
+- id: valiev-2002-nasledovanie-po-zakonu
+  type: article
+  authors:
+  - Валиев Т.М.
+  title: Наследование по закону
+  container: Закон и время. 2002. № 4
+  year: 2002
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 2 статьи zhanabilova-2013-subekty-nasledovaniya.
+  pages: С. 123-125
+- id: didenko-nd-veroyatnost
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Феномен вероятности в гражданском праве
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: &id001
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ilyasova-nd-vozvrat-pri-rastorzhenii
+  type: article
+  authors:
+  - Ильясова К.
+  title: Возврат исполненного при расторжении договора
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: *id001
+- id: didenko-2011-kompleksnye-obrazovaniya
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Природа комплексных правовых образований (выступление 29 сентября 2011 г. на Международной научно-практической конференции «Гражданское право как наука: проблемы истории, теории и практики», Алматы)'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: 2011
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: год выступления указан в тексте
+  urls: *id001
+- id: didenko-2016-sovetskoe-nasledie
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: О советском гражданско-правовом наследии (выступление 29 сентября 2016 г. на научно-практической конференции, посвященной 75-летию проф. М. Сулейменова)
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: 2016
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: год выступления указан в тексте
+  urls: *id001
+- id: didenko-nd-vyzovy-nedeystvitelnye-sdelki
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Вызовы времени: теория недействительных сделок и ее отражение в современной правовой действительности'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-nd-zhilye-doma-sdelki
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Индивидуальные жилые дома как предмет сделок
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-nd-ponyatie-veshchnogo-prava
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: К вопросу о понятии вещного права
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-nd-kategoriya-dogovora
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Категория договора, ее место и значение в постсоветском праве
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-nd-fenomen-veroyatnosti
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Феномен вероятности в гражданском праве
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-2017-vyzovy-vremeni
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Вызовы времени: условия гражданско-правовой ответственности'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  publisher: Алматы
+  year: 2017
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2017 г.
+  page_numbering: 'страниц нет; адрес в карточках: название статьи, раздел и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+- id: alimbekov-2017-predely-konkretizatsii
+  type: article
+  authors:
+  - Алимбеков М.Т.
+  title: Пределы конкретизации норм законодательства в нормативных постановлениях Верховного Суда Республики Казахстан
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  publisher: Алматы
+  year: 2017
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2017 г.
+  page_numbering: 'страниц нет; адрес в карточках: название статьи, раздел и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+- id: suleimenov-nd-dobrosovestnost-v-prave
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: Добросовестность в праве
+  container: online.zakon.kz
+  year: null
+  language: ru
+  license: все права защищены
+  urls: []
+  note: 'Библиографические данные по сноске 15 в didenko-2017-vyzovy-vremeni; ссылка в сноске: http://online.zakon.kz/Document/?doc_id=35470280, год не указан.'
+- id: suleimenov-nd-investitsionnye-spory
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: 'Инвестиционные споры: зарубежный опыт и законодательство Казахстана'
+  container: online.zakon.kz
+  year: null
+  language: ru
+  license: все права защищены
+  urls: []
+  note: 'Библиографические данные по сноске 11 в alimbekov-2017-predely-konkretizatsii; ссылка в сноске: http://online.zakon.kz/Document/?doc_id=39749995, год не указан.'
+- id: udartsev-1997-zashchita-sobstvennosti
+  type: article
+  authors:
+  - Ударцев С.Ф.
+  title: О защите конституционных основ права собственности при их нарушении законами и иными нормативными актами
+  container: Гражданский кодекс РК – толкование и комментирование. Алматы
+  year: 1997
+  pages: с. 121
+  language: ru
+  license: все права защищены
+  urls: []
+  note: Библиографические данные по сноске 21 в alimbekov-2017-predely-konkretizatsii.
+- id: didenko-2013-ocherk-basin
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Очерк о научном творчестве Ю.Г. Басина
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 41 (Алматы 2013. Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: 2013
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2013
+  urls:
+  - url: https://prg.kz/document/?doc_id=31510563
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+- id: moroz-2017-prava-investorov
+  type: article
+  authors:
+  - Мороз С.
+  title: Актуальные вопросы защиты прав инвесторов
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ilyasova-2017-obekty-registratsii
+  type: article
+  authors:
+  - Ильясова К.
+  title: Объекты государственной регистрации в правовом кадастре
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: shchennikova-2017-otvetstvennost-notariusa
+  type: article
+  authors:
+  - Щенникова Л.
+  title: Об институте гражданско-правовой ответственности нотариуса в системе нотариата латинского типа
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ilyasova-nd-vozmeshchenie-vreda-prirodopolzovateli
+  type: article
+  authors:
+  - Ильясова К.М.
+  title: 'Возмещение вреда (ущерба), причиненного природопользователями окружающей среде и имуществу: вопросы соотношения'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 42 (Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  publisher: Раритет, Алматы
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 17.03.2014; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=31519059
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: abdraimov-zharylkasyn-ekologicheskiy-vred
+  type: article
+  authors:
+  - Абдраимов Б.
+  - Жарылкасын Е.
+  title: Возмещение экологического вреда по законодательству Республики Казахстан
+  container: ИС Параграф (online.zakon.kz), по сноске в статье Ильясовой К.М.
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: не указано
+  urls: []
+- id: moroz-nd-investitsionnoe-zakonodatelstvo-sng
+  type: article
+  authors:
+  - Мороз С.
+  title: Инвестиционное законодательство стран СНГ
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: &id002
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-nd-vyzovy-yuridicheskie-fakty-izbr5
+  type: article
+  authors:
+  - Диденко А.
+  title: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: *id002
+- id: didenko-nd-utrata-prav
+  type: article
+  authors:
+  - Диденко А.
+  title: О понятии «утрата гражданских прав»
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: *id002
+- id: basin-2008-kontseptualnye-izmeneniya-gk-izbr2
+  type: article
+  authors:
+  - Басин Ю.Г.
+  title: О необходимости концептуальных изменений в ГК РК
+  container: 'Гражданское законодательство. Статьи. Комментарии. Практика. Избранное. Т. 2 / Под ред. А. Диденко. Алматы: Раритет, 2008'
+  year: 2008
+  pages: 135-136 (по сноске Диденко)
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации (вероятно, перепечатка статьи 2002 г.)
+  urls: []
+- id: suleimenov-2005-zashchita-grazhdanskikh-prav
+  type: conference-paper
+  authors:
+  - Сулейменов М.К.
+  title: Защита гражданских прав по законодательству Республики Казахстан
+  container: 'Материалы Международной научно-практической конференции «Защита гражданских прав». Алматы: КазГЮУ, 2005'
+  year: 2005
+  pages: 28 (по сноске Диденко)
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2005
+  urls: []
+- id: suleimenov-nd-normativnoe-zakreplenie-nichtozhnoy
+  type: article
+  authors:
+  - Сулейменов М.
+  title: 'Нормативное закрепление категории ничтожной сделки в законодательстве Казахстана: вызовы времени или повторение чужих ошибок?'
+  container: zakon.kz (электронная публикация)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации (год не указан)
+  urls: []
+- id: kaudyrov-2017-intellektualnaya-sobstvennost
+  type: article
+  authors:
+  - Каудыров Т.
+  title: Правовая охрана интеллектуальной собственности в Казахстане - четверть века развития
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: abzhanov-2017-otvetstvennost-banka-zaimodatelya
+  type: article
+  authors:
+  - Абжанов Д.
+  title: Об ответственности банка - заимодателя по договору банковского займа
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: nesterova-2017-dogovornaya-otvetstvennost
+  type: article
+  authors:
+  - Нестерова Е.
+  title: Совершенствование норм о договорной ответственности на основе положений английского права и Модельных правил европейского частного права
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: galinskaya-2017-obespechenie-chehiya
+  type: article
+  authors:
+  - Галинская Ю.
+  title: Способы обеспечения исполнения обязательства в Гражданском кодексе Чешской Республики
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 50 (под редакцией А.Г. Диденко)
+  year: 2017
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2017
+  urls:
+  - url: https://prg.kz/document/?doc_id=37632245
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-2006-kurs-lektsiy-obshchaya-chast
+  type: textbook
+  authors:
+  - Диденко А.Г. (ред.)
+  title: 'Гражданское право. Общая часть: Курс лекций'
+  publisher: Алматы
+  year: 2006
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2006 (по библиографической ссылке в статье Абжанова Д.)
+  urls: []
+- id: suleimenov-basin-komm-gk-op-2003-kn2
+  type: commentary
+  authors:
+  - Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+  title: 'Гражданский кодекс Республики Казахстан (Общая часть): Комментарий (постатейный). В двух книгах. Кн. 2'
+  publisher: Алматы
+  year: 2003
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2003 (по библиографической ссылке в статье Абжанова Д.)
+  urls: []
+- id: suleimenov-basin-komm-gk-op-1998-kn2
+  type: commentary
+  authors:
+  - Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+  title: 'Гражданский кодекс Республики Казахстан (Общая часть): Комментарий. В 2-х книгах. Кн. 2'
+  publisher: 'Алматы: «Жеті жарғы»'
+  year: 1998
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 1998 (по библиографической ссылке в статье Нестеровой Е.)
+  urls: []
+- id: amirov-2004-vozmeshchenie-ubytkov
+  type: article
+  authors:
+  - Амиров Ф.
+  title: 'Возмещение убытков: закон и правоприменительная практика // Юрист. - 2004. - № 9'
+  year: 2004
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2004 (по библиографической ссылке в статье Нестеровой Е.)
+  urls: []
+  container: Юрист, 2004, № 9
+- id: alikhanova-2018-ispolnenie-deliktnogo-obyazatelstva
+  type: article
+  authors:
+  - Алиханова Г.
+  title: Исполнение деликтного обязательства
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 55 (Под редакцией А.Г. Диденко)
+  publisher: null
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год выпуска в тексте ИС не указан; 2018 по библиографической ссылке на вып. 55 (Алматы: Каспийский университет, 2018) в источнике didenko-2018-usloviya-predvaritelnogo-dogovora реестра'
+  urls:
+  - url: https://prg.kz/document/?doc_id=35300911
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: abzhanov-2018-otvetstvennost-bankov-platezhnye-kartochki
+  type: article
+  authors:
+  - Абжанов Д.
+  title: О гражданско-правовой ответственности банков по платежным карточкам
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 55 (Под редакцией А.Г. Диденко)
+  publisher: null
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год выпуска в тексте ИС не указан; 2018 по библиографической ссылке на вып. 55 (Алматы: Каспийский университет, 2018) в источнике didenko-2018-usloviya-predvaritelnogo-dogovora реестра'
+  urls:
+  - url: https://prg.kz/document/?doc_id=35300911
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ikhsanov-2004-gp-t3-vred
+  type: article
+  authors:
+  - Ихсанов У.К.
+  - Ихсанов Е.У.
+  title: Обязательства, возникающие вследствие причинения вреда
+  container: Гражданское право. Том 3. Учебник для вузов (академический курс) / Отв. ред. М.К. Сулейменов, Ю.Т. Басин. Алматы, 2004
+  publisher: null
+  year: 2004
+  pages: '72'
+  language: ru
+  license: все права защищены
+  written_to_edition: '2004'
+  urls: []
+- id: didenko-2017-vyzovy-vremeni-usloviya-otvetstvennosti
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Вызовы времени: условия гражданско-правовой ответственности'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Алматы, 2017
+  publisher: null
+  year: 2017
+  pages: '36'
+  language: ru
+  license: все права защищены
+  written_to_edition: '2017'
+  urls: []
+- id: basin-2006-kurs-lektsiy-obshchaya-chast
+  type: article
+  authors:
+  - Басин Ю.Г.
+  title: Гражданское право. Общая часть. Курс лекций (раздел Басина Ю.Г.)
+  container: Гражданское право. Общая часть. Курс лекций / под ред. А.Г. Диденко. Алматы, 2006
+  publisher: null
+  year: 2006
+  pages: '644'
+  language: ru
+  license: все права защищены
+  written_to_edition: '2006'
+  urls: []
+- id: didenko-nd-pravovaya-deystvitelnost
+  type: article
+  authors:
+  - Диденко А.
+  title: Гражданское право как источник формирования правовой действительности
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: &id003
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-nd-tselevye-vetvi
+  type: article
+  authors:
+  - Диденко А.
+  title: Целевые ветви права
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: *id003
+- id: didenko-nd-otsenochnye-izbr5
+  type: article
+  authors:
+  - Диденко А.
+  title: Оценочные понятия в гражданском законодательстве
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан)
+  urls: *id003
+- id: didenko-nd-spravedlivost
+  type: article
+  authors:
+  - Диденко А.
+  title: Категория справедливости в частном праве
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное Том V (Выпуски 36-45) 2010-2017 гг. (Под редакцией А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. на момент публикации статьи (год в тексте не указан); упоминает Цивилистические чтения мая 2014 г.
+  urls: *id003
+- id: suleimenov-2011-invest-deyatelnost
+  type: article
+  authors:
+  - Сулейменов М.
+  title: Всегда ли инвестиционная деятельность является предпринимательской?
+  container: Юрист, 2011, № 5
+  year: 2011
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2011
+  urls: []
+- id: kaudyrov-2001-promsobstvennost
+  type: monograph
+  authors:
+  - Каудыров Т.
+  title: Гражданско-правовая охрана объектов промышленной собственности в Республике Казахстан
+  container: 'Алматы: Жеті Жарғы, 2001'
+  year: 2001
+  pages: 154-159, 169-171 (по сноске Диденко)
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2001
+  urls: []
+- id: komm-gk-obshch-2007
+  type: commentary
+  authors:
+  - Сулейменов М. (ред.)
+  title: Гражданский кодекс Республики Казахстан (Общая часть). Комментарий. Изд. 3
+  container: Алматы, 2007
+  year: 2007
+  pages: 114-115 (по сноске Диденко)
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2007
+  urls: []
+- id: suleimenov-2013-gp-t1
+  type: textbook
+  authors:
+  - Сулейменов М. (ред.)
+  title: Гражданское право. Том 1. Общая часть
+  container: Алматы, 2013
+  year: 2013
+  pages: 678 (по сноске Диденко)
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2013
+  urls: []
+- id: moroz-2018-dogovor-gchp
+  type: article
+  authors:
+  - Мороз С.П.
+  title: Договор государственно-частного партнерства в системе инвестиционных договоров
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 55 (Под редакцией А.Г. Диденко)
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год выпуска в тексте ИС не указан; 2018 по библиографической ссылке на вып. 55 (Алматы: Каспийский университет, 2018) в источнике didenko-2018-usloviya-predvaritelnogo-dogovora реестра'
+  page_numbering: 'страниц нет; адрес в карточках: название статьи, раздел и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=35300911
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: kaudyrov-2018-kazakhstan-es-is
+  type: article
+  authors:
+  - Каудыров Т.Е.
+  title: 'Казахстан - Европейский союз: новое слово в сотрудничестве по вопросам охраны интеллектуальной собственности'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 55 (Под редакцией А.Г. Диденко)
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год выпуска в тексте ИС не указан; 2018 по библиографической ссылке на вып. 55 (Алматы: Каспийский университет, 2018) в источнике didenko-2018-usloviya-predvaritelnogo-dogovora реестра'
+  page_numbering: 'страниц нет; адрес в карточках: название статьи, раздел и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=35300911
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ilyasova-2018-kodeks-o-nedrah
+  type: article
+  authors:
+  - Ильясова К.М.
+  title: 'Кодекс о недрах и недропользовании Республики Казахстан: некоторые актуальные вопросы'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 55 (Под редакцией А.Г. Диденко)
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: 'год выпуска в тексте ИС не указан; 2018 по библиографической ссылке на вып. 55 (Алматы: Каспийский университет, 2018) в источнике didenko-2018-usloviya-predvaritelnogo-dogovora реестра'
+  page_numbering: 'страниц нет; адрес в карточках: название статьи, раздел и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=35300911
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-2019-algebra-grazhdanskogo-prava
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Об алгебре гражданского права
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 57 (Под редакцией А.Г. Диденко, С.П. Мороз)
+  year: 2019
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2019
+  urls:
+  - url: https://prg.kz/document/?doc_id=39659200
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: moroz-2019-reformirovanie-angliyskoe-pravo
+  type: article
+  authors:
+  - Мороз С.П.
+  title: Реформирование гражданского законодательства Республики Казахстан с учетом имплементации положений английского права
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 57 (Под редакцией А.Г. Диденко, С.П. Мороз)
+  year: 2019
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2019
+  urls:
+  - url: https://prg.kz/document/?doc_id=39659200
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: kaudyrov-2019-prozrachnost-bankovskikh-zaymov
+  type: article
+  authors:
+  - Каудыров Т.Е.
+  title: Гражданско-правовые способы обеспечения прозрачности банковских займов
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 57 (Под редакцией А.Г. Диденко, С.П. Мороз)
+  year: 2019
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2019
+  urls:
+  - url: https://prg.kz/document/?doc_id=39659200
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: abdreeva-2019-tovarnye-znaki
+  type: article
+  authors:
+  - Абдреева Н.Б.
+  title: Новое в законодательстве о товарных знаках
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 57 (Под редакцией А.Г. Диденко, С.П. Мороз)
+  year: 2019
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2019
+  urls:
+  - url: https://prg.kz/document/?doc_id=39659200
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+  type: article
+  authors:
+  - Абжанов Д.К.
+  title: Разумная осмотрительность банков и оспаривание договоров банковского кредитования
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 57 (Под редакцией А.Г. Диденко, С.П. Мороз)
+  year: 2019
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2019
+  urls:
+  - url: https://prg.kz/document/?doc_id=39659200
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: udartsev-2011-pravovaya-politika
+  type: article
+  authors:
+  - Ударцев С.Ф.
+  title: Правовая политика, систематизация законодательства и эволюция права
+  container: Право и политика. 2011. № 5
+  year: 2011
+  pages: 739-751
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2011
+  urls: []
+- id: basin-2003-komm-gk-obshchaya-chast
+  type: commentary
+  authors:
+  - Басин Ю.Г.
+  title: 'Гражданский кодекс Республики Казахстан (Общая часть): Комментарий (постатейный)'
+  container: В 2 кн. / Отв. ред. М.К. Сулейменов, Ю.Г. Басин. Алматы, 2003. Кн. 1
+  year: 2003
+  pages: 68-69
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2003
+  urls: []
+  note: Выдержка известна по цитате у Абжанова Д.К. (сноска 1); автора комментария к конкретной статье сноска не указывает, авторство Басина дано по тексту Абжанова.
+- id: didenko-nd-kategoriya-spravedlivosti
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Категория справедливости в частном праве
+  container: zakon.kz, www.zakon.kz/4658723-kategorija-spravedlivosti-v-chastnom.html
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиографические данные по сноске Абжанова Д.К.; год публикации в сноске не указан.
+- id: didenko-nd-vyzovy-vremeni-yuridicheskie-fakty
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: 'Вызовы времени: теория юридических фактов и ее отражение в правовой действительности'
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  publisher: null
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls: &id004
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: sekerbekov-nd-zhilische-sudebnaya-praktika
+  type: article
+  authors:
+  - Секербеков Б.
+  title: Вопросы права собственности на жилище в судебной практике
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  publisher: null
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls: *id004
+- id: ebenbaeva-nd-sudebnaya-praktika-dogovornye-obyazatelstva
+  type: article
+  authors:
+  - Ебенбаева Э.
+  title: Судебная практика по спорам об ответственности за нарушение договорных обязательств с участием граждан
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  publisher: null
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls: *id004
+- id: porokhov-2013-nravstvennye-postulaty
+  type: article
+  authors:
+  - Порохов Е.
+  title: Нравственные и правовые постулаты Евгения Порохова
+  container: Юрист, 2013, № 2 (по сноске в статье Диденко А.Г.)
+  publisher: null
+  year: 2013
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: '2013'
+  urls: []
+- id: didenko-nd-zhilye-doma
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Индивидуальные жилые дома как предмет сделок
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 42 (Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 17.03.2014; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=31519059
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: buribaev-nd-uchreditelnye-dokumenty
+  type: article
+  authors:
+  - Бурибаев Е.
+  title: Удостоверение нотариусом учредительных документов хозяйственных товариществ
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 42 (Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 17.03.2014; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=31519059
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: saukenova-nd-surrogatnoe-materinstvo
+  type: article
+  authors:
+  - Саукенова С.
+  title: Договор суррогатного материнства по законодательству Республики Казахстан
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 42 (Под редакцией доктора юридических наук, профессора А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 17.03.2014; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=31519059
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: baltabay-2007-praktika-zhilye
+  type: article
+  authors:
+  - Балтабай М.
+  title: Практика разрешения споров о праве собственности на жилые помещения и признании недействительными сделок по отчуждению жилья
+  container: 'Гражданское законодательство: Статьи. Комментарии. Практика. Вып. 28. Алматы, 2007'
+  year: 2007
+  pages: 108-142
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2007
+  urls: []
+- id: sagimbekova-nd-prekrashchenie-prava-zhilishche
+  type: article
+  authors:
+  - Сагимбекова Л.
+  title: Споры о прекращении права собственности на жилище
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ibraimova-nd-osvobozhdenie-ot-aresta
+  type: article
+  authors:
+  - Ибраимова Г.
+  title: Защита права собственности путем освобождения имущества от ареста
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: smailova-nd-vred-zhizni-zdorovyu
+  type: article
+  authors:
+  - Смаилова Г.
+  title: Применение законодательства о возмещении вреда, причиненного жизни или здоровью гражданина
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: mambetova-nd-tovarnye-znaki
+  type: article
+  authors:
+  - Мамбетова Ж.
+  title: Товарные знаки как объекты права интеллектуальной собственности
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: parmenov-nd-zemelnye-uchastki
+  type: article
+  authors:
+  - Парменов М.
+  title: Защита прав граждан на земельные участки
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: kryukov-nd-dogovornaya-deliktnaya
+  type: article
+  authors:
+  - Крюков Д.
+  title: О разграничении договорной и деликтной ответственности
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: mombaeva-nd-nasledstvennoe-pravo
+  type: article
+  authors:
+  - Момбаева З.
+  title: Применение отдельных норм наследственного права
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: ebenbaeva-nd-dogovornye-obyazatelstva
+  type: article
+  authors:
+  - Ебенбаева Э.
+  title: Судебная практика по спорам об ответственности за нарушение договорных обязательств с участием граждан
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 44 (Под редакцией К.А. Мами, А.Г. Диденко)
+  year: null
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: дата документа в ИС 23.09.2015; год выпуска в тексте не указан
+  urls:
+  - url: https://prg.kz/document/?doc_id=35062035
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: khudyakov-2008-strakhovoe-pravo
+  type: book
+  authors:
+  - Худяков А.И.
+  title: 'Страховое право Республики Казахстан: Учебник'
+  container: 'Алматы: Норма-К'
+  year: 2008
+  pages: '225'
+  language: ru
+  license: все права защищены
+  written_to_edition: ред. 2008
+  urls: []
+- id: dilmukhamedov-nd-vyp57-nepoimenovannye
+  type: article
+  authors:
+  - Дильмухамедов С.
+  title: Историко-правовые аспекты развития концепции непоименованных договоров в гражданском праве Казахстана, Латвии и Германии
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Выпуск 57 (Под редакцией А.Г. Диденко, С.П. Мороз)
+  year: 2019
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  page_numbering: 'страниц нет; адрес в карточках: название статьи, раздел и опорная фраза'
+  urls:
+  - url: https://prg.kz/document/?doc_id=39659200
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+
+- id: didenko-nesterova-nd-otvetstvennost-dolzhnostnykh-lits-ao
+  type: article
+  authors:
+  - Диденко А.Г.
+  - Нестерова Е.
+  title: Имущественная ответственность должностных лиц акционерных обществ
+  container: Гражданское законодательство. Статьи. Комментарии. Практика. Избранное. Том V (Выпуски 36–45)
+  year: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. с изменениями до Закона от 04.07.2014 № 233-V и с учетом ТК РК 2015 г. и Закона о правовых актах 2016 г. (год публикации в тексте не указан)
+  page_numbering: нет (HTML, страниц нет)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32118836
+    host: aggregator
+    access: free-view
+    checked_at: 2026-11-30
+- id: akhmetov-2024-pravovoe-regulirovanie-yuridicheskikh-lits
+  type: article
+  authors:
+  - Ахметов Т.У.
+  title: Проблемы правового регулирования юридических лиц в Казахстане
+  container: Вестник Торайгыров университета, юридическая серия
+  year: 2024
+  issue: '3'
+  pages: 17–24
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2024 г.
+  page_numbering: метки PDF N, печатные номера страниц журнала 17–24 (PDF 3 = с. 17)
+  urls:
+  - url: https://vestnik-law.tou.edu.kz/storage/articles/06acf3fdc7d0696ec651024555d7c478/Т._У._Ахметов.pdf
+    host: journal
+    access: open
+    checked_at: 2026-11-30
+- id: akimbekova-2025-reorganizatsiya-ao-prisoedinenie
+  type: article
+  authors:
+  - Акимбекова М.А.
+  - Батаева К.Б.
+  - Панова А.С.
+  title: 'Реорганизация акционерного общества в форме присоединения: теоретические и практические особенности'
+  container: ESJL (научно-практический журнал)
+  year: 2025
+  issue: 4(13)
+  pages: 120–133
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО на 2025 г.
+  page_numbering: метки PDF N, печатные номера журнала 120–133 (PDF 1 = с. 120)
+  notes: В заголовке задания инициалы первого автора А.К., в шапке статьи М.А.; указано по шапке статьи.
+  urls:
+  - url: https://esjl.turan-edu.kz/jour/article/download/455/116
+    host: journal
+    access: open
+    checked_at: 2026-11-30
+- id: basin-2001-kommercheskie-korporativnye-otnosheniya
+  type: article
+  authors:
+  - Басин Ю.Г.
+  title: Коммерческие корпоративные отношения и юридическая ответственность
+  container: 'Гражданское законодательство Республики Казахстан: Статьи, комментарии, практика. Под ред. А.Г. Диденко. Вып. 12. Алматы: Академия юриспруденции – ВШП «Әділет»'
+  year: 2001
+  pages: 13–44
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2001 г.
+  urls: []
+- id: shermukhametov-2008-otvetstvennost-krupnaya-sdelka
+  type: article
+  authors:
+  - Шермухаметов Б.
+  title: Ответственность должностных лиц за нарушение закона о заключении (совершении) крупной сделки
+  container: Вестник корпоративного управления
+  year: 2008
+  issue: '7'
+  pages: 18–25
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО в редакции после Закона от 19.02.2007 № 230-III
+  urls: []
+- id: didenko-2006-grazhdanskoe-pravo-kurs-lektsiy
+  type: collection
+  authors:
+  - Диденко А.Г.
+  title: 'Гражданское право. Общая часть: курс лекций'
+  container: 'Алматы: Нур-пресс'
+  year: 2006
+  pages: 722 с. (цитируется с. 145)
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2006 г.
+  notes: Автор в сноске не назван; авторство по тексту статьи Акимбековой и др.
+  urls: []
+- id: suleimenov-2020-gk-obshchaya-chast-komment-kn1
+  type: commentary
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданский кодекс Республики Казахстан (Общая часть): комментарий (постатейный): в 3 кн. Кн. 1. Статьи 1–114. Изд. 4-е, испр. и доп., с использованием судебной практики'
+  container: Алматы
+  year: 2020
+  pages: 896 с. (цитируется с. 361–362)
+  language: ru
+  license: все права защищены
+  written_to_edition: ГК РК на 2020 г.
+  notes: Редактор в сноске не указан; авторство позиции по тексту статьи Акимбековой и др.
+  urls: []
+- id: karagusov-2017-sdelki-zainteresovannost
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: 'Об осуществлении акционерным обществом сделок, в которых имеется заинтересованность, по законодательству Республики Казахстан: анализ действующих норм и возможности их совершенствования'
+  container: prg.kz (ИС Параграф)
+  year: 2017
+  date: '2017-03-06'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на март 2017 г.
+  page_numbering: 'html, страниц нет; в карточках page: null, указаны section (номер пункта статьи) и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=34111626
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: karagusov-2024-korporativnoe-pravo-konferentsiya
+  type: conference-paper
+  authors:
+  - Карагусов Ф.С.
+  title: 'Корпоративное право в Казахстане: создание и управление компаниями (доклад на конференции Ostinstitut Wismar при участии GIZ, Висмар, 27.09.2024)'
+  container: prg.kz (ИС Параграф)
+  year: 2024
+  date: '2024-09-27'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на сентябрь 2024 г.
+  page_numbering: 'html, страниц нет; в карточках page: null, указаны section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=34521100
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: karagusov-2019-proizvodnyy-isk
+  type: conference-paper
+  authors:
+  - Карагусов Ф.С.
+  title: Производный иск в сфере корпоративных отношений (доклад на конференции «Современные проблемы гражданского права», Алматы, 25.01.2019)
+  container: prg.kz (ИС Параграф)
+  year: 2019
+  date: '2019-01-28'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на январь 2019 г. (до изменений Законом от 02.04.2019 № 241-VI)
+  page_numbering: 'html, страниц нет; в карточках page: null, указаны section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=37523672
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: 'год: в тексте дата обращения к источнику 28.01.2019, т.е. написан не ранее 2019 г.'
+- id: ubigaliev-2018-podsudnost-korporativnykh-sporov
+  type: article
+  authors:
+  - Убигалиев Е.
+  title: Определяя подсудность корпоративных споров
+  container: prg.kz (ИС Параграф)
+  year: 2018
+  date: '2018-02-23'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ГПК РК от 31.10.2015 № 377-V (ст. 27), ред. на 2018 г.
+  page_numbering: 'html, страниц нет; в карточках page: null, указаны section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=37572043
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: shermukhametov-nd-priznanie-sdelki-nedeystvitelnoy
+  type: article
+  authors:
+  - Шермухаметов Б.
+  title: Признание сделки недействительной
+  container: zakon.kz (https://www.zakon.kz/110771-priznanie-sdelki-nedejjstvitelnojj.html)
+  year: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  note: 'Вторичный источник: по сноске xxiii в статье Карагусова 2017 г. (дата обращения в сноске 24.02.2017); год публикации не указан.'
+  urls: []
+- id: kaldybaev-nd-isklyuchenie-uchastnika-too
+  type: article
+  authors:
+  - Калдыбаев А.
+  title: Исключение участника из ТОО (принудительный выкуп) доли участника ТОО
+  container: online.zakon.kz (doc_id=34029855)
+  year: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  note: 'Вторичный источник: по сноске [21] в докладе Карагусова 2024 г.; год публикации не указан.'
+  urls: []
+- id: alimov-2025-affilirovannye-litsa
+  type: article
+  authors:
+  - Алимов О.Т.
+  - Сейтқасымов А.К.
+  title: 'Аффилированные лица в Республике Казахстан: история становления'
+  container: Вестник Института законодательства и правовой информации РК, т. 80, № 4
+  year: 2025
+  pages: 439-450
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на 2025 г.
+  page_numbering: 'page в карточках: «PDF N» (номер страницы файла); печатный номер = 438 + N'
+  urls:
+  - url: https://vestnik.zqai.kz/index.php/vestnik/article/download/1743/1613/19067
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+- id: baikenzhina-2024-adr-korporativnye-spory
+  type: article
+  authors:
+  - Байкенжина Ш.Т.
+  - Юхневичюс Э.
+  title: Alternative ways of resolving corporate disputes in the Republic of Kazakhstan and in the USA. Comparative analysis
+  container: Вестник Карагандинского университета, серия «Право», т. 29, № 4(116)
+  year: 2024
+  pages: 114-123
+  language: en
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на 2024 г.; ГПК РК
+  page_numbering: 'page в карточках: «PDF N»; печатный номер = 112 + N'
+  urls:
+  - url: https://rep.buketov.edu.kz/bitstreams/421264e9-eaa9-4ece-a4c2-d130fbe9ddb0/download
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+- id: baikenzhina-2025-korporativnye-spory-sravnenie
+  type: article
+  authors:
+  - Байкенжина Ш.Т.
+  - Ильясова Г.А.
+  title: 'Сравнительно-правовой анализ международного опыта разрешения корпоративных споров: институциональные подходы и возможности адаптации к законодательству Казахстана'
+  container: Вестник ЕНУ им. Л.Н. Гумилева, серия «Право», № 3(152)
+  year: 2025
+  pages: 105-120
+  language: en
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на 2025 г.
+  page_numbering: 'page в карточках: «PDF N»; печатный номер = 104 + N'
+  urls:
+  - url: https://bullaw.enu.kz/index.php/main/article/download/584/278/4928
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+- id: suleimenov-2003-subekty-grazhdanskogo-prava
+  type: collective-monograph
+  authors:
+  - Сулейменов М.К. (отв. ред.)
+  title: Субъекты гражданского права
+  publisher: 'Алматы: НИИ частного права КазГЮУ'
+  year: 2003
+  pages: 538 с.; цитируемые страницы 196-197
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2003 г.
+  urls: []
+  note: Библиографические данные по сноске 10 в alimov-2025-affilirovannye-litsa, с. 446 (PDF 8).
+- id: asilbekov-1997-registratory
+  type: brochure
+  authors:
+  - Асильбеков А.Б.
+  - Карагусов Ф.С.
+  title: Регистраторы и номинальные держатели на рынке ценных бумаг
+  container: Каржы-каражат
+  publisher: Алматы
+  year: 1997
+  pages: 80 с.; цитируемые страницы 56-57
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 1997 г. (Закон о рынке ценных бумаг от 05.03.1997)
+  urls: []
+  note: Библиографические данные по сноске 9 в alimov-2025-affilirovannye-litsa, с. 446 (PDF 8).
+- id: suleimenov-2013-korporativnye-otnosheniya
+  type: article
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданское право и корпоративные отношения: проблемы теории и практики'
+  container: Выступление на конференции к 90-летию Ю.Г. Басина (публикация на prg.kz, возможно журнал «Юрист»; журнал не подтвержден)
+  year: 2013
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на 2013 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, указаны section и anchor'
+  note: Год 2013 по заголовку порции (90-летие Басина, ссылки на законы РФ 2012 г.)
+  urls:
+  - url: https://prg.kz/document/?doc_id=31450513
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: 'год 2013 не указан в тексте прямо: текст ссылается на изменения ГК РФ, вступившие в силу 01.03.2013, т.е. написан не ранее 2013 г.'
+- id: karagusov-2015-sovershenstvovanie-korp-zakonodatelstva
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О текущем состоянии и основных аспектах совершенствования корпоративного законодательства Республики Казахстан
+  container: Доклад (публикация на prg.kz от 16.02.2015; журнал не указан)
+  year: 2015
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на 2015 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, указаны section и anchor'
+  note: Дата 16.02.2015 есть дата публикации на prg.kz, дата написания в тексте не указана
+  urls:
+  - url: https://prg.kz/document/?doc_id=31664243
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: karagusov-2011-otvetstvennost-dolzhnostnykh-lits-ao
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О регулировании вопросов ответственности должностных лиц акционерного общества
+  container: Публикация на prg.kz (датирована 16.02.2015; в конце текста стоит дата 17 апреля 2011 г.)
+  year: 2011
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на апрель 2011 г. (после Закона от 10.02.2011)
+  page_numbering: 'HTML без страниц; в карточках page: null, указаны section и anchor'
+  note: Год 2011 по дате в конце текста автора
+  urls:
+  - url: https://prg.kz/document/?doc_id=31664302
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: karagusov-2009-upravlenie-pri-reorganizatsii
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: Об управлении юридическим лицом до завершения процесса реорганизации
+  container: Зангер (вестник права Республики Казахстан), 2009, № 5 (94), с. 18-22; также «Научные труды «Адилет», 2009, № 2, с. 59-66
+  year: 2009
+  pages: 18-22
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на 2009 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, указаны section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=31664410
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: 'год: текст ссылается на публикацию мая 2009 г., т.е. написан не ранее 2009 г.; дата размещения на prg.kz 2015'
+- id: karagusov-2006-kapitalizatsiya-ao
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: Капитализация акционерных обществ по законодательству Республики Казахстан
+  container: ИС «Параграф» (prg.kz)
+  date: '2006-07-03'
+  year: 2006
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. в редакции на 2006 г. (с изменениями Закона РК от 08.07.2005)
+  urls:
+  - url: https://prg.kz/document/?doc_id=30061078
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: eskendirov-2009-korporativnye-spory
+  type: article
+  authors:
+  - Ескендиров А.К.
+  title: Корпоративные споры
+  container: ИС «Параграф» (prg.kz)
+  date: '2009-07-13'
+  year: 2009
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2009 г. (ГПК, Закон о ТОО, Закон об АО 2003 г.)
+  urls:
+  - url: https://prg.kz/document/?doc_id=30443737
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: nesterova-2009-gosudarstvennye-aktivy
+  type: article
+  authors:
+  - Нестерова Е.
+  title: Правовой режим государственных активов
+  container: ИС «Параграф» (prg.kz)
+  date: '2009-07-30'
+  year: 2009
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. в редакции на 2009 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=30451091
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: madin-2011-predstavitelstvo-aktsionerov
+  type: article
+  authors:
+  - Мадин А.
+  title: Правовые проблемы представительства акционеров на общем собрании акционеров
+  container: ИС «Параграф» (prg.kz)
+  date: '2011-03-09'
+  year: 2011
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. в редакции на март 2011 г. (до Закона РК от 28.12.2011 № 524-IV)
+  urls:
+  - url: https://prg.kz/document/?doc_id=30945967
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: didenko-2012-krupnyy-uchastnik-ao
+  type: article
+  authors:
+  - Диденко А.Г.
+  title: Проблемы возникновения правового статуса крупного участника акционерного общества
+  container: ИС «Параграф» (prg.kz)
+  date: '2012-03-29'
+  year: 2012
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. и Закон о банках в редакции на 2012 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=31155164
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: sholimova-2012-korporativnye-spory-praktika
+  type: article
+  authors:
+  - Шолимова А.Е.
+  title: О судебной практике рассмотрения дел о корпоративных спорах
+  container: ИС «Параграф» (prg.kz)
+  date: '2012-10-31'
+  year: 2012
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. в редакции на 2012 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=31280724
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: basin-2003-natsionalnaya-kompaniya
+  type: collection-chapter
+  authors:
+  - Басин Ю.Г.
+  title: Национальная компания
+  container: Избранные труды по гражданскому праву. Серия «Классика казахстанской цивилистики»
+  publisher: 'Алматы: АЮ-ВШП «Әділет», НИИ частного права КазГЮУ'
+  year: 2003
+  pages: 99-210
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  notes: 'Вторичный источник: библиография по сноске 3 в статье Нестеровой (nesterova-2009-gosudarstvennye-aktivy); сама работа не читалась.'
+- id: kaldybaev-2020-konflikt-interesov
+  type: article
+  authors:
+  - Калдыбаев А.К.
+  title: Актуальные вопросы конфликта интересов в корпоративных отношениях
+  container: PRG. (ИС Параграф), 01.09.2020
+  year: 2020
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II в редакции на 2020 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=33085505
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  page_numbering: HTML без страниц; страницы null, locator по section и anchor
+- id: institut-zakonodatelstva-2018-monitoring-yurlits
+  type: report
+  authors:
+  - Институт законодательства Республики Казахстан
+  title: 'Мониторинг законодательства о юридических лицах: теория и практика применения. Отчет о научно-исследовательской работе'
+  container: 'Астана: ГУ «Институт законодательства Республики Казахстан»'
+  year: 2018
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2018 г.
+  urls: []
+  note: Библиографические данные по сноске 13 в kaldybaev-2020-konflikt-interesov (с. 101).
+- id: karagusov-2016-development-company-law
+  type: article
+  authors:
+  - Karagussov F.
+  title: 'Development of Company Law in Kazakhstan: Main Issues and Trends'
+  container: PRG. (ИС Параграф), doc 33630798; опубликовано также в Juridica International 24/2016
+  year: 2016
+  pages: null
+  language: en
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II в редакции на 2016 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=33630798
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  page_numbering: HTML без страниц; страницы null, locator по section и anchor
+- id: suleimenov-2013-grazhdanskoe-pravo-i-korp-otnosheniya
+  type: conference-paper
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданское право и корпоративные отношения: проблемы теории и практики'
+  container: 'Гражданское право и корпоративные отношения: Материалы междунар. науч.-практ. конф. (Алматы, 13-14 мая 2013). Под ред. М.К. Сулейменова. Алматы'
+  year: 2013
+  pages: 43-44
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиографические данные по сноске 18 в karagusov-2016-development-company-law.
+- id: basin-2003-izbrannye-trudy-kommercheskie-korp-otnosheniya
+  type: chapter
+  authors:
+  - Басин Ю.Г.
+  title: Коммерческие корпоративные отношения и юридическая ответственность
+  container: 'Басин Ю.Г. Избранные труды по гражданскому праву. Сост. М.К. Сулейменов. Алматы: АЮ-ВШП «Әділет», НИИ частного права КазГЮУ'
+  year: 2003
+  pages: '135'
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиографические данные по сноске 19 в karagusov-2016-development-company-law, с. 135.
+- id: karagusov-2020-modernizatsiya-korp-struktury
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О модернизации законодательных положений о корпоративной структуре и формировании совета директоров компаний в рамках реформирования казахстанского корпоративного законодательства
+  container: PRG. (ИС Параграф), 16.05.2020
+  year: 2020
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II в редакции на 16.05.2020
+  urls:
+  - url: https://prg.kz/document/?doc_id=33860911
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  page_numbering: HTML без страниц; страницы null, locator по section и anchor
+- id: begazova-2023-korp-trebovaniya
+  type: article
+  authors:
+  - Бегазова Г.Ж.
+  title: Некоторые вопросы обеспечения требований, вытекающих из корпоративных правоотношений
+  container: Вестник КазНУ, серия юридическая, № 1(105), с. 58-66
+  year: 2023
+  pages: 58-66
+  language: kk
+  license: все права защищены
+  written_to_edition: Закон об АО в редакции на 01.01.2023
+  page_numbering: в карточках «PDF N»; печатная страница = 58 + (N-1); основной текст на казахском, аннотация на русском
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/article/download/2827/2342/5722
+    host: journal
+    access: open
+    checked_at: 2026-11-30
+- id: begazova-2024-kaz-model-korp-upravleniya
+  type: article
+  authors:
+  - Бегазова Г.Ж.
+  - Өмірәлі Ж.
+  - Омурчиева Э.М.
+  title: Казахстанская модель правового регулирования корпоративного управления
+  container: Вестник КазНУ, серия юридическая, № 2(110), с. 72-81
+  year: 2024
+  pages: 72-81
+  language: kk
+  license: все права защищены
+  written_to_edition: Закон об АО в редакции на начало 2024 г.
+  page_numbering: в карточках «PDF N»; печатная страница = 72 + (N-1); основной текст на казахском в две колонки, аннотация на русском
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/article/download/3100/2441/6272
+    host: journal
+    access: open
+    checked_at: 2026-11-30
+- id: idrysheva-2020-publichnye-kompanii
+  type: article
+  authors:
+  - Идрышева С.К.
+  - Климова Т.В.
+  title: Публичные компании как субъекты частноправовых отношений в Республике Казахстан
+  container: Вестник Карагандинского университета, серия «Право», № 3(99), с. 73-79
+  year: 2020
+  pages: 73-79
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО в редакции на 2020 г. (после исключения ст. 4-1 Законом РК от 02.07.2018)
+  page_numbering: в карточках «PDF N»; печатная страница = 73 + (N-1)
+  urls:
+  - url: https://law-vestnik.buketov.edu.kz/index.php/law/article/download/67/406/1136
+    host: journal
+    access: open
+    checked_at: 2026-11-30
+- id: mukaldieva-2020-sravnitelnyy-analiz-ao
+  type: article
+  authors:
+  - Мукалдиева Г.Б.
+  - Махамбетсалиев Д.Б.
+  title: Сравнительный анализ акционерных обществ Казахстана и зарубежных стран
+  container: Вестник КазНУ, серия юридическая (Заң сериясы), № 1(93), с. 77-84
+  year: 2020
+  pages: 77-84
+  language: en
+  license: все права защищены
+  written_to_edition: Закон об АО в редакции на 2020 г.
+  page_numbering: в карточках «PDF N»; печатная страница = 77 + (N-1); основной текст на английском (низкое качество перевода), аннотации на трех языках
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/article/download/2265/2145/4612
+    host: journal
+    access: open
+    checked_at: 2026-11-30
+- id: karagusov-2010-osnovy-korp-prava
+  type: textbook
+  authors:
+  - Карагусов Ф.С.
+  title: Основы корпоративного права. Учебное пособие
+  publisher: 'Алматы: Научно-издательский центр Каспийского общественного университета'
+  year: 2010
+  pages: 280 с.
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2010 г.
+  note: 'Библиография по списку литературы статьи begazova-2023-korp-trebovaniya (ссылка «Карагусов 2010а: 87»); оригинал не проверялся.'
+  urls: []
+- id: karagusov-2020-ponyatiya-korp-upravleniya
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О понятиях корпоративного управления и корпоративной структуры в праве Республики Казахстан
+  container: Вестник Института законодательства и правовой информации Республики Казахстан, № 1(59)
+  year: 2020
+  pages: с. 8 (по ссылке)
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2020 г.
+  note: Библиография по списку литературы статьи begazova-2024-kaz-model-korp-upravleniya; оригинал не проверялся.
+  urls: []
+- id: karagusov-2016-osnovy-korp-prava
+  type: monograph
+  authors:
+  - Карагусов Ф.С.
+  title: Основы корпоративного права (название по списку литературы статьи mukaldieva-2020-sravnitelnyy-analiz-ao приведено искаженно)
+  year: 2016
+  pages: с. 12 (по ссылке)
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на 2016 г.
+  note: Год 2016 только по ссылке «Karagusov, 2016:12» в тексте статьи; в списке литературы года нет, дан адрес online.zakon.kz (doc_id=33630798). Оригинал не проверялся.
+  urls: []
+- id: karagusov-2004-nerazmeshchennye-aktsii
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О передаче неразмещенных акций в доверительное управление и понятии «эмиссионного» счета
+  container: ИС «Параграф» (prg.kz), авторская статья
+  year: 2004
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. (ред. 2004) и Закон о рынке ценных бумаг 2003 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=31664424
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  note: Год 2004 по заголовку записи (карточка документа 30.03.2004) и по тексту («на конец января 2004 года»); дата страницы на prg.kz 16.02.2015.
+- id: karagusov-2014-organy-ao-dobrosovestnost
+  type: conference-paper
+  authors:
+  - Карагусов Ф.С.
+  title: Об органах акционерного общества, ответственности его руководителей, а также о добросовестности и разумности акционеров в отношениях с акционерным обществом
+  container: Доклад на международной конференции «Добросовестность в гражданском праве» (цивилистические чтения), Алматы, 22-23.05.2014; ИС «Параграф» (prg.kz)
+  date: '2014-05-20'
+  year: 2014
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. в редакции на 2014 г. (с учетом изменений Закона РК от 10.02.2011)
+  urls:
+  - url: https://prg.kz/document/?doc_id=31664632
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: karagusov-2012-osobennosti-korp-prava
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: Основные особенности развития корпоративного права в Республике Казахстан
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: '2012-10-18'
+  year: 2012
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО 2003 г. в редакции на 2012 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=31665718
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  note: Дата 2012 по карточке документа (18.10.2012) и по тексту (проект Основ гражданского законодательства ЕврАзЭС по состоянию на 06.09.2012, досье на август 2012); дата страницы на prg.kz 18.02.2015.
+- id: karagusov-2020-korp-upravlenie-struktura
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О понятиях корпоративного управления и корпоративной структуры в праве Республики Казахстан
+  container: ИС «Параграф» (prg.kz), авторская статья
+  date: '2020-04-19'
+  year: 2020
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство на начало 2020 г. (ГК по состоянию на 10.01.2020; Правила НБРК № 188 от 12.11.2019)
+  urls:
+  - url: https://prg.kz/document/?doc_id=32743527
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: basin-2003-yuridicheskie-litsa-ponyatie
+  type: collection-chapter
+  authors:
+  - Басин Ю.Г.
+  title: Юридические лица по гражданскому праву. Понятие и общая характеристика. Понятие юридического лица
+  container: 'Басин Ю.Г. Избранные труды по гражданскому праву. Предисловие Сулейменов М.К., Ихсанов Е.У.; сост. Сулейменов М.К. Алматы: АЮ-ВШП «Адилет», НИИ частного права КазГЮА'
+  year: 2003
+  pages: 107-108 (по сноске 18 в статье Карагусова)
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: 'Вторичный источник: библиография по сноске в karagusov-2012-osobennosti-korp-prava; сама работа не читалась.'
+- id: suleimenov-2013-grazhdanskoe-pravo-korporativnye-otnosheniya
+  type: conference-paper
+  authors:
+  - Сулейменов М.К.
+  title: 'Гражданское право и корпоративные отношения: проблемы теории и практики'
+  container: 'Гражданское право и корпоративные отношения: Материалы междунар. науч.-практ. конф. (цивилистические чтения к 90-летию Ю.Г. Басина), Алматы, 13-14.05.2013. Отв. ред. М.К. Сулейменов. Алматы, 2013'
+  year: 2013
+  pages: 44 (по сноске 20 в статье Карагусова)
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: 'Вторичный источник: библиография по сноске в karagusov-2020-korp-upravlenie-struktura; сама работа не читалась.'
+- id: alimov-2025-kommercheskie-nao
+  type: article
+  authors:
+  - Алимов О.Т.
+  title: 'Коммерческие и некоммерческие акционерные общества: анализ правового регулирования и правоприменительной практики'
+  container: prg.kz (ИС Параграф)
+  year: 2025
+  date: '2025-01-31'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на январь 2025 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=39204950
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: karagusov-2020-rekomendatsii-korp-zakonodatelstvo
+  type: presentation
+  authors:
+  - Карагусов Ф.С.
+  title: 'Рекомендации по совершенствованию корпоративного законодательства Республики Казахстан: от реформирования системы юридических лиц к модернизации корпоративного законодательства (презентация для Минюста РК, Всемирного банка и Reed Smith)'
+  container: prg.kz (ИС Параграф)
+  year: 2020
+  date: '2020-11-20'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: законодательство РК на ноябрь 2020 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=39224334
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: suleimenova-2017-korporativnoe-pravo
+  type: article
+  authors:
+  - Сулейменова С.А.
+  title: Корпоративное право
+  container: prg.kz (ИС Параграф)
+  year: 2017
+  date: '2017-11-06'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: ГПК РК на ноябрь 2017 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=39452335
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: serikpaev-2025-isklyucheniya-krupnyy-paket
+  type: article
+  authors:
+  - Серикпаев К.
+  title: Исключения для приобретателей крупного пакета акций. Кто освобожден от обязанности выкупа акций других акционеров?
+  container: prg.kz (ИС Параграф)
+  year: 2025
+  date: '2025-04-29'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на апрель 2025 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=39471241
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: moskalenko-2018-sovet-direktorov
+  type: article
+  authors:
+  - Москаленко А.
+  title: 'Совет директоров акционерного общества: некоторые проблемные вопросы'
+  container: prg.kz (ИС Параграф)
+  year: 2018
+  date: '2018-03-19'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на март 2018 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://prg.kz/document/?doc_id=39885121
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+- id: kaldybaev-2019-ao-too
+  type: article
+  authors:
+  - Калдыбаев А.К.
+  title: 'АО и ТОО: особенности деятельности и регулирования'
+  container: zakon.kz
+  year: 2019
+  date: '2019-09-12'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО и Закон о ТОО, ред. на сентябрь 2019 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://www.zakon.kz/stati/4985483-ao-i-too-osobennosti-deyatelnosti-i.html
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: год по дате публикации на zakon.kz (по реестру источников; в тексте год не указан)
+- id: kaldybaev-asainova-2019-obyazannosti-direktorov
+  type: article
+  authors:
+  - Калдыбаев А.К.
+  - Асаинова Л.С.
+  title: Обязанности директоров перед компанией
+  container: zakon.kz
+  year: 2019
+  date: '2019-10-11'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО и Закон о ТОО, ред. на октябрь 2019 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://www.zakon.kz/stati/4989938-obyazannosti-direktorov-pered-kompaniey.html
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: год по дате публикации на zakon.kz (11.10.2019)
+- id: karagusov-2011-ponyatie-korp-prava
+  type: article
+  authors:
+  - Карагусов Ф.С.
+  title: О понятии корпоративного права
+  container: zakon.kz
+  year: 2011
+  date: '2011-04-15'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на апрель 2011 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://www.zakon.kz/redaktsiia-zakonkz/209824-o-ponjatii-korporativnogo-prava-f..html
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: год по дате публикации на zakon.kz (по реестру источников; в тексте год не указан)
+- id: makhanov-2019-korporativnyy-sekretar
+  type: article
+  authors:
+  - Маханов Д.О.
+  title: О некоторых вопросах деятельности корпоративного секретаря
+  container: zakon.kz
+  year: 2019
+  date: '2019-10-01'
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, ред. на октябрь 2019 г.
+  page_numbering: 'HTML без страниц; в карточках page: null, используются section и anchor'
+  urls:
+  - url: https://www.zakon.kz/stati/4988291-o-nekotoryh-voprosah-deyatelnosti.html
+    host: aggregator
+    access: free-view
+    checked_at: '2026-11-30'
+  year_basis: год по дате публикации на zakon.kz (01.10.2019)
+- id: karagusov-2020-komm-gk-s600
+  type: commentary
+  authors:
+  - Карагусов Ф.С.
+  title: Комментарий к ГК РК (Общая часть), кн. 1 (ст. 1-114), 4-е изд. / отв. ред. М.К. Сулейменов (фрагмент, цитируемый Алимовым)
+  publisher: Алматы
+  year: 2020
+  pages: '600'
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиография по сноске [8] в alimov-2025-kommercheskie-nao; автор фрагмента комментария указан Алимовым как Ф.С. Карагусов; текст не просмотрен.
+- id: klimkin-2021-osobennosti-nao
+  type: article
+  authors:
+  - Климкин С.И.
+  title: Особенности правового положения некоммерческих акционерных обществ
+  publisher: null
+  year: 2021
+  pages: null
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиография по сноске [2] в alimov-2025-kommercheskie-nao; издание и страницы не указаны; текст не просмотрен.
+- id: klimkin-2002-hoz-tovarishchestva
+  type: textbook
+  authors:
+  - Климкин С.И.
+  title: Хозяйственные товарищества по законодательству Республики Казахстан. Учебно-практическое пособие
+  publisher: 'Алматы: Жеті Жарғы'
+  year: 2002
+  pages: 5, 88
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиография по сноскам [4] в kaldybaev-2019-ao-too и [31] в karagusov-2011-ponyatie-korp-prava; текст не просмотрен.
+- id: suleimenov-2006-stanovlenie
+  type: monograph
+  authors:
+  - Сулейменов М.К.
+  title: Становление и развитие гражданского законодательства Республики Казахстан
+  publisher: Алматы
+  year: 2006
+  pages: '247'
+  language: ru
+  license: все права защищены
+  written_to_edition: null
+  urls: []
+  note: Библиография по сноске [25] в karagusov-2011-ponyatie-korp-prava; текст не просмотрен.
+- id: nukusheva-2018-korporativnyy-dogovor
+  type: article
+  authors:
+  - Нукушева А.А.
+  - Кудрявцева Л.В.
+  - Александров С.
+  title: Сущность и проблема корпоративного договора (The essence and the problem of corporate agreement)
+  container: Вестник Карагандинского университета, серия «Право», № 1(89)
+  year: 2018
+  pages: 84-90
+  language: en
+  license: все права защищены
+  written_to_edition: законодательство на 2018 г.; Закон об АО от 13.05.2003 № 415-II (до введения ст. 7-1)
+  urls:
+  - url: https://law-vestnik.buketov.edu.kz/index.php/law/article/download/262/239/474
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+  page_numbering: в карточках PDF N; печатные номера журнала 84-90 (PDF 1 = с. 84)
+- id: nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao
+  type: article
+  authors:
+  - Нурахметова Г.Г.
+  - Далбекова А.К.
+  title: Правовой режим имущества акционерных обществ (The legal regime of the joint-stock companies property)
+  container: Вестник КазНУ, серия юридическая, № 4(80)
+  year: 2016
+  pages: 125-127
+  language: en
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II в ред. на 29.03.2016
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/article/download/1164/1131/
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+  page_numbering: в карточках PDF N; печатные номера журнала 125-127 (PDF 2 = с. 125)
+- id: nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao
+  type: article
+  authors:
+  - Нурахметова Г.Г.
+  - Мухамбетжанова А.
+  title: Правовой режим имущества акционерных обществ
+  container: Вестник КазНУ, серия юридическая, № 2(70)
+  year: 2014
+  pages: 103-109
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II в ред. на 04.07.2013
+  urls:
+  - url: https://bulletin-law.kaznu.kz/index.php/journal/ru/article/download/239/236/471
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+  page_numbering: в карточках PDF N; печатные номера журнала 103-109 (PDF 1 = с. 103)
+- id: toleubay-2019-sudebnaya-praktika-kommercheskie-yul
+  type: article
+  authors:
+  - Толеубай А.
+  - Киздарбекова А.С.
+  - Тылл Л.
+  title: Анализ судебной практики по спорам с участием коммерческих юридических лиц
+  container: Вестник Карагандинского университета, серия «Право», № 4(96)
+  year: 2019
+  pages: 70-78
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II в ред. на 01.07.2019; НП ВС № 8 в ред. на 29.06.2018
+  urls:
+  - url: https://law-vestnik.buketov.edu.kz/index.php/law/article/download/84/75/145
+    host: journal
+    access: open
+    checked_at: '2026-11-30'
+  page_numbering: в карточках PDF N; печатные номера журнала 70-78 (PDF 1 = с. 70)
+- id: tusupkhanov-2006-opcion-prava-aktsionerov
+  type: article
+  authors:
+  - Тусупханов А.
+  - Мадин А.
+  title: 'Опцион VS права акционеров (опцион как неотъемлемая часть сделки: казахстанская практика)'
+  container: prg.kz (ИС Параграф)
+  year: 2006
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II, законодательство на июнь 2006 г.
+  urls:
+  - url: https://prg.kz/document/?doc_id=30059036
+    host: aggregator
+    access: open
+    checked_at: '2026-11-30'
+  date: '2006-06-16'
+  page_numbering: HTML, страниц нет
+- id: karagusov-2005-kapitalizatsiya-ao
+  type: article
+  authors:
+  - Карагусов Ф.
+  title: Капитализация акционерных обществ по законодательству Республики Казахстан
+  container: Юрист, № 9
+  year: 2005
+  pages: 18-29
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II
+  urls: []
+  note: 'Вторичный источник: библиография из сноски [10] в nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao; текст не просматривался.'
+- id: dzholdasbekov-2003-zakon-ao-krugly-stol
+  type: article
+  authors:
+  - Джолдасбеков А.
+  title: 'Закон об акционерных обществах: проблемы и пути решения. Обзор круглого стола'
+  container: Рынок ценных бумаг Республики Казахстан, № 7 (июль)
+  year: 2003
+  pages: 5-9
+  language: ru
+  license: все права защищены
+  written_to_edition: Закон об АО от 13.05.2003 № 415-II
+  urls: []
+  note: 'Вторичный источник: библиография из сноски [14] в nurakhmetova-2014-pravovoy-rezhim-imushchestva-ao; текст не просматривался.'

@@ -1,0 +1,43 @@
+id: kaldybaev-2019-dolzhnostnye-litsa-interesy-obshchestva-02
+source_id: kaldybaev-asainova-2019-obyazannosti-direktorov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: II. Обзор казахстанского законодательства
+  anchor: следует ограничить только обязанностью действовать в интересах компании
+norms_at_source:
+- act: zakon-ao
+  article: '62'
+  point: '1'
+  edition: ред. 2019
+- act: zakon-ao
+  article: '53'
+  point: '4'
+  edition: ред. 2019
+concepts:
+- otvetstvennost-dolzhnostnykh-lits
+- sovet-direktorov
+- prava-aktsionerov
+position_type: de-lege-ferenda
+thesis: Директор должен действовать только в интересах компании, а не акционеров
+position: 'Авторы предлагают ограничить обязанность директоров обязанностью действовать в интересах компании,
+  без указания интересов акционеров: интересы акционеров могут противоречить интересам общества, а ссылка
+  на них позволяет оправдать вред компании. Как продолжение они предлагают уточнить п. 4 ст. 53: совет
+  директоров не вправе принимать решения вопреки общему собранию, кроме случаев, когда решение общего
+  собрания противоречит интересам компании.'
+quote:
+  text: следует ограничить только обязанностью действовать в интересах компании
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Ссылка на выводы Института законодательства РК (2018, с. 101) и примеры АО «БТА Банк», «Альянс
+  Банк» принадлежит авторам статьи.

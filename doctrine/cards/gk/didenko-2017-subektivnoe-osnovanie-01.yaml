@@ -1,0 +1,44 @@
+id: didenko-2017-subektivnoe-osnovanie-01
+source_id: didenko-2017-vyzovy-vremeni
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Диденко А. Вызовы времени: условия гражданско-правовой ответственности, II. Субъективные основания
+    ответственности'
+  anchor: в качестве родового понятия для названных равнозначных
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: null
+  edition: ред. 2017
+- act: gk-op
+  article: '360'
+  point: null
+  edition: ред. 2017
+concepts:
+- vina-kak-uslovie-otvetstvennosti
+- bezvinovnaya-otvetstvennost
+- grazhdansko-pravovaya-otvetstvennost
+position_type: interpretation
+thesis: Вина и безвиновная ответственность равнозначны; родовое понятие – субъективное основание
+position: Диденко поддерживает взгляд, что виновная и безвиновная ответственность равнозначные основания,
+  а не правило и исключение, и видит подтверждение в ст. 359 и 360 ГК. Для их общего обозначения он предлагает
+  родовое понятие «субъективное основание (условие) ответственности» и ссылается на название ст. 359 и
+  самостоятельность норм ст. 359 и 360.
+quote:
+  text: в качестве родового понятия для названных равнозначных условий ответственности может выступать
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Взгляд о равнозначности вины и безвиновной ответственности автор приписывает Ю.Г. Басину со ссылкой
+  на учебный курс под его собственной редакцией (2006, с. 644); отдельной карточкой не оформлено, так
+  как первоисточник Басина по сноске не раскрыт.

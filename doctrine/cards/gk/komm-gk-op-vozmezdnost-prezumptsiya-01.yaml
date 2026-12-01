@@ -1,0 +1,38 @@
+id: komm-gk-op-vozmezdnost-prezumptsiya-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 384 ГК (Общая часть)
+  anchor: закреплена презумпция того, что в случае, если возникнут какие-либо сомнения
+norms_at_source:
+- act: gk-op
+  article: '384'
+  point: '5'
+  edition: ред. 1998
+concepts:
+- vozmezdnost-dogovora
+position_type: interpretation
+thesis: При сомнении договор признается возмездным
+position: 'Комментарий определяет возмездность через встречное имущественное предоставление, которым может
+  быть и оценимое действие. Ст. 384 закрепляет презумпцию возмездности для договоров, которые могут быть
+  как возмездными, так и безвозмездными. Динамика презумпции показана на займе: от беспроцентности по
+  ГК КазССР к презумпции возмездности, предусмотренной проектом Особенной части ГК. Встречное предоставление
+  сравнивается с consideration англо-американского права.'
+quote:
+  text: в случае, если возникнут какие-либо сомнения, договор признается возмездным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Сравнение с consideration дано в комментарии как справка, без вывода о тождестве институтов.

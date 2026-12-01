@@ -1,0 +1,41 @@
+id: suleimenov-2008-dogovor-gosudarstvo-01
+source_id: suleimenov-2008-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Договор как средство выражения частно-правовых начал в праве
+  anchor: государство переходит целиком на гражданско-правовые рельсы
+norms_at_source:
+- act: gk-op
+  article: '111'
+  edition: ред. 2008
+- act: gk-op
+  article: '2'
+  edition: ред. 2008
+concepts:
+- granitsy-grazhdansko-pravovogo-dogovora
+- ponyatie-dogovora
+position_type: interpretation
+thesis: Государство в контракте не вправе расторгать его односторонне
+position: Сулейменов утверждает, что выбрав контрактную систему недропользования, государство выступает
+  таким же участником гражданского права, как другие лица (ст. 111 ГК), и не вправе отступать от гражданско-правовых
+  принципов равенства сторон и недопустимости произвольного вмешательства (ст. 2 ГК). Теории об «особом
+  положении государства» в контракте он отвергает.
+quote:
+  text: государство переходит целиком на гражданско-правовые рельсы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Автор полемизирует с С.З. Зимановым (карточка не оформлена: сноска 6 в тексте указана, но ее текст
+  в источнике отсутствует). Ряд абзацев о недропользовании, о «законах для одной сделки» и о законе о
+  национализации в карточки не включен: это не позиции о гражданском праве РК в узком смысле. Карточка
+  отражает только гражданско-правовую часть аргумента.'

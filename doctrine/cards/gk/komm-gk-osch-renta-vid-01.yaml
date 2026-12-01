@@ -1,0 +1,33 @@
+id: komm-gk-osch-renta-vid-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 28. Рента, общие положения
+  anchor: представляет собой разновидность обязательства ренты
+norms_at_source:
+- act: gk-osch
+  article: '517'
+  point: '2'
+  edition: ред. 2001
+concepts:
+- dogovor-renty
+position_type: interpretation
+thesis: Пожизненное содержание с иждивением есть вид пожизненной ренты
+position: Хотя название главы 28 противопоставляет ренту и содержание с иждивением, комментарий считает
+  содержание с иждивением разновидностью пожизненной ренты. Вывод обосновывается п. 2 ст. 517 ГК.
+quote:
+  text: пожизненное содержание с иждивением представляет собой разновидность обязательства ренты
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

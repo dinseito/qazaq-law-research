@@ -1,0 +1,33 @@
+id: nesterova-2009-gosaktivy-zakon-03
+source_id: nesterova-2009-gosudarstvennye-aktivy
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовой режим государственных активов, проект закона
+  anchor: назрела необходимость разработки специального нормативного правового акта
+norms_at_source: []
+concepts:
+- gosudarstvennye-aktivy
+- ao-s-goskapitalom
+position_type: de-lege-ferenda
+thesis: Нужен закон «О государственных активах» из трех блоков отношений
+position: Нестерова считает назревшим принятие закона «О государственных активах». Он должен регулировать
+  осуществление права государственной собственности, участие государства в государственных предприятиях
+  и учреждениях и участие в частных юридических лицах, сохранив единые подходы к корпоративному управлению
+  государственными и частными юрлицами. Она подчеркивает необходимость комплексного подхода и предварительных
+  экономико-правовых исследований, а не коренного слома законодательства.
+quote:
+  text: назрела необходимость разработки специального нормативного правового акта
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Предложение 2009 г.; закон в предложенном виде не подтвержден, сверять с действующим законодательством.

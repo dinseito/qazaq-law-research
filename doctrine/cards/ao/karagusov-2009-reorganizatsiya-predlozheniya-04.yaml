@@ -1,0 +1,31 @@
+id: karagusov-2009-reorganizatsiya-predlozheniya-04
+source_id: karagusov-2009-upravlenie-pri-reorganizatsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Заключительная часть (предложения по совершенствованию)
+  anchor: законодательно регламентировать вопрос о полноценном управлении
+norms_at_source: []
+concepts:
+- reorganizatsiya-ao
+position_type: de-lege-ferenda
+thesis: Закон должен урегулировать управление правопреемником до завершения реорганизации
+position: 'Карагусов предлагает урегулировать в законе управление имуществом и делами нового юридического
+  лица до полного завершения реорганизации. Варианты решения: период приостановления активной деятельности,
+  четкое определение того, какие решения и кем могут приниматься без риска оспаривания, или изменение
+  момента признания возникшим юридического лица. Он не выбирает один вариант.'
+quote:
+  text: законодательно регламентировать вопрос о полноценном управлении имуществом и делами возникшего
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение сформулировано как возможные направления, окончательного выбора автор не делает.

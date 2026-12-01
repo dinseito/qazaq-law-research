@@ -1,0 +1,49 @@
+id: gp-t1-analogiya-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 2, § 4
+  anchor: применение аналогии допускается лишь в качестве крайней меры
+norms_at_source:
+- act: gk-op
+  article: '5'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '7'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-op
+  article: '8'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+- act: gk-osch
+  article: '888'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- analogiya-zakona-i-prava
+- tolkovanie-norm-gk
+position_type: interpretation
+thesis: Аналогия в гражданском праве необходима, но допустима лишь как крайняя мера
+position: Авторы считают аналогию необходимой в гражданском праве, где правомерно все, что не запрещено,
+  иначе лицо осталось бы беззащитным. Применять ее можно лишь когда пробел нельзя восполнить толкованием,
+  обычаями или правилами делового оборота. Допустимость договора доверительного управления с правом продажи
+  имущества они обосновывают аналогией права (абсолютность правомочий собственника и свобода договора),
+  что подтвердила ст. 888 ГК.
+quote:
+  text: применение аналогии допускается лишь в качестве крайней меры восполнения пробелов закона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

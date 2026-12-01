@@ -1,0 +1,47 @@
+id: didenko-2018-ubytki-predvaritelnyy-01
+source_id: didenko-2018-usloviya-predvaritelnogo-dogovora
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2021-t4
+  page: 276
+locator:
+  page: 276
+  section: Глава 37. Преддоговорные отношения, 37.3. Предварительный договор, возмещение убытков
+  anchor: должно действовать общее правило п.5 ст. 390 ГК
+norms_at_source:
+- act: gk-op
+  article: '390'
+  point: '5'
+  edition: ред. 2021
+- act: gk-op
+  article: '9'
+  point: null
+  edition: ред. 2021
+- act: gk-op
+  article: '350'
+  point: null
+  edition: ред. 2021
+concepts:
+- predvaritelnyy-dogovor
+position_type: interpretation
+thesis: За уклонение от предварительного договора возмещаются убытки в полном объеме
+position: А.Г. Диденко, по цитате у Сулейменова, возражает против ограничения убытков за нарушение предварительного
+  договора только подготовительными расходами. Он ссылается на принцип справедливости (равные возможности
+  в схожих ситуациях) и полагает, что должно действовать общее правило п. 5 ст. 390 ГК о полном возмещении
+  убытков, включая упущенную выгоду при доказанной прямой причинной связи. Сулейменов называет такое понимание
+  справедливости очень странным.
+quote:
+  text: должно действовать общее правило п.5 ст. 390 ГК о полном возмещении убытков
+  page: 276
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Сноска у Сулейменова: «Диденко А.Г. Указ. соч. С. 26-27»; из контекста это работа 2018 г. (та
+  же, что на с. 269), но сноска сама это не указывает, проверьте по первоисточнику.'

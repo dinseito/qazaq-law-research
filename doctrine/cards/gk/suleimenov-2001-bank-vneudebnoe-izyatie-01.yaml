@@ -1,0 +1,45 @@
+id: suleimenov-2001-bank-vneudebnoe-izyatie-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 38. Банковское обслуживание
+  anchor: всякого рода внесудебное принудительное изъятие
+norms_at_source:
+- act: gk-osch
+  article: '741'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '742'
+  point: null
+  edition: ред. 1999 (первоначальная)
+- act: gk-osch
+  article: '740'
+  point: null
+  edition: ред. 1999 (первоначальная)
+concepts:
+- dengi-na-bankovskom-schete
+- bankovskoe-obsluzhivanie
+position_type: interpretation
+thesis: Внесудебное принудительное изъятие денег с банковского счета незаконно
+position: Авторы толкуют ст.741 ГК так, что принудительное изъятие денег клиента возможно только на основании
+  вступившего в силу приговора или решения суда, а любое внесудебное изъятие, в том числе по распоряжению
+  налоговых органов, незаконно, что они связывают с п.3 ст.26 Конституции. При коллизии с Указом "О налогах"
+  об очередности платежей приоритет, по их мнению, у ГК как акта большей юридической силы.
+quote:
+  text: всякого рода внесудебное принудительное изъятие
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

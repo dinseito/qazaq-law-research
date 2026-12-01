@@ -1,0 +1,39 @@
+id: komm-gk-op-neprikosnovennost-sobstvennosti-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 2 ГК (Общая часть)
+  anchor: недопустимость ее принудительного прекращения
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 1998
+- act: gk-op
+  article: '249'
+  edition: ред. 1998
+concepts:
+- neprikosnovennost-sobstvennosti
+position_type: interpretation
+thesis: Принудительное прекращение собственности требует прямого законного основания
+position: Неприкосновенность собственности авторы понимают прежде всего как недопустимость ее принудительного
+  прекращения независимо от компенсации. Прекращение допустимо только при основаниях, прямо предусмотренных
+  законом, а судебное решение само должно опираться на точное законное основание.
+quote:
+  text: Недостаточно поэтому ссылаться на то, что прекращение права собственности допустимо лишь по решению
+    суда
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

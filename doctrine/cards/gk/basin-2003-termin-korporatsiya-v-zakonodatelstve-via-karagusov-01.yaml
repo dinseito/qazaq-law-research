@@ -1,0 +1,33 @@
+id: basin-2003-termin-korporatsiya-v-zakonodatelstve-via-karagusov-01
+source_id: basin-2003-izbrannye-trudy-kommercheskie-korp-otnosheniya
+evidence: secondary-paraphrase
+reported_in:
+  source_id: karagusov-2016-development-company-law
+  section: 5. Regardless of no legal term 'corporation' existing, recognition of the existence of corporate
+    relations
+  anchor: Basin mentioned in 2000 that Kazakhstani law does not operate
+locator:
+  page: 135
+  section: по сноске 19 у Карагусова
+  anchor: Kazakhstani law does not operate with the term
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Казахстанское право не использует термин «корпорация» для вида юрлиц
+position: По изложению Карагусова, Басин отмечал, что казахстанское законодательство не оперирует термином
+  «корпорация» для обозначения и характеристики определенного вида юридических лиц. Карагусов видит в
+  этом ситуацию, существующую с начала развития права независимого Казахстана.
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Карагусов пишет «в 2000 г.», а сноска ведет к сборнику избранных трудов 2003 г., с. 135. Оригинал
+  не проверялся. Источник мог впервые выйти раньше, сравни basin-2001-kommercheskie-korporativnye-otnosheniya.

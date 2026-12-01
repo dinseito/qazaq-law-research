@@ -1,0 +1,41 @@
+id: sholimova-2012-korp-spory-beskhozyaynye-aktsii-01
+source_id: sholimova-2012-korporativnye-spory-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О судебной практике корпоративных споров, дела о признании акций бесхозяйными
+  anchor: вывод суда об уклонении акционеров от участия в собраниях становится голословным
+norms_at_source:
+- act: gk-op
+  article: '242'
+  point: '1'
+  edition: ред. 2012
+- act: gk-op
+  article: '243'
+  point: '2'
+  edition: ред. 2012
+concepts:
+- aktsii
+- korporativnye-spory
+- aktsionernoe-obshchestvo
+position_type: practice-review
+thesis: Дела о бесхозяйных акциях часто решаются без доказательств отказа акционеров
+position: Шолимова отмечает, что по делам о признании акций бесхозяйными нередко нет доказательств отказа
+  акционеров от акций и вступления заявителя во владение ими, а суды не принимают мер к установлению местонахождения
+  собственников и не привлекают их к делу. В таком случае вывод об уклонении акционеров от участия в собраниях
+  необоснован.
+quote:
+  text: вывод суда об уклонении акционеров от участия в собраниях становится голословным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Автор судья СМЭС Павлодарской области; описывает практику, а не общую норму.

@@ -1,0 +1,35 @@
+id: komm-gk-op-priobretatelnaya-davnost-pravopreemstvo-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 240 ГК (Общая часть)
+  anchor: Правопреемство следует понимать, исходя из наличия
+norms_at_source:
+- act: gk-op
+  article: '240'
+  point: '6'
+  edition: ред. 1998
+concepts:
+- priobretatelnaya-davnost
+position_type: interpretation
+thesis: Присоединение срока давности предшественника понимается предельно широко
+position: Комментарий допускает присоединение времени владения предшественника при любой преемственной
+  связи, в том числе при покупке вещи у прежнего владельца. Сложение сроков недопустимо, если связи нет,
+  например при продаже с публичных торгов.
+quote:
+  text: Правопреемство следует понимать, исходя из наличия преемственной связи, предельно широко
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторы отдельных статей коллективного комментария не указаны; текст учитывает изменения ГК по 1998
+  г.

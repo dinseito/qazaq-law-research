@@ -1,0 +1,42 @@
+id: klimkin-2013-np-prevyshenie-polnomochiy-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 31 Закона о ТОО
+  anchor: Верховному Суду не удалось дать верное толкование
+norms_at_source:
+- act: zakon-too
+  article: '31'
+  point: null
+  edition: ред. 2013
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- sudebnyy-pretsedent
+- tolkovanie-vs
+position_type: critique
+thesis: ВС в НП о ТОО создал нормы права, превысив конституционные полномочия
+position: Климкин считает, что Верховному Суду не удалось верно истолковать право преимущественной покупки
+  доли, и, кроме того, ВС вышел за пределы конституционных полномочий, создав нормы права, не предусмотренные
+  законодательными актами. Алгоритм по п. 8 НП (повторное предложение при изменении условий) он называет
+  реализацией так называемого права первого отказа, а не преимущественной покупки.
+quote:
+  text: этот орган превысил свои конституционные полномочия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '8'
+- act: np-vs-2008-2
+  point: '8'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Тезис о неверном толковании преимущественного права и права первого отказа близок к klimkin-2016-preimushchestvennoe-pravo-01
+  и klimkin-2006-pervyy-otkaz-01; новое здесь утверждение о превышении полномочий.

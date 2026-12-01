@@ -1,0 +1,43 @@
+id: komm-gk-op-cennaya-bumaga-vypiska-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 129 ГК (Общая часть)
+  anchor: Выписка из реестра (счета) не является
+norms_at_source:
+- act: gk-op
+  article: '129'
+  point: '2'
+  edition: ред. 1998
+- act: gk-op
+  article: '129'
+  point: '1'
+  edition: ред. 1998
+concepts:
+- tsennye-bumagi
+- veshchnoe-i-obyazatelstvennoe-pravootnoshenie
+position_type: interpretation
+thesis: Выписка из реестра не ценная бумага, её передача не переносит прав
+position: Комментаторы определяют ценную бумагу как строго формальный документ и поясняют, что выписка
+  из реестра счёта лишь подтверждает запись. Поэтому передача выписки не означает сделки с ценной бумагой
+  и не переносит удостоверенные права. Нормы о реестре и регистрации сделок они относят к эмиссионным
+  ценным бумагам.
+quote:
+  text: Выписка из реестра (счета) не является ценной бумагой
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Ссылки на Закон о ценных бумагах и Закон о регистрации сделок с ценными бумагами (в тогдашних редакциях).
+  Вывод об эмиссионных бумагах введён словами «Полагаем».
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

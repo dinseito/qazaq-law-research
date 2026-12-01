@@ -1,0 +1,40 @@
+id: shiktybaev-2016-mozhet-byt-priznana-01
+source_id: shiktybaev-2016-semantika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Семантика и правовая природа сделки и недействительной сделки
+  anchor: компетенцией и обязанностью Суда
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: ред. 2016, до 10.03.2017
+- act: gk-op
+  article: '159'
+  point: '5'
+  edition: ред. 2016, до 10.03.2017
+concepts:
+- nedeystvitelnost-sdelki
+position_type: critique
+thesis: Суд обязан признать сделку недействительной при доказанных условиях
+position: 'Шиктыбаев критикует конструкцию «сделка может быть признана недействительной»: она оставляет
+  суду усмотрение при одинаковых условиях спора и, по его мнению, скрыто возлагает на суд законодательные
+  функции. Он полагает, что при доказанности всех условий, названных в законе, суд обязан удовлетворить
+  иск без всяких «может».'
+quote:
+  text: компетенцией и обязанностью Суда является установление обстоятельств гражданского дела
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор приводит п. 5 ст. 159 ГК как пример. Ссылка на конституционный принцип разделения властей
+  дана автором без развернутой аргументации. Редакция ГК до 10.03.2017.

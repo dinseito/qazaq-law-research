@@ -1,0 +1,34 @@
+id: karagusov-2016-company-law-ponyatie-korporatsii-03
+source_id: karagusov-2016-development-company-law
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 9. Conclusions
+  anchor: There are sufficient grounds to conclude that the Kazakhstani legislator acknowledges
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+- klassifikatsiya-yuridicheskikh-lits
+position_type: definition
+thesis: Корпорация это юрлицо, созданное членами, участвующими в формировании и управлении
+position: 'Карагусов заключает, что законодатель РК исходит из следующего: корпорация есть юридическое
+  лицо, созданное участниками, которые формируют его имущество и вправе участвовать в управлении. Предмет
+  корпоративных отношений составляют права и обязанности по созданию организации, формированию имущества,
+  управлению, представительству, защите прав участников и кредиторов. Такие отношения преимущественно
+  регулируются гражданским правом.'
+quote:
+  text: a corporation shall be considered to be a legal entity established by its members
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Вывод автор делает по совокупности норм, прямого определения в законе, по его же утверждению, нет
+  (см. karagusov-2016-company-law-institutsionalizatsiya-01).

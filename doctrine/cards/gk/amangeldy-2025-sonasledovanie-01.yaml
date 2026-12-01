@@ -1,0 +1,33 @@
+id: amangeldy-2025-sonasledovanie-01
+source_id: amangeldy-2025-ip-private-law
+evidence: primary
+reported_in: null
+locator:
+  page: 8
+  section: Discussion (inheritance law)
+  anchor: it is possible to divide the exclusive right into separate powers
+norms_at_source: []
+concepts:
+- intellektualnaya-sobstvennost
+- nasledovanie
+position_type: interpretation
+thesis: Сонаследники могут по завещанию или соглашению разделить исключительное право на правомочия
+position: Автор отмечает, что неделимое исключительное право осуществляется наследниками совместно. Однако,
+  поскольку в Казахстане передача или отчуждение исключительных прав допускается полностью или частично,
+  в завещании или по соглашению сонаследников возможно разделить исключительное право на отдельные правомочия,
+  и тогда использование осуществляется по таким правомочиям.
+quote:
+  text: it is possible to divide the exclusive right into separate powers
+  page: 8
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Тезис о неделимости автор берет у российского автора (Новоселова Л.А., 2017), эта позиция не карточена;
+  вывод для права РК сформулирован автором самостоятельно.

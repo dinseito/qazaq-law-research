@@ -1,0 +1,31 @@
+id: didenko-2016-sovetskoe-retseptsiya-neznachitelna-01
+source_id: didenko-2016-sovetskoe-nasledie
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О советском гражданско-правовом наследии (А. Диденко)
+  anchor: возможности рецепции советского гражданского права
+norms_at_source: []
+concepts:
+- sovetskoe-nasledie-v-grazhdanskom-prave
+position_type: interpretation
+thesis: Возможности рецепции советской цивилистической доктрины незначительны
+position: 'Диденко полагает, что возможности рецепции советского гражданского права и его доктрины незначительны,
+  а заимствования из советского прошлого не носят фундаментального характера. Рецепцию он отличает от
+  обычной преемственности школ: это заимствование корневых явлений, выходящих за пределы страны и общественной
+  системы.'
+quote:
+  text: возможности рецепции советского гражданского права и его доктрины незначительны
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

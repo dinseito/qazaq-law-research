@@ -1,0 +1,39 @@
+id: suleimenov-2024-np-vs-dopolnit-01
+source_id: suleimenov-2024-poroki-voli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'статья целиком, без заголовков: заключительный абзац'
+  anchor: следовало бы дополнить и расширить Нормативное постановление
+norms_at_source:
+- act: gk-op
+  article: '159'
+  point: '9'
+  edition: ред. 2024
+concepts:
+- ugroza
+- kabalnaya-sdelka
+- poroki-voli
+- tolkovanie-vs
+position_type: de-lege-ferenda
+thesis: НП ВС о недействительности сделок следует дополнить вопросами угрозы и кабальных сделок
+position: Сулейменов предлагает для единообразной практики дополнить и расширить НП ВС от 7 июля 2016
+  года более подробным разбором сделок под угрозой и кабальных сделок либо принять новое НП ВС по всем
+  вопросам недействительности, включая пороки воли. Формулировка осторожная («по всей видимости»).
+quote:
+  text: следовало бы дополнить и расширить Нормативное постановление Верховного суда Республики Казахстан
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В 2016 г. тот же автор критиковал НП ВС № 6 (см. suleimenov-2016-tolkovanie-vs-01); в 2024 г. он
+  предлагает его дополнить, не пересматривая позицию о пределах толкования. Пункт НП ВС не назван.

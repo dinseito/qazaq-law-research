@@ -1,0 +1,38 @@
+id: komm-gk-op-ao-resheniya-sobraniya-protivorechie-01
+source_id: suleimenov-basin-komm-gk-op
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 92 ГК (Общая часть)
+  anchor: Необходимо внести изменения в Указ о
+norms_at_source:
+- act: gk-op
+  article: '92'
+  point: '2'
+  edition: ред. 1998
+concepts:
+- aktsionernoe-obshchestvo
+- resheniya-sobraniy
+position_type: de-lege-ferenda
+thesis: Требуется устранить противоречие о большинстве для увеличения капитала и выпуска акций
+position: Комментаторы выявляют в Указе о хозяйственных товариществах два противоречащих положения о большинстве
+  голосов для увеличения уставного капитала и для выпуска дополнительных акций. Они предлагают изменить
+  Указ, чтобы оба решения принимались квалифицированным большинством от общего числа голосов акционеров.
+quote:
+  text: Необходимо внести изменения в Указ о хозяйственных товариществах
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение относится к Указу о хозяйственных товариществах, не к ГК. Комментарий учитывает изменения
+  ГК по 1998 г. и опирается на тогдашние Указ о хозяйственных товариществах и Закон о ТОО.
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)

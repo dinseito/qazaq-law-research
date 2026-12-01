@@ -1,0 +1,31 @@
+id: gp-t1-veshch-obshchestvennye-svoystva-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 9, § 2. Имущество как объект гражданских прав
+  anchor: Только благодаря своим общественным свойствам вещь может быть объектом прав
+norms_at_source: []
+concepts:
+- obekty-grazhdanskikh-prav
+position_type: interpretation
+thesis: Вещь становится объектом прав благодаря общественным, а не естественным свойствам
+position: Авторы считают, что суть вещи как имущества заключается в её общественных свойствах имущественного
+  блага, а не в естественных. Право воздействует лишь на юридические свойства объекта, поэтому только
+  общественные свойства делают вещь объектом прав, хотя естественные влияют на её правовой режим. Различие
+  юридического и фактического, по их оценке, важно для понимания возможностей правового регулирования.
+quote:
+  text: Только благодаря своим общественным свойствам вещь может быть объектом прав
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

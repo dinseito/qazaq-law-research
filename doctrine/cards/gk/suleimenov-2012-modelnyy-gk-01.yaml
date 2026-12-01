@@ -1,0 +1,31 @@
+id: suleimenov-2012-modelnyy-gk-01
+source_id: suleimenov-2012-kak-sozdavalsya-gk
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Как разрабатывался Модельный гражданский кодекс
+  anchor: гражданское законодательство должно быть гармонизированным
+norms_at_source: []
+concepts:
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: legislative-history
+thesis: Гражданское законодательство стран СНГ должно быть гармонизированным
+position: Автор убежден, что в странах СНГ гражданское законодательство должно быть гармонизировано, в
+  отличие от конституционного и уголовного. По его свидетельству, при разработке ГК РК постоянно обращались
+  к Модельному ГК СНГ и использовали многие его нормы, а нынешнее сходство ГК стран СНГ он считает заслугой
+  модельного кодекса.
+quote:
+  text: гражданское законодательство должно быть гармонизированным
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

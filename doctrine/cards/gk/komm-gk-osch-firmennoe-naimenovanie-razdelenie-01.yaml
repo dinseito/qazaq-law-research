@@ -1,0 +1,34 @@
+id: komm-gk-osch-firmennoe-naimenovanie-razdelenie-01
+source_id: suleimenov-basin-komm-gk-osch-45-62
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к главе 56 ГК (средства индивидуализации), I. Фирменное наименование
+  anchor: Мы полагаем, что будущие самостоятельные субъекты должны решить
+norms_at_source: []
+concepts:
+- firmennoe-naimenovanie
+- intellektualnaya-sobstvennost
+position_type: interpretation
+thesis: При разделении юрлица фирменное наименование решают договором, при споре суд
+position: Комментарий полагает, что при реорганизации в форме разделения или выделения вопрос о пользовании
+  прежним фирменным наименованием решают договором будущие субъекты, а при несогласии решает суд. Суду
+  следует исходить из интересов потребителей, и предпочтительно, чтобы наименование сохранило предприятие,
+  продолжающее выпуск известной продукции.
+quote:
+  text: должны решить вопрос о пользовании прежним фирменным наименованием в договорном порядке
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Нормы ГК в этом фрагменте не названы.

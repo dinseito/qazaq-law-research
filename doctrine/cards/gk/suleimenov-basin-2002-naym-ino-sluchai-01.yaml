@@ -1,0 +1,35 @@
+id: suleimenov-basin-2002-naym-ino-sluchai-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 124
+  section: Глава 37, § 1. Понятие договора имущественного найма (п. 4 ст. 541 ГК)
+  anchor: в статье говорится еще об иных случаях
+norms_at_source:
+- act: gk-osch
+  article: '541'
+  point: '4'
+  edition: ред. 2001
+concepts:
+- dogovor-imushchestvennogo-nayma
+position_type: critique
+thesis: Оговорка об иных случаях в п. 4 ст. 541 ГК спорна
+position: 'Авторы учебника критически оценивают указание в п. 4 ст. 541 ГК на иные случаи особенностей
+  найма: особые случаи должны входить в ограниченный перечень, не допускающий произвольного расширения.
+  Они также называют правовую природу концессии весьма спорной.'
+quote:
+  text: в статье говорится еще об иных случаях, что вряд ли правильно
+  page: PDF 124
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в учебнике не подписана конкретным автором.  Страница указана по PDF-файлу; печатная нумерация
+  учебника может отличаться.

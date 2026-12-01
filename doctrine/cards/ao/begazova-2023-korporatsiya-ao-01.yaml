@@ -1,0 +1,35 @@
+id: begazova-2023-korporatsiya-ao-01
+source_id: begazova-2023-korp-trebovaniya
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 2
+  section: Введение
+  anchor: null
+norms_at_source: []
+concepts:
+- aktsionernoe-obshchestvo
+- korporativnye-otnosheniya
+position_type: interpretation
+thesis: Корпорация в праве РК приравнивается к акционерному обществу
+position: 'Автор исходит из того, что в казахстанском праве корпорация не рассматривается как организационно-правовая
+  форма юридического лица и потому приравнивается к акционерным обществам. Отсюда вывод: понятие корпоративного
+  права при анализе нужно связывать с деятельностью акционерных обществ. Акционерные отношения, по ее
+  словам, обеспечивают участие акционеров в управлении и распределении прибыли.'
+quote:
+  text: Корпорация заңды тұлғаның ұйымдық-құқықтық нысаны ретінде қарастырылмағандықтан, корпорация акционерлік
+    қоғамдармен теңдестіріледі.
+  page: PDF 2
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: kk
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Нумерация: PDF N, печатная страница журнала = 58 + (N-1), т.е. PDF 2 = с. 59. Текст статьи на
+  казахском языке; формулировка позиции дана по тексту на казахском. Позиция высказана о праве на 2023
+  г.'

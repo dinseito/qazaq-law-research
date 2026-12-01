@@ -1,0 +1,34 @@
+id: ilyasova-nd-sreda-ne-imushchestvo-01
+source_id: ilyasova-nd-vozmeshchenie-vreda-prirodopolzovateli
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Ильясова К. Возмещение вреда (ущерба), причиненного природопользователями окружающей среде
+    и имуществу: вопросы соотношения'
+  anchor: окружающая среда не является имуществом
+norms_at_source: []
+concepts:
+- vozmeshchenie-ekologicheskogo-vreda
+- deliktnoe-obyazatelstvo
+position_type: interpretation
+thesis: Окружающая среда не является имуществом, правила возмещения вреда им различны
+position: Ильясова исходит из того, что окружающая среда как совокупность объектов не есть имущество,
+  поэтому правила возмещения вреда ей не могут совпадать с правилами возмещения вреда имуществу. При этом
+  отдельные входящие в нее объекты (недра, воды, леса, растительный и животный мир) являются имуществом
+  и объектами вещных прав. По ее мнению, отсюда и возникает вопрос о соотношении двух групп правил.
+quote:
+  text: окружающая среда не является имуществом
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор анализирует Экологический кодекс РК 2007 г. (ст. 321, 109) и Конституцию РК; эти акты не
+  входят в перечень кодов норм, упомянуты здесь в описании.

@@ -1,0 +1,41 @@
+id: klimkin-2025-st-1-1-02
+source_id: klimkin-2025-38-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Раздел 1: цели закона и «права и свободы» участников'
+  anchor: говорит о непонимании ими сущности корпоративных отношений
+norms_at_source:
+- act: zakon-too
+  article: 1-1
+  point: '1'
+  edition: ред. 2025 (с учетом Закона от 05.07.2024 № 115-VIII)
+- act: zakon-too
+  article: '12'
+  point: null
+  edition: ред. 2025 (с учетом Закона от 05.07.2024 № 115-VIII)
+concepts:
+- tseli-i-printsipy-zakona-too
+position_type: critique
+thesis: Цель защиты прав и свобод участников показывает непонимание корпоративных отношений
+position: Климкин считает, что включение в цели законодательства о ТОО обеспечения прав, свобод и законных
+  интересов участников говорит о непонимании разработчиками сущности корпоративных отношений. Из конституционных
+  свобод к участникам, по его мнению, имеет отношение лишь п. 4 ст. 26 Конституции, а осуществление прав
+  в предпринимательских отношениях неразрывно связано с исполнением обязанностей, о которых новый закон
+  умалчивает.
+quote:
+  text: говорит о непонимании ими сущности корпоративных отношений
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана о редакции после Закона от 05.07.2024 № 115-VIII. Нормы Конституции и Всеобщей
+  декларации прав человека упомянуты автором, в norms_at_source не включены.

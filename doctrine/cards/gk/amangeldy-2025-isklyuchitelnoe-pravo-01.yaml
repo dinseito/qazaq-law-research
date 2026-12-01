@@ -1,0 +1,32 @@
+id: amangeldy-2025-isklyuchitelnoe-pravo-01
+source_id: amangeldy-2025-ip-private-law
+evidence: primary
+reported_in: null
+locator:
+  page: 13
+  section: Discussion (interaction with business law)
+  anchor: The exclusive right is an absolute subjective property right
+norms_at_source: []
+concepts:
+- intellektualnaya-sobstvennost
+position_type: definition
+thesis: Исключительное право есть абсолютное субъективное имущественное право-монополия
+position: Автор определяет исключительное право как абсолютное субъективное имущественное право, состоящее
+  в монопольном использовании объекта интеллектуальной собственности правообладателем. Соглашаясь с С.А.
+  Паращуком, она считает эту монополию действующей в течение срока, установленного законом, и допускаемой
+  законом.
+quote:
+  text: The exclusive right is an absolute subjective property right
+  page: 13
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор ссылается на Паращука С.А. (2002) и нормы Предпринимательского кодекса РК (ст. 169), в norms_at_source
+  не включены. Паращук как автор вне РК не карточен.

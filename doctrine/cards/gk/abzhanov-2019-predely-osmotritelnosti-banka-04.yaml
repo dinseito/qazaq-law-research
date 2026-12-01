@@ -1,0 +1,38 @@
+id: abzhanov-2019-predely-osmotritelnosti-banka-04
+source_id: abzhanov-2019-razumnaya-osmotritelnost-bankov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Разумная осмотрительность банков и оспаривание договоров банковского кредитования (Д. Абжанов)
+  anchor: Пределы такой осмотрительности должны простираться
+norms_at_source:
+- act: gk-op
+  article: '8'
+  edition: ред. 2019
+concepts:
+- dobrosovestnost
+- organy-yuridicheskogo-lica
+position_type: interpretation
+thesis: Осмотрительность банка ограничена документами, подлежащими истребованию, а не внутренними ограничениями
+position: Абжанов считает, что к банку предъявляются повышенные требования осмотрительности, но их пределы,
+  как правило, не должны выходить за ограничения, указанные в документах, которые подлежат истребованию
+  по закону и локальным актам банка. Банк обязан изучить устав как публичный документ, но не обязан знать
+  об ограничениях во внутренних решениях товарищества и проверять подлинность подписей участников. Расширение
+  пределов осмотрительности, по его мнению, должно быть редким и исключительным.
+quote:
+  text: Пределы такой осмотрительности должны простираться, как общее правило, не далее ограничений, установленных
+    документами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор опирается на Правила ведения документации по кредитованию, утратившие силу с 1 января 2019
+  г.; они в norms_at_source не включены.

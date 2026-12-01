@@ -1,0 +1,54 @@
+id: klimkin-2016-np-soglasie-suprugi-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к Нормативному постановлению ВС РК № 2 от 10 июля 2008 г., п. 16 НП
+  anchor: Считаем, что сделанный ВС вывод
+norms_at_source:
+- act: gk-op
+  article: '220'
+  point: '3'
+  edition: ред. 2009
+- act: gk-op
+  article: '154'
+  point: '1'
+  edition: ред. 2009
+- act: gk-op
+  article: '402'
+  point: '1'
+  edition: ред. 2009
+- act: zakon-too
+  article: '15'
+  point: '5'
+  edition: ред. 2009
+concepts:
+- otchuzhdenie-doli-tretim-litsam
+- soglasie-suprugi-na-otchuzhdenie-doli
+position_type: critique
+thesis: Вывод ВС об отсутствии нужды в согласии супруга на отчуждение доли ошибочен
+position: Климкин считает ошибочным вывод ч. 2 п. 16 НП, что согласие супруга на распоряжение долей в
+  простой или нотариальной форме не требуется. Договор об отчуждении доли меняет состав участников и тем
+  самым учредительный договор, который удостоверяется нотариально, значит нотариальной формы требует и
+  договор отчуждения (ст. 402 ГК). Поэтому, по ч. 2 п. 3 ст. 220 ГК, нужно нотариально удостоверенное
+  согласие супруга, а при его отсутствии сделка недействительна.
+quote:
+  text: необходимости дачи супругом (супругой) участника ТОО нотариально удостоверенного согласия на отчуждение
+    доли
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2008-2
+  point: '16'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Первая публикация: ЮРИСТ, 2009, № 7. В статье 2012 г. из этой же книги автор пишет, что ГК дополнен
+  требованием нотариального засвидетельствования подписи физического лица, и спрашивает, чем будут руководствоваться
+  суды: НП ВС или ГК.'

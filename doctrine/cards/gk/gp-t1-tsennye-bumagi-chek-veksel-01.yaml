@@ -1,0 +1,36 @@
+id: gp-t1-tsennye-bumagi-chek-veksel-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 9, § 5. Ценные бумаги
+  anchor: исключены чек, вексель, банковский сертификат
+norms_at_source:
+- act: gk-op
+  article: '130'
+  point: null
+  edition: ред. текста источника (год издания не указан)
+concepts:
+- tsennye-bumagi
+position_type: critique
+thesis: Исключение чека и векселя из ст. 130 ГК не меняет их природы
+position: Авторы отмечают, что перечень ст. 130 ГК не является исчерпывающим, а Законом от 11 июля 1997
+  г. из него исключили чек, вексель и банковский сертификат. По их оценке, эти документы при этом обладают
+  всеми признаками ценной бумаги и традиционно (в том числе в законодательстве многих стран) относятся
+  к ценным бумагам.
+quote:
+  text: хотя указанные документы обладают всеми признаками ценной бумаги
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Глава в тексте указана только как продолжение после гл. 8; номер гл. 9 определен по порядку глав
+  (далее идет гл. 10). Закон от 11.07.1997 в нормы gk-op не входит, указан здесь только по тексту источника.

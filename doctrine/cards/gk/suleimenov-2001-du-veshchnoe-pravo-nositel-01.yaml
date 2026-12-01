@@ -1,0 +1,34 @@
+id: suleimenov-2001-du-veshchnoe-pravo-nositel-01
+source_id: suleimenov-basin-komm-gk-osch-32-44
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Глава 44. Доверительное управление имуществом
+  anchor: вещное право существует лишь на сам бумажный носитель
+norms_at_source: []
+concepts:
+- doveritelnoe-upravlenie
+- veshchnye-prava
+- obekty-grazhdanskikh-prav
+position_type: interpretation
+thesis: Вещное право существует на бумажный носитель ценной бумаги, право из нее обязательственное
+position: Авторы указывают, что у доверительного управляющего по индивидуально-определенным вещам, включая
+  вещи-символы, возникают вещные права, но в ценной бумаге вещное право существует лишь на бумажный носитель.
+  Право из бумаги, например права акционера, обязательственное, и нормы раздела о вещных правах к нему
+  неприменимы.
+quote:
+  text: вещное право существует лишь на сам бумажный носитель ценной бумаги
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Коллективный комментарий под ред. Сулейменова М.К. и Басина Ю.Г.; автор главы не указан. Позиция
+  дана к первоначальной редакции ГК (Особенная часть) 1999 года.

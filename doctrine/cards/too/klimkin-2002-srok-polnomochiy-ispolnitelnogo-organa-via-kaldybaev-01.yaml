@@ -1,0 +1,40 @@
+id: klimkin-2002-srok-polnomochiy-ispolnitelnogo-organa-via-kaldybaev-01
+source_id: klimkin-2002-hoz-tovarishchestva
+evidence: secondary-paraphrase
+reported_in:
+  source_id: kaldybaev-2019-ao-too
+  section: 'АО и ТОО: особенности деятельности и регулирования'
+  anchor: Согласны с мнением С.И. Климкина
+locator:
+  page: 88
+  section: 'АО и ТОО: особенности деятельности и регулирования'
+  anchor: Согласны с мнением С.И. Климкина
+norms_at_source:
+- act: zakon-too
+  article: '51'
+  point: '3'
+  edition: ред. 2019
+concepts:
+- ispolnitelnyy-organ-too
+- too-i-ao-sootnoshenie
+position_type: critique
+thesis: Срок полномочий исполнительного органа ТОО не должен ограничиваться законом (Климкин)
+position: Калдыбаев разделяет мнение Климкина, что срок полномочий исполнительного органа не следует ограничивать
+  в законе. Он считает это тем более верным, если товарищество создано узким кругом лиц в лично-доверительных
+  отношениях или одним учредителем.
+quote:
+  text: Согласны с мнением С.И. Климкина, что этот вопрос не должен иметь каких-либо законодательных ограничений
+  page: 88
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: 'Мнение Климкина передано Калдыбаевым, сноска [4]: Климкин С.И. Хозяйственные товарищества по законодательству
+  Республики Казахстан. Учебно-практическое пособие. Алматы: Жеті Жарғы, 2002. С. 88. Само пособие не
+  проверялось; прямой цитаты в статье нет.'

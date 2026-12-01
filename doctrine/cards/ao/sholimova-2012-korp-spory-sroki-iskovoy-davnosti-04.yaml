@@ -1,0 +1,34 @@
+id: sholimova-2012-korp-spory-sroki-iskovoy-davnosti-04
+source_id: sholimova-2012-korporativnye-spory-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О судебной практике корпоративных споров, предложения по совершенствованию законодательства
+  anchor: унификацию и общее сокращение сроков исковой давности по искам о признании недействительными
+    корпоративных актов
+norms_at_source: []
+concepts:
+- resheniya-sobraniy
+- korporativnye-spory
+position_type: de-lege-ferenda
+thesis: Унифицировать и сократить сроки давности по искам об оспаривании корпоративных актов
+position: Автор предлагает унифицировать и сократить сроки исковой давности по искам о признании недействительными
+  корпоративных актов (решений собраний, органов управления) и унифицировать основания и условия признания
+  их недействительными. Отдельно она предлагает сократить сроки для оспаривания актов государственной
+  регистрации юридических лиц.
+quote:
+  text: унификацию и общее сокращение сроков исковой давности по искам о признании недействительными корпоративных
+    актов
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Конкретные сроки автор не называет.

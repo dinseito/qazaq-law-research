@@ -1,0 +1,38 @@
+id: suleimenov-2008-dogovor-publichnoe-01
+source_id: suleimenov-2008-dogovor
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Сфера действия гражданско-правового договора
+  anchor: налоговый договор и налоговое обязательство - это фикция
+norms_at_source:
+- act: gk-op
+  article: '1'
+  point: '4'
+  edition: ред. 2008
+concepts:
+- ponyatie-dogovora
+- granitsy-grazhdansko-pravovogo-dogovora
+position_type: critique
+thesis: Договор невозможен там, где государство осуществляет власть; налоговый договор есть фикция
+position: Сулейменов утверждает, что договор между государственным органом и организацией или гражданином
+  невозможен там, где орган осуществляет властные полномочия. Налоговый договор и налоговое обязательство
+  он называет фикцией, а «инвестиционные» и «финансовые» договоры без равенства сторон считает недопустимым
+  применением договорной конструкции. Исключением, по его оценке, является ст. 282 Налогового кодекса
+  о контрактах на недропользование.
+quote:
+  text: налоговый договор и налоговое обязательство - это фикция
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Норма Налогового кодекса и законы об инвестициях и о недрах в norms_at_source не включены. Статья
+  2008 г.

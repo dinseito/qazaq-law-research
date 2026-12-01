@@ -1,0 +1,41 @@
+id: skryabin-2006-perechen-veshchnykh-prav-01
+source_id: skryabin-2006-veshchnoe-pravo
+evidence: primary
+reported_in: null
+locator:
+  page: 265
+  section: 3. Система субъективных вещных прав
+  anchor: перечень вещных прав является примерным
+norms_at_source:
+- act: gk-op
+  article: '195'
+  point: '1'
+  edition: ред. 2006
+- act: gk-op
+  article: '195'
+  point: '2'
+  edition: ред. 2006
+concepts:
+- veshchnye-prava
+position_type: de-lege-ferenda
+thesis: Перечень вещных прав в ГК должен быть исчерпывающим
+position: Скрябин критикует ст. 195 ГК за примерный перечень вещных прав, который можно произвольно расширять,
+  и считает это недопустимым. Он полагает, что перечень должен быть исчерпывающим, а каждое вещное право
+  должно быть отражено в соответствующих статьях ГК. На с. 260-261 он констатирует, что исчерпывающего
+  перечня в законодательстве РК пока нет и он только формируется, объясняя это неразвитостью теории вещного
+  права.
+quote:
+  text: В ГК перечень вещных прав является примерным и может быть произвольно расширен
+  page: 265
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статья написана до 2003 г. Систему вещных прав по ГК РК (землепользование, хозяйственное ведение,
+  оперативное управление) автор приводит на с. 260.

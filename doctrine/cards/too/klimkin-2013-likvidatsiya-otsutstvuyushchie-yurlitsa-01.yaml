@@ -1,0 +1,39 @@
+id: klimkin-2013-likvidatsiya-otsutstvuyushchie-yurlitsa-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 68 Закона о ТОО
+  anchor: Кодекс содержит такое основание для принудительной ликвидации
+norms_at_source:
+- act: zakon-too
+  article: '68'
+  point: null
+  edition: ред. 2013
+- act: gk-op
+  article: '49'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- likvidatsiya-i-prekrashchenie-too
+position_type: interpretation
+thesis: Основание ликвидации «отсутствие» юрлица надо читать как отсутствие сведений о нем
+position: Климкин считает порочной формулировку основания принудительной ликвидации в ГК (отсутствие юридического
+  лица по месту нахождения, а также учредителей и должностных лиц в течение года). По его мнению, норму
+  следует толковать как отсутствие в течение одного года сведений о юридическом лице по месту нахождения
+  или фактическому адресу, а также об учредителях (участниках) и должностных лицах.
+quote:
+  text: Редакция данной нормы порочна
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Подпункт ст. 49 ГК приведен автором как подп. 3) п. 2 в комментарии к ст. 5 Закона.

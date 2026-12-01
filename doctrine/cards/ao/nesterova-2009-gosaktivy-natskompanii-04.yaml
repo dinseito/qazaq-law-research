@@ -1,0 +1,36 @@
+id: nesterova-2009-gosaktivy-natskompanii-04
+source_id: nesterova-2009-gosudarstvennye-aktivy
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Правовой режим государственных активов, национальные компании
+  anchor: их деятельность все еще не имеет самостоятельной законодательной базы
+norms_at_source:
+- act: zakon-ao
+  article: '34'
+  point: '5'
+  edition: ред. 2009
+concepts:
+- ao-s-goskapitalom
+- aktsionernoe-obshchestvo
+position_type: critique
+thesis: Национальные компании не имеют самостоятельной законодательной базы
+position: Автор указывает, что несмотря на особый правовой статус национальных компаний (п. 5 ст. 34 Закона
+  об АО), их деятельность все еще не имеет самостоятельной законодательной базы. Действующее законодательство
+  ориентировано на отраслевые виды национальных компаний, главным образом нефтяные, а поток актов о их
+  полномочиях и реорганизации непрерывно растет.
+quote:
+  text: их деятельность все еще не имеет самостоятельной законодательной базы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-30
+verified_by: null
+verified_at: null
+notes: Нумерация п. 5 ст. 34 указана по тексту автора на 2009 г.; в действующем законе проверять отдельно.

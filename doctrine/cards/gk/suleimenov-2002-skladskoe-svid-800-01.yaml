@@ -1,0 +1,39 @@
+id: suleimenov-2002-skladskoe-svid-800-01
+source_id: suleimenov-basin-2002-gp-t2
+evidence: primary
+reported_in: null
+locator:
+  page: PDF 429
+  section: Глава 48. Хранение, § 3. Хранение на товарном складе
+  anchor: обусловливает необходимость внесения соответствующих изменений в
+norms_at_source:
+- act: gk-osch
+  article: '800'
+  point: '6'
+  edition: ред. 2001
+- act: gk-op
+  article: '319'
+  point: '6'
+  edition: ред. 2001
+concepts:
+- dvoynoe-skladskoe-svidetelstvo
+position_type: de-lege-ferenda
+thesis: П. 6 ст. 800 ГК об ответственности индоссантов нужно изменить
+position: 'Авторы учебника считают удачным регулирование складских свидетельств, но видят существенный
+  недостаток в п. 6 ст. 800 ГК: солидарная ответственность всех индоссантов залогового свидетельства не
+  ограничена стоимостью товара. Она противоречит принципам залога (в т.ч. п. 6 ст. 319 ГК) и ценных бумаг,
+  что требует изменения ГК.'
+quote:
+  text: обусловливает необходимость внесения соответствующих изменений в ГК
+  page: PDF 429
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Авторство не указано. Страница указана по PDF-файлу; печатная нумерация учебника отличается.

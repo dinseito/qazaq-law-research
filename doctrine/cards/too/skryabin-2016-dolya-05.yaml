@@ -1,0 +1,39 @@
+id: skryabin-2016-dolya-05
+source_id: skryabin-2016-dolya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые особенности правового режима доли в уставном капитале ТОО
+  anchor: 4) изменение существующих правил обращение взыскания
+norms_at_source:
+- act: gk-op
+  article: '83'
+  point: null
+  edition: ред. 2016
+- act: zakon-too
+  article: '37'
+  point: null
+  edition: ред. 2016
+concepts:
+- obrashchenie-vzyskaniya-na-dolyu
+position_type: de-lege-ferenda
+thesis: Взыскатель должен выбирать имущество должника, в том числе долю
+position: 'Скрябин критикует правила обращения взыскания на долю (ст. 83 ГК, ст. 37 Закона о ТОО): они
+  позволяют недобросовестным должникам затягивать исполнение, ссылаясь на наличие иного имущества. Он
+  предлагает изменить схему так, чтобы взыскатель мог обратить взыскание на любое имущество должника и
+  только за ним сохранялось право выбора.'
+quote:
+  text: взыскатель должен иметь возможность обратить взыскание на любое имущество должника
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

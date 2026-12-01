@@ -1,0 +1,36 @@
+id: klimkin-2013-sozdanie-osnovaniya-prekrashcheniya-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 13 Закона о ТОО
+  anchor: Также вызывает возражения конструкция п. 2
+norms_at_source:
+- act: zakon-too
+  article: '13'
+  point: '2'
+  edition: ред. 2013
+concepts:
+- sozdanie-too
+position_type: de-lege-ferenda
+thesis: Основания прекращения процедуры создания ТОО в п. 2 ст. 13 нужно объединить
+position: 'Климкин критикует подп. 1) п. 2 ст. 13: пропуск срока подачи документов на регистрацию сам
+  по себе не прекращает процедуру создания, а при подаче документов с пропуском срока регистрирующий орган
+  должен отказать, что уже предусмотрено подп. 2). Подпункт 1) поглощается подпунктом 2), поэтому он предлагает
+  изложить п. 2 так, чтобы процедура прекращалась в случае отказа в регистрации, в том числе при неподаче
+  заявления в течение года или иного срока.'
+quote:
+  text: считаем, что п. 2 комментируемой статьи целесообразнее было бы изложить в следующей редакции
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор приводит предлагаемую редакцию п. 2 целиком.

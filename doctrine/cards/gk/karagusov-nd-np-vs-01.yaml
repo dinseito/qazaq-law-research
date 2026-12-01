@@ -1,0 +1,36 @@
+id: karagusov-nd-np-vs-01
+source_id: karagusov-nd-zapiska-np-vs
+evidence: secondary-quote
+reported_in:
+  source_id: danabaev-2016-nedeystvitelnost
+  section: 'статья целиком, без заголовков: вводная часть'
+  anchor: профессора Ф.С.Карагусова
+locator:
+  page: null
+  section: null
+  anchor: не была проведена надлежащая предварительная оценка
+norms_at_source: []
+concepts:
+- tolkovanie-vs
+position_type: critique
+thesis: НП ВС № 6 внедрило недостаточно продуманные конструкции без оценки последствий
+position: Карагусов, как его цитирует Данабаев, считает, что при подготовке НП ВС были внедрены недостаточно
+  продуманные теоретические конструкции без оценки того, как они повлияют на определенность и стабильность
+  гражданского оборота и целостность правовой системы.
+quote:
+  text: не была проведена надлежащая предварительная оценка
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата по Данабаеву (сноска 7); оригинал («Записка о нормативных постановлениях Верховного Суда
+  РК») не проверялся, год и дата в сноске не указаны.

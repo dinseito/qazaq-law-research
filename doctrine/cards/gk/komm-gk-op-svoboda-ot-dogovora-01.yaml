@@ -1,0 +1,40 @@
+id: komm-gk-op-svoboda-ot-dogovora-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 2 ГК (Общая часть)
+  anchor: Свобода договора, но не свобода от договора
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 1998
+- act: gk-op
+  article: '404'
+  edition: ред. 1998
+concepts:
+- svoboda-dogovora
+- granitsy-grazhdansko-pravovogo-dogovora
+position_type: interpretation
+thesis: Свобода договора не включает свободу от принятых обязательств
+position: Свобода договора, по мнению авторов, означает недопустимость внешнего воздействия на волю участника
+  при заключении договора, но не освобождает от самоограничений, которые стороны приняли при его заключении.
+  Одностороннее изменение условий или отказ от исполнения со ссылкой на свободу договора недопустимы.
+  Второй границей свободы договора авторы называют законодательные запреты и императивные нормы.
+quote:
+  text: Свобода договора, но не свобода от договора.
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

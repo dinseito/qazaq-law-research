@@ -1,0 +1,43 @@
+id: komm-gk-op-osnovnye-nachala-analogiya-01
+source_id: suleimenov-basin-komm-gk-op
+authors:
+- Коллектив авторов (отв. ред. Сулейменов М.К., Басин Ю.Г.)
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: ст. 2 ГК (Общая часть)
+  anchor: именно на них нужно ориентироваться
+norms_at_source:
+- act: gk-op
+  article: '2'
+  edition: ред. 1998
+- act: gk-op
+  article: '5'
+  edition: ред. 1998
+- act: gk-op
+  article: '6'
+  edition: ред. 1998
+concepts:
+- printsipy-grazhdanskogo-prava
+- analogiya-zakona-i-prava
+position_type: interpretation
+thesis: Основные начала служат опорой при аналогии права и толковании
+position: 'Основные начала ст. 2 авторы считают абстрактными, но практически значимыми: они учитываются
+  при разработке законодательства, при толковании норм и договоров и служат ориентиром, когда спорный
+  случай не охвачен нормами (аналогия права). Как пример приводится вывод о сохранении права собственности
+  на квартиру за лицом, выехавшим за границу, из принципа неприкосновенности собственности.'
+quote:
+  text: именно на них нужно ориентироваться, если окажется, что какой-либо спорный случай не подпадает
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

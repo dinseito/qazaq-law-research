@@ -1,0 +1,34 @@
+id: didenko-nd-gk-oshibki-01
+source_id: didenko-nd-pravovaya-deystvitelnost
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Гражданское право как источник формирования правовой действительности (А. Диденко)
+  anchor: вносились изменения более 80 раз
+norms_at_source: []
+concepts:
+- kodifikatsiya-gk-rk
+- reforma-grazhdanskogo-zakonodatelstva
+position_type: critique
+thesis: Многократные изменения ГК РК показывают пренебрежение законодателя к тексту кодекса
+position: Диденко отмечает, что ГК РК разрабатывался без широкого участия практических работников и без
+  публичного обсуждения, а в первоначальный текст вносились изменения более 80 раз (по его словам, изменений
+  ГК РФ вдвое меньше). По его мнению, это свидетельствует о пренебрежительном отношении казахстанского
+  законодателя к тексту основного экономического закона. Он добавляет, что цивилисты не анализировали
+  допущенных при создании ГК ошибок, хотя такой анализ необходим.
+quote:
+  text: свидетельствуют о пренебрежительном отношении казахстанского законодателя к тексту основного экономического
+    закона
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цифра «более 80 раз» приведена автором без источника и не проверялась. Год статьи в тексте не указан.

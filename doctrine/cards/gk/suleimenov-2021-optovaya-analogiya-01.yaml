@@ -1,0 +1,43 @@
+id: suleimenov-2021-optovaya-analogiya-01
+source_id: suleimenov-2021-t4
+evidence: primary
+reported_in: null
+locator:
+  page: 99
+  section: 30.3-30.4. Применение гражданского законодательства по аналогии (гл. 30)
+  anchor: оптовая аналогия закона
+norms_at_source:
+- act: gk-op
+  article: '5'
+  point: '1'
+  edition: ред. 2021
+- act: gk-op
+  article: '149'
+  point: '2'
+  edition: ред. 2021
+- act: gk-op
+  article: '392'
+  edition: ред. 2021
+concepts:
+- analogiya-zakona-i-prava
+position_type: interpretation
+thesis: Правила толкования договора применимы к односторонним сделкам по «оптовой аналогии»
+position: Сулейменов полагает, что правила ст. 392 ГК о толковании договора могут применяться и к односторонним
+  сделкам. Пока в ст. 392 нет соответствующего пункта, это можно сделать по аналогии закона, но в данном
+  случае, по его оценке, достаточно «оптовой аналогии» через п. 2 ст. 149 ГК, который переносит на односторонние
+  сделки общие положения об обязательствах и договорах, если это не противоречит законодательству, природе
+  и существу сделки.
+quote:
+  text: может быть применена так называемая «оптовая аналогия закона»
+  page: 99
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Понятие «оптовая аналогия» автор берет из комментария под ред. А.Г. Карапетова (сноска на с. 99).

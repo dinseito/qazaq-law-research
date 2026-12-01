@@ -1,0 +1,47 @@
+id: klimkin-2016-ispolnitelnyy-organ-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Исполнительный орган товарищества с ограниченной ответственностью (срок полномочий
+    и ответственность)'
+  anchor: вправе осуществлять текущую финансово-хозяйственную деятельность
+norms_at_source:
+- act: zakon-too
+  article: '51'
+  point: '3'
+  edition: ред. 2010
+- act: zakon-too
+  article: '52'
+  point: '1'
+  edition: ред. 2010
+- act: gk-op
+  article: '49'
+  point: '2'
+  edition: ред. 2010
+concepts:
+- ispolnitelnyy-organ-too
+position_type: interpretation
+thesis: Директор вправе действовать и после истечения пятилетнего срока полномочий
+position: 'Климкин считает, что директор ТОО, чей срок полномочий по п. 3 ст. 51 Закона истек, а участники
+  ничего не предприняли, вправе продолжать текущую деятельность и подписывать документы. Он применяет
+  п. 5 ст. 53 Трудового кодекса (договор продлевается на неопределенный срок) как акт более высокой силы.
+  Кроме того, он считает необоснованным установление в Законе предельного срока полномочий директора:
+  это частноправовой вопрос.'
+quote:
+  text: исполнительный орган товарищества в лице директора вправе осуществлять текущую финансово-хозяйственную
+    деятельность
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Статья впервые: ЮРИСТ, 2010, № 9. Трудовой кодекс приведен автором в редакции 2007 г.; нормы ТК
+  в norms_at_source не включены.'

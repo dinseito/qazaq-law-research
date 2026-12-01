@@ -1,0 +1,36 @@
+id: tusupkhanov-2006-opcion-balans-interesov-01
+source_id: tusupkhanov-2006-opcion-prava-aktsionerov
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: «Новое» корпоративное управление
+  anchor: не позволяют сбалансировать интересы инвесторов
+norms_at_source:
+- act: zakon-ao
+  article: '16'
+  edition: ред. 2006
+concepts:
+- preimushchestvennoe-pravo-pokupki
+- prava-aktsionerov
+- aktsii
+position_type: critique
+thesis: Закон об АО не балансирует интересы инвесторов и акционеров
+position: Авторы показывают на примере опциона на продажу акций инвестору, что реализация преимущественного
+  права акционеров может сорвать исполнение опционного контракта. Они делают вывод, что законодательство
+  не позволяет сбалансировать интересы инвесторов (кредиторов) общества и интересы акционеров.
+quote:
+  text: не позволяют сбалансировать интересы инвесторов (кредиторов) общества и интересы акционеров
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: HTML-текст, страниц нет. Статья 14 и 16 Закона об АО названы в сносках; право преимущественной
+  покупки сейчас в ст. 16. Дата публикации 16.06.2006.

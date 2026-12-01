@@ -1,0 +1,33 @@
+id: sekerbekov-nd-zhilische-prioritet-zakonodatelstva-01
+source_id: sekerbekov-nd-zhilische-sudebnaya-praktika
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Вопросы права собственности на жилище в судебной практике
+  anchor: приоритет в регулировании отношений собственности и иных
+norms_at_source: []
+concepts:
+- kodifikatsiya-i-rol-gk
+position_type: interpretation
+thesis: В жилищных отношениях приоритет принадлежит жилищному законодательству, а не ГК
+position: Секербеков считает, что приоритет в регулировании отношений собственности и иных вещных прав
+  на жилище, а также найма жилья принадлежит жилищному законодательству, где системообразующим выступает
+  Закон «О жилищных отношениях». ГК, по его мнению, применяется лишь когда отношения не урегулированы
+  жилищно-правовыми нормами, хотя отдельные вопросы, например режим долевой и совместной собственности,
+  регулирует ГК.
+quote:
+  text: применяется лишь в тех случаях, когда соответствующие отношения не урегулированы жилищно-правовыми
+    нормами
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о жилищных отношениях не входит в перечень актов карточки. Обоснования автор не развивает.

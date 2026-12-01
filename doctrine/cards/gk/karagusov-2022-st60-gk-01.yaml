@@ -1,0 +1,35 @@
+id: karagusov-2022-st60-gk-01
+source_id: karagusov-2022-modernizatsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Регулирование корпоративной структуры казахстанского ТОО является императивным, п. 6
+  anchor: совсем не означает, что в ТОО может быть создана
+norms_at_source:
+- act: gk-op
+  article: '60'
+  point: '2'
+  edition: ред. 2022
+concepts:
+- korporativnaya-struktura-too
+position_type: interpretation
+thesis: Оговорка п. 2 ст. 60 ГК не допускает иной структуры ТОО
+position: По мнению Карагусова, оговорка п. 2 ст. 60 ГК о возможности создавать другие органы не означает,
+  что в ТОО допустима иная корпоративная структура, чем предусмотрена Законом о ТОО. Дополнительные органы
+  (например, ревизионная комиссия) допустимы, но не меняют дуалистическую модель и не получают полномочий
+  по управлению текущей деятельностью или контролю за ней.
+quote:
+  text: совсем не означает, что в ТОО может быть создана иная корпоративная структура
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

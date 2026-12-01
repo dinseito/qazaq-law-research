@@ -1,0 +1,35 @@
+id: kaudyrov-2018-ks-provaydery-posredniki-gk-03
+source_id: kaudyrov-2018-kazakhstan-es-is
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Казахстан - Европейский союз: новое слово в сотрудничестве по вопросам охраны интеллектуальной
+    собственности (Т. Каудыров)'
+  anchor: не относится к отношениям по поводу интеллектуальной собственности
+norms_at_source: []
+concepts:
+- dogovor-okazaniya-uslug
+- intellektualnaya-sobstvennost
+position_type: de-lege-ferenda
+thesis: В гл. 33 ГК нужны статьи об ответственности провайдеров услуг-посредников
+position: Каудыров считает, что отношения об ответственности провайдеров услуг, действующих в качестве
+  посредников (раздел 4 Соглашения с ЕС), не относятся к интеллектуальной собственности и регулируются
+  общим гражданским законодательством, в частности главой 33 «Возмездное оказание услуг» ГК РК (Особенная
+  часть). Для восполнения пробела он предлагает внести в эту главу 5 новых статей об ответственности таких
+  провайдеров.
+quote:
+  text: 5 новых статей об ответственности провайдеров услуг, действующих в качестве посредников
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор называет главу 33 ГК (Особенная часть) без номеров статей, поэтому norms_at_source пусто.
+  Закон РК «Об информатизации» от 24.11.2015 № 418-V в norms_at_source не включен.

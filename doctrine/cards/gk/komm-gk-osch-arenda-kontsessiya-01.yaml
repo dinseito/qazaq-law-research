@@ -1,0 +1,33 @@
+id: komm-gk-osch-arenda-kontsessiya-01
+source_id: suleimenov-basin-komm-gk-osch-25-31
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 29, § 1. Общие положения
+  anchor: может рассматриваться концессия
+norms_at_source:
+- act: gk-osch
+  article: '540'
+  point: '3'
+  edition: ред. 2001
+concepts:
+- dogovor-imushchestvennogo-nayma
+position_type: interpretation
+thesis: Концессия может рассматриваться как особый вид имущественного найма
+position: Комментарий видит в п. 3 ст. 540 ГК основание для выделения иных видов договоров о платной передаче
+  имущества во временное пользование и приводит в пример концессию как особый вид найма (аренды).
+quote:
+  text: как особый вид имущественного найма (аренды) может рассматриваться концессия
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

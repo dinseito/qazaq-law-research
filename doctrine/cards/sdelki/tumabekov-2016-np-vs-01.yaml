@@ -1,0 +1,42 @@
+id: tumabekov-2016-np-vs-01
+source_id: tumabekov-2016-np-vs
+evidence: secondary-quote
+reported_in:
+  source_id: suleimenov-2016-predely
+  section: '1'
+  anchor: В-третьих, утверждение, что нормативное постановление может корректировать
+locator:
+  page: null
+  section: null
+  anchor: null
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: до 27.02.2017
+concepts:
+- tolkovanie-vs
+- nichtozhnaya-sdelka
+position_type: interpretation
+thesis: Термины ничтожной и оспоримой сделки применимы в НП ВС
+position: Судья ВС Д.А. Тумабеков, по цитате у Сулейменова, считает, что нормативное постановление ВС
+  в силу ст. 4 Конституции имеет силу действующего права, а термины «ничтожная» и «оспоримая» сделка являются
+  терминами действующего права и применимы в нормативном постановлении, хотя в ГК их нет.
+quote:
+  text: эти термины являются терминами действующего права
+  page: null
+relations:
+  disputes:
+  - suleimenov-2016-tolkovanie-vs-01
+  - suleimenov-2016-osporimost-01
+  agrees_with: []
+court_position:
+- act: np-vs-2016-6
+  point: '1'
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Цитата взята из статьи оппонента; сверить с первоисточником на zakon.kz.

@@ -1,0 +1,32 @@
+id: suleimenov-2015-predprin-kodeks-01
+source_id: suleimenov-2015-gk-proshloe-nastoyashchee-budushchee
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Будущее, 3) Разработка проекта Предпринимательского кодекса
+  anchor: принимать его можно только в том случае
+norms_at_source: []
+concepts:
+- predprinimatelskoe-pravo
+position_type: de-lege-ferenda
+thesis: Предпринимательский кодекс не нужен, достаточно закона о предпринимательстве
+position: 'Сулейменов считает, что акт из 53 преимущественно отсылочных статей без общей части, предмета
+  и целей не может быть кодексом и допустим только как закон. Ломать правовую систему ради Предпринимательского
+  кодекса, по его мнению, не нужно: тех же целей можно достичь, создав Закон о предпринимательстве на
+  основе Закона о частном предпринимательстве.'
+quote:
+  text: Не может быть Кодексом нормативный акт, не имеющий общей части, своего предмета
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Оценка относится к четвертому варианту Концепции проекта Предпринимательского кодекса; Предпринимательский
+  кодекс РК принят 29.10.2015, то есть позиция высказана до его принятия.

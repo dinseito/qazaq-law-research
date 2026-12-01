@@ -1,0 +1,44 @@
+id: kryukov-nd-otmena-st811-812-01
+source_id: kryukov-nd-dogovornaya-deliktnaya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: О разграничении договорной и деликтной ответственности
+  anchor: что это не только ухудшило качество правового регулирования
+norms_at_source:
+- act: gk-osch
+  article: '809'
+  point: '5'
+  edition: ред. 2015
+- act: gk-osch
+  article: '811'
+  point: null
+  edition: ред. 2015
+- act: gk-osch
+  article: '812'
+  point: null
+  edition: ред. 2015
+concepts:
+- dogovor-strakhovaniya
+position_type: critique
+thesis: Отмена статей 811 и 812 ГК создала правовой вакуум в страховании ответственности
+position: Автор отмечает, что после отмены ст. 811 и 812 ГК в части страхования ответственности по договорам
+  осталось только положение п. 5 ст. 809 ГК. Он соглашается с А.И. Худяковым в том, что это ухудшило регулирование
+  и создало правовой вакуум для страхования ответственности за причинение вреда и по договору.
+quote:
+  text: создало правовой вакуум в данной сфере страхования
+  page: null
+relations:
+  disputes: []
+  agrees_with:
+  - khudyakov-2008-vakuum-strakhovanie-otvetstvennosti-02
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Статьи 811 и 812 ГК названы автором как отмененные; редакция ГК на момент статьи (2015) в карточке
+  не проверялась.

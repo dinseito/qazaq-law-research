@@ -1,0 +1,41 @@
+id: balguzhina-2013-transportnye-sredstva-po-doverennosti-01
+source_id: balguzhina-2013-transportnye-sredstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые практические вопросы совершения нотариальных сделок с транспортными средствами
+  anchor: оформление транспортного средства «по доверенности» покупателем на себя
+norms_at_source:
+- act: gk-op
+  article: '163'
+  edition: ред. 2013
+- act: gk-op
+  article: '152'
+  edition: ред. 2013
+concepts:
+- doverennost
+- predstavitelstvo
+- dogovor-kupli-prodazhi
+position_type: practice-review
+thesis: Оформление автомобиля на покупателя по доверенности противоречило ст. 163 ГК
+position: Балгужина указывает, что выдача доверенности не влечет перехода права собственности на транспортное
+  средство, а оформление автомобиля покупателем на себя «по доверенности» прямо противоречило ст. 163
+  ГК, запрещающей сделку представителя от имени представляемого в отношении себя лично. Она перечисляет
+  риски такой схемы для продавца и покупателя и считает, что сторонам следует заключать договор купли-продажи
+  в простой письменной форме с актом приема-передачи, лучше с помощью нотариуса.
+quote:
+  text: прямо противоречило нормам ст. 163 ГК РК
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор описывает практику до приказа МВД РК от 26.02.2010 № 90 и считает ее законодательно завершенной
+  в 2011 г.

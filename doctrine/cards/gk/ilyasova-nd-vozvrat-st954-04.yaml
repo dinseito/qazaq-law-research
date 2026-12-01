@@ -1,0 +1,36 @@
+id: ilyasova-nd-vozvrat-st954-04
+source_id: ilyasova-nd-vozvrat-pri-rastorzhenii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Возврат исполненного при расторжении договора (К. Ильясова)
+  anchor: целесообразно статью 954 ГК РК дополнить
+norms_at_source:
+- act: gk-osch
+  article: '954'
+  edition: ред. на момент публикации статьи (год в тексте не указан)
+concepts:
+- neosnovatelnoe-obogashchenie
+- rastorzhenie-dogovora
+position_type: de-lege-ferenda
+thesis: Дополнить ст. 954 ГК подпунктом о возврате исполненного при расторжении договора
+position: Ильясова предлагает для исключения неоднозначного толкования дополнить ст. 954 ГК РК подпунктом
+  5). Он должен распространять правила главы о неосновательном обогащении на требования о возврате исполненного
+  по договору при расторжении ввиду отсутствия встречного предоставления, если иное не установлено ГК,
+  другими законодательными актами и не вытекает из существа отношений.
+quote:
+  text: статью 954 ГК РК дополнить подп. 5)
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Номер ст. 954 и номер подпункта даны по тексту статьи, формулировка предложения приведена автором
+  дважды (в тексте и в выводе).

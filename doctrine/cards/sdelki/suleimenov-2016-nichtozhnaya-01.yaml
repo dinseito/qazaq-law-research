@@ -1,0 +1,35 @@
+id: suleimenov-2016-nichtozhnaya-01
+source_id: suleimenov-2016-predely
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: '1'
+  anchor: Подтверждение этого вывода можно найти
+norms_at_source:
+- act: gk-op
+  article: '157'
+  point: '1'
+  edition: до 27.02.2017
+concepts:
+- nichtozhnaya-sdelka
+- osporimaya-sdelka
+position_type: de-lege-ferenda
+thesis: Вводить ничтожные сделки в ГК вредно
+position: 'Сулейменов против включения в ГК деления недействительных сделок на ничтожные и оспоримые:
+  из-за отсутствия четких критериев разграничения это, по его мнению, принесет вред. Он сообщает, что
+  в 2004 г. считал такое деление нужным, а к 2016 г. изменил мнение.'
+quote:
+  text: введение понятие ничтожной сделки в ГК РК принесет большой вред
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: В цитате сохранена орфография источника («введение понятие»).

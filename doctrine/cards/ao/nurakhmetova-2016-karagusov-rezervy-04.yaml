@@ -1,0 +1,37 @@
+id: nurakhmetova-2016-karagusov-rezervy-04
+source_id: nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao
+evidence: secondary-paraphrase
+reported_in:
+  source_id: nurakhmetova-2016-pravovoy-rezhim-imushchestva-ao
+  page: PDF 3
+locator:
+  page: PDF 3
+  section: Основной текст, о принципе сохранения капитала
+  anchor: duty of creating the reserve provisions
+norms_at_source:
+- act: zakon-ao
+  article: '26'
+  edition: ред. 2016
+concepts:
+- ustavnyy-kapital-ao
+- zashchita-kreditorov
+- dividendy
+position_type: de-lege-ferenda
+thesis: 'Карагусов: обязательные резервы из прибыли укрепят защиту кредиторов'
+position: 'Со ссылкой на Ф. Карагусова (Юрист, 2005, № 9) изложена позиция: в Законе об АО нет положения
+  о создании резервов, а обязанность отчислять часть прибыли в резерв до заполнения установленного объема
+  была бы рациональной мерой усиления защиты кредиторов.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: en
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция Ф. Карагусова передана авторами в пересказе, ссылка [10] на статью «Капитализация акционерных
+  обществ по законодательству Республики Казахстан», Юрист, 2005, № 9, с. 18-29. Печатная страница журнала
+  126. Статья на английском языке.

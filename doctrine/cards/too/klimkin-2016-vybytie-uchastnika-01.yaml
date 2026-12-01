@@ -1,0 +1,37 @@
+id: klimkin-2016-vybytie-uchastnika-01
+source_id: klimkin-2016-kommentariy-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: 'Публикации: Еще раз к вопросу об отчуждении доли в уставном капитале хозяйственного товарищества'
+  anchor: правовая природа указанных двух способов выбытия
+norms_at_source:
+- act: gk-op
+  article: '148'
+  point: '2'
+  edition: ред. 2004
+concepts:
+- perekhod-doli
+- otchuzhdenie-doli-tretim-litsam
+position_type: critique
+thesis: Уступка доли и добровольный выход участника различны по правовой природе
+position: 'Климкин возражает А.Г. Диденко и Е.В. Нестеровой, отождествившим уступку доли с добровольным
+  выходом. Уступка есть договор между отчуждателем и приобретателем, а выход односторонняя сделка по п.
+  2 ст. 148 ГК. Он находит противоречие и в самих рассуждениях оппонентов: в одном месте они связывают
+  выбытие с заключением договора, в другом с перерегистрацией.'
+quote:
+  text: Мы убеждены, что правовая природа указанных двух способов выбытия участника принципиально различна
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Основной вывод статьи о моменте перехода права на долю уже в klimkin-2016-perekhod-doli-01 и здесь
+  не повторяется. Статья впервые: ЮРИСТ, 2004, № 3.'

@@ -1,0 +1,32 @@
+id: suleimenov-2021-immunitet-mo-01
+source_id: suleimenov-2021-t6
+evidence: primary
+reported_in: null
+locator:
+  page: 80
+  section: 57.2. Иммунитет международной организации
+  anchor: Иммунитет у международной организации всегда один
+norms_at_source: []
+concepts:
+- immunitet-mezhdunarodnoy-organizatsii
+position_type: interpretation
+thesis: У международной организации нет ни абсолютного, ни ограниченного иммунитета
+position: 'Автор полагает, что иммунитет международной организации по правовой природе иной, чем иммунитет
+  государства: он возникает на договорной основе и по функциональной необходимости. Здесь нет ни абсолютного,
+  ни ограниченного иммунитета, а есть единственный, определенный уставом и международным договором. Название
+  «функциональный» он допускает, но считает его не связанным с одноименным понятием для иммунитета государства.'
+quote:
+  text: 'Иммунитет у международной организации всегда один: тот, что определен в уставе и международном
+    договоре'
+  page: 80
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

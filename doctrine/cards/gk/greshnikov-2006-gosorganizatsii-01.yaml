@@ -1,0 +1,41 @@
+id: greshnikov-2006-gosorganizatsii-01
+source_id: greshnikov-2006-gk-obshchaya-chast
+evidence: primary
+reported_in: null
+locator:
+  page: 63
+  section: Классификация организаций с правами юридического лица
+  anchor: не их организационно-правовая форма, а фактическая цель образования
+norms_at_source:
+- act: gk-op
+  article: '34'
+  edition: ред. 2006
+- act: gk-op
+  article: '38'
+  edition: ред. 2006
+- act: gk-op
+  article: '44'
+  edition: ред. 2006
+concepts:
+- klassifikatsiya-yuridicheskikh-lits
+position_type: de-lege-ferenda
+thesis: Деление на коммерческие и некоммерческие к государственным организациям неприменимо
+position: Грешников считает ошибкой применение классификации на коммерческие и некоммерческие организации
+  к государственным организациям и отнесение ГК к коммерческим государственных предприятий и товариществ
+  и обществ с государственным участием. Такие товарищества и общества, по его мнению, должны называться
+  государственными. Главным в делении субъектов должна стать фактическая цель образования, а не организационно-правовая
+  форма, и поэтому нужно существенно изменить ст. 34, 38 и 44 ГК.
+quote:
+  text: должна стать не их организационно-правовая форма, а фактическая цель образования
+  page: 63
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение высказано в 2006 г. по ГК в ред. 2006 г.

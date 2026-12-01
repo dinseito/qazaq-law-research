@@ -1,0 +1,36 @@
+id: didenko-1999-consideration-01
+source_id: didenko-1999-poznanie-pravovoy-deystvitelnosti
+evidence: secondary-quote
+reported_in:
+  source_id: klimkin-2006-otgranichenie-sdelok
+  page: 240
+locator:
+  page: null
+  section: Отграничение сделок от действий неюридического характера (по сноске 1 на с. 241 сборника; С.
+    19-20 источника)
+  anchor: методологически исключается любая возможность введения этого понятия
+norms_at_source: []
+concepts:
+- ponyatie-sdelki
+position_type: critique
+thesis: Понятие consideration нельзя вводить в договорное право РК
+position: По цитате Климкина, Диденко считает ошибочным отождествление consideration с возмездностью и
+  полагает, что включение этого понятия в гражданское право романо-германской системы заставит сломать
+  традиционные и хорошо работающие нормы и нарушит сложившуюся правовую систему. Климкин приводит эту
+  позицию в связи с предложением Басина.
+quote:
+  text: заставит сломать традиционные и хорошо работающие нормы, нарушит сложившуюся у нас правовую систему
+  page: 20
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страницы источника (Диденко А.Г. О познании правовой действительности // Гражданское право: Учеб.
+  пособие. Алматы: КазГЮУ, 1999. С. 19-20) даны по сноске Климкина, по тексту Диденко не сверялись; цитата
+  проверена по с. 241 сборника, начало фразы на с. 240.'

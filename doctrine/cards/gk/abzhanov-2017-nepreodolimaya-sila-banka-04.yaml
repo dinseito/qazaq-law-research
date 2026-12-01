@@ -1,0 +1,39 @@
+id: abzhanov-2017-nepreodolimaya-sila-banka-04
+source_id: abzhanov-2017-otvetstvennost-banka-zaimodatelya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Д. Абжанов. Об ответственности банка - заимодателя по договору банковского займа
+  anchor: банка в нарушении обязательства не имеет никакого значения
+norms_at_source:
+- act: gk-op
+  article: '359'
+  point: '2'
+  edition: ред. 2017
+concepts:
+- bezvinovnaya-otvetstvennost
+- bankovskiy-zaym
+- vina-kak-uslovie-otvetstvennosti
+position_type: interpretation
+thesis: Банк отвечает независимо от вины, освобождает только непреодолимая сила
+position: Поскольку кредитование для банка всегда предпринимательская деятельность, вина банка в нарушении
+  обязательства по выдаче займа, по мнению автора, значения не имеет, и от ответственности освобождает
+  только непреодолимая сила (п. 2 ст. 359 ГК РК). К непреодолимой силе он не относит решения регулятора
+  о мерах воздействия и санкциях, поскольку они следствие неправомерных действий банка, а также отсутствие
+  у банка денег, в том числе из-за удорожания ресурсов или скачка курса.
+quote:
+  text: только обстоятельство непреодолимой силы может служить основанием для его освобождения от имущественной
+    ответственности
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

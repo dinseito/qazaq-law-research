@@ -1,0 +1,38 @@
+id: balguzhina-2013-transportnye-sredstva-registratsiya-prava-01
+source_id: balguzhina-2013-transportnye-sredstva
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Некоторые практические вопросы совершения нотариальных сделок с транспортными средствами
+  anchor: осуществлять регистрацию не самого транспортного средства
+norms_at_source:
+- act: gk-op
+  article: '117'
+  edition: ред. 2013
+concepts:
+- registratsiya-prav-na-dvizhimoe-imushchestvo
+- imushchestvennye-prava
+position_type: de-lege-ferenda
+thesis: Следует регистрировать право собственности на транспорт, а не само транспортное средство
+position: Балгужина отмечает, что закон не требует регистрации права собственности на транспортные средства
+  (ст. 117 ГК), а свидетельство о регистрации транспортного средства является лишь регистрационным документом,
+  которым нотариусы вынужденно подтверждают право собственности. По ее мнению, правильнее регистрировать
+  право собственности и обременения по аналогии с недвижимостью, проставляя штампы на правоустанавливающих
+  документах, и ввести обязательное нотариальное оформление сделок с транспортом.
+quote:
+  text: правильнее было бы осуществлять регистрацию не самого транспортного средства, а права собственности
+    на транспорт
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Предложение de lege ferenda; нормы подзаконных актов (приказ МВД РК от 26.02.2010 № 90, Правила
+  совершения нотариальных действий) в нормы карточки не вынесены.

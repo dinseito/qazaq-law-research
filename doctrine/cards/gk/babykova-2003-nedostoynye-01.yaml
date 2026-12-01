@@ -1,0 +1,38 @@
+id: babykova-2003-nedostoynye-01
+source_id: babykova-2003-nasledovanie
+evidence: secondary-paraphrase
+reported_in:
+  source_id: zhanabilova-2013-subekty-nasledovaniya
+  section: Субъекты наследования по закону и недостойные наследники
+  anchor: По мнению Э.Б. Бабыковой, ст. 1045 ГК
+locator:
+  page: 77
+  section: null
+  anchor: По мнению Э.Б. Бабыковой, ст. 1045 ГК
+norms_at_source:
+- act: gk-osch
+  article: '1045'
+  edition: ред. 2013
+concepts:
+- nedostoynyy-naslednik
+- nasledovanie
+position_type: interpretation
+thesis: Статья 1045 ГК разграничивает две категории недостойных наследников
+position: 'Бабыкова, как ее излагает Жанабилова, считает, что ст. 1045 ГК четко разграничивает две категории
+  недостойных наследников: граждан, не имеющих права наследовать (п. 1), и граждан, которых суд может
+  отстранить от наследования (злостно уклонявшихся от содержания наследодателя). К первой категории при
+  наличии судебного акта специальное решение не нужно, ко второй нотариус вправе выдать свидетельство,
+  пока нет решения суда об отстранении.'
+quote: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Страница 77 взята из сноски 1 (Бабыкова Э.Б. Правовое регулирование наследования в РК: дисс. к.ю.н.
+  Алматы, 2003).'

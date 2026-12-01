@@ -1,0 +1,41 @@
+id: didenko-2018-predvaritelnyy-odno-uslovie-formalizm-02
+source_id: didenko-2018-usloviya-predvaritelnogo-dogovora
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Условия предварительного договора и их значение (А. Диденко), Существенные условия договора
+  anchor: обговорили все перечисленные условия за исключением
+norms_at_source:
+- act: zakon-too
+  article: '14'
+  edition: ред. 2018
+- act: gk-op
+  article: '390'
+  point: '3'
+  edition: ред. 2018
+concepts:
+- predvaritelnyy-dogovor
+- uchreditelnye-dokumenty-too
+position_type: interpretation
+thesis: Несогласование одного условия не мешает признать соглашение предварительным договором
+position: Рассматривая перечень условий учредительного договора ТОО (ст. 14 Закона о ТОО), Диденко допускает
+  случай, когда стороны в предварительном соглашении обговорили все условия, кроме одного. Он признает,
+  что на первый взгляд это основание не признавать соглашение предварительным договором, но считает такой
+  формализм несоответствующим принципу справедливости. Если стороны в принципе договорились о существенных
+  условиях, то при заключении основного договора допустимо уточнять эти условия.
+quote:
+  text: Я полагаю, что такой формализм не соответствует принципу справедливости
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Автор не уточняет, является ли несогласованное условие существенным по закону. Пример построен
+  на перечне условий учредительного договора ТОО (редакция Закона о ТОО на 2018 г.).

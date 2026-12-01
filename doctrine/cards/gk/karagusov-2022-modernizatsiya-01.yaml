@@ -1,0 +1,31 @@
+id: karagusov-2022-modernizatsiya-01
+source_id: karagusov-2022-modernizatsiya
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Заключительные пункты, п. 31
+  anchor: должна начинаться не с фрагментарных изменений
+norms_at_source: []
+concepts:
+- korporativnye-otnosheniya
+position_type: de-lege-ferenda
+thesis: Модернизацию надо начинать с изменений в самом ГК
+position: Карагусов полагает, что модернизация корпоративного законодательства должна начинаться с признания
+  в ГК особого регулирования корпоративных отношений, расширения оснований возникновения гражданских прав
+  и обязанностей и изменения классификации юридических лиц и организационно-правовых форм. Иначе, по его
+  оценке, сохранится практика «лоскутного одеяла».
+quote:
+  text: должна начинаться не с фрагментарных изменений, а с учетом особенности нашей правовой системы
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: null

@@ -1,0 +1,31 @@
+id: ilyasova-2017-obyazatelstva-sleduyushchie-za-nedvizhimostyu-01
+source_id: ilyasova-2017-obekty-registratsii
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Объекты государственной регистрации в правовом кадастре (К. Ильясова)
+  anchor: регистрация таких обременении носит учетный характер
+norms_at_source: []
+concepts:
+- gosudarstvennaya-registratsiya-nedvizhimosti
+position_type: interpretation
+thesis: Регистрация обязательств, следующих за недвижимостью, носит учетный характер
+position: Ильясова отмечает, что Закон о регистрации прав допускает регистрацию в правовом кадастре обязательств,
+  следующих за судьбой недвижимости, но не определяет значение такой регистрации. С учетом ст. 7 этого
+  Закона она считает, что регистрация таких обременений носит учетный характер, если стороны не придали
+  ей правообразующего значения своим соглашением.
+quote:
+  text: считаю, что регистрация таких обременении носит учетный характер
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Закон о регистрации прав на недвижимость (ст. 7, 14) в список актов не входит.

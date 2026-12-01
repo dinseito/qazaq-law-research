@@ -1,0 +1,40 @@
+id: klimkin-2013-prekrashchenie-deyatelnosti-terminologiya-01
+source_id: klimkin-2013-komm-zakon-too
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: Комментарий к ст. 69 Закона о ТОО
+  anchor: Нахождение же в комментируемом Законе двух статей
+norms_at_source:
+- act: zakon-too
+  article: '69'
+  point: null
+  edition: ред. 2013
+- act: zakon-too
+  article: '68'
+  point: null
+  edition: ред. 2013
+concepts:
+- likvidatsiya-i-prekrashchenie-too
+position_type: critique
+thesis: Прекращение деятельности ТОО и прекращение ТОО – разные понятия
+position: 'Климкин указывает, что Закон не различает «прекращение товарищества» и «прекращение деятельности
+  товарищества»: первое – правовой термин (реорганизация или ликвидация), второе означает, например, остановку
+  производства. Верным он считает название ст. 9 Закона о хозяйственных товариществах «Прекращение хозяйственного
+  товарищества», а наличие двух статей, 68 и 69, вряд ли целесообразным.'
+quote:
+  text: Законодатель не проводит различий между понятиями
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: 'Положения п. 3-4 той же статьи о решении собрания и допвкладах не вынесены: они уже есть в klimkin-2016-likvidatsiya-02
+  и klimkin-2016-likvidatsiya-01.'

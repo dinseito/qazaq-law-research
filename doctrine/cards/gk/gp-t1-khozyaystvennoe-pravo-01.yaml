@@ -1,0 +1,38 @@
+id: gp-t1-khozyaystvennoe-pravo-01
+source_id: suleimenov-basin-gp-t1
+evidence: primary
+reported_in: null
+locator:
+  page: null
+  section: гл. 1, § 2
+  anchor: Правовая система Казахстана также не знает такой отрасли
+norms_at_source:
+- act: gk-op
+  article: '10'
+  point: null
+  edition: ред. источника (год издания не указан, не ранее июля 1999)
+concepts:
+- predprinimatelskoe-pravo
+- dualizm-chastnogo-prava
+- sistema-prava
+position_type: critique
+thesis: Хозяйственного (предпринимательского) права как отрасли в Казахстане нет
+position: 'Авторы считают доводы сторонников двухсекторного регулирования экономических отношений лишенными
+  серьезного научного и практического основания: зарубежные торговые кодексы были сборниками законов на
+  гражданско-правовой основе. Особенности предпринимательства учитываются специальными нормами самого
+  ГК, поэтому отдельная отрасль не нужна.'
+quote:
+  text: Правовая система Казахстана также не знает такой отрасли, как хозяйственное
+  page: null
+relations:
+  disputes: []
+  agrees_with: []
+court_position: []
+lang: ru
+status: draft
+quote_checked_against_source: true
+created_by: claude-sonnet-extraction-2026-11-29
+verified_by: null
+verified_at: null
+notes: Позиция высказана в учебнике, написанном после июля 1999 года; более поздние дискуссии о предпринимательском
+  праве не учтены.
