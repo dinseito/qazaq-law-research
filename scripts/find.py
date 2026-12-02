@@ -9,6 +9,11 @@
   python3 scripts/find.py --author Климкин
   python3 scripts/find.py --text перерегистрац
   python3 scripts/find.py --coverage
+
+Карточки выдаются по весу: позиция по самому источнику раньше пересказа, норма без
+изменений раньше измененной, новый источник раньше старого, монография и комментарий
+раньше статьи и тезисов. Сортировка никого не исключает: если по теме большинство
+позиций у одной школы, так и останется. Порядок файлов: --order file.
 """
 import argparse
 import sys
@@ -20,6 +25,30 @@ STATUS_RU = {"unchanged": "норма не менялась", "amended": "НОР
              "moved": "НОРМА ПЕРЕНЕСЕНА", "repealed": "НОРМА УТРАТИЛА СИЛУ",
              "article-amended": "статья менялась после источника, затронут ли этот пункт, НЕ СВЕРЕНО",
              "unknown": "соответствие НЕ СВЕРЕНО"}
+
+
+EVIDENCE_RANK = {"primary": 0, "author-compilation": 1, "secondary-quote": 2, "secondary-paraphrase": 3}
+NORM_RANK = {"unchanged": 0, "article-amended": 1, "unknown": 1, "amended": 2, "moved": 2, "repealed": 3}
+TYPE_RANK = {"monograph": 0, "collective-monograph": 0, "commentary": 0,
+             "textbook": 1, "textbook-chapter": 1, "book": 1, "chapter": 1, "collection": 1,
+             "collection-chapter": 1, "article": 1}
+
+
+def card_authors(c, sources):
+    """Автор позиции: для пересказа это тот, чья позиция, то есть авторы source_id."""
+    return [a.replace(" (отв. ред.)", "") for a in sources.get(c["source_id"], {}).get("authors", [])]
+
+
+def weight(c, sources, xw):
+    s = sources.get(c["source_id"], {})
+    norms = c.get("norms_at_source") or []
+    statuses = [(xw.get((n["act"], str(n["article"]), str(n.get("point") or ""), n.get("edition", ""))) or {}).get("status", "unknown")
+                for n in norms] or ["unknown"]
+    return (EVIDENCE_RANK.get(c.get("evidence"), 9),
+            max(NORM_RANK.get(st, 1) for st in statuses),
+            -(s.get("year") or 0),
+            TYPE_RANK.get(s.get("type"), 2),
+            c["id"])
 
 
 def norm_line(n, xw):
@@ -94,6 +123,8 @@ def main():
     ap.add_argument("--author")
     ap.add_argument("--text")
     ap.add_argument("--list-concepts", action="store_true")
+    ap.add_argument("--order", choices=["weight", "file"], default="weight",
+                    help="порядок выдачи: по весу (по умолчанию) или в порядке файлов")
     ap.add_argument("--coverage", action="store_true")
     a = ap.parse_args()
 
@@ -134,8 +165,20 @@ def main():
         selected = [c for c in selected if t in (c.get("position") or "").lower()
                     or t in ((c.get("quote") or {}).get("text") or "").lower()]
 
+    if a.order == "weight":
+        selected = sorted(selected, key=lambda c: weight(c, sources, xw))
     srcs = {c["source_id"] for c in selected}
-    print(f"# Найдено карточек: {len(selected)}; источников: {len(srcs)}; "
+    per_author = {}
+    for c in selected:
+        for au in card_authors(c, sources):
+            per_author[au] = per_author.get(au, 0) + 1
+    note = ""
+    if len(selected) > 1 and len(per_author) == 1:
+        note = "; все позиции одного автора"
+    elif per_author and max(per_author.values()) > len(selected) / 2:
+        top = max(per_author, key=per_author.get)
+        note = f"; больше половины позиций у одного автора: {top} ({per_author[top]})"
+    print(f"# Найдено карточек: {len(selected)}; источников: {len(srcs)}; авторов: {len(per_author)}{note}; "
           f"проверенных юристом: {sum(c['status'] == 'verified' for c in selected)}; "
           f"всего в корпусе: {len(cards)} карточек, {len(sources)} источников\n")
     for c in selected:
