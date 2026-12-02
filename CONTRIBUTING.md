@@ -1,6 +1,6 @@
 # Как участвовать
 
-Перед PR запустите `python3 scripts/validate.py`. PR с ошибками не принимается. Проверка в GitHub Actions запускается автоматически.
+Перед PR запустите `python3 scripts/validate.py`. Если меняли формат ответа в SKILL.md или образцы в `evals/`, запустите и `python3 scripts/check_answer.py evals/sample_q02.md evals/sample_q10.md`. PR с ошибками не принимается. Проверка в GitHub Actions запускается автоматически.
 
 ## Проверить карточку (самое полезное)
 

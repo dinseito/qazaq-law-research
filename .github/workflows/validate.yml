@@ -14,3 +14,5 @@ jobs:
           python-version: "3.12"
       - run: pip install pyyaml
       - run: python3 scripts/validate.py
+      - run: python3 scripts/check_answer.py --selftest
+      - run: python3 scripts/check_answer.py evals/sample_q02.md evals/sample_q10.md
