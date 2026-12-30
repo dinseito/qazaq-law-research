@@ -22,9 +22,46 @@ WARNING = (
 MAX_QUOTE_WORDS = 15
 REF = re.compile(r"\[([^\[\]]+)\]")
 NUM_PLACE = re.compile(r"^(?:цит\. по:\s*)?(\d+)(?:,\s*(.+))?$")
-SOURCES_HEAD = re.compile(r"^\s*(\*\*Источники\*\*|#+\s*Источники)\s*$", re.MULTILINE)
+# Заголовки на русском и казахском, с точкой или двоеточием и без них.
+SOURCES_HEAD = re.compile(
+    r"^\s*(?:#+\s*)?(?:\*\*)?(?:Источники|Дереккөздер)[.:]?(?:\*\*)?[.:]?\s*$", re.MULTILINE
+)
+COVERAGE = re.compile(r"^\s*(?:#+\s*|\*\*)(?:Покрытие|Қамту)\b", re.MULTILINE)
 ENTRY = re.compile(r"^\s*(\d+)\.\s+(.+)$", re.MULTILINE)
-QUOTE = re.compile(r"«([^«»]*)»")
+PLAIN_QUOTE = re.compile(r'"([^"\n]*)"|“([^”\n]*)”')
+ACT_WORD = re.compile(
+    r"(?:закон|кодекс|приказ|постановлени|правил|указ|заң|бұйрық|бұйрығ|қаулы|ереже)[^:.«»\n]*(?:\d\.\d[^:«»\n]*)?$",
+    re.IGNORECASE,
+)
+
+
+def quotes(body):
+    """Цитаты: (начало, текст). «Елочки» берутся целиком, вместе с вложенными."""
+    found = []
+    depth = start = 0
+    for i, ch in enumerate(body):
+        if ch == "\n":
+            depth = 0  # незакрытая кавычка не тянется в следующий абзац
+        elif ch == "«":
+            if depth == 0:
+                start = i
+            depth += 1
+        elif ch == "»" and depth:
+            depth -= 1
+            if depth == 0:
+                found.append((start, body[start + 1 : i]))
+    spans = [(s, s + len(q) + 2) for s, q in found]
+    for m in PLAIN_QUOTE.finditer(body):
+        if not any(s <= m.start() < e for s, e in spans):
+            found.append((m.start(), m.group(1) or m.group(2) or ""))
+    return found
+
+
+def is_act_title(before, q):
+    """Название акта: перед кавычкой слово «Закон», «приказ» и т. п., а само название
+    начинается с «О», «Об» или заканчивается на «туралы»."""
+    named = re.match(r"Об? ", q) or q.rstrip().endswith("туралы")
+    return bool(named and ACT_WORD.search(before))
 
 
 def check(text):
@@ -71,14 +108,14 @@ def check(text):
             f"номера источников идут не в порядке первого упоминания: {order}"
         )
 
-    for m in QUOTE.finditer(body):
-        q = m.group(1)
-        if body[max(0, m.start() - 6) : m.start()].endswith("разд. "):
-            continue  # название раздела, а не цитата
+    for start, q in quotes(body):
+        before = body[max(0, start - 100) : start]
+        if before.endswith("разд. ") or is_act_title(before, q):
+            continue  # название раздела или акта, а не цитата
         if len(q.split()) > MAX_QUOTE_WORDS:
             errors.append(f"цитата длиннее {MAX_QUOTE_WORDS} слов: «{q[:60]}…»")
 
-    if "**Покрытие.**" not in body and "**Покрытие**" not in body:
+    if not COVERAGE.search(body):
         errors.append("нет строки о покрытии")
     if WARNING not in text:
         errors.append("нет обязательного предупреждения или оно изменено")
@@ -106,6 +143,20 @@ def selftest():
     assert any("нет в списке" in e for e in errors), errors
     errors, _ = check(good.replace(WARNING, ""))
     assert any("предупреждения" in e for e in errors), errors
+
+    def long_quote(s):
+        return any("длиннее" in e for e in check(good.replace("«короткая цитата»", s))[0])
+
+    many = "слово " * 16
+    assert long_quote(f"«{many}«вложено» конец»"), "вложенные кавычки"
+    assert long_quote(f'"{many}"') and long_quote(f"“{many}”"), "прямые кавычки"
+    assert long_quote(f"в законе сказано: «О {many}»"), "цитата закона"
+    assert not long_quote(f"Приказ Министра от 01.02.2020 № 5 «Об утверждении {many}»"), "название акта"
+    assert not long_quote(f"«{many}туралы» заң".replace("«", "Заң «", 1)), "название акта на казахском"
+    for head in ("**Источники:**", "**Источники.**", "**Источники**:", "## Источники", "**Дереккөздер**"):
+        assert check(good.replace("**Источники**", head)) == ([], []), head
+    assert check(good.replace("**Покрытие.**", "**Қамту.**")) == ([], [])
+    assert any("покрытии" in e for e in check(good.replace("**Покрытие.**", ""))[0])
     print("selftest: ok")
 
 

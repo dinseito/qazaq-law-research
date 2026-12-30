@@ -16,6 +16,7 @@
 позиций у одной школы, так и останется. Порядок файлов: --order file.
 """
 import argparse
+import re
 import sys
 
 from _lib import (best_url, cite_source, load_cards, load_concepts, load_crosswalk,
@@ -34,9 +35,50 @@ TYPE_RANK = {"monograph": 0, "collective-monograph": 0, "commentary": 0,
              "collection-chapter": 1, "article": 1}
 
 
-def card_authors(c, sources):
+COLLECTIVE = "Коллектив авторов"
+
+
+def clean_author(a):
+    """Имя без пометки в скобках: «(отв. ред.)», «(ред.)», латинское написание."""
+    return a if a.startswith(COLLECTIVE) else re.sub(r"\s*\([^)]*\)$", "", a)
+
+
+def author_aliases(sources):
+    """«Диденко А.» -> «Диденко А.Г.», если в корпусе ровно одно полное имя с такой
+    фамилией и первым инициалом. При двух и более вариантах имя не меняется."""
+    names = {clean_author(a) for s in sources.values() for a in s.get("authors", [])}
+    aliases = {}
+    for n in names:
+        if re.fullmatch(r"\S+ \w\.", n):
+            full = [m for m in names if re.fullmatch(re.escape(n) + r"\w\.", m)]
+            if len(full) == 1:
+                aliases[n] = full[0]
+    return aliases
+
+
+def card_authors(c, sources, aliases):
     """Автор позиции: для пересказа это тот, чья позиция, то есть авторы source_id."""
-    return [a.replace(" (отв. ред.)", "") for a in sources.get(c["source_id"], {}).get("authors", [])]
+    names = [clean_author(a) for a in sources.get(c["source_id"], {}).get("authors", [])]
+    return list(dict.fromkeys(aliases.get(n, n) for n in names))
+
+
+def source_year(s):
+    """Год источника; если поля year нет, берется год из date. Без даты: 0, в конец."""
+    return int(str(s.get("year") or s.get("date") or 0)[:4])
+
+
+def author_note(per_author, total):
+    """Пометка о преобладании одного автора. Коллектив авторов одним автором не считается."""
+    if total < 2:
+        return ""
+    if len(per_author) == 1 and not next(iter(per_author)).startswith(COLLECTIVE):
+        return "; все позиции одного автора"
+    top = [f"{a} ({n})" for a, n in per_author.items() if n > total / 2 and not a.startswith(COLLECTIVE)]
+    if len(top) == 1:
+        return f"; больше половины позиций у одного автора: {top[0]}"
+    if top:
+        return f"; больше половины позиций у соавторов: {', '.join(top)}"
+    return ""
 
 
 def weight(c, sources, xw):
@@ -46,7 +88,7 @@ def weight(c, sources, xw):
                 for n in norms] or ["unknown"]
     return (EVIDENCE_RANK.get(c.get("evidence"), 9),
             max(NORM_RANK.get(st, 1) for st in statuses),
-            -(s.get("year") or 0),
+            -source_year(s),
             TYPE_RANK.get(s.get("type"), 2),
             c["id"])
 
@@ -168,16 +210,12 @@ def main():
     if a.order == "weight":
         selected = sorted(selected, key=lambda c: weight(c, sources, xw))
     srcs = {c["source_id"] for c in selected}
+    aliases = author_aliases(sources)
     per_author = {}
     for c in selected:
-        for au in card_authors(c, sources):
+        for au in card_authors(c, sources, aliases):
             per_author[au] = per_author.get(au, 0) + 1
-    note = ""
-    if len(selected) > 1 and len(per_author) == 1:
-        note = "; все позиции одного автора"
-    elif per_author and max(per_author.values()) > len(selected) / 2:
-        top = max(per_author, key=per_author.get)
-        note = f"; больше половины позиций у одного автора: {top} ({per_author[top]})"
+    note = "" if a.author else author_note(per_author, len(selected))
     print(f"# Найдено карточек: {len(selected)}; источников: {len(srcs)}; авторов: {len(per_author)}{note}; "
           f"проверенных юристом: {sum(c['status'] == 'verified' for c in selected)}; "
           f"всего в корпусе: {len(cards)} карточек, {len(sources)} источников\n")
