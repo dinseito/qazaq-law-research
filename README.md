@@ -6,7 +6,7 @@
 
 Автор: [Dinmuhammed Baltabay](https://www.linkedin.com/in/dinmuhammed/)
 
-## Версия 0.4.1
+## Версия 0.4.2
 
 | Что | Объем |
 |---|---|
@@ -31,7 +31,7 @@ doctrine/cards/          карточки позиций: одна позици�
 concepts/vocabulary.yaml словарь понятий с историей закона и практики
 crosswalks/crosswalk.csv соответствие норм между редакциями
 references/              порядок источников, методы анализа, карты споров, авторы
-scripts/                 find.py, get_article.py, stats.py, validate.py
+scripts/                 find.py, get_article.py, stats.py, validate.py, check_answer.py
 evals/                   контрольные вопросы
 tools/                   скрипт снимков НПА для мейнтейнеров
 ```
